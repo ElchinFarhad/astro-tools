@@ -1,0 +1,91 @@
+---
+import '../styles/global.css';
+import { site, isIndexable, origin } from '../config/site';
+import { dict, LOCALES, LOCALE_META, alternates, pathFor, type Locale, type RouteId } from '../i18n';
+
+interface Props {
+  locale: Locale;
+  route: RouteId;
+  title: string;
+  description: string;
+}
+const { locale, route, title, description } = Astro.props;
+const t = dict(locale);
+const meta = LOCALE_META[locale];
+const canonical = origin + pathFor(route, locale);
+const alts = alternates(route);
+const fullTitle = `${title} | ${site.name}`;
+const navItems: { route: RouteId; label: string }[] = [
+  { route: 'signFinder', label: t.nav.signFinder },
+  { route: 'chineseZodiac', label: t.nav.chineseZodiac },
+];
+const footerItems: { route: RouteId; label: string }[] = [
+  { route: 'about', label: t.footer.about },
+  { route: 'contact', label: t.footer.contact },
+  { route: 'privacy', label: t.footer.privacy },
+  { route: 'cookies', label: t.footer.cookies },
+  { route: 'disclaimer', label: t.footer.disclaimer },
+];
+---
+<!doctype html>
+<html lang={meta.htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {!isIndexable && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="canonical" href={canonical} />
+    {alts.map((a) => <link rel="alternate" hreflang={LOCALE_META[a.locale].htmlLang} href={origin + a.path} />)}
+    <link rel="alternate" hreflang="x-default" href={origin + '/'} />
+    <meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#111118" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={meta.ogLocale} />
+    {LOCALES.filter((l) => l !== locale).map((l) => <meta property="og:locale:alternate" content={LOCALE_META[l].ogLocale} />)}
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#main">{t.nav.skip}</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href={pathFor('home', locale)}>
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke-width="1" opacity=".5"/><circle cx="12" cy="12" r="3.2" fill="currentColor" stroke="none"/></svg>
+          {site.name}
+        </a>
+        <nav class="nav" aria-label={t.nav.tools}>
+          {navItems.map((n) => (
+            <a href={pathFor(n.route, locale)} aria-current={n.route === route ? 'page' : undefined}>{n.label}</a>
+          ))}
+        </nav>
+        <nav class="langs" aria-label={t.nav.language}>
+          {alts.map((a) => (
+            <a href={a.path} hreflang={LOCALE_META[a.locale].htmlLang} lang={LOCALE_META[a.locale].htmlLang}
+               aria-current={a.locale === locale ? 'true' : undefined} title={LOCALE_META[a.locale].name}>{a.locale}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <ul>
+          {footerItems.map((f) => <li><a href={pathFor(f.route, locale)}>{f.label}</a></li>)}
+        </ul>
+        <p>{t.footer.note}</p>
+        <p>{t.footer.credits}</p>
+        <p>© {new Date().getFullYear()} {site.name}</p>
+      </div>
+    </footer>
+    {site.cfAnalyticsToken && (
+      <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: site.cfAnalyticsToken })}></script>
+    )}
+  </body>
+</html>

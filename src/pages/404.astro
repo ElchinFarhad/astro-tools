@@ -1,0 +1,25 @@
+---
+import '../styles/global.css';
+import { site } from '../config/site';
+import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>404 | {site.name}</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <main class="wrap">
+      {LOCALES.map((l) => (
+        <section lang={LOCALE_META[l].htmlLang}>
+          <h2>{dict(l).notFound.title}</h2>
+          <p>{dict(l).notFound.text} <a href={pathFor('home', l)}>{dict(l).notFound.back}</a></p>
+        </section>
+      ))}
+    </main>
+  </body>
+</html>

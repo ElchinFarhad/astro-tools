@@ -1,0 +1,33 @@
+{
+  "name": "astro-tools",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "check:i18n": "node --experimental-strip-types scripts/check-i18n.ts",
+    "prebuild": "npm run check:i18n",
+    "build": "astro build",
+    "typecheck": "astro check && tsc -p worker/tsconfig.json",
+    "test": "vitest run",
+    "preview": "wrangler dev --port 8788 --ip 127.0.0.1",
+    "smoke": "node scripts/smoke.mjs",
+    "gen:data": "node --experimental-strip-types scripts/gen-sun-ingress.ts && node --experimental-strip-types scripts/gen-cny.ts",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "astro": "^7.5.0",
+    "astronomy-engine": "^2.1.19"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@cloudflare/workers-types": "^5.20261209.1",
+    "marked": "^18.4.1",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.173.1"
+  }
+}

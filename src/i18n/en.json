@@ -1,0 +1,171 @@
+{
+  "site": {
+    "tagline": "Free astrology calculators: accurate, fast and private"
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "home": "Home",
+    "tools": "Tools",
+    "language": "Language",
+    "signFinder": "Zodiac sign",
+    "chineseZodiac": "Chinese zodiac"
+  },
+  "footer": {
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy policy",
+    "cookies": "Cookie policy",
+    "disclaimer": "Disclaimer",
+    "note": "Astrology is offered for entertainment. All calculations run in your browser: we don't store what you enter.",
+    "credits": "Astronomical calculations: astronomy-engine (MIT licence)."
+  },
+  "common": {
+    "birthDate": "Date of birth",
+    "birthTime": "Time of birth",
+    "optional": "optional",
+    "timeZone": "Time zone of birthplace",
+    "invalidDate": "Please enter a valid date between 1900 and 2100.",
+    "noscript": "The calculator needs JavaScript. The reference table below works without it.",
+    "error": "Something went wrong. Please reload the page and try again.",
+    "faq": "Frequently asked questions",
+    "howItWorks": "How it works",
+    "updated": "Last updated: {date}",
+    "toTool": "Open the calculator",
+    "and": "and"
+  },
+  "zodiac": {
+    "signs": {
+      "aries": { "name": "Aries", "traits": "Traditionally linked with initiative, courage and directness. Aries is described as quick to act and happiest when starting something new." },
+      "taurus": { "name": "Taurus", "traits": "Associated with patience, reliability and a love of comfort and beauty. Taurus is described as steady and loyal, if sometimes stubborn." },
+      "gemini": { "name": "Gemini", "traits": "Linked with curiosity, wit and communication. Gemini is described as versatile and sociable, with many interests at once." },
+      "cancer": { "name": "Cancer", "traits": "Associated with home, care and emotional memory. Cancer is described as protective and intuitive: guarded outside, tender inside." },
+      "leo": { "name": "Leo", "traits": "Linked with warmth, creativity and self-expression. Leo is described as generous and confident, with a taste for the spotlight." },
+      "virgo": { "name": "Virgo", "traits": "Associated with precision, service and practical intelligence. Virgo is described as attentive to detail, helpful and self-critical." },
+      "libra": { "name": "Libra", "traits": "Linked with balance, fairness and relationships. Libra is described as diplomatic and charming, sometimes slow to decide." },
+      "scorpio": { "name": "Scorpio", "traits": "Associated with intensity, depth and loyalty. Scorpio is described as private, determined and perceptive." },
+      "sagittarius": { "name": "Sagittarius", "traits": "Linked with freedom, travel and big ideas. Sagittarius is described as optimistic and frank, always looking for meaning." },
+      "capricorn": { "name": "Capricorn", "traits": "Associated with ambition, discipline and responsibility. Capricorn is described as patient and strategic, building for the long term." },
+      "aquarius": { "name": "Aquarius", "traits": "Linked with independence, originality and community. Aquarius is described as inventive and idealistic, sometimes detached." },
+      "pisces": { "name": "Pisces", "traits": "Associated with imagination, empathy and sensitivity. Pisces is described as compassionate and dreamy, open to other people's feelings." }
+    },
+    "elements": { "fire": "Fire", "earth": "Earth", "air": "Air", "water": "Water" },
+    "modalities": { "cardinal": "Cardinal", "fixed": "Fixed", "mutable": "Mutable" },
+    "planets": {
+      "sun": "Sun", "moon": "Moon", "mercury": "Mercury", "venus": "Venus", "mars": "Mars",
+      "jupiter": "Jupiter", "saturn": "Saturn", "uranus": "Uranus", "neptune": "Neptune", "pluto": "Pluto"
+    }
+  },
+  "chinese": {
+    "animals": {
+      "rat": { "name": "Rat", "traits": "Quick-witted, resourceful and adaptable." },
+      "ox": { "name": "Ox", "traits": "Hard-working, dependable and patient." },
+      "tiger": { "name": "Tiger", "traits": "Brave, competitive and self-confident." },
+      "rabbit": { "name": "Rabbit", "traits": "Gentle, elegant and diplomatic." },
+      "dragon": { "name": "Dragon", "traits": "Ambitious, energetic and charismatic." },
+      "snake": { "name": "Snake", "traits": "Wise, intuitive and composed." },
+      "horse": { "name": "Horse", "traits": "Free-spirited, lively and sociable." },
+      "goat": { "name": "Goat", "traits": "Calm, creative and kind-hearted." },
+      "monkey": { "name": "Monkey", "traits": "Clever, curious and playful." },
+      "rooster": { "name": "Rooster", "traits": "Observant, hard-working and outspoken." },
+      "dog": { "name": "Dog", "traits": "Loyal, honest and protective." },
+      "pig": { "name": "Pig", "traits": "Generous, sincere and easy-going." }
+    },
+    "elements": { "wood": "Wood", "fire": "Fire", "earth": "Earth", "metal": "Metal", "water": "Water" },
+    "yin": "Yin",
+    "yang": "Yang"
+  },
+  "home": {
+    "title": "Free Astrology Calculators: Zodiac Sign, Chinese Zodiac",
+    "description": "Find your zodiac sign and Chinese zodiac animal with exact astronomical data. Free, fast, works on any phone, and nothing you enter is stored.",
+    "h1": "Astrology calculators that get the details right",
+    "intro": "Find your sign from your date of birth, using the real astronomical moment the Sun changed sign, and the real Chinese New Year date of your birth year.",
+    "toolsHeading": "Calculators",
+    "signFinderCard": "Your sun sign, element, modality and ruling planet. Handles cusp days exactly.",
+    "chineseCard": "Your animal, element and yin/yang, based on the actual Chinese New Year date.",
+    "whyHeading": "Why use these calculators",
+    "why1": "Exact data: sign changes and Chinese New Year dates are computed astronomically for 1900–2100, not taken from rounded tables.",
+    "why2": "Private: everything is calculated on your device. We don't ask for your name or email, and nothing is stored.",
+    "why3": "Clear: every result explains how it was worked out, so you can check it yourself."
+  },
+  "signFinder": {
+    "title": "Zodiac Sign Calculator: What Is My Star Sign?",
+    "description": "Enter your date of birth to find your zodiac sign, element and ruling planet. Born on a cusp? We show the exact time the Sun changed sign.",
+    "h1": "Zodiac sign calculator",
+    "intro": "Enter your date of birth to find your sun sign (also called star sign). If you were born on a day when the Sun changed sign, add your birth time.",
+    "timeHint": "Only needed if you were born on a day when the Sun changed sign.",
+    "submit": "Find my sign",
+    "resultHeading": "Your zodiac sign",
+    "element": "Element",
+    "modality": "Modality",
+    "ruler": "Ruling planet",
+    "rulerBoth": "{modern} (modern), {traditional} (traditional)",
+    "dates": "Usual dates",
+    "cuspTitle": "You were born on a cusp day",
+    "cuspText": "On {date} the Sun moved from {from} into {to} at {time} ({tz}). Born before {time}: {from}. Born at {time} or later: {to}.",
+    "cuspAddTime": "Add your birth time above for a definite answer.",
+    "cuspResolved": "With a birth time of {time} ({tz}), your sign is {sign}.",
+    "tableHeading": "Zodiac signs and their dates",
+    "tableNote": "Start and end dates can shift by a day from one year to the next. Use the calculator for your exact birth date.",
+    "colSign": "Sign",
+    "colDates": "Dates",
+    "colElement": "Element",
+    "colRuler": "Ruler",
+    "explain1h": "What a sun sign is",
+    "explain1": "Your sun sign is the zodiac sign the Sun was in at the moment you were born. Western astrology divides the Sun's yearly path across the sky into twelve equal 30° sections, starting at the spring equinox. This is the tropical zodiac.",
+    "explain2h": "Why sign dates differ between websites",
+    "explain2": "A calendar year has 365 or 366 days, but the Sun takes about 365.24 days to return to the same point. So the moment it enters each sign shifts by a few hours every year, and sometimes onto a different date. Most websites print fixed dates. This calculator uses the actual time of every sign change from 1900 to 2100, computed with the astronomy-engine library.",
+    "explain3h": "Cusps",
+    "explain3": "At any moment the Sun is in exactly one sign, so nobody is “half” of two signs. But if you were born on the day of a sign change, your sign depends on your birth time and on the time zone you were born in. The calculator tells you the exact time of the change so you can check.",
+    "faq": [
+      { "q": "What is my zodiac sign if I was born on a cusp?", "a": "You have one sun sign. It depends on whether you were born before or after the moment the Sun changed sign that day. Enter your birth time and the time zone of your birthplace and the calculator gives a definite answer." },
+      { "q": "Why does my horoscope website give different dates?", "a": "Most websites use fixed, rounded dates (for example, Aries from 21 March). The real change happens at a different time each year, often on 20 March. This calculator uses the astronomical time for your birth year." },
+      { "q": "Is “star sign” the same as “sun sign”?", "a": "Yes. Star sign, sun sign and zodiac sign all mean the sign the Sun was in when you were born." },
+      { "q": "Which zodiac does this calculator use?", "a": "The tropical zodiac of Western astrology. Vedic (Indian) astrology uses the sidereal zodiac, where signs currently fall about 24 days later, so its results can differ." },
+      { "q": "Do you save my date of birth?", "a": "No. The calculation happens in your browser and nothing you enter is sent to our server." }
+    ]
+  },
+  "chineseZodiac": {
+    "title": "Chinese Zodiac Calculator: Your Animal and Element",
+    "description": "Find your Chinese zodiac animal, element and yin/yang from your date of birth, using the real Chinese New Year date. Essential if you were born in January or February.",
+    "h1": "Chinese zodiac calculator",
+    "intro": "Enter your date of birth to find your Chinese zodiac animal and element. The Chinese year starts at Chinese New Year (between 21 January and 20 February), not on 1 January, and the calculator takes this into account.",
+    "submit": "Find my animal",
+    "resultHeading": "Your Chinese zodiac sign",
+    "resultLine": "{element} {animal}",
+    "yinYang": "Yin/Yang",
+    "element": "Element",
+    "yearRange": "Your Chinese year",
+    "yearRangeValue": "{start} to {end}",
+    "beforeNewYear": "You were born before Chinese New Year ({date}), so your sign is that of the previous year: {animal}.",
+    "lichunNote": "In the Four Pillars (BaZi) system, the year starts at Lichun ({date}) instead of New Year. In that system your year animal is the {animal}.",
+    "tableHeading": "The 12 animals and their years",
+    "tableNote": "Each year listed begins at Chinese New Year. If you were born in January or February, use the calculator.",
+    "colAnimal": "Animal",
+    "colYears": "Years",
+    "explain1h": "When the Chinese year begins",
+    "explain1": "The Chinese calendar is lunisolar: each month starts on the day of a new moon, and the New Year usually begins on the second new moon after the winter solstice. That falls between 21 January and 20 February. Anyone born in January or early February may belong to the previous year's animal.",
+    "explain2h": "Elements and yin/yang",
+    "explain2": "Each year also has one of five elements (Wood, Fire, Earth, Metal, Water) and is either yin or yang, giving a 60-year cycle. A quick check for the Chinese year: if it ends in 0 or 1 it is Metal, 2–3 Water, 4–5 Wood, 6–7 Fire, 8–9 Earth. Even years are yang, odd years yin.",
+    "explain3h": "How we calculate",
+    "explain3": "The New Year dates for 1899–2101 are computed from the times of new moons and solar terms with the astronomy-engine library, following the official rules of the Chinese calendar. We then check them against published conversion tables.",
+    "faq": [
+      { "q": "When does the Chinese year start?", "a": "At Chinese New Year (Spring Festival), between 21 January and 20 February depending on the year. For example, it was 27 January in 1990 and 10 February in 2024." },
+      { "q": "I was born in January. Which animal am I?", "a": "If you were born before that year's Chinese New Year, you belong to the previous year's animal. Someone born on 20 January 1990 is a Snake, not a Horse, because the Year of the Horse began on 27 January 1990." },
+      { "q": "How do I find my element?", "a": "It comes from the Chinese year you were born in, and the calculator shows it. The last digit of that year gives it: 0–1 Metal, 2–3 Water, 4–5 Wood, 6–7 Fire, 8–9 Earth." },
+      { "q": "Why do some sites say the sign changes on 4 February?", "a": "The Four Pillars (BaZi) system starts the year at Lichun, the start of spring, around 4 February. Popular Chinese astrology uses Chinese New Year. The calculator shows both when they differ." },
+      { "q": "Is the Goat the same as the Sheep or the Ram?", "a": "Yes. The Chinese character 羊 can mean goat, sheep or ram, so books use all three names for the same sign." }
+    ]
+  },
+  "pages": {
+    "about": { "title": "About", "description": "Who makes these astrology calculators, how the results are calculated and which data sources we use." },
+    "contact": { "title": "Contact", "description": "How to get in touch about the astrology calculators: corrections, translations and privacy requests." },
+    "privacy": { "title": "Privacy Policy", "description": "Which personal data this website processes, why, for how long, and your rights under the GDPR." },
+    "cookies": { "title": "Cookie Policy", "description": "Which cookies and similar technologies this website uses and how to manage your consent." },
+    "disclaimer": { "title": "Disclaimer", "description": "Astrology on this website is for entertainment only. Read about the limits of the results and our liability." }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page doesn't exist or has moved.",
+    "back": "Go to the home page"
+  }
+}

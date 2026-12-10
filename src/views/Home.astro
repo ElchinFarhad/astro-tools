@@ -1,0 +1,27 @@
+---
+import { dict, pathFor, type Locale } from '../i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = dict(locale);
+const h = t.home;
+const tools = [
+  { href: pathFor('signFinder', locale), title: t.signFinder.h1, text: h.signFinderCard },
+  { href: pathFor('chineseZodiac', locale), title: t.chineseZodiac.h1, text: h.chineseCard },
+];
+---
+<h1>{h.h1}</h1>
+<p class="lead">{h.intro}</p>
+
+<h2>{h.toolsHeading}</h2>
+<ul class="tools">
+  {tools.map((tool) => (
+    <li><a href={tool.href}><div class="card"><h3>{tool.title}</h3><p>{tool.text}</p></div></a></li>
+  ))}
+</ul>
+
+<h2>{h.whyHeading}</h2>
+<ul>
+  <li>{h.why1}</li>
+  <li>{h.why2}</li>
+  <li>{h.why3}</li>
+</ul>

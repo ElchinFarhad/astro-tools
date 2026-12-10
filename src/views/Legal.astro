@@ -1,0 +1,18 @@
+---
+import { renderContent } from '../lib/markdown';
+import { fullDate } from '../lib/format';
+import { site } from '../config/site';
+import { dict, fmt, type Locale } from '../i18n';
+
+interface Props { locale: Locale; page: 'about' | 'contact' | 'privacy' | 'cookies' | 'disclaimer' }
+const { locale, page } = Astro.props;
+const t = dict(locale);
+const html = renderContent(locale, page);
+const showDate = page === 'privacy' || page === 'cookies' || page === 'disclaimer';
+const [y, m, d] = site.legalUpdated.split('-').map(Number);
+---
+<article class="prose">
+  <h1>{t.pages[page].title}</h1>
+  {showDate && <p class="small">{fmt(t.common.updated, { date: fullDate(locale, y, m, d) })}</p>}
+  <Fragment set:html={html} />
+</article>

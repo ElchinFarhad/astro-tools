@@ -1,0 +1,99 @@
+---
+import Faq from '../components/Faq.astro';
+import ingressJson from '../data/sun-ingress.json';
+import { decodeIngress, typicalRanges } from '../lib/sun-sign';
+import { signFacts } from '../lib/zodiac';
+import { dayMonth } from '../lib/format';
+import { dict, LOCALE_META, type Locale } from '../i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = dict(locale);
+const s = t.signFinder;
+const z = t.zodiac;
+const ranges = typicalRanges(decodeIngress(ingressJson));
+const rows = ranges.map((r) => {
+  const f = signFacts(r.sign);
+  const ruler = f.modernRuler
+    ? `${z.planets[f.modernRuler]}, ${z.planets[f.ruler]}`
+    : z.planets[f.ruler];
+  return {
+    ...f,
+    name: z.signs[r.sign].name,
+    dates: `${dayMonth(locale, r.start.m, r.start.d)} – ${dayMonth(locale, r.end.m, r.end.d)}`,
+    element: z.elements[f.element],
+    modality: z.modalities[f.modality],
+    rulerLabel: ruler,
+  };
+});
+
+// Everything the client script needs, in this page's language only.
+const clientData = {
+  intl: LOCALE_META[locale].intl,
+  s: {
+    element: s.element, modality: s.modality, ruler: s.ruler, rulerBoth: s.rulerBoth, dates: s.dates,
+    cuspTitle: s.cuspTitle, cuspText: s.cuspText, cuspAddTime: s.cuspAddTime, cuspResolved: s.cuspResolved,
+    resultHeading: s.resultHeading, invalidDate: t.common.invalidDate, error: t.common.error,
+  },
+  signs: Object.fromEntries(rows.map((r) => [r.sign, {
+    name: r.name, symbol: r.symbol, traits: z.signs[r.sign].traits, dates: r.dates,
+    element: r.element, modality: r.modality, ruler: z.planets[r.ruler],
+    modernRuler: r.modernRuler ? z.planets[r.modernRuler] : null,
+  }])),
+};
+---
+<h1>{s.h1}</h1>
+<p class="lead">{s.intro}</p>
+
+<section class="tool card">
+  <form id="sf-form" novalidate>
+    <div class="row">
+      <div class="field">
+        <label for="sf-date">{t.common.birthDate}</label>
+        <input id="sf-date" name="date" type="date" min="1900-01-01" max="2100-12-31" required />
+      </div>
+      <div class="field">
+        <label for="sf-time">{t.common.birthTime} <span class="small">({t.common.optional})</span></label>
+        <input id="sf-time" name="time" type="time" aria-describedby="sf-time-hint" />
+        <span id="sf-time-hint" class="hint">{s.timeHint}</span>
+      </div>
+    </div>
+    <div class="field">
+      <label for="sf-tz">{t.common.timeZone}</label>
+      <select id="sf-tz" name="tz"><option value="UTC">UTC</option></select>
+    </div>
+    <button class="btn" type="submit">{s.submit}</button>
+    <p id="sf-error" class="error" role="alert" hidden></p>
+  </form>
+  <noscript><p class="small">{t.common.noscript}</p></noscript>
+  <div id="sf-result" class="result" aria-live="polite" hidden></div>
+</section>
+
+<h2>{s.tableHeading}</h2>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>{s.colSign}</th><th>{s.colDates}</th><th>{s.colElement}</th><th>{s.colRuler}</th></tr></thead>
+    <tbody>
+      {rows.map((r) => (
+        <tr><td><span aria-hidden="true">{r.symbol}&#xFE0E;</span> {r.name}</td><td>{r.dates}</td><td>{r.element}</td><td>{r.rulerLabel}</td></tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<p class="small">{s.tableNote}</p>
+
+<h2>{t.common.howItWorks}</h2>
+<h3>{s.explain1h}</h3>
+<p>{s.explain1}</p>
+<h3>{s.explain2h}</h3>
+<p>{s.explain2}</p>
+<h3>{s.explain3h}</h3>
+<p>{s.explain3}</p>
+
+<Faq heading={t.common.faq} items={s.faq} />
+
+<script type="application/json" id="sf-data" set:html={JSON.stringify(clientData).replace(/</g, "\\u003c")} />
+<script>
+  import { initSignFinder } from '../client/sign-finder';
+  initSignFinder();
+</script>

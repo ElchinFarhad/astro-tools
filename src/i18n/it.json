@@ -1,0 +1,171 @@
+{
+  "site": {
+    "tagline": "Calcolatori astrologici gratuiti: precisi, veloci e rispettosi della privacy"
+  },
+  "nav": {
+    "skip": "Vai al contenuto",
+    "home": "Home",
+    "tools": "Strumenti",
+    "language": "Lingua",
+    "signFinder": "Segno zodiacale",
+    "chineseZodiac": "Oroscopo cinese"
+  },
+  "footer": {
+    "about": "Chi siamo",
+    "contact": "Contatti",
+    "privacy": "Informativa privacy",
+    "cookies": "Cookie policy",
+    "disclaimer": "Note legali",
+    "note": "L'astrologia è proposta a scopo di intrattenimento. Tutti i calcoli avvengono nel tuo browser: non conserviamo i dati che inserisci.",
+    "credits": "Calcoli astronomici: astronomy-engine (licenza MIT)."
+  },
+  "common": {
+    "birthDate": "Data di nascita",
+    "birthTime": "Ora di nascita",
+    "optional": "facoltativa",
+    "timeZone": "Fuso orario del luogo di nascita",
+    "invalidDate": "Inserisci una data valida tra il 1900 e il 2100.",
+    "noscript": "Il calcolatore richiede JavaScript. La tabella qui sotto funziona anche senza.",
+    "error": "Qualcosa è andato storto. Ricarica la pagina e riprova.",
+    "faq": "Domande frequenti",
+    "howItWorks": "Come funziona",
+    "updated": "Ultimo aggiornamento: {date}",
+    "toTool": "Apri il calcolatore",
+    "and": "e"
+  },
+  "zodiac": {
+    "signs": {
+      "aries": { "name": "Ariete", "traits": "Tradizionalmente associato a iniziativa, coraggio e schiettezza. L'Ariete è descritto come rapido nell'agire e al suo meglio quando inizia qualcosa di nuovo." },
+      "taurus": { "name": "Toro", "traits": "Associato a pazienza, affidabilità e amore per il comfort e la bellezza. Il Toro è descritto come costante e leale, a volte testardo." },
+      "gemini": { "name": "Gemelli", "traits": "Legati a curiosità, spirito e comunicazione. I Gemelli sono descritti come versatili e socievoli, con mille interessi contemporaneamente." },
+      "cancer": { "name": "Cancro", "traits": "Associato alla casa, alla cura e alla memoria emotiva. Il Cancro è descritto come protettivo e intuitivo: riservato fuori, tenero dentro." },
+      "leo": { "name": "Leone", "traits": "Legato a calore, creatività ed espressione di sé. Il Leone è descritto come generoso e sicuro di sé, con il gusto per le luci della ribalta." },
+      "virgo": { "name": "Vergine", "traits": "Associata a precisione, senso del servizio e intelligenza pratica. La Vergine è descritta come attenta ai dettagli, disponibile e autocritica." },
+      "libra": { "name": "Bilancia", "traits": "Legata a equilibrio, giustizia e relazioni. La Bilancia è descritta come diplomatica e affascinante, a volte indecisa." },
+      "scorpio": { "name": "Scorpione", "traits": "Associato a intensità, profondità e lealtà. Lo Scorpione è descritto come riservato, determinato e perspicace." },
+      "sagittarius": { "name": "Sagittario", "traits": "Legato a libertà, viaggi e grandi ideali. Il Sagittario è descritto come ottimista e franco, sempre in cerca di un senso." },
+      "capricorn": { "name": "Capricorno", "traits": "Associato ad ambizione, disciplina e responsabilità. Il Capricorno è descritto come paziente e strategico, con lo sguardo rivolto al lungo periodo." },
+      "aquarius": { "name": "Acquario", "traits": "Legato a indipendenza, originalità e senso della comunità. L'Acquario è descritto come inventivo e idealista, a volte distaccato." },
+      "pisces": { "name": "Pesci", "traits": "Associati a immaginazione, empatia e sensibilità. I Pesci sono descritti come compassionevoli e sognatori, aperti alle emozioni degli altri." }
+    },
+    "elements": { "fire": "Fuoco", "earth": "Terra", "air": "Aria", "water": "Acqua" },
+    "modalities": { "cardinal": "Cardinale", "fixed": "Fisso", "mutable": "Mobile" },
+    "planets": {
+      "sun": "Sole", "moon": "Luna", "mercury": "Mercurio", "venus": "Venere", "mars": "Marte",
+      "jupiter": "Giove", "saturn": "Saturno", "uranus": "Urano", "neptune": "Nettuno", "pluto": "Plutone"
+    }
+  },
+  "chinese": {
+    "animals": {
+      "rat": { "name": "Topo", "traits": "Sveglio, pieno di risorse e capace di adattarsi." },
+      "ox": { "name": "Bufalo", "traits": "Laborioso, affidabile e paziente." },
+      "tiger": { "name": "Tigre", "traits": "Coraggiosa, competitiva e sicura di sé." },
+      "rabbit": { "name": "Coniglio", "traits": "Gentile, elegante e diplomatico." },
+      "dragon": { "name": "Drago", "traits": "Ambizioso, energico e carismatico." },
+      "snake": { "name": "Serpente", "traits": "Saggio, intuitivo e posato." },
+      "horse": { "name": "Cavallo", "traits": "Amante della libertà, vivace e socievole." },
+      "goat": { "name": "Capra", "traits": "Calma, creativa e di buon cuore." },
+      "monkey": { "name": "Scimmia", "traits": "Intelligente, curiosa e giocosa." },
+      "rooster": { "name": "Gallo", "traits": "Osservatore, instancabile e schietto." },
+      "dog": { "name": "Cane", "traits": "Leale, onesto e protettivo." },
+      "pig": { "name": "Maiale", "traits": "Generoso, sincero e alla mano." }
+    },
+    "elements": { "wood": "Legno", "fire": "Fuoco", "earth": "Terra", "metal": "Metallo", "water": "Acqua" },
+    "yin": "Yin",
+    "yang": "Yang"
+  },
+  "home": {
+    "title": "Calcolatori astrologici gratis: segno zodiacale e oroscopo cinese",
+    "description": "Scopri il tuo segno zodiacale e il tuo segno cinese con dati astronomici esatti. Gratis, veloce, funziona su qualsiasi telefono e non salviamo nulla.",
+    "h1": "Calcolatori astrologici precisi fin nei dettagli",
+    "intro": "Scopri il tuo segno dalla data di nascita: usiamo l'istante astronomico reale in cui il Sole ha cambiato segno e la vera data del Capodanno cinese del tuo anno di nascita.",
+    "toolsHeading": "Calcolatori",
+    "signFinderCard": "Il tuo segno solare, elemento, qualità e pianeta dominante. Gestisce con esattezza i giorni di cuspide.",
+    "chineseCard": "Il tuo animale, elemento e yin/yang, in base alla data reale del Capodanno cinese.",
+    "whyHeading": "Perché usare questi calcolatori",
+    "why1": "Dati esatti: i cambi di segno e le date del Capodanno cinese sono calcolati astronomicamente per il periodo 1900–2100, non presi da tabelle approssimate.",
+    "why2": "Privacy: tutto viene calcolato sul tuo dispositivo. Non chiediamo nome né email e non salviamo nulla.",
+    "why3": "Trasparenza: ogni risultato spiega come è stato ottenuto, così puoi verificarlo tu stesso."
+  },
+  "signFinder": {
+    "title": "Che segno zodiacale sono? Calcolo segno zodiacale",
+    "description": "Inserisci la data di nascita e scopri il tuo segno zodiacale, l'elemento e il pianeta dominante. Nato in cuspide? Ti mostriamo l'ora esatta del cambio di segno.",
+    "h1": "Calcolo del segno zodiacale",
+    "intro": "Inserisci la tua data di nascita per scoprire il tuo segno zodiacale (segno solare). Se sei nato in un giorno in cui il Sole ha cambiato segno, aggiungi anche l'ora di nascita.",
+    "timeHint": "Serve solo se sei nato in un giorno in cui il Sole ha cambiato segno.",
+    "submit": "Scopri il mio segno",
+    "resultHeading": "Il tuo segno zodiacale",
+    "element": "Elemento",
+    "modality": "Qualità",
+    "ruler": "Pianeta dominante",
+    "rulerBoth": "{modern} (moderno), {traditional} (tradizionale)",
+    "dates": "Date abituali",
+    "cuspTitle": "Sei nato in un giorno di cuspide",
+    "cuspText": "Il {date} il Sole è passato da {from} a {to} alle {time} ({tz}). Se sei nato prima delle {time}: {from}. Alle {time} o dopo: {to}.",
+    "cuspAddTime": "Aggiungi l'ora di nascita qui sopra per una risposta certa.",
+    "cuspResolved": "Con l'ora di nascita {time} ({tz}), il tuo segno è {sign}.",
+    "tableHeading": "I segni zodiacali e le loro date",
+    "tableNote": "Le date di inizio e fine possono spostarsi di un giorno da un anno all'altro. Per la tua data esatta usa il calcolatore.",
+    "colSign": "Segno",
+    "colDates": "Date",
+    "colElement": "Elemento",
+    "colRuler": "Pianeta",
+    "explain1h": "Che cos'è il segno solare",
+    "explain1": "Il segno solare è il segno zodiacale in cui si trovava il Sole nel momento della tua nascita. L'astrologia occidentale divide il percorso annuale del Sole nel cielo in dodici settori uguali di 30°, a partire dall'equinozio di primavera: è lo zodiaco tropicale.",
+    "explain2h": "Perché le date dei segni cambiano da un sito all'altro",
+    "explain2": "Un anno di calendario ha 365 o 366 giorni, mentre il Sole impiega circa 365,24 giorni per tornare allo stesso punto. Per questo l'ingresso in ogni segno si sposta di qualche ora ogni anno, a volte anche di un giorno. Molti siti riportano date fisse; questo calcolatore usa l'ora reale di ogni cambio di segno dal 1900 al 2100, calcolata con la libreria astronomy-engine.",
+    "explain3h": "La cuspide",
+    "explain3": "In ogni istante il Sole si trova in un solo segno: nessuno è “metà” di due segni. Ma se sei nato nel giorno di un cambio di segno, il tuo segno dipende dall'ora di nascita e dal fuso orario del luogo in cui sei nato. Il calcolatore ti indica l'ora esatta del cambio, così puoi verificarlo.",
+    "faq": [
+      { "q": "Che segno sono se sono nato in cuspide?", "a": "Hai un solo segno solare: dipende da se sei nato prima o dopo l'istante in cui, quel giorno, il Sole ha cambiato segno. Inserisci l'ora di nascita e il fuso orario del luogo di nascita e il calcolatore ti darà una risposta certa." },
+      { "q": "Perché il mio sito di oroscopi indica date diverse?", "a": "La maggior parte dei siti usa date fisse e arrotondate (ad esempio Ariete dal 21 marzo). Il cambio reale avviene ogni anno in un momento diverso, spesso il 20 marzo. Questo calcolatore usa l'ora astronomica del tuo anno di nascita." },
+      { "q": "Segno zodiacale e segno solare sono la stessa cosa?", "a": "Sì. Quando si dice “di che segno sei?” si intende il segno solare, cioè il segno in cui si trovava il Sole alla tua nascita. L'ascendente è un'altra cosa e richiede ora e luogo di nascita." },
+      { "q": "Quale zodiaco usa questo calcolatore?", "a": "Lo zodiaco tropicale dell'astrologia occidentale. L'astrologia vedica (indiana) usa lo zodiaco siderale, in cui oggi i segni cadono circa 24 giorni più tardi, quindi i risultati possono essere diversi." },
+      { "q": "Salvate la mia data di nascita?", "a": "No. Il calcolo avviene nel tuo browser e nulla di ciò che inserisci viene inviato al nostro server." }
+    ]
+  },
+  "chineseZodiac": {
+    "title": "Oroscopo cinese: calcola il tuo segno cinese ed elemento",
+    "description": "Scopri il tuo segno dell'oroscopo cinese, l'elemento e lo yin/yang dalla data di nascita, con la vera data del Capodanno cinese. Fondamentale se sei nato a gennaio o febbraio.",
+    "h1": "Calcola il tuo segno dell'oroscopo cinese",
+    "intro": "Inserisci la data di nascita per scoprire il tuo animale dell'oroscopo cinese e il tuo elemento. L'anno cinese non inizia il 1° gennaio ma con il Capodanno cinese (tra il 21 gennaio e il 20 febbraio): il calcolatore ne tiene conto.",
+    "submit": "Scopri il mio segno cinese",
+    "resultHeading": "Il tuo segno cinese",
+    "resultLine": "{animal} di {element}",
+    "yinYang": "Yin/Yang",
+    "element": "Elemento",
+    "yearRange": "Il tuo anno cinese",
+    "yearRangeValue": "dal {start} al {end}",
+    "beforeNewYear": "Sei nato prima del Capodanno cinese ({date}), quindi il tuo segno è quello dell'anno precedente: {animal}.",
+    "lichunNote": "Nel sistema dei Quattro Pilastri (BaZi) l'anno inizia con il Lichun ({date}) invece che con il Capodanno. Secondo questo sistema il tuo animale dell'anno è: {animal}.",
+    "tableHeading": "I 12 segni cinesi e i loro anni",
+    "tableNote": "Ogni anno indicato inizia con il Capodanno cinese. Se sei nato a gennaio o febbraio, usa il calcolatore.",
+    "colAnimal": "Segno",
+    "colYears": "Anni",
+    "explain1h": "Quando inizia l'anno cinese",
+    "explain1": "Il calendario cinese è lunisolare: ogni mese inizia nel giorno della luna nuova e il Capodanno cade di solito con la seconda luna nuova dopo il solstizio d'inverno, tra il 21 gennaio e il 20 febbraio. Chi è nato a gennaio o all'inizio di febbraio può quindi appartenere al segno dell'anno precedente.",
+    "explain2h": "Elementi e yin/yang",
+    "explain2": "Ogni anno ha anche uno dei cinque elementi (Legno, Fuoco, Terra, Metallo, Acqua) ed è yin o yang: insieme formano un ciclo di 60 anni. Un controllo rapido sull'anno cinese: se finisce per 0 o 1 è Metallo, 2–3 Acqua, 4–5 Legno, 6–7 Fuoco, 8–9 Terra. Gli anni pari sono yang, quelli dispari yin.",
+    "explain3h": "Come calcoliamo",
+    "explain3": "Le date del Capodanno dal 1899 al 2101 sono calcolate con la libreria astronomy-engine a partire dalle lune nuove e dai termini solari, seguendo le regole ufficiali del calendario cinese, e poi confrontate con le tabelle di conversione pubblicate.",
+    "faq": [
+      { "q": "Quando inizia l'anno cinese?", "a": "Con il Capodanno cinese (Festa di Primavera), che cade tra il 21 gennaio e il 20 febbraio a seconda dell'anno. Ad esempio nel 1990 è stato il 27 gennaio, nel 2024 il 10 febbraio." },
+      { "q": "Sono nato a gennaio: che segno cinese sono?", "a": "Se sei nato prima del Capodanno cinese di quell'anno, appartieni al segno dell'anno precedente. Chi è nato il 20 gennaio 1990 è Serpente, non Cavallo, perché l'anno del Cavallo è iniziato il 27 gennaio 1990." },
+      { "q": "Come trovo il mio elemento?", "a": "Dipende dall'anno cinese di nascita e il calcolatore te lo mostra. Basta l'ultima cifra di quell'anno: 0–1 Metallo, 2–3 Acqua, 4–5 Legno, 6–7 Fuoco, 8–9 Terra." },
+      { "q": "Perché alcuni siti dicono che il segno cambia il 4 febbraio?", "a": "Il sistema dei Quattro Pilastri (BaZi) fa iniziare l'anno con il Lichun, l'inizio della primavera, intorno al 4 febbraio. L'oroscopo cinese più diffuso usa invece il Capodanno. Il calcolatore indica entrambi quando non coincidono." },
+      { "q": "Capra, Pecora e Ariete sono lo stesso segno?", "a": "Sì. Il carattere cinese 羊 può indicare la capra, la pecora o l'ariete, per questo si trovano tutti e tre i nomi per lo stesso segno." }
+    ]
+  },
+  "pages": {
+    "about": { "title": "Chi siamo", "description": "Chi realizza questi calcolatori astrologici, come vengono calcolati i risultati e quali fonti di dati usiamo." },
+    "contact": { "title": "Contatti", "description": "Come contattarci per segnalazioni, correzioni, traduzioni e richieste sulla privacy." },
+    "privacy": { "title": "Informativa sulla privacy", "description": "Quali dati personali tratta questo sito, perché, per quanto tempo e quali sono i tuoi diritti secondo il GDPR." },
+    "cookies": { "title": "Cookie policy", "description": "Quali cookie e tecnologie simili usa questo sito e come gestire il tuo consenso." },
+    "disclaimer": { "title": "Note legali", "description": "L'astrologia su questo sito ha solo scopo di intrattenimento. I limiti dei risultati e della nostra responsabilità." }
+  },
+  "notFound": {
+    "title": "Pagina non trovata",
+    "text": "Questa pagina non esiste o è stata spostata.",
+    "back": "Vai alla home page"
+  }
+}

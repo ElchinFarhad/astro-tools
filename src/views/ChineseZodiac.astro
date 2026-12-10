@@ -1,0 +1,77 @@
+---
+import Faq from '../components/Faq.astro';
+import { ANIMALS, yearProperties } from '../lib/chinese-zodiac';
+import { dict, LOCALE_META, type Locale } from '../i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = dict(locale);
+const c = t.chineseZodiac;
+const ch = t.chinese;
+
+// Years 1936–2031: eight full cycles, each Chinese year named by the Gregorian year it starts in.
+const rows = ANIMALS.map((animal, i) => {
+  const years: { y: number; element: string }[] = [];
+  for (let y = 1936 + i; y <= 2031; y += 12) years.push({ y, element: ch.elements[yearProperties(y).element] });
+  return { animal, name: ch.animals[animal].name, traits: ch.animals[animal].traits, years };
+});
+
+const clientData = {
+  intl: LOCALE_META[locale].intl,
+  s: {
+    resultHeading: c.resultHeading, resultLine: c.resultLine, yinYang: c.yinYang, element: c.element,
+    yearRange: c.yearRange, yearRangeValue: c.yearRangeValue, beforeNewYear: c.beforeNewYear,
+    lichunNote: c.lichunNote, invalidDate: t.common.invalidDate, error: t.common.error,
+    yin: ch.yin, yang: ch.yang,
+  },
+  animals: ch.animals,
+  elements: ch.elements,
+};
+---
+<h1>{c.h1}</h1>
+<p class="lead">{c.intro}</p>
+
+<section class="tool card">
+  <form id="cz-form" novalidate>
+    <div class="field">
+      <label for="cz-date">{t.common.birthDate}</label>
+      <input id="cz-date" name="date" type="date" min="1900-01-01" max="2100-12-31" required />
+    </div>
+    <button class="btn" type="submit">{c.submit}</button>
+    <p id="cz-error" class="error" role="alert" hidden></p>
+  </form>
+  <noscript><p class="small">{t.common.noscript}</p></noscript>
+  <div id="cz-result" class="result" aria-live="polite" hidden></div>
+</section>
+
+<h2>{c.tableHeading}</h2>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>{c.colAnimal}</th><th>{c.colYears}</th></tr></thead>
+    <tbody>
+      {rows.map((r) => (
+        <tr>
+          <td><strong>{r.name}</strong><br /><span class="small">{r.traits}</span></td>
+          <td>{r.years.map((y, i) => <>{i > 0 && ', '}<span title={y.element}>{y.y}</span></>)}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<p class="small">{c.tableNote}</p>
+
+<h2>{t.common.howItWorks}</h2>
+<h3>{c.explain1h}</h3>
+<p>{c.explain1}</p>
+<h3>{c.explain2h}</h3>
+<p>{c.explain2}</p>
+<h3>{c.explain3h}</h3>
+<p>{c.explain3}</p>
+
+<Faq heading={t.common.faq} items={c.faq} />
+
+<script type="application/json" id="cz-data" set:html={JSON.stringify(clientData).replace(/</g, "\\u003c")} />
+<script>
+  import { initChineseZodiac } from '../client/chinese-zodiac';
+  initChineseZodiac();
+</script>

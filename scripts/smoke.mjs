@@ -1,0 +1,61 @@
+/**
+ * End-to-end smoke test in a real browser (Playwright's Chromium).
+ * Usage: node scripts/smoke.mjs [baseUrl]   (default http://127.0.0.1:8788, i.e. `npm run preview`)
+ * Optional: SCREENSHOTS=dir to save mobile screenshots of the results.
+ */
+import { createRequire } from 'node:module';
+// Uses the globally installed Playwright (or a local one if you add it as a devDependency).
+const { chromium, devices } = createRequire(import.meta.url)('playwright');
+
+const base = process.argv[2] ?? 'http://127.0.0.1:8788';
+const shots = process.env.SCREENSHOTS;
+const browser = await chromium.launch();
+const ctx = await browser.newContext({ ...devices['Pixel 5'], timezoneId: 'Europe/Rome', locale: 'it-IT' });
+const page = await ctx.newPage();
+const errors = [];
+page.on('pageerror', (e) => errors.push(e.message));
+page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+let failed = 0;
+const check = (name, ok) => { console.log(`${ok ? '✓' : '✗'} ${name}`); if (!ok) failed++; };
+
+// Root redirect by Accept-Language
+const res = await page.goto(base + '/');
+check('/ redirects to /it/ for an Italian browser', page.url().endsWith('/it/') && res.ok());
+
+const cases = [
+  { path: '/it/calcolo-segno-zodiacale/', date: '2024-03-20', expect: ['Pesci', 'Ariete', 'cuspide'] },
+  { path: '/en/zodiac-sign-calculator/', date: '1985-07-04', expect: ['Cancer', 'Water'] },
+  { path: '/tr/burc-hesaplama/', date: '1990-03-21', expect: ['Koç', 'Ateş'] },
+  { path: '/en/chinese-zodiac-calculator/', date: '1990-01-20', expect: ['Earth Snake', 'before Chinese New Year'] },
+  { path: '/it/oroscopo-cinese/', date: '1990-01-30', expect: ['Cavallo di Metallo'] },
+  { path: '/tr/cin-burcu-hesaplama/', date: '2024-02-06', expect: ['Su Tavşan', 'Lichun'] },
+];
+for (const c of cases) {
+  await page.goto(base + c.path);
+  const input = page.locator('input[type=date]');
+  await input.fill(c.date);
+  await page.locator('form button[type=submit]').click();
+  const result = page.locator('.result:not([hidden])');
+  await result.waitFor({ timeout: 5000 }).catch(() => {});
+  const text = (await result.textContent().catch(() => '')) ?? '';
+  check(`${c.path} ${c.date} → ${c.expect.join(', ')}`, c.expect.every((e) => text.includes(e)));
+  if (shots) await page.screenshot({ path: `${shots}/${c.path.split('/').filter(Boolean).join('_')}.png`, fullPage: false });
+}
+
+// Cusp resolved with a birth time
+await page.goto(base + '/it/calcolo-segno-zodiacale/');
+await page.locator('#sf-date').fill('2024-03-20');
+await page.locator('#sf-time').fill('05:00');
+await page.locator('#sf-form button').click();
+check('cusp + time 05:00 Rome → Ariete', ((await page.locator('#sf-result').textContent()) ?? '').includes('il tuo segno è Ariete'));
+
+// Every page in every language returns 200 and has hreflang + canonical
+for (const p of ['/en/', '/it/', '/tr/', '/en/about/', '/it/informativa-privacy/', '/tr/cerez-politikasi/', '/it/note-legali/', '/tr/iletisim/']) {
+  const r = await page.goto(base + p);
+  const hreflangs = await page.locator('link[rel=alternate][hreflang]').count();
+  check(`${p} 200, ${hreflangs} hreflang links`, r.status() === 200 && hreflangs === 4);
+}
+check('no JS errors', errors.length === 0);
+if (errors.length) console.log(errors);
+await browser.close();
+process.exit(failed ? 1 : 0);

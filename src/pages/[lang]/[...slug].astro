@@ -1,0 +1,35 @@
+---
+import Base from '../../layouts/Base.astro';
+import Home from '../../views/Home.astro';
+import SignFinder from '../../views/SignFinder.astro';
+import ChineseZodiac from '../../views/ChineseZodiac.astro';
+import Legal from '../../views/Legal.astro';
+import { dict, LOCALES, ROUTES, ROUTE_IDS, type Locale, type RouteId } from '../../i18n';
+
+export function getStaticPaths() {
+  return LOCALES.flatMap((locale) =>
+    ROUTE_IDS.map((route) => ({
+      params: { lang: locale, slug: ROUTES[route][locale] || undefined },
+      props: { locale, route },
+    })),
+  );
+}
+
+const { locale, route } = Astro.props as { locale: Locale; route: RouteId };
+const t = dict(locale);
+const meta = (() => {
+  switch (route) {
+    case 'home': return t.home;
+    case 'signFinder': return t.signFinder;
+    case 'chineseZodiac': return t.chineseZodiac;
+    default: return t.pages[route];
+  }
+})();
+---
+<Base locale={locale} route={route} title={meta.title} description={meta.description}>
+  {route === 'home' && <Home locale={locale} />}
+  {route === 'signFinder' && <SignFinder locale={locale} />}
+  {route === 'chineseZodiac' && <ChineseZodiac locale={locale} />}
+  {(route === 'about' || route === 'contact' || route === 'privacy' || route === 'cookies' || route === 'disclaimer') &&
+    <Legal locale={locale} page={route} />}
+</Base>

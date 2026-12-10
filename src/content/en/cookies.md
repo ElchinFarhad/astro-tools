@@ -1,0 +1,25 @@
+## What cookies are
+
+Cookies are small text files that a website stores in your browser. Similar technologies (such as local storage or pixels) work in a comparable way. In this policy “cookies” covers all of them.
+
+## Cookies set by this website
+
+**None.** The calculators need no cookies. The light or dark theme follows your device setting and is not stored.
+
+## Cloudflare (hosting and security)
+
+To protect the site against bots and attacks, Cloudflare may set strictly necessary security cookies (for example `__cf_bm` or `cf_clearance`). They contain no information about who you are, last at most a few hours to a year depending on the type, and are exempt from consent because the service cannot work securely without them.
+
+Cloudflare Web Analytics, which we use for visitor statistics, **sets no cookies**.
+
+## Google AdSense (advertising)
+
+When advertising is active, Google and its partners may store cookies to show and measure ads, cap how often you see an ad, prevent fraud and, with your consent, personalise ads. Typical examples are `__gads`, `__gpi` and `__eoi` on this site, and `IDE` or `DSID` on Google domains (doubleclick.net), with lifetimes of up to 13 months. The consent platform also stores your choices (for example in `FCCDCF` and `FCNEC`). Google keeps a full, current list at [business.safety.google/adscookies](https://business.safety.google/adscookies/).
+
+In the EU/EEA, the UK and Switzerland, advertising cookies are only used after you consent in the consent message.
+
+## Managing your choices
+
+- Use the **“Privacy settings”** link at the bottom of every page to change or withdraw consent (shown once advertising is active).
+- Manage ad personalisation in [My Ad Center](https://myadcenter.google.com/).
+- Delete or block cookies in your browser settings. Blocking all cookies will not stop the calculators from working.

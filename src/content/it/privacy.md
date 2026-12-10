@@ -1,0 +1,57 @@
+## In breve
+
+- I calcolatori funzionano interamente nel tuo browser. Date, orari e luoghi che inserisci **non ci vengono mai inviati** e non vengono conservati.
+- Non ci sono account, moduli di registrazione o newsletter.
+- Il sito è ospitato da Cloudflare, che tratta dati tecnici come l'indirizzo IP per distribuire le pagine e proteggere il sito.
+- Misuriamo le visite con Cloudflare Web Analytics, che non usa cookie.
+- Quando la pubblicità sarà attiva, gli annunci saranno forniti da Google AdSense. Nell'UE/SEE, nel Regno Unito e in Svizzera i cookie pubblicitari vengono usati solo con il tuo consenso.
+
+## Titolare del trattamento
+
+Il titolare del trattamento è {{controllerName}}, {{controllerCountry}}. Email: {{contactEmail}}.
+
+## Quali dati trattiamo, perché e su quale base giuridica
+
+### Dati inseriti nei calcolatori
+
+Nessuno. Tutti i calcoli avvengono sul tuo dispositivo e noi non vediamo ciò che inserisci.
+
+### Hosting e sicurezza (Cloudflare)
+
+Il sito è distribuito da Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, USA). Quando apri una pagina, Cloudflare tratta il tuo indirizzo IP, la pagina richiesta, data e ora, il tipo di browser (user agent) e la pagina di provenienza. Questo trattamento è necessario per distribuire il sito e proteggerlo da attacchi e abusi. Base giuridica: il nostro legittimo interesse a un sito sicuro e funzionante (art. 6, par. 1, lett. f GDPR). Cloudflare agisce come nostro responsabile del trattamento in base al suo Data Processing Addendum e conserva questi log solo per un breve periodo.
+
+### Statistiche sulle visite (Cloudflare Web Analytics)
+
+Contiamo le pagine visitate con Cloudflare Web Analytics, che non imposta cookie, non usa il local storage e non ti segue su altri siti. Vediamo solo dati aggregati (pagine viste, siti di provenienza, paese, tipo di dispositivo, velocità di caricamento). Base giuridica: legittimo interesse a capire come viene usato il sito (art. 6, par. 1, lett. f GDPR).
+
+### Pubblicità (Google AdSense)
+
+Il sito si finanzia con la pubblicità. Quando sarà attiva, gli annunci saranno forniti da Google Ireland Limited (Gordon House, Barrow Street, Dublino 4, Irlanda). Google può usare cookie e identificatori simili per mostrare annunci, limitare quante volte vedi lo stesso annuncio, prevenire frodi e misurare i risultati e, se acconsenti, per personalizzare gli annunci.
+
+Ai visitatori dell'UE/SEE, del Regno Unito e della Svizzera viene mostrato un messaggio di consenso di una piattaforma di gestione del consenso certificata da Google, conforme all'IAB Transparency & Consent Framework. I cookie pubblicitari vengono usati solo per le finalità a cui acconsenti (art. 6, par. 1, lett. a GDPR e normativa ePrivacy sui cookie). Se non acconsenti, Google può mostrare annunci non personalizzati o limitati. Puoi modificare o revocare la tua scelta in qualsiasi momento tramite il link “Impostazioni privacy” in fondo a ogni pagina.
+
+Per la pubblicità personalizzata Google agisce come titolare autonomo del trattamento. Vedi [come Google utilizza i dati dei siti che usano i suoi servizi](https://policies.google.com/technologies/partner-sites?hl=it) e l'[informativa sulla privacy di Google](https://policies.google.com/privacy?hl=it).
+
+### Se ci scrivi via email
+
+Se ci scrivi, usiamo il tuo indirizzo email e il messaggio solo per risponderti (art. 6, par. 1, lett. f GDPR). Cancelliamo la corrispondenza quando non serve più, al più tardi 12 mesi dopo la fine della conversazione, salvo obblighi di legge.
+
+## Trasferimenti internazionali
+
+Cloudflare e Google possono trattare dati al di fuori dell'UE, anche negli Stati Uniti. Entrambe le società aderiscono all'EU-U.S. Data Privacy Framework e i loro contratti includono le clausole contrattuali tipo della Commissione europea.
+
+## I tuoi diritti
+
+Hai diritto di accesso, rettifica e cancellazione dei tuoi dati, di limitazione e di opposizione al trattamento (art. 21 GDPR), alla portabilità dei dati e di revocare il consenso in qualsiasi momento senza pregiudicare la liceità del trattamento precedente. A parte le email, non conserviamo dati che ti identificano, quindi nella maggior parte dei casi non possiamo collegare una richiesta a dei dati (art. 11 GDPR). Contatto: {{contactEmail}}.
+
+Hai inoltre il diritto di proporre reclamo a un'autorità di controllo, in particolare nello Stato UE in cui risiedi o lavori. In Italia è il Garante per la protezione dei dati personali ([garanteprivacy.it](https://www.garanteprivacy.it)).
+
+Se ti trovi in Turchia, hai i diritti previsti dall'articolo 11 della legge n. 6698 sulla protezione dei dati personali (KVKK). Contattaci per esercitarli.
+
+## Minori
+
+Questo sito non è rivolto ai minori di 16 anni. Non trattiamo consapevolmente dati personali di minori.
+
+## Modifiche
+
+Aggiorneremo questa informativa se cambierà il funzionamento del sito. La data in alto indica la versione più recente.
