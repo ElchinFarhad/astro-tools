@@ -1,10 +1,11 @@
 ---
 import Glyph from '../components/Glyph.astro';
+import PartnerGrid from '../components/PartnerGrid.astro';
 import { compare } from '../lib/compat';
 import { signDates } from '../lib/sign-data';
 import { SIGNS, signFacts, type Sign } from '../lib/zodiac';
 import { pt, wedge } from '../lib/wheel';
-import { dict, fmt, pathFor, PAIRS, pairRoute, signRoute, type Locale } from '../i18n';
+import { dict, fmt, pathFor, signRoute, type Locale } from '../i18n';
 import en from '../content/en/pairs.json';
 import it from '../content/it/pairs.json';
 import tr from '../content/tr/pairs.json';
@@ -32,7 +33,7 @@ const fa = signFacts(a), fb = signFacts(b);
 const segments = SIGNS.map((s, i) => ({ s, d: wedge(30, 48, i * 30, i * 30 + 30) }));
 const [ax, ay] = pt(26, fa.index * 30 + 15);
 const [bx, by] = pt(26, fb.index * 30 + 15);
-const others = PAIRS.filter(([x, y]) => !(x === a && y === b));
+const same = a === b;
 ---
 <section class="band pair-hero">
   <div class="wrap wide sign-hero-grid">
@@ -43,18 +44,18 @@ const others = PAIRS.filter(([x, y]) => !(x === a && y === b));
         {fmt(c.resultHeading, { a: z.signs[a].name, b: z.signs[b].name })}
         <span class={`glyph-${fb.element}`}><Glyph sign={b} stroke={1.6} /></span>
       </h1>
-      <p class="sign-dates">{z.signs[a].name}: {dates[a]}; {z.signs[b].name}: {dates[b]}</p>
+      <p class="sign-dates">{same ? dates[a] : `${z.signs[a].name}: ${dates[a]}; ${z.signs[b].name}: ${dates[b]}`}</p>
       <dl class="facts">
-        <div><dt>{c.aspectLabel}</dt><dd>{t.today.aspects[cmp.aspect]} ({c.distances[cmp.distance]})</dd></div>
+        <div><dt>{c.aspectLabel}</dt><dd>{t.today.aspects[cmp.aspect]}{!same && ` (${c.distances[cmp.distance]})`}</dd></div>
         <div><dt>{c.elementsLabel}</dt><dd>{both(cmp.elements, z.elements)}</dd></div>
         <div><dt>{c.modalitiesLabel}</dt><dd>{both(cmp.modalities, z.modalities)}</dd></div>
-        <div><dt>{p.rulersLabel}</dt><dd>{fmt(c.pairValue, { a: rulers(a), b: rulers(b) })}</dd></div>
+        <div><dt>{p.rulersLabel}</dt><dd>{same ? rulers(a) : fmt(c.pairValue, { a: rulers(a), b: rulers(b) })}</dd></div>
       </dl>
     </div>
     <svg class="mini-wheel pair-wheel" viewBox="-50 -50 100 100" aria-hidden="true">
       {segments.map((w) => <path d={w.d} class={w.s === a || w.s === b ? `on el-${signFacts(w.s).element}` : undefined} />)}
-      <line x1={ax} y1={ay} x2={bx} y2={by} />
-      <circle cx={ax} cy={ay} r="2.6" /><circle cx={bx} cy={by} r="2.6" />
+      {!same && <line x1={ax} y1={ay} x2={bx} y2={by} />}
+      <circle cx={ax} cy={ay} r="2.6" />{!same && <circle cx={bx} cy={by} r="2.6" />}
     </svg>
   </div>
 </section>
@@ -77,12 +78,15 @@ const others = PAIRS.filter(([x, y]) => !(x === a && y === b));
   <p class="small">{c.noScore}</p>
 
   <ul class="relations">
-    <li><span class="label">{t.common.allSigns}</span><span class="links">
-      {[a, b].map((s) => <a href={pathFor(signRoute(s), locale)}><Glyph sign={s} class={`glyph-${signFacts(s).element}`} />{z.signs[s].name}</a>)}
+    <li><span class="label">{t.nav.signs}</span><span class="links">
+      {(same ? [a] : [a, b]).map((s) => <a href={pathFor(signRoute(s), locale)}><Glyph sign={s} class={`glyph-${signFacts(s).element}`} />{z.signs[s].name}</a>)}
     </span></li>
-    {others.length > 0 && <li><span class="label">{p.otherPairs}</span><span class="links">
-      {others.map(([x, y]) => <a href={pathFor(pairRoute(x, y)!, locale)}>{fmt(c.resultHeading, { a: z.signs[x].name, b: z.signs[y].name })}</a>)}
-    </span></li>}
   </ul>
+  {(same ? [a] : [a, b]).map((s) => (
+    <section>
+      <h2>{fmt(t.signPage.compatH, { sign: z.signs[s].name })}</h2>
+      <PartnerGrid locale={locale} sign={s} current={s === a ? b : a} />
+    </section>
+  ))}
   <p><a class="cta-check" href={pathFor('compatibility', locale)}>{p.toolCta}</a></p>
 </div>

@@ -410,3 +410,20 @@ table.data td svg { width: 1.1rem; height: 1.1rem; vertical-align: -.2rem; margi
 .picker-list a:hover strong { color: var(--gold); }
 .brand-404 { display: flex; align-items: center; gap: .5rem; margin: 2rem 0 0; font: 600 1.4rem var(--display); letter-spacing: .24em; color: var(--link); }
 .brand-404 svg { width: 2rem; height: 2rem; }
+
+/* ---------- Pair navigation ---------- */
+.partner-grid { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: .15rem 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(9rem, 100%), 1fr)); }
+.partner-grid a { display: inline-flex; align-items: center; gap: .45rem; padding: .4rem 0; font-weight: 600; text-decoration: none; }
+.partner-grid a:hover { text-decoration: underline; }
+.partner-grid a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; }
+.partner-grid svg { width: 1.2rem; height: 1.2rem; flex: none; }
+.pair-index { border-top: 1px solid var(--line); margin-bottom: 1.5rem; }
+.pair-index details { border-bottom: 1px solid var(--line); }
+.pair-index summary { display: flex; align-items: center; gap: .55rem; padding: .75rem 0; cursor: pointer; font: 600 1.3rem var(--display); }
+.pair-index summary svg { width: 1.3rem; height: 1.3rem; }
+.pair-index summary::after { content: "+"; margin-left: auto; font: 400 1.4rem var(--body); color: var(--muted); }
+.pair-index details[open] summary::after { content: "–"; }
+.pair-index summary::-webkit-details-marker { display: none; }
+.pair-index summary { list-style: none; }
+.pair-index .partner-grid { margin: 0 0 1rem 1.85rem; }

@@ -20,5 +20,6 @@ it('every route has a unique slug per locale', () => {
 it('every pair page has a written guide, and every guide has a page', () => {
   const en = JSON.parse(readFileSync(new URL('../src/content/en/pairs.json', import.meta.url), 'utf8'));
   expect(Object.keys(en).sort()).toEqual(PAIRS.map(([a, b]) => `${a}-${b}`).sort());
-  for (const [a, b] of PAIRS) expect(SIGNS.indexOf(a)).toBeLessThan(SIGNS.indexOf(b));
+  for (const [a, b] of PAIRS) expect(SIGNS.indexOf(a)).toBeLessThanOrEqual(SIGNS.indexOf(b));
+  expect(PAIRS).toHaveLength(78);
 });

@@ -1,4 +1,94 @@
 {
+  "aries-aries": {
+    "intro": "Two Aries share the same sign, so astrology reads this as a conjunction: double fire, double Mars, double cardinal energy. Aries opens the zodiac at the spring equinox and stands for beginnings, courage and impulse. Put two together and you get a pair that understands each other instantly and moves fast, often in the same direction, sometimes straight at each other.",
+    "works": [
+      "They recognise each other's honesty: neither needs to guess what the other thinks.",
+      "Both love action, sport and new plans, so there is rarely a dull week.",
+      "Arguments flare up and are over quickly; neither holds a grudge for long."
+    ],
+    "friction": [
+      "Two people who both want to lead can turn small choices into contests.",
+      "Patience is in short supply on both sides, especially when plans stall.",
+      "Each can be so focused on their own goal that the other feels overlooked."
+    ],
+    "love": "In love, tradition describes a passionate, playful and competitive match. The spark is easy to keep; the challenge is tenderness. It lasts when both learn to slow down, take turns deciding and say sorry first now and then.",
+    "together": "As friends or colleagues two Aries make a fearless launch team, quick to start and hard to discourage, as long as someone else is there to finish the details."
+  },
+  "aries-taurus": {
+    "intro": "Aries and Taurus are neighbours on the wheel, one sign apart: a semisextile. Fire meets earth, cardinal meets fixed, and Mars meets Venus. Aries wants to start things now; Taurus wants to know they will last. Astrology sees little natural overlap here, but neighbouring signs often learn the most from each other.",
+    "works": [
+      "Taurus gives Aries' ideas a solid base and the patience to see them through.",
+      "Aries brings Taurus energy and courage to try something new.",
+      "Mars and Venus, the classic lovers' pair, rule the two signs, so physical attraction is often strong."
+    ],
+    "friction": [
+      "Aries' speed can feel reckless to Taurus; Taurus' pace can feel like a brake to Aries.",
+      "Taurus wants comfort and routine, Aries wants novelty, and both can be stubborn about it.",
+      "Aries spends quickly, Taurus saves carefully, which makes money a common topic."
+    ],
+    "love": "In love the attraction is real but the rhythms differ. Taurus offers steady affection and Aries brings excitement. The pair works when Aries respects Taurus' need for security and Taurus gives Aries room to move.",
+    "together": "At work the combination can be effective: Aries opens doors and Taurus keeps what has been gained. As friends they enjoy food, sport and the outdoors together."
+  },
+  "aries-gemini": {
+    "intro": "Aries and Gemini sit two signs apart, a sextile, the aspect astrology calls easy and cooperative. Fire and air are both outgoing; Aries is ruled by Mars, Gemini by Mercury. Aries acts and Gemini talks, and the two keep each other moving. Traditionally this is one of the liveliest pairings in the zodiac.",
+    "works": [
+      "Gemini's ideas give Aries new goals; Aries' drive turns Gemini's ideas into action.",
+      "Both are curious, quick and easily bored, so they keep life varied.",
+      "Humour comes naturally to both, which takes the heat out of disagreements."
+    ],
+    "friction": [
+      "Neither likes routine, so practical matters can be left to drift.",
+      "Aries can find Gemini scattered; Gemini can find Aries too blunt.",
+      "Gemini argues for the fun of it, and Aries takes the bait every time."
+    ],
+    "love": "In love, tradition sees a fun, flirtatious and youthful match with lots of conversation and adventure. It deepens when both make room for quieter moments and stay with a feeling instead of moving on to the next thing.",
+    "together": "As friends they are great company for travel and new experiences; at work they shine in fast-moving projects that need ideas and energy more than patience."
+  },
+  "aries-cancer": {
+    "intro": "Aries and Cancer are three signs apart, a square, the aspect astrology reads as tension and drive. Both are cardinal signs, starters who like to take the lead, but fire and water handle it very differently. Aries is ruled by Mars and acts outwardly; Cancer is ruled by the Moon and protects what it cares about.",
+    "works": [
+      "Both are protective: Aries fights for the people it loves, Cancer looks after them.",
+      "Cancer's care softens Aries; Aries' courage helps Cancer step out of its shell.",
+      "As cardinal signs, both get things moving rather than waiting."
+    ],
+    "friction": [
+      "Aries' bluntness can hurt Cancer more than Aries realises.",
+      "Cancer's moods can puzzle Aries, who prefers problems that can be solved directly.",
+      "Each wants to lead, Aries in the world and Cancer at home, and the two areas overlap."
+    ],
+    "love": "In love, astrology describes strong feelings and real friction. Cancer wants emotional safety, Aries wants freedom and directness. The bond grows when Aries learns gentleness and Cancer says plainly what it needs instead of retreating.",
+    "together": "As friends or colleagues they work best with clear roles: Aries handles the outside world and the pushing, Cancer takes care of people and keeps the team together."
+  },
+  "aries-leo": {
+    "intro": "Aries and Leo are four signs apart, a trine, the aspect astrology reads as natural harmony. Both are fire signs: Aries is ruled by Mars, Leo by the Sun. Aries is cardinal and starts things; Leo is fixed and keeps them burning. Tradition counts this among the warmest and most enthusiastic pairings of the zodiac.",
+    "works": [
+      "They share energy, optimism and a taste for adventure.",
+      "Leo admires Aries' courage, and Aries admires Leo's generosity and confidence.",
+      "Both are direct, so problems come out in the open quickly."
+    ],
+    "friction": [
+      "Both like to be first and admired, which can turn into competition.",
+      "Pride on both sides makes apologies slow to come.",
+      "Aries' impatience can clash with Leo's need for attention and loyalty."
+    ],
+    "love": "In love, tradition sees a passionate, playful and generous match. Leo wants to feel adored and Aries wants to feel free; when both give that to the other, the relationship stays lively for a long time.",
+    "together": "As friends they are loyal and fun; as colleagues they inspire others, with Aries opening new ground and Leo giving the project presence and heart."
+  },
+  "aries-virgo": {
+    "intro": "Aries and Virgo are five signs apart, a quincunx, the aspect astrology reads as awkward and in need of adjustment. Fire meets earth, cardinal meets mutable: Aries, ruled by Mars, wants to act now; Virgo, ruled by Mercury, wants to get it right. They see the world differently, but each has exactly the skill the other lacks.",
+    "works": [
+      "Virgo spots the details Aries rushes past; Aries gives Virgo the push to start.",
+      "Both like to be useful and hate wasting time.",
+      "Virgo's practical help and Aries' courage make a strong problem-solving team."
+    ],
+    "friction": [
+      "Virgo's corrections can feel like criticism to Aries.",
+      "Aries' haste can look careless to Virgo.",
+      "Aries wants spontaneity, Virgo wants a plan, and neither changes easily."
+    ],
+    "love": "In love this is not an easy match by tradition, but it can be a growing one. Virgo shows love through care and small services, Aries through passion and protection. It works when each learns to read the other's way of showing affection.",
+    "together": "At work this can be a surprisingly good pair: Aries sets the pace and takes the risks, Virgo checks, organises and makes the result reliable."
+  },
   "aries-libra": {
     "intro": "Aries and Libra sit exactly opposite each other on the zodiac wheel, at the spring and autumn equinoxes. Aries is fire, ruled by Mars; Libra is air, ruled by Venus. Astrology has long read this pairing as the classic attraction of opposites: the self-starter and the partner, the warrior and the diplomat. Both are cardinal signs, so both like to set things in motion, in very different ways.",
     "works": [
@@ -13,6 +103,111 @@
     ],
     "love": "In love, tradition sees strong chemistry: Libra is charmed by Aries' directness, Aries by Libra's grace. The pair lasts when Aries learns to ask before deciding for both, and Libra learns to say what it wants instead of just keeping the peace.",
     "together": "As friends or colleagues, Aries starts and Libra negotiates. It's an effective team for anything that needs both initiative and people skills, provided they share the credit."
+  },
+  "aries-scorpio": {
+    "intro": "Aries and Scorpio are five signs apart, a quincunx, an aspect astrology reads as awkward. Yet they share a ruler: in traditional astrology both signs belong to Mars (modern astrology adds Pluto for Scorpio). Aries shows Mars openly, as fire and action; Scorpio keeps it under the surface, as water and determination.",
+    "works": [
+      "Both are brave, intense and unwilling to give up.",
+      "Each respects the other's strength, which creates strong attraction.",
+      "Aries brings openness to Scorpio, and Scorpio brings depth to Aries."
+    ],
+    "friction": [
+      "Aries says everything at once; Scorpio reveals little and notices everything.",
+      "Both can be jealous or combative when they feel challenged.",
+      "Aries forgets a quarrel quickly, Scorpio remembers it."
+    ],
+    "love": "In love, tradition describes a magnetic, intense and sometimes stormy match. Passion is rarely the problem; trust is. The pair lasts when Aries learns discretion and Scorpio learns to say what it feels before it builds up.",
+    "together": "As colleagues they can be formidable: Aries attacks the problem head-on, Scorpio investigates and finds the weak point. As friends, they need honesty and respect for each other's privacy."
+  },
+  "aries-sagittarius": {
+    "intro": "Aries and Sagittarius are four signs apart, a trine, the aspect of natural harmony, and both are fire signs. Aries is cardinal, ruled by Mars, and loves to start; Sagittarius is mutable, ruled by Jupiter, and loves to explore. Astrology sees in them two free spirits who encourage each other's boldness.",
+    "works": [
+      "Both love freedom, travel, sport and new experiences.",
+      "They are frank with each other and rarely take offence at honesty.",
+      "Sagittarius' optimism and Aries' drive keep the pair moving forward."
+    ],
+    "friction": [
+      "Neither enjoys routine, so everyday responsibilities may be dodged.",
+      "Both can speak without thinking and hurt each other by accident.",
+      "Commitment can feel like a cage to both, so it needs to be talked about openly."
+    ],
+    "love": "In love, tradition sees an adventurous, cheerful and honest match. The relationship thrives on shared plans and space for each other. It deepens when both turn some of their enthusiasm into steady commitment.",
+    "together": "As friends they are ideal travel companions; as colleagues they bring vision and energy, though they need someone patient to handle the paperwork."
+  },
+  "aries-capricorn": {
+    "intro": "Aries and Capricorn are three signs apart, a square, the aspect of tension and drive. Both are cardinal signs, born leaders. Aries is fire, ruled by Mars, and wants quick results; Capricorn is earth, ruled by Saturn, and builds for the long term. Astrology sees two ambitious people with very different clocks.",
+    "works": [
+      "Both are ambitious and respect hard work and results.",
+      "Capricorn gives Aries' energy structure and a long-term plan.",
+      "Aries gives Capricorn courage to take a risk now and then."
+    ],
+    "friction": [
+      "Aries finds Capricorn too cautious; Capricorn finds Aries too impulsive.",
+      "Both want to be in charge and dislike being told what to do.",
+      "Capricorn's reserve can feel cold to Aries, and Aries' outbursts unsettle Capricorn."
+    ],
+    "love": "In love, tradition describes a slow-building but demanding match. Respect usually comes before warmth. It works when Aries values Capricorn's reliability and Capricorn shows the affection it often keeps private.",
+    "together": "At work they can be a powerful pair if roles are clear: Aries pushes forward and opens new ground, Capricorn plans, manages resources and makes the gains last."
+  },
+  "aries-aquarius": {
+    "intro": "Aries and Aquarius are two signs apart, a sextile, the aspect astrology reads as easy and cooperative. Fire and air feed each other: Aries, ruled by Mars, brings drive; Aquarius, ruled by Saturn in tradition and Uranus in modern astrology, brings ideas and independence. Both value freedom and dislike being told how to live.",
+    "works": [
+      "They respect each other's independence and need for space.",
+      "Aquarius' original ideas and Aries' courage make change happen.",
+      "Both are direct and prefer honesty to diplomacy."
+    ],
+    "friction": [
+      "Aries can find Aquarius detached; Aquarius can find Aries impulsive.",
+      "Aries wants to win, Aquarius wants to be right, and both can be stubborn.",
+      "Emotional closeness may come slowly, since both value freedom so much."
+    ],
+    "love": "In love, tradition sees an exciting and unconventional match that feels like friendship as much as romance. It lasts when both make time for closeness and Aquarius shows its feelings rather than only its thoughts.",
+    "together": "As friends or colleagues they are natural reformers: good at starting new projects, challenging old rules and getting other people to join in."
+  },
+  "aries-pisces": {
+    "intro": "Aries and Pisces are neighbours at the turn of the zodiac, one sign apart: a semisextile. Pisces closes the zodiac and Aries begins it again. Fire meets water, and Mars meets Jupiter (Neptune in modern astrology). Aries is direct and practical about wanting things; Pisces is sensitive and imaginative.",
+    "works": [
+      "Aries protects Pisces, and Pisces gives Aries gentleness and understanding.",
+      "Pisces' imagination and Aries' energy can turn dreams into action.",
+      "Both can be generous and idealistic about the people they love."
+    ],
+    "friction": [
+      "Aries' frankness can hurt Pisces, who rarely says so directly.",
+      "Pisces' indirectness can frustrate Aries, who wants clear answers.",
+      "Aries looks forward to the next goal while Pisces needs time to feel and reflect."
+    ],
+    "love": "In love, tradition sees a tender but uneven match: Aries the protector, Pisces the romantic. It works when Aries slows down to listen and Pisces learns to say clearly what it wants.",
+    "together": "As friends or colleagues they complement each other in creative work: Pisces brings intuition and vision, Aries brings the push to get it done."
+  },
+  "taurus-taurus": {
+    "intro": "Two Taurus share the same sign: a conjunction of earth, Venus and fixed energy. Taurus is the sign of the settled spring, linked with comfort, patience, the senses and things that last. Two of them understand each other's need for security without having to explain it, and together they can build something very stable.",
+    "works": [
+      "Both value loyalty, reliability and keeping their word.",
+      "They enjoy the same pleasures: good food, music, nature and a comfortable home.",
+      "Neither rushes, so decisions are made calmly and usually stick."
+    ],
+    "friction": [
+      "Two fixed signs can dig in, and neither likes to give way first.",
+      "Routine can turn into a rut, since neither seeks change.",
+      "Possessiveness, about money, time or each other, can double up."
+    ],
+    "love": "In love, tradition sees a sensual, faithful and deeply comfortable match. The relationship grows slowly and lasts. Its risk is stagnation, so it helps when one of them plans something new now and then and both learn to bend in a quarrel.",
+    "together": "As friends or colleagues they are dependable and patient, ideal for long projects, finances and anything that needs steady hands rather than quick turns."
+  },
+  "taurus-gemini": {
+    "intro": "Taurus and Gemini are neighbours, one sign apart: a semisextile. Earth meets air, fixed meets mutable, Venus meets Mercury. Taurus likes what is solid and proven; Gemini likes what is new and interesting. Astrology sees little in common at first sight, yet each can offer what the other is missing.",
+    "works": [
+      "Gemini brings conversation, humour and fresh ideas into Taurus' life.",
+      "Taurus gives Gemini calm and a sense of stability.",
+      "Venus and Mercury together favour charm, taste and pleasant company."
+    ],
+    "friction": [
+      "Gemini's restlessness can make Taurus feel insecure.",
+      "Taurus' routines can feel boring to Gemini.",
+      "Taurus decides slowly and sticks to it; Gemini changes its mind often."
+    ],
+    "love": "In love, tradition describes a match of contrasts: Taurus wants physical closeness and constancy, Gemini wants variety and mental connection. It works when Taurus allows some unpredictability and Gemini shows it can be relied on.",
+    "together": "As colleagues they can complement each other well, with Gemini handling communication and ideas and Taurus handling budgets and follow-through."
   },
   "taurus-cancer": {
     "intro": "Taurus and Cancer are two signs apart, a sextile, and both belong to the receptive elements: Taurus is earth, ruled by Venus, and Cancer is water, ruled by the Moon. Astrology describes them as one of the most home-loving pairings in the zodiac. Both value security, comfort and loyalty, and both are happiest with a settled base to come back to.",
@@ -29,6 +224,456 @@
     "love": "In love, tradition sees a slow-building, lasting bond. Taurus reassures Cancer simply by being constant, and Cancer gives Taurus the tenderness it rarely asks for. The main task is to talk when something hurts instead of withdrawing: Cancer into its shell, Taurus into silence.",
     "together": "As friends or colleagues they are dependable and supportive, a good pair for anything that needs care and patience, though they may need someone else to push for change."
   },
+  "taurus-leo": {
+    "intro": "Taurus and Leo are three signs apart, a square, and both are fixed signs: loyal, determined and hard to move. Taurus is earth, ruled by Venus; Leo is fire, ruled by the Sun. Both love comfort, beauty and a little luxury, but Taurus wants security and Leo wants recognition, and neither gives way easily.",
+    "works": [
+      "Both are loyal and generous once committed.",
+      "They share a love of quality, pleasure and a beautiful home.",
+      "Each is reliable: what they promise, they usually do."
+    ],
+    "friction": [
+      "Two fixed signs can turn a disagreement into a long standoff.",
+      "Leo wants attention and grand gestures; Taurus prefers quiet comfort.",
+      "Leo spends to impress, Taurus saves to feel safe."
+    ],
+    "love": "In love, tradition sees strong attraction and strong wills. Leo's warmth and Taurus' sensuality go well together. The pair lasts when Taurus offers admiration and Leo offers steadiness, and both learn to concede before pride sets in.",
+    "together": "At work they are persistent and can build something solid, provided they agree early on who decides what."
+  },
+  "taurus-virgo": {
+    "intro": "Taurus and Virgo are four signs apart, a trine, and both are earth signs. Taurus, ruled by Venus, is fixed and steady; Virgo, ruled by Mercury, is mutable and attentive to detail. Astrology counts this among the most practical and comfortable pairings: both prefer real results to big words.",
+    "works": [
+      "They share a practical, down-to-earth outlook and value hard work.",
+      "Virgo's care for details and Taurus' patience make a reliable team.",
+      "Both show love through actions: help, attention and keeping promises."
+    ],
+    "friction": [
+      "Virgo's tendency to worry and criticise can wear on Taurus.",
+      "Taurus' slowness or stubbornness can frustrate Virgo's wish to improve things.",
+      "Both can be reserved, so feelings may go unspoken."
+    ],
+    "love": "In love, tradition sees a calm, loyal and lasting match. Passion grows gradually from trust. It deepens when both make room for spontaneity and say affectionate things aloud instead of only showing them.",
+    "together": "As colleagues they are excellent at running things: organised, careful with money and dependable. As friends they are loyal for life."
+  },
+  "taurus-libra": {
+    "intro": "Taurus and Libra are five signs apart, a quincunx, an aspect astrology calls awkward. Yet they share a ruler, Venus. Taurus shows the earthy side of Venus: comfort, the senses, possessions. Libra shows its airy side: harmony, beauty, relationships. Both love beautiful things; they just mean different things by it.",
+    "works": [
+      "They share a love of art, music, good food and pleasant surroundings.",
+      "Both dislike conflict and prefer a peaceful life.",
+      "Libra's social grace and Taurus' steadiness can make a gracious home."
+    ],
+    "friction": [
+      "Libra's indecision can frustrate Taurus, who likes firm answers.",
+      "Taurus' stubbornness can clash with Libra's wish for give-and-take.",
+      "Libra needs a busy social life; Taurus prefers home."
+    ],
+    "love": "In love, tradition describes a romantic and refined but not effortless match. Both enjoy courtship and affection. The pair works when Taurus joins Libra's social world now and then and Libra offers Taurus the constancy it needs.",
+    "together": "As friends they share good taste and enjoy beautiful places; as colleagues they work well in design, hospitality or anything where quality and people both matter."
+  },
+  "taurus-scorpio": {
+    "intro": "Taurus and Scorpio sit opposite each other on the wheel: an opposition. Both are fixed signs, and their elements, earth and water, complement each other. Taurus is ruled by Venus, Scorpio by Mars (Pluto in modern astrology). Astrology sees here a strong pull between comfort and intensity, the visible and the hidden.",
+    "works": [
+      "Both are loyal, determined and committed once they choose someone.",
+      "The physical and emotional attraction is traditionally very strong.",
+      "Taurus steadies Scorpio, and Scorpio gives Taurus emotional depth."
+    ],
+    "friction": [
+      "Two fixed signs: when they disagree, neither moves.",
+      "Both can be possessive and jealous.",
+      "Taurus wants simplicity; Scorpio wants to understand what lies underneath."
+    ],
+    "love": "In love, tradition sees one of the most magnetic oppositions: sensual, intense and loyal. The challenge is control. It works when both trust each other enough to let go of the need to have the last word.",
+    "together": "As colleagues they combine Taurus' patience with Scorpio's strategy, which suits finance and long investigations. As friends they are deeply loyal but slow to forgive."
+  },
+  "taurus-sagittarius": {
+    "intro": "Taurus and Sagittarius are five signs apart, a quincunx, which astrology reads as an awkward angle. Earth meets fire, fixed meets mutable: Taurus, ruled by Venus, wants roots; Sagittarius, ruled by Jupiter, wants horizons. Both enjoy life's pleasures, but one prefers them at home and the other on the road.",
+    "works": [
+      "Both enjoy good food, nature and life's simple pleasures.",
+      "Sagittarius brings optimism and adventure, Taurus brings stability.",
+      "Jupiter's generosity and Venus' warmth make for an easygoing atmosphere."
+    ],
+    "friction": [
+      "Sagittarius' need for freedom can make Taurus feel insecure.",
+      "Taurus' routines can feel restricting to Sagittarius.",
+      "Sagittarius spends on experiences, Taurus on security."
+    ],
+    "love": "In love, tradition sees an attraction of opposites in pace and priorities. It works when Taurus lets Sagittarius roam and Sagittarius comes home reliably, so freedom and security both have their place.",
+    "together": "As friends they enjoy the outdoors, travel planned at Taurus' pace and long dinners. At work, Sagittarius sees opportunities and Taurus makes them practical."
+  },
+  "taurus-capricorn": {
+    "intro": "Taurus and Capricorn are four signs apart, a trine, and both are earth signs. Taurus, ruled by Venus, enjoys what it has built; Capricorn, ruled by Saturn, keeps climbing. Astrology sees one of the most solid pairings of the zodiac: patient, ambitious and loyal, with shared values about work and security.",
+    "works": [
+      "They share long-term goals and a careful approach to money.",
+      "Both are reliable and take commitment seriously.",
+      "Taurus softens Capricorn's seriousness with warmth and pleasure."
+    ],
+    "friction": [
+      "Life can become all work and too little play.",
+      "Both are stubborn and may avoid emotional conversations.",
+      "Capricorn's ambition can leave Taurus feeling second to the job."
+    ],
+    "love": "In love, tradition describes a slow, steady and lasting match built on trust. It flourishes when Taurus brings Capricorn out of its office and Capricorn shows the tenderness hidden under its reserve.",
+    "together": "As colleagues they are a strong team for business, finance and building anything that should last. As friends they are few in words and great in loyalty."
+  },
+  "taurus-aquarius": {
+    "intro": "Taurus and Aquarius are three signs apart, a square, and both are fixed signs. Taurus is earth, ruled by Venus, and values tradition and comfort; Aquarius is air, ruled by Saturn and in modern astrology Uranus, and values ideas and independence. Astrology sees two very determined people who want different things from life.",
+    "works": [
+      "Both are loyal to the people and principles they choose.",
+      "Aquarius brings new perspectives; Taurus brings practical sense.",
+      "Each is consistent, so they know where they stand with each other."
+    ],
+    "friction": [
+      "Two fixed signs can argue without either giving way.",
+      "Taurus wants closeness and routine; Aquarius wants space and novelty.",
+      "Aquarius can seem detached to Taurus; Taurus can seem too conventional to Aquarius."
+    ],
+    "love": "In love this is traditionally one of the harder combinations, though not an impossible one. It works when Taurus gives Aquarius freedom without feeling threatened and Aquarius gives Taurus reliability and warmth.",
+    "together": "At work they can achieve a lot if they divide roles: Aquarius designs the new idea and Taurus makes it work in practice."
+  },
+  "taurus-pisces": {
+    "intro": "Taurus and Pisces are two signs apart, a sextile, the aspect of easy cooperation. Earth and water nourish each other: Taurus, ruled by Venus, is steady and sensual; Pisces, ruled by Jupiter (Neptune in modern astrology), is imaginative and tender. Astrology sees a gentle, romantic and supportive pairing.",
+    "works": [
+      "Taurus offers Pisces security; Pisces offers Taurus imagination and tenderness.",
+      "Both are kind, patient and enjoy art, music and nature.",
+      "They rarely compete, so there is room for both to be themselves."
+    ],
+    "friction": [
+      "Pisces' changing moods can confuse Taurus.",
+      "Taurus can be too practical when Pisces needs understanding.",
+      "Both may avoid conflict until problems grow."
+    ],
+    "love": "In love, tradition sees a soft and devoted match, with plenty of affection. It lasts when Pisces is clear about what it needs and Taurus listens without trying to fix everything immediately.",
+    "together": "As friends they are calm and supportive; as colleagues they suit creative work where Pisces supplies vision and Taurus sees it through."
+  },
+  "gemini-gemini": {
+    "intro": "Two Gemini share the same sign: a conjunction of air, Mercury and mutable energy. Gemini, the Twins, is the sign of communication, curiosity and change. Two together means endless conversation, shared jokes and a constant stream of plans. Astrology sees a lively, youthful pair who are rarely bored with each other.",
+    "works": [
+      "They understand each other's need for variety and mental stimulation.",
+      "Conversation never runs dry, and humour keeps things light.",
+      "Both adapt easily, so plans can change without drama."
+    ],
+    "friction": [
+      "Two scattered minds can leave practical tasks unfinished.",
+      "Feelings may be talked about rather than felt.",
+      "Restlessness on both sides can make commitment hard to settle."
+    ],
+    "love": "In love, tradition sees a playful, flirtatious and friendly match. The relationship feels like a long conversation. It deepens when both slow down enough to share what they feel, not only what they think.",
+    "together": "As friends they are great company and full of ideas; as colleagues they excel in communication, media or sales, as long as someone keeps track of deadlines."
+  },
+  "gemini-cancer": {
+    "intro": "Gemini and Cancer are neighbours, one sign apart: a semisextile. Air meets water: Gemini, ruled by Mercury, thinks and talks; Cancer, ruled by the Moon, feels and remembers. Cancer begins summer at the solstice, just as Gemini's spring ends. Astrology sees two different languages that can be learned.",
+    "works": [
+      "Gemini helps Cancer put feelings into words.",
+      "Cancer gives Gemini a warm home base to return to.",
+      "Both are curious about people and enjoy family and friends."
+    ],
+    "friction": [
+      "Gemini's light tone can feel dismissive to sensitive Cancer.",
+      "Cancer's moods and need for reassurance can tire Gemini.",
+      "Gemini likes to roam, Cancer likes to nest."
+    ],
+    "love": "In love, tradition sees a tender but uneven match. Cancer wants emotional security and Gemini wants freedom and stimulation. It works when Gemini shows consistency and Cancer gives Gemini room to breathe.",
+    "together": "As friends or colleagues they complement each other: Gemini handles ideas and contacts, Cancer looks after people and remembers what matters to them."
+  },
+  "gemini-leo": {
+    "intro": "Gemini and Leo are two signs apart, a sextile, the aspect of easy cooperation. Air feeds fire: Gemini, ruled by Mercury, brings wit and ideas; Leo, ruled by the Sun, brings warmth and presence. Astrology describes a sociable, playful pairing that enjoys an audience.",
+    "works": [
+      "Both are fun-loving, sociable and generous with their time.",
+      "Gemini's wit entertains Leo; Leo's warmth reassures Gemini.",
+      "Together they bring energy to any group or party."
+    ],
+    "friction": [
+      "Leo wants loyalty and admiration; Gemini's attention wanders.",
+      "Gemini teases, and Leo's pride can take it badly.",
+      "Leo is fixed and wants a plan; Gemini is mutable and changes it."
+    ],
+    "love": "In love, tradition sees a cheerful, romantic and lively match. Leo gives Gemini warmth and Gemini keeps Leo entertained. It lasts when Gemini shows its admiration openly and Leo allows Gemini its freedom.",
+    "together": "As colleagues they are excellent in creative, public-facing work: Gemini writes and talks, Leo leads and performs."
+  },
+  "gemini-virgo": {
+    "intro": "Gemini and Virgo are three signs apart, a square, yet they share the same ruler, Mercury. Both are mutable signs, adaptable and analytical. Gemini uses Mercury to connect ideas and people (air); Virgo uses it to analyse and improve (earth). Astrology sees two quick minds that think in very different ways.",
+    "works": [
+      "Both are intelligent, curious and enjoy discussing ideas.",
+      "Virgo helps Gemini focus; Gemini helps Virgo loosen up.",
+      "As mutable signs, both can adjust when needed."
+    ],
+    "friction": [
+      "Virgo's precision can feel like nitpicking to Gemini.",
+      "Gemini's scattered style can feel careless to Virgo.",
+      "Both can overthink and worry, feeding each other's nerves."
+    ],
+    "love": "In love, tradition sees a mentally stimulating but sometimes anxious match. The connection starts in the head. It grows when they leave the analysis aside and allow room for affection and relaxation.",
+    "together": "At work they make a strong team for anything involving information: Gemini gathers and communicates, Virgo checks and organises."
+  },
+  "gemini-libra": {
+    "intro": "Gemini and Libra are four signs apart, a trine, and both are air signs. Gemini, ruled by Mercury, is mutable and curious; Libra, ruled by Venus, is cardinal and seeks harmony. Astrology sees an easy, sociable and elegant pairing that lives through conversation, culture and company.",
+    "works": [
+      "They share a love of ideas, conversation and social life.",
+      "Both are polite, light-hearted and dislike heavy scenes.",
+      "Libra brings charm and balance; Gemini brings wit and variety."
+    ],
+    "friction": [
+      "Both can avoid hard decisions and difficult emotions.",
+      "Gemini's restlessness and Libra's indecision can stall plans.",
+      "Practical matters may be left aside in favour of fun."
+    ],
+    "love": "In love, tradition sees a romantic, flirtatious and harmonious match. They charm each other easily. The relationship deepens when they face real problems together instead of smoothing them over.",
+    "together": "As friends they are wonderful company; as colleagues they shine in communication, design, diplomacy and events."
+  },
+  "gemini-scorpio": {
+    "intro": "Gemini and Scorpio are five signs apart, a quincunx, an aspect astrology reads as awkward. Air meets water, mutable meets fixed: Gemini, ruled by Mercury, wants to know a little about everything; Scorpio, ruled by Mars and in modern astrology Pluto, wants to know everything about one thing.",
+    "works": [
+      "Both are sharp observers with an interest in what makes people tick.",
+      "Scorpio adds depth to Gemini's curiosity.",
+      "Gemini brings lightness and humour to Scorpio's intensity."
+    ],
+    "friction": [
+      "Scorpio wants commitment and depth; Gemini wants freedom and variety.",
+      "Gemini's flirting can trigger Scorpio's jealousy.",
+      "Scorpio keeps secrets, Gemini shares news, which can create mistrust."
+    ],
+    "love": "In love, tradition sees a fascinating but difficult match. The curiosity is mutual and the attraction can be strong. It works when Gemini proves loyal and Scorpio learns to trust without controlling.",
+    "together": "As colleagues they can be effective in research, journalism or investigation: Gemini asks many questions, Scorpio digs into the right one."
+  },
+  "gemini-sagittarius": {
+    "intro": "Gemini and Sagittarius sit opposite each other on the wheel, an opposition, and both are mutable signs. Air and fire complement each other. Gemini, ruled by Mercury, collects facts and details; Sagittarius, ruled by Jupiter, looks for meaning and the big picture. Astrology sees two curious travellers facing each other.",
+    "works": [
+      "Both love learning, travel, humour and freedom.",
+      "Gemini brings detail, Sagittarius brings vision.",
+      "Neither is possessive, so both feel free in the relationship."
+    ],
+    "friction": [
+      "Both can be restless and avoid commitment.",
+      "Sagittarius can be blunt and preachy; Gemini can be glib and inconsistent.",
+      "Practical matters can be neglected for the next adventure."
+    ],
+    "love": "In love, tradition describes a lively, adventurous and humorous match, a pairing of opposites who like the same things. It lasts when both choose commitment freely and keep exploring together.",
+    "together": "As friends they are ideal companions for travel and discussion; as colleagues they suit teaching, publishing and anything international."
+  },
+  "gemini-capricorn": {
+    "intro": "Gemini and Capricorn are five signs apart, a quincunx, which astrology reads as awkward. Air meets earth: Gemini, ruled by Mercury, is mutable, playful and quick; Capricorn, ruled by Saturn, is cardinal, serious and patient. They seem to live at different speeds, but each can teach the other something useful.",
+    "works": [
+      "Capricorn gives Gemini structure and direction.",
+      "Gemini brings Capricorn lightness, humour and new contacts.",
+      "Both are smart and can respect each other's skills."
+    ],
+    "friction": [
+      "Capricorn can find Gemini unreliable; Gemini can find Capricorn rigid.",
+      "Gemini wants variety now; Capricorn plans for later.",
+      "Capricorn's reserve and Gemini's chatter can misunderstand each other."
+    ],
+    "love": "In love, tradition sees a slow, unusual match that needs effort. It works when Gemini shows commitment and Capricorn relaxes enough to enjoy the moment and laugh.",
+    "together": "At work they can be complementary: Gemini networks and communicates, Capricorn manages and delivers. As friends, they need patience with each other's pace."
+  },
+  "gemini-aquarius": {
+    "intro": "Gemini and Aquarius are four signs apart, a trine, and both are air signs. Gemini, ruled by Mercury, is mutable and curious; Aquarius, ruled by Saturn and in modern astrology Uranus, is fixed and original. Astrology sees a meeting of minds: inventive, independent and full of ideas.",
+    "works": [
+      "They share intellectual curiosity and love unusual ideas.",
+      "Both value freedom and give each other space.",
+      "Friendship is at the heart of the connection."
+    ],
+    "friction": [
+      "Both can be detached and avoid emotional topics.",
+      "Aquarius' fixed opinions can clash with Gemini's changeability.",
+      "Everyday practicalities may be ignored."
+    ],
+    "love": "In love, tradition sees a stimulating, friendly and unconventional match. Romance grows out of conversation. It deepens when both allow themselves to be emotionally open, not just intellectually.",
+    "together": "As friends or colleagues they are inventive and progressive, great in technology, science, media and anything new."
+  },
+  "gemini-pisces": {
+    "intro": "Gemini and Pisces are three signs apart, a square, and both are mutable signs, adaptable and changeable. Gemini is air, ruled by Mercury, and works through logic and words; Pisces is water, ruled by Jupiter and in modern astrology Neptune, and works through feeling and intuition. Astrology sees two dreamers speaking different languages.",
+    "works": [
+      "Both are imaginative, flexible and open to new ideas.",
+      "Gemini helps Pisces express itself; Pisces teaches Gemini empathy.",
+      "Neither is rigid, so they adapt to each other easily."
+    ],
+    "friction": [
+      "Gemini's logic can seem cold to Pisces.",
+      "Pisces' moods can confuse Gemini.",
+      "With two changeable signs, plans and promises may drift."
+    ],
+    "love": "In love, tradition sees a romantic but unstable match. There is real charm and creativity. It works when both commit to clarity: Gemini about feelings and Pisces about practical matters.",
+    "together": "As colleagues they suit creative fields such as writing, music or film, provided someone else handles the schedule."
+  },
+  "cancer-cancer": {
+    "intro": "Two Cancer share the same sign: a conjunction of water, the Moon and cardinal energy. Cancer begins summer at the solstice and is the sign of home, family, memory and care. Two together understand each other's feelings almost without words, and both want the same thing: a safe, warm place to belong.",
+    "works": [
+      "Deep emotional understanding: each senses what the other feels.",
+      "Both care about home, family and tradition.",
+      "They look after each other generously and loyally."
+    ],
+    "friction": [
+      "Moods can amplify each other, especially on bad days.",
+      "Both can withdraw when hurt instead of saying what is wrong.",
+      "Two protective signs may become overprotective of each other or of their children."
+    ],
+    "love": "In love, tradition sees a tender, devoted and nurturing match. The relationship feels like home. It stays healthy when both speak openly about hurt feelings and encourage each other to step outside their comfort zone.",
+    "together": "As friends they are loyal and caring; as colleagues they create a supportive atmosphere and are good in care, hospitality and family businesses."
+  },
+  "cancer-leo": {
+    "intro": "Cancer and Leo are neighbours, one sign apart: a semisextile. They are ruled by the two lights of astrology, the Moon and the Sun. Water meets fire: Cancer is cardinal and protective; Leo is fixed and expressive. Astrology sees a pairing that is warm-hearted on both sides, with different ways of showing it.",
+    "works": [
+      "Both are loyal, affectionate and devoted to family.",
+      "Leo's confidence reassures Cancer; Cancer's care makes Leo feel valued.",
+      "The Moon and the Sun complement each other: private feeling and public warmth."
+    ],
+    "friction": [
+      "Leo wants the spotlight; Cancer prefers privacy.",
+      "Cancer's sensitivity can feel like criticism to Leo's pride.",
+      "Both can sulk when they feel unappreciated."
+    ],
+    "love": "In love, tradition sees a romantic, affectionate match where each needs to feel special. It works when Leo shows tenderness, not just grand gestures, and Cancer gives Leo open admiration.",
+    "together": "As colleagues they combine Leo's leadership with Cancer's care for people; as friends they are generous hosts together."
+  },
+  "cancer-virgo": {
+    "intro": "Cancer and Virgo are two signs apart, a sextile, the aspect of easy cooperation. Water and earth nourish each other: Cancer, ruled by the Moon, offers emotional care; Virgo, ruled by Mercury, offers practical help. Astrology sees a modest, helpful and caring pairing.",
+    "works": [
+      "Both are caring: Cancer emotionally, Virgo practically.",
+      "They value security, order and a well-kept home.",
+      "Both are loyal, attentive and dependable."
+    ],
+    "friction": [
+      "Virgo's criticism can hurt Cancer's feelings.",
+      "Cancer's moods can seem irrational to Virgo.",
+      "Both worry, and two worriers can feed each other's anxiety."
+    ],
+    "love": "In love, tradition sees a gentle, loyal match that grows through small daily acts of care. It deepens when Virgo shows warmth openly and Cancer appreciates Virgo's practical way of loving.",
+    "together": "As colleagues they are excellent in health, care and any service where attention to people and to detail both matter."
+  },
+  "cancer-libra": {
+    "intro": "Cancer and Libra are three signs apart, a square, and both are cardinal signs that like to set the tone. Cancer is water, ruled by the Moon, and seeks emotional security; Libra is air, ruled by Venus, and seeks harmony and balance. Astrology sees two people who both want peace but define it differently.",
+    "works": [
+      "Both value relationships, comfort and a pleasant home.",
+      "Both are considerate and dislike open conflict.",
+      "Libra's tact and Cancer's warmth can make a welcoming atmosphere."
+    ],
+    "friction": [
+      "Cancer wants emotional depth; Libra prefers to keep things light and fair.",
+      "Libra's sociability can make Cancer feel neglected.",
+      "Each can avoid problems instead of addressing them."
+    ],
+    "love": "In love, tradition sees a romantic but delicate match. They are kind to each other but may avoid difficult talks. It works when Cancer says what it feels and Libra engages with emotions, not just ideas of fairness.",
+    "together": "As colleagues they suit work with people: Libra negotiates and presents, Cancer listens and cares."
+  },
+  "cancer-scorpio": {
+    "intro": "Cancer and Scorpio are four signs apart, a trine, and both are water signs. Cancer, ruled by the Moon, is cardinal and nurturing; Scorpio, ruled by Mars and in modern astrology Pluto, is fixed and intense. Astrology counts this among the deepest emotional pairings: both feel strongly and value loyalty above all.",
+    "works": [
+      "Deep emotional understanding and loyalty.",
+      "Scorpio protects Cancer; Cancer gives Scorpio a safe place to open up.",
+      "Both are intuitive and sense what is not said."
+    ],
+    "friction": [
+      "Both can be jealous and possessive.",
+      "When hurt, Cancer withdraws and Scorpio retaliates.",
+      "Grudges and old wounds can resurface."
+    ],
+    "love": "In love, tradition sees an intense, devoted and protective match. The bond can be very strong. It lasts when both talk about their fears openly instead of testing each other.",
+    "together": "As friends they are fiercely loyal; as colleagues they are intuitive and persistent, good in psychology, research or care."
+  },
+  "cancer-sagittarius": {
+    "intro": "Cancer and Sagittarius are five signs apart, a quincunx, an aspect astrology reads as awkward. Water meets fire: Cancer, ruled by the Moon, is drawn to home and the past; Sagittarius, ruled by Jupiter, is drawn to the road and the future. They see life from very different angles.",
+    "works": [
+      "Sagittarius' optimism lifts Cancer's spirits.",
+      "Cancer's warmth gives Sagittarius a welcoming place to come back to.",
+      "Both can be generous and caring in their own way."
+    ],
+    "friction": [
+      "Sagittarius' need for freedom can make Cancer feel insecure.",
+      "Cancer's need for closeness can feel restricting to Sagittarius.",
+      "Sagittarius' bluntness can hurt Cancer deeply."
+    ],
+    "love": "In love, tradition sees an unusual match that requires adjustment. It works when Sagittarius shows reliability and tact, and Cancer accepts that love does not mean always being together.",
+    "together": "As friends they enjoy each other's company in small doses; as colleagues they combine Sagittarius' vision with Cancer's attention to people."
+  },
+  "cancer-capricorn": {
+    "intro": "Cancer and Capricorn sit opposite each other, an opposition, and both are cardinal signs. Water and earth complement each other. Cancer, ruled by the Moon, represents home and emotion; Capricorn, ruled by Saturn, represents career and responsibility. Astrology sees the classic axis of private life and public life.",
+    "works": [
+      "Both value family, tradition and security.",
+      "Capricorn provides structure; Cancer provides emotional care.",
+      "Both are loyal and take commitment seriously."
+    ],
+    "friction": [
+      "Capricorn's reserve can seem cold to Cancer.",
+      "Cancer's moods can seem unpredictable to Capricorn.",
+      "Work and home can compete for time and attention."
+    ],
+    "love": "In love, tradition sees a serious, protective and lasting match: opposites that complete each other. It works when Capricorn shows its feelings and Cancer respects Capricorn's need to achieve.",
+    "together": "As colleagues they can build a family business or a stable team: Capricorn manages, Cancer looks after people."
+  },
+  "cancer-aquarius": {
+    "intro": "Cancer and Aquarius are five signs apart, a quincunx, an aspect astrology reads as awkward. Water meets air: Cancer, ruled by the Moon, focuses on family and feelings; Aquarius, ruled by Saturn and in modern astrology Uranus, focuses on ideas, friends and the wider world. Their priorities rarely overlap at first.",
+    "works": [
+      "Both care about people: Cancer about those close to it, Aquarius about society.",
+      "Aquarius brings new perspectives; Cancer brings emotional warmth.",
+      "Each can learn a lot from the other's view of life."
+    ],
+    "friction": [
+      "Aquarius can seem emotionally distant to Cancer.",
+      "Cancer's need for closeness can feel smothering to Aquarius.",
+      "Cancer values tradition, Aquarius values change."
+    ],
+    "love": "In love, tradition sees an unlikely match that needs patience. It works when Aquarius shows care through presence and Cancer accepts Aquarius' independent spirit.",
+    "together": "As colleagues they can work well in community or social projects: Aquarius designs the vision, Cancer looks after the people involved."
+  },
+  "cancer-pisces": {
+    "intro": "Cancer and Pisces are four signs apart, a trine, and both are water signs. Cancer, ruled by the Moon, is cardinal and protective; Pisces, ruled by Jupiter and in modern astrology Neptune, is mutable and imaginative. Astrology sees one of the most tender and intuitive pairings of the zodiac.",
+    "works": [
+      "Deep emotional understanding, often without words.",
+      "Both are kind, romantic and caring.",
+      "Cancer gives Pisces security; Pisces gives Cancer acceptance."
+    ],
+    "friction": [
+      "Both can be oversensitive and avoid practical problems.",
+      "Two emotional signs can get lost in moods together.",
+      "Neither likes confrontation, so issues may be left unresolved."
+    ],
+    "love": "In love, tradition sees a soft, romantic and deeply caring match. It lasts when both stay grounded and deal with practical matters together rather than escaping into feelings.",
+    "together": "As friends they are compassionate and loyal; as colleagues they suit creative, healing and caring work."
+  },
+  "leo-leo": {
+    "intro": "Two Leo share the same sign: a conjunction of fire, the Sun and fixed energy. Leo is the sign of high summer, linked with creativity, pride, generosity and the heart. Two together make a warm, dramatic and glamorous pair, each ready to admire the other as long as the admiration flows both ways.",
+    "works": [
+      "Both are generous, warm-hearted and loyal.",
+      "They enjoy fun, celebration and the good things in life together.",
+      "Each understands the other's need to be appreciated."
+    ],
+    "friction": [
+      "Two people who both want the spotlight.",
+      "Pride makes it hard for either to admit fault first.",
+      "Fixed signs: disagreements can drag on."
+    ],
+    "love": "In love, tradition sees a passionate, affectionate and theatrical match. It works beautifully when they cheer each other on instead of competing, and when both learn that apologising is not losing.",
+    "together": "As friends they are loyal and fun to be around; as colleagues they inspire others but need to share credit fairly."
+  },
+  "leo-virgo": {
+    "intro": "Leo and Virgo are neighbours, one sign apart: a semisextile. Fire meets earth, fixed meets mutable: Leo, ruled by the Sun, wants to shine; Virgo, ruled by Mercury, wants to be useful. Astrology sees an odd but potentially fruitful pairing between the performer and the perfectionist.",
+    "works": [
+      "Virgo's attention to detail supports Leo's big ideas.",
+      "Leo encourages Virgo to be more confident and visible.",
+      "Both are hard-working and loyal once committed."
+    ],
+    "friction": [
+      "Virgo's criticism can wound Leo's pride.",
+      "Leo's showiness can seem excessive to modest Virgo.",
+      "Leo wants praise; Virgo shows love by pointing out what could be better."
+    ],
+    "love": "In love, tradition sees an uneven match that can work with care. Leo needs open admiration and Virgo needs to feel useful. It works when Virgo praises before correcting and Leo notices Virgo's quiet devotion.",
+    "together": "At work they complement each other well: Leo leads and represents, Virgo plans and perfects."
+  },
+  "leo-libra": {
+    "intro": "Leo and Libra are two signs apart, a sextile, the aspect of easy cooperation. Fire and air feed each other: Leo, ruled by the Sun, brings warmth and confidence; Libra, ruled by Venus, brings grace and charm. Astrology sees an elegant, sociable and romantic pairing that enjoys beauty and good company.",
+    "works": [
+      "Both love beauty, art, style and social life.",
+      "Libra admires Leo's confidence; Leo enjoys Libra's charm.",
+      "They make a gracious, generous couple to be around."
+    ],
+    "friction": [
+      "Leo wants loyalty and focus; Libra wants to please everyone.",
+      "Libra's indecision can frustrate decisive Leo.",
+      "Both can spend freely on luxury."
+    ],
+    "love": "In love, tradition sees a romantic, affectionate and harmonious match. They enjoy courtship and celebration. It deepens when Libra is direct about its needs and Leo listens rather than leads.",
+    "together": "As colleagues they shine in creative and public roles: events, fashion, design and the arts."
+  },
   "leo-scorpio": {
     "intro": "Leo and Scorpio are three signs apart, a square, and both are fixed signs: Leo is fire, ruled by the Sun; Scorpio is water, traditionally ruled by Mars and in modern astrology also by Pluto. Astrology describes this as one of the most intense pairings in the zodiac. Both are proud, loyal and determined, and neither gives way easily.",
     "works": [
@@ -43,5 +688,485 @@
     ],
     "love": "In love, tradition sees strong attraction and strong tests. Leo needs to be admired openly, Scorpio needs to trust completely. It works when Leo respects Scorpio's need for privacy and Scorpio shows Leo the warmth Leo shows so easily to everyone else.",
     "together": "As friends or colleagues they make a formidable team when they share a goal, and stubborn rivals when they don't. Clear roles help."
+  },
+  "leo-sagittarius": {
+    "intro": "Leo and Sagittarius are four signs apart, a trine, and both are fire signs. Leo, ruled by the Sun, is fixed and loyal; Sagittarius, ruled by Jupiter, is mutable and adventurous. Astrology describes a joyful, generous and optimistic pairing full of laughter.",
+    "works": [
+      "Both are warm, enthusiastic and fun-loving.",
+      "They share a big-hearted, generous view of life.",
+      "Sagittarius' humour and Leo's warmth keep spirits high."
+    ],
+    "friction": [
+      "Sagittarius' bluntness can bruise Leo's pride.",
+      "Leo wants loyalty and attention; Sagittarius wants freedom.",
+      "Both can be dramatic and overconfident."
+    ],
+    "love": "In love, tradition sees a passionate and playful match with plenty of adventure. It lasts when Sagittarius shows commitment and Leo gives Sagittarius room to explore.",
+    "together": "As friends they are great travel companions; as colleagues they bring optimism and vision to any project."
+  },
+  "leo-capricorn": {
+    "intro": "Leo and Capricorn are five signs apart, a quincunx, an aspect astrology reads as awkward. Fire meets earth: Leo, ruled by the Sun, seeks recognition through presence and warmth; Capricorn, ruled by Saturn, seeks it through achievement and status. Both are ambitious, but their styles are very different.",
+    "works": [
+      "Both are ambitious and respect success.",
+      "Capricorn provides discipline; Leo provides charisma.",
+      "Each is loyal and responsible in its own way."
+    ],
+    "friction": [
+      "Leo can find Capricorn too serious; Capricorn can find Leo extravagant.",
+      "Leo wants open affection, Capricorn is reserved.",
+      "Both want to be in charge."
+    ],
+    "love": "In love, tradition sees an unexpected match that can work through respect. It flourishes when Capricorn lets itself enjoy life and Leo appreciates Capricorn's steady commitment.",
+    "together": "At work they can build something impressive: Leo is the face and Capricorn the structure."
+  },
+  "leo-aquarius": {
+    "intro": "Leo and Aquarius sit opposite each other, an opposition, and both are fixed signs. Fire and air complement each other. Leo, ruled by the Sun, is about the individual and the heart; Aquarius, ruled by Saturn and in modern astrology Uranus, is about the group and ideas. Astrology sees a strong pull between personal warmth and collective vision.",
+    "works": [
+      "Both are loyal and principled.",
+      "Aquarius brings originality; Leo brings warmth and leadership.",
+      "Each fascinates the other with what it lacks."
+    ],
+    "friction": [
+      "Two fixed signs: both stubborn.",
+      "Leo wants personal attention; Aquarius gives it to everyone.",
+      "Aquarius can seem cool to Leo; Leo can seem self-centred to Aquarius."
+    ],
+    "love": "In love, tradition sees an attraction of opposites, lively and challenging. It works when Aquarius makes Leo feel special and Leo respects Aquarius' independence.",
+    "together": "As colleagues they can lead change: Aquarius designs the idea, Leo inspires people to follow it."
+  },
+  "leo-pisces": {
+    "intro": "Leo and Pisces are five signs apart, a quincunx, which astrology reads as awkward. Fire meets water: Leo, ruled by the Sun, is bold and expressive; Pisces, ruled by Jupiter and in modern astrology Neptune, is gentle and dreamy. Both are romantic and creative, but express it in very different ways.",
+    "works": [
+      "Both are romantic, generous and creative.",
+      "Leo protects Pisces; Pisces adores Leo.",
+      "Pisces' imagination and Leo's confidence can produce creative work."
+    ],
+    "friction": [
+      "Leo's directness can overwhelm sensitive Pisces.",
+      "Pisces' indecision can frustrate Leo.",
+      "Leo wants attention; Pisces needs quiet."
+    ],
+    "love": "In love, tradition sees a tender, dreamy match that needs balance. It works when Leo is gentle and attentive and Pisces expresses its needs clearly.",
+    "together": "As colleagues they suit creative fields such as theatre, music or film, where vision and presence both count."
+  },
+  "virgo-virgo": {
+    "intro": "Two Virgo share the same sign: a conjunction of earth, Mercury and mutable energy. Virgo is the sign of the harvest, associated with analysis, service, health and getting things right. Two together understand each other's standards and habits, and can create a calm, efficient and well-organised life.",
+    "works": [
+      "They share the same values: order, usefulness and honesty.",
+      "Both are thoughtful, helpful and reliable.",
+      "Each appreciates the other's attention to detail."
+    ],
+    "friction": [
+      "Two critics can turn small details into big arguments.",
+      "Worry can double rather than halve.",
+      "Romance and spontaneity can get lost in routine."
+    ],
+    "love": "In love, tradition sees a quiet, loyal and caring match. Love is shown in practical help. It deepens when both relax their standards, laugh at mistakes and make room for affection.",
+    "together": "As colleagues they are meticulous and efficient, ideal for health, research, editing or any job where quality matters."
+  },
+  "virgo-libra": {
+    "intro": "Virgo and Libra are neighbours, one sign apart: a semisextile. Earth meets air: Virgo, ruled by Mercury, values precision and usefulness; Libra, ruled by Venus, values beauty and balance. Astrology sees a refined pairing that can work well when both respect each other's priorities.",
+    "works": [
+      "Both are polite, thoughtful and appreciate order.",
+      "Libra brings charm and social ease; Virgo brings practical help.",
+      "Both like to improve things, Virgo through function and Libra through form."
+    ],
+    "friction": [
+      "Virgo's frankness can upset Libra's wish for harmony.",
+      "Libra's indecision can frustrate Virgo.",
+      "Virgo prefers modest routines; Libra enjoys socialising and luxury."
+    ],
+    "love": "In love, tradition sees a gentle, considerate match. It works when Virgo softens its critiques and Libra takes practical matters seriously.",
+    "together": "As colleagues they combine well in design, editing or anything where beauty and precision meet."
+  },
+  "virgo-scorpio": {
+    "intro": "Virgo and Scorpio are two signs apart, a sextile, the aspect of easy cooperation. Earth and water support each other: Virgo, ruled by Mercury, analyses; Scorpio, ruled by Mars and in modern astrology Pluto, investigates. Astrology sees a perceptive, loyal and serious pairing.",
+    "works": [
+      "Both are observant, thorough and value loyalty.",
+      "Scorpio's intensity is balanced by Virgo's calm.",
+      "They trust each other's competence and discretion."
+    ],
+    "friction": [
+      "Virgo's criticism can provoke Scorpio's pride.",
+      "Scorpio's secrecy can unsettle Virgo, who likes clarity.",
+      "Both can be suspicious and slow to open up."
+    ],
+    "love": "In love, tradition sees a deep, quiet and loyal match that grows with trust. It flourishes when both share their feelings openly and let go of control.",
+    "together": "As colleagues they are excellent in research, medicine, finance or any investigative work."
+  },
+  "virgo-sagittarius": {
+    "intro": "Virgo and Sagittarius are three signs apart, a square, and both are mutable signs. Earth meets fire: Virgo, ruled by Mercury, cares about details and method; Sagittarius, ruled by Jupiter, cares about meaning and the big picture. Both love learning, but they learn in completely different ways.",
+    "works": [
+      "Both are curious and enjoy learning.",
+      "Virgo helps Sagittarius get organised; Sagittarius helps Virgo see the bigger picture.",
+      "Both are adaptable and can change course."
+    ],
+    "friction": [
+      "Sagittarius' carelessness can drive Virgo to distraction.",
+      "Virgo's caution can feel limiting to Sagittarius.",
+      "Sagittarius exaggerates; Virgo checks facts."
+    ],
+    "love": "In love, tradition sees an unusual match that requires effort. It works when Virgo relaxes and Sagittarius pays attention to the small things that matter to Virgo.",
+    "together": "As colleagues they can be strong in education, publishing or travel: Sagittarius brings vision, Virgo makes it work."
+  },
+  "virgo-capricorn": {
+    "intro": "Virgo and Capricorn are four signs apart, a trine, and both are earth signs. Virgo, ruled by Mercury, is mutable and attentive; Capricorn, ruled by Saturn, is cardinal and ambitious. Astrology sees a responsible, hard-working and dependable pairing with shared values.",
+    "works": [
+      "Both are practical, disciplined and hard-working.",
+      "They share a sense of responsibility and respect for effort.",
+      "Each makes the other feel secure and understood."
+    ],
+    "friction": [
+      "Life can become too serious and work-focused.",
+      "Both can be reserved and slow to express affection.",
+      "Virgo worries and Capricorn plans, but neither relaxes."
+    ],
+    "love": "In love, tradition sees a steady, loyal and quietly affectionate match. It deepens when both make time for fun and say loving things aloud.",
+    "together": "As colleagues they are among the most effective pairs: organised, reliable and focused on results."
+  },
+  "virgo-aquarius": {
+    "intro": "Virgo and Aquarius are five signs apart, a quincunx, which astrology reads as awkward. Earth meets air: Virgo, ruled by Mercury, focuses on practical improvements; Aquarius, ruled by Saturn and in modern astrology Uranus, focuses on big ideas and progress. Both are rational and like to help, in different ways.",
+    "works": [
+      "Both are intelligent and value logic.",
+      "Each wants to improve the world: Virgo through service, Aquarius through reform.",
+      "They respect each other's independence."
+    ],
+    "friction": [
+      "Virgo wants routine; Aquarius wants novelty.",
+      "Aquarius can find Virgo fussy; Virgo can find Aquarius impractical.",
+      "Both can seem emotionally detached."
+    ],
+    "love": "In love, tradition sees an intellectual, unusual match that needs warmth. It works when both open up emotionally and appreciate each other's way of caring.",
+    "together": "As colleagues they suit science, technology and social projects that need both ideas and precision."
+  },
+  "virgo-pisces": {
+    "intro": "Virgo and Pisces sit opposite each other, an opposition, and both are mutable signs. Earth and water complement each other. Virgo, ruled by Mercury, analyses and organises; Pisces, ruled by Jupiter and in modern astrology Neptune, imagines and feels. Astrology sees the axis of order and dreams, service and compassion.",
+    "works": [
+      "Both are caring and like to help others.",
+      "Virgo brings order; Pisces brings imagination and compassion.",
+      "Each fills the gaps in the other's approach."
+    ],
+    "friction": [
+      "Virgo's criticism can hurt Pisces deeply.",
+      "Pisces' vagueness can frustrate Virgo.",
+      "Virgo wants clear plans; Pisces goes with the flow."
+    ],
+    "love": "In love, tradition sees a caring and complementary match of opposites. It works when Virgo accepts Pisces' dreamy nature and Pisces appreciates Virgo's practical devotion.",
+    "together": "As colleagues they are well suited to healthcare, social work and creative projects that need both vision and organisation."
+  },
+  "libra-libra": {
+    "intro": "Two Libra share the same sign: a conjunction of air, Venus and cardinal energy. Libra begins autumn at the equinox, when day and night are equal, and is the sign of balance, partnership, beauty and fairness. Two together create a graceful, harmonious and sociable pair that values courtesy above all.",
+    "works": [
+      "Both value harmony, fairness and good manners.",
+      "They share a love of art, beauty and social life.",
+      "Each understands the other's need for partnership."
+    ],
+    "friction": [
+      "Two indecisive people can postpone every choice.",
+      "Both avoid conflict, so problems may pile up unspoken.",
+      "They may care too much about what others think."
+    ],
+    "love": "In love, tradition sees a romantic, gentle and elegant match. They treat each other with consideration. It deepens when both dare to disagree openly and make decisions together.",
+    "together": "As friends they are charming company; as colleagues they excel in diplomacy, law, design and events."
+  },
+  "libra-scorpio": {
+    "intro": "Libra and Scorpio are neighbours, one sign apart: a semisextile. Air meets water, cardinal meets fixed: Libra, ruled by Venus, seeks harmony and lightness; Scorpio, ruled by Mars and in modern astrology Pluto, seeks depth and truth. Astrology sees an intriguing pairing where Venus and Mars meet again.",
+    "works": [
+      "The Venus–Mars connection often brings strong attraction.",
+      "Libra brings grace and diplomacy; Scorpio brings depth and loyalty.",
+      "Both are drawn to beauty and to intense experiences."
+    ],
+    "friction": [
+      "Libra's sociability can trigger Scorpio's jealousy.",
+      "Scorpio's intensity can overwhelm Libra.",
+      "Libra avoids conflict; Scorpio confronts it."
+    ],
+    "love": "In love, tradition sees a seductive, romantic match that needs trust. It works when Libra is honest about its feelings and Scorpio allows Libra its social freedom.",
+    "together": "As colleagues they combine charm with strategy, which suits law, negotiation and the arts."
+  },
+  "libra-sagittarius": {
+    "intro": "Libra and Sagittarius are two signs apart, a sextile, the aspect of easy cooperation. Air feeds fire: Libra, ruled by Venus, brings charm and balance; Sagittarius, ruled by Jupiter, brings enthusiasm and a love of adventure. Astrology sees a cheerful, sociable and idealistic pairing.",
+    "works": [
+      "Both are sociable, optimistic and love culture and travel.",
+      "Sagittarius brings excitement, Libra brings refinement.",
+      "Both value fairness and ideals."
+    ],
+    "friction": [
+      "Sagittarius' bluntness can offend tactful Libra.",
+      "Libra's indecision can bore Sagittarius.",
+      "Neither enjoys dealing with practical routines."
+    ],
+    "love": "In love, tradition sees a light-hearted, romantic and adventurous match. It deepens when both commit to plans and talk about feelings, not just ideas.",
+    "together": "As friends they are excellent travel companions; as colleagues they suit education, law, publishing and international work."
+  },
+  "libra-capricorn": {
+    "intro": "Libra and Capricorn are three signs apart, a square, and both are cardinal signs that like to take initiative. Libra is air, ruled by Venus, and builds through relationships; Capricorn is earth, ruled by Saturn, and builds through structure and work. Astrology sees two leaders with different priorities.",
+    "works": [
+      "Both value order, good conduct and appearances.",
+      "Capricorn gives Libra stability; Libra gives Capricorn social grace.",
+      "Both are ambitious and can be a strong team."
+    ],
+    "friction": [
+      "Capricorn's seriousness can feel heavy to Libra.",
+      "Libra's indecision can frustrate practical Capricorn.",
+      "Both want to direct things, in different ways."
+    ],
+    "love": "In love, tradition sees a careful, elegant match that matures slowly. It works when Capricorn shows warmth and Libra appreciates Capricorn's reliability.",
+    "together": "As colleagues they combine diplomacy and discipline, which suits business, law and management."
+  },
+  "libra-aquarius": {
+    "intro": "Libra and Aquarius are four signs apart, a trine, and both are air signs. Libra, ruled by Venus, is cardinal and seeks harmony; Aquarius, ruled by Saturn and in modern astrology Uranus, is fixed and seeks progress. Astrology sees an idealistic, friendly and intellectual pairing.",
+    "works": [
+      "Both value fairness, ideas and friendship.",
+      "They enjoy conversation, culture and social causes.",
+      "Each respects the other's independence."
+    ],
+    "friction": [
+      "Both can be emotionally detached.",
+      "Aquarius' stubbornness can clash with Libra's wish to compromise.",
+      "Libra wants romance; Aquarius wants friendship first."
+    ],
+    "love": "In love, tradition sees a harmonious, friendly and modern match. It deepens when both allow themselves to be emotionally vulnerable.",
+    "together": "As colleagues they suit social projects, design and anything that improves how people live together."
+  },
+  "libra-pisces": {
+    "intro": "Libra and Pisces are five signs apart, a quincunx, an aspect astrology reads as awkward. Air meets water: Libra, ruled by Venus, seeks beauty and balance; Pisces, ruled by Jupiter and in modern astrology Neptune, seeks emotional and spiritual connection. Both are romantic, gentle and artistic.",
+    "works": [
+      "Both are romantic, kind and love art and music.",
+      "They dislike conflict and treat each other gently.",
+      "Pisces' imagination meets Libra's sense of beauty."
+    ],
+    "friction": [
+      "Both can be indecisive and avoid practical choices.",
+      "Libra's logic can seem cold to Pisces.",
+      "Pisces' moods can unsettle Libra's balance."
+    ],
+    "love": "In love, tradition sees a dreamy, romantic match that needs grounding. It works when both take responsibility for decisions and practical matters.",
+    "together": "As colleagues they are well suited to the arts, design and music, ideally with someone practical on the team."
+  },
+  "scorpio-scorpio": {
+    "intro": "Two Scorpio share the same sign: a conjunction of water, fixed energy and Mars (Pluto in modern astrology). Scorpio is the sign of deep autumn, associated with intensity, transformation, secrets and loyalty. Two together understand each other's depths, but they also know each other's weapons.",
+    "works": [
+      "Deep understanding and fierce loyalty.",
+      "Both value honesty, privacy and commitment.",
+      "The emotional and physical bond can be very strong."
+    ],
+    "friction": [
+      "Two jealous and possessive natures.",
+      "Power struggles can become intense.",
+      "Neither forgives easily."
+    ],
+    "love": "In love, tradition sees a passionate, intense and all-or-nothing match. It thrives when both choose trust over control and talk openly about fears.",
+    "together": "As colleagues they are powerful in research, strategy and crisis work; as friends, they are loyal for life."
+  },
+  "scorpio-sagittarius": {
+    "intro": "Scorpio and Sagittarius are neighbours, one sign apart: a semisextile. Water meets fire, fixed meets mutable: Scorpio, ruled by Mars and in modern astrology Pluto, looks inward and deep; Sagittarius, ruled by Jupiter, looks outward and far. Astrology sees a pairing of depth and freedom.",
+    "works": [
+      "Both seek truth: Scorpio in people, Sagittarius in ideas.",
+      "Sagittarius brings humour and optimism to Scorpio.",
+      "Scorpio brings depth and commitment to Sagittarius."
+    ],
+    "friction": [
+      "Sagittarius' need for freedom can trigger Scorpio's jealousy.",
+      "Scorpio's intensity can feel heavy to Sagittarius.",
+      "Sagittarius' bluntness can wound Scorpio."
+    ],
+    "love": "In love, tradition sees an exciting but challenging match. It works when Sagittarius is reliable and Scorpio gives Sagittarius space.",
+    "together": "As colleagues they can be good in research or exploration: Scorpio investigates, Sagittarius broadens the horizon."
+  },
+  "scorpio-capricorn": {
+    "intro": "Scorpio and Capricorn are two signs apart, a sextile, the aspect of easy cooperation. Water and earth support each other: Scorpio, ruled by Mars and in modern astrology Pluto, is strategic and intense; Capricorn, ruled by Saturn, is disciplined and ambitious. Astrology sees a serious, powerful and loyal pairing.",
+    "works": [
+      "Both are ambitious, determined and private.",
+      "They trust each other's commitment and reliability.",
+      "Scorpio's depth meets Capricorn's stability."
+    ],
+    "friction": [
+      "Both can be controlling.",
+      "Capricorn's coolness can frustrate Scorpio's emotional intensity.",
+      "Both are slow to forgive mistakes."
+    ],
+    "love": "In love, tradition sees a deep, loyal and lasting match. It flourishes when both drop their guard and share vulnerability.",
+    "together": "As colleagues they are a formidable team in business, finance and strategy."
+  },
+  "scorpio-aquarius": {
+    "intro": "Scorpio and Aquarius are three signs apart, a square, and both are fixed signs. Water meets air: Scorpio, ruled by Mars and in modern astrology Pluto, is about emotional depth and intimacy; Aquarius, ruled by Saturn and in modern astrology Uranus, is about ideas and independence. Astrology sees two strong wills with different priorities.",
+    "works": [
+      "Both are determined, loyal and principled.",
+      "Each is fascinated by the other's originality.",
+      "Together they can be powerful agents of change."
+    ],
+    "friction": [
+      "Two fixed signs can dig in endlessly.",
+      "Scorpio wants closeness; Aquarius wants space.",
+      "Aquarius' detachment can trigger Scorpio's suspicion."
+    ],
+    "love": "In love, tradition sees an intriguing but difficult match. It works when Scorpio respects Aquarius' freedom and Aquarius shows its feelings.",
+    "together": "As colleagues they can be innovative in research and technology, if they agree on goals."
+  },
+  "scorpio-pisces": {
+    "intro": "Scorpio and Pisces are four signs apart, a trine, and both are water signs. Scorpio, ruled by Mars and in modern astrology Pluto, is fixed and intense; Pisces, ruled by Jupiter and in modern astrology Neptune, is mutable and compassionate. Astrology sees one of the most intuitive and soulful pairings.",
+    "works": [
+      "Deep emotional and intuitive understanding.",
+      "Scorpio protects Pisces; Pisces softens Scorpio.",
+      "Both are romantic and loyal."
+    ],
+    "friction": [
+      "Scorpio's control can overwhelm Pisces.",
+      "Pisces' evasiveness can trigger Scorpio's suspicion.",
+      "Both can get lost in emotion."
+    ],
+    "love": "In love, tradition sees a passionate, spiritual and devoted match. It thrives when both stay honest and grounded.",
+    "together": "As colleagues they suit psychology, healing, art and any work that needs intuition."
+  },
+  "sagittarius-sagittarius": {
+    "intro": "Two Sagittarius share the same sign: a conjunction of fire, Jupiter and mutable energy. Sagittarius, the Archer, is the sign of exploration, philosophy, humour and freedom. Two together make an adventurous, optimistic and outspoken pair who never run out of places to go or ideas to discuss.",
+    "works": [
+      "They share a love of travel, learning and freedom.",
+      "Humour and optimism keep things light.",
+      "Both are honest and don't hold grudges."
+    ],
+    "friction": [
+      "Neither wants to deal with routines or responsibilities.",
+      "Both can be blunt and careless with words.",
+      "Commitment may be postponed indefinitely."
+    ],
+    "love": "In love, tradition sees a fun, free-spirited and honest match. It deepens when both choose to build something lasting together.",
+    "together": "As friends they are ideal travel partners; as colleagues they bring vision and enthusiasm but need someone to handle details."
+  },
+  "sagittarius-capricorn": {
+    "intro": "Sagittarius and Capricorn are neighbours, one sign apart: a semisextile. Fire meets earth, mutable meets cardinal: Sagittarius, ruled by Jupiter, is expansive and optimistic; Capricorn, ruled by Saturn, is careful and realistic. Astrology sees the meeting of the planets of growth and limits.",
+    "works": [
+      "Sagittarius brings optimism; Capricorn brings realism.",
+      "Both value wisdom and experience.",
+      "Together they can turn vision into results."
+    ],
+    "friction": [
+      "Sagittarius finds Capricorn too serious.",
+      "Capricorn finds Sagittarius irresponsible.",
+      "Different attitudes to money and risk."
+    ],
+    "love": "In love, tradition sees an unusual but complementary match. It works when Sagittarius commits and Capricorn loosens up.",
+    "together": "As colleagues they can be strong in business and education: one sees opportunities, the other manages them."
+  },
+  "sagittarius-aquarius": {
+    "intro": "Sagittarius and Aquarius are two signs apart, a sextile, the aspect of easy cooperation. Fire and air feed each other: Sagittarius, ruled by Jupiter, is idealistic and adventurous; Aquarius, ruled by Saturn and in modern astrology Uranus, is original and progressive. Astrology sees a free-spirited, visionary pairing.",
+    "works": [
+      "Both value freedom, ideas and honesty.",
+      "They share an interest in the future and in big questions.",
+      "Friendship is central to their bond."
+    ],
+    "friction": [
+      "Both can avoid emotional depth.",
+      "Aquarius' fixed opinions can clash with Sagittarius' preaching.",
+      "Practical life can be neglected."
+    ],
+    "love": "In love, tradition sees an exciting, independent match. It deepens when both make room for intimacy and commitment.",
+    "together": "As colleagues they suit innovation, social causes, travel and education."
+  },
+  "sagittarius-pisces": {
+    "intro": "Sagittarius and Pisces are three signs apart, a square, and both are mutable signs. They share a traditional ruler, Jupiter (modern astrology gives Pisces Neptune). Sagittarius is fire and seeks meaning through adventure; Pisces is water and seeks it through feeling and imagination. Astrology sees two idealists who dream differently.",
+    "works": [
+      "Both are generous, idealistic and spiritual.",
+      "They share a love of beauty, travel and big ideas.",
+      "Neither is rigid, so they can adapt."
+    ],
+    "friction": [
+      "Sagittarius' bluntness can hurt Pisces.",
+      "Pisces' sensitivity can puzzle Sagittarius.",
+      "Both can be unreliable with practical matters."
+    ],
+    "love": "In love, tradition sees a romantic but restless match. It works when both commit to practical responsibilities and honest communication.",
+    "together": "As colleagues they suit creative, spiritual and humanitarian work, with good organisation from outside."
+  },
+  "capricorn-capricorn": {
+    "intro": "Two Capricorn share the same sign: a conjunction of earth, Saturn and cardinal energy. Capricorn begins winter at the solstice and is the sign of ambition, discipline, responsibility and endurance. Two together understand each other's goals and work ethic and can build something very solid.",
+    "works": [
+      "Shared ambition and respect for hard work.",
+      "Both are loyal, reliable and responsible.",
+      "They plan well for the long term."
+    ],
+    "friction": [
+      "Life can become too serious.",
+      "Both struggle to express emotion.",
+      "Work can take priority over the relationship."
+    ],
+    "love": "In love, tradition sees a steady, loyal and enduring match. It deepens when both make time for tenderness and fun.",
+    "together": "As colleagues they are a powerhouse in business, management and anything long-term."
+  },
+  "capricorn-aquarius": {
+    "intro": "Capricorn and Aquarius are neighbours, one sign apart: a semisextile. They share a traditional ruler, Saturn (modern astrology gives Aquarius Uranus). Capricorn is earth and cardinal, building within structures; Aquarius is air and fixed, rethinking them. Astrology sees two serious minds with different views of rules.",
+    "works": [
+      "Both are rational, responsible and independent.",
+      "Capricorn brings structure; Aquarius brings innovation.",
+      "They respect each other's intelligence."
+    ],
+    "friction": [
+      "Capricorn values tradition; Aquarius values change.",
+      "Both can be emotionally distant.",
+      "Stubbornness on both sides."
+    ],
+    "love": "In love, tradition sees a cool but loyal match. It grows when both show warmth and appreciate each other's differences.",
+    "together": "As colleagues they combine practicality and vision, which suits technology, science and reform."
+  },
+  "capricorn-pisces": {
+    "intro": "Capricorn and Pisces are two signs apart, a sextile, the aspect of easy cooperation. Earth and water support each other: Capricorn, ruled by Saturn, is structured and realistic; Pisces, ruled by Jupiter and in modern astrology Neptune, is intuitive and compassionate. Astrology sees a supportive, complementary pairing.",
+    "works": [
+      "Capricorn gives Pisces security; Pisces gives Capricorn tenderness.",
+      "Both are devoted and caring in their own way.",
+      "They balance practicality and imagination."
+    ],
+    "friction": [
+      "Capricorn's realism can dampen Pisces' dreams.",
+      "Pisces' vagueness can frustrate Capricorn.",
+      "Capricorn's reserve can make Pisces feel unloved."
+    ],
+    "love": "In love, tradition sees a gentle, stable and caring match. It thrives when Capricorn shows feelings and Pisces stays grounded.",
+    "together": "As colleagues they suit creative projects that need a practical manager, or caring professions."
+  },
+  "aquarius-aquarius": {
+    "intro": "Two Aquarius share the same sign: a conjunction of air, fixed energy and Saturn (Uranus in modern astrology). Aquarius, the Water Bearer, is the sign of friendship, ideas, independence and the future. Two together form an original, idealistic and freedom-loving pair that values friendship above convention.",
+    "works": [
+      "Shared ideals, interests and love of freedom.",
+      "Both respect each other's independence.",
+      "Friendship is the foundation of the relationship."
+    ],
+    "friction": [
+      "Both can be emotionally detached.",
+      "Two fixed signs can be stubborn about opinions.",
+      "Romance may take a back seat."
+    ],
+    "love": "In love, tradition sees an unconventional, friendly and loyal match. It deepens when both make room for emotional closeness.",
+    "together": "As colleagues they are innovative, ideal for technology, science and social change."
+  },
+  "aquarius-pisces": {
+    "intro": "Aquarius and Pisces are neighbours, one sign apart: a semisextile. Air meets water, fixed meets mutable: Aquarius, ruled by Saturn and in modern astrology Uranus, is rational and independent; Pisces, ruled by Jupiter and in modern astrology Neptune, is intuitive and compassionate. Both are idealistic and care about humanity.",
+    "works": [
+      "Both are idealistic and compassionate.",
+      "Aquarius brings clarity; Pisces brings empathy.",
+      "They share an interest in the unusual and the spiritual."
+    ],
+    "friction": [
+      "Aquarius' detachment can hurt Pisces.",
+      "Pisces' emotions can overwhelm Aquarius.",
+      "Different needs for closeness."
+    ],
+    "love": "In love, tradition sees a gentle, idealistic match that needs understanding. It works when Aquarius shows warmth and Pisces respects Aquarius' independence.",
+    "together": "As colleagues they suit humanitarian, creative and spiritual work."
+  },
+  "pisces-pisces": {
+    "intro": "Two Pisces share the same sign: a conjunction of water, mutable energy and Jupiter (Neptune in modern astrology). Pisces, the Fishes, closes the zodiac and is the sign of imagination, compassion, dreams and the spiritual. Two together understand each other's inner worlds deeply.",
+    "works": [
+      "Deep empathy and emotional understanding.",
+      "Both are romantic, creative and kind.",
+      "They accept each other without judgement."
+    ],
+    "friction": [
+      "Both can avoid reality and practical matters.",
+      "Moods can swing together.",
+      "Neither likes to take the lead in decisions."
+    ],
+    "love": "In love, tradition sees a dreamy, tender and spiritual match. It lasts when both keep one foot on the ground and share responsibilities.",
+    "together": "As colleagues they suit the arts, music, healing and caring professions, ideally with practical support."
   }
 }

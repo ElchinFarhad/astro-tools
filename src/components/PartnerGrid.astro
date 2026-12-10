@@ -1,0 +1,18 @@
+---
+/** Links from one sign to its guide with each of the twelve signs (including itself). */
+import Glyph from './Glyph.astro';
+import { SIGNS, signFacts, type Sign } from '../lib/zodiac';
+import { dict, fmt, pathFor, pairRoute, type Locale } from '../i18n';
+
+interface Props { locale: Locale; sign: Sign; current?: Sign }
+const { locale, sign, current } = Astro.props;
+const t = dict(locale);
+const z = t.zodiac;
+---
+<ul class="partner-grid">
+  {SIGNS.map((o) => (
+    <li><a href={pathFor(pairRoute(sign, o)!, locale)} aria-current={o === current ? 'page' : undefined}
+           aria-label={fmt(t.compat.resultHeading, { a: z.signs[sign].name, b: z.signs[o].name })}>
+      <Glyph sign={o} class={`glyph-${signFacts(o).element}`} />{z.signs[o].name}</a></li>
+  ))}
+</ul>

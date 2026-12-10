@@ -92,6 +92,14 @@ await page.locator('#cp-a').selectOption('gemini');
 await page.locator('#cp-b').selectOption('sagittarius');
 await page.locator('#cp-form button').click();
 check('compat: Gemini + Sagittarius is an opposition', ((await page.locator('#cp-result').textContent()) ?? '').toLowerCase().includes('opposition'));
+check('compat: index lists 12 signs × 12 partners', (await page.locator('.pair-index details').count()) === 12 && (await page.locator('.pair-index .partner-grid a').count()) === 144);
+
+// Same-sign pair page: one set of dates, one partner grid, current pair marked
+await page.goto(base + '/az/burc-uygunlugu/qoc-qoc/');
+check('pair: Qoç–Qoç has one partner grid of 12', (await page.locator('.partner-grid').count()) === 1 && (await page.locator('.partner-grid a').count()) === 12);
+check('pair: current pair is marked', (await page.locator('.partner-grid a[aria-current="page"]').getAttribute('href')) === '/az/burc-uygunlugu/qoc-qoc/');
+await page.goto(base + '/en/signs/pisces/');
+check('sign page: partner grid links all 12 pairs', (await page.locator('.partner-grid a').count()) === 12);
 
 // Every page in every language returns 200 and has hreflang (4 languages + x-default)
 for (const p of [
@@ -101,6 +109,7 @@ for (const p of [
   '/en/sky-today/', '/it/cielo-di-oggi/', '/tr/gunluk-gokyuzu/', '/az/gunun-semasi/',
   '/en/compatibility/', '/it/compatibilita/', '/tr/burc-uyumu/', '/az/burc-uygunlugu/',
   '/en/compatibility/aries-libra/', '/it/compatibilita/toro-cancro/', '/tr/burc-uyumu/aslan-akrep/', '/az/burc-uygunlugu/qoc-terezi/',
+  '/en/compatibility/aries-aries/', '/it/compatibilita/capricorno-pesci/', '/tr/burc-uyumu/basak-yay/', '/az/burc-uygunlugu/baliqlar-baliqlar/',
 ]) {
   const r = await page.goto(base + p);
   const hreflangs = await page.locator('link[rel=alternate][hreflang]').count();

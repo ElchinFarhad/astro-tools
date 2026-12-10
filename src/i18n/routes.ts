@@ -35,15 +35,8 @@ export const SIGN_SLUGS: Record<Sign, Record<Locale, string>> = {
   pisces: { en: 'pisces', it: 'pesci', tr: 'balik', az: 'baliqlar' },
 };
 
-/**
- * Compatibility pair pages that have been written, each pair in zodiac order.
- * Phase 2 ships three samples; the other 75 are added here once reviewed.
- */
-export const PAIRS = [
-  ['aries', 'libra'],
-  ['taurus', 'cancer'],
-  ['leo', 'scorpio'],
-] as const satisfies readonly (readonly [Sign, Sign])[];
+/** Every pair of signs (78, same-sign pairs included), each in zodiac order. Each has a written guide in src/content/<lang>/pairs.json. */
+export const PAIRS: readonly (readonly [Sign, Sign])[] = SIGNS.flatMap((a, i) => SIGNS.slice(i).map((b) => [a, b] as const));
 
 export type StaticRouteId = keyof typeof STATIC_ROUTES;
 export type SignRouteId = `sign-${Sign}`;

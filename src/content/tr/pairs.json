@@ -1,4 +1,94 @@
 {
+  "aries-aries": {
+    "intro": "İki Koç aynı burcu paylaşır; astroloji bunu bir kavuşum olarak okur: çifte ateş, çifte Mars, çifte öncü enerji. Koç, zodyağı ilkbahar ekinoksunda açar; başlangıçları, cesareti ve dürtüyü temsil eder. İki Koç birbirini anında anlar ve hızlı ilerler; çoğu zaman aynı yöne, bazen de doğrudan birbirinin üzerine.",
+    "works": [
+      "Birbirlerinin dürüstlüğünü tanırlar: kimse diğerinin ne düşündüğünü tahmin etmek zorunda kalmaz.",
+      "İkisi de hareketi, sporu ve yeni planları sever; sıkıcı bir hafta pek olmaz.",
+      "Tartışmalar çabuk alevlenir ve çabuk biter; ikisi de uzun süre kin tutmaz."
+    ],
+    "friction": [
+      "Liderlik etmek isteyen iki kişi küçük seçimleri bile yarışa çevirebilir.",
+      "Sabır iki tarafta da kıttır, özellikle planlar tıkandığında.",
+      "Her biri kendi hedefine o kadar odaklanabilir ki diğeri kendini ihmal edilmiş hisseder."
+    ],
+    "love": "Aşkta gelenek tutkulu, oyunbaz ve rekabetçi bir uyum anlatır. Kıvılcımı korumak kolaydır; asıl zorluk şefkattir. İkisi de yavaşlamayı, kararları sırayla vermeyi ve ara sıra ilk özür dileyen olmayı öğrendiğinde ilişki uzun sürer.",
+    "together": "Arkadaş ya da iş arkadaşı olarak iki Koç korkusuz bir başlatma ekibidir; hızlı başlar, zor yılar. Yeter ki ayrıntıları bitirecek başka biri olsun."
+  },
+  "aries-taurus": {
+    "intro": "Koç ile Boğa çarkta komşudur, aralarında bir burç vardır: yarım sekstil. Ateş toprakla, öncü sabitle, Mars Venüs'le buluşur. Koç işe hemen başlamak ister; Boğa kalıcı olacağını bilmek ister. Astroloji burada pek az doğal ortak nokta görür, ama komşu burçlar çoğu zaman birbirinden en çok şey öğrenenlerdir.",
+    "works": [
+      "Boğa, Koç'un fikirlerine sağlam bir zemin ve onları sonuna kadar götürecek sabrı verir.",
+      "Koç, Boğa'ya enerji ve yeni bir şey deneme cesareti getirir.",
+      "Klasik âşıklar çifti Mars ile Venüs bu iki burcu yönetir; fiziksel çekim çoğu zaman güçlüdür."
+    ],
+    "friction": [
+      "Koç'un hızı Boğa'ya pervasız gelebilir; Boğa'nın temposu Koç'a fren gibi gelebilir.",
+      "Boğa konfor ve düzen, Koç yenilik ister; ikisi de bu konuda inatçı olabilir.",
+      "Koç hızlı harcar, Boğa dikkatle biriktirir; para sık konuşulan bir konu olur."
+    ],
+    "love": "Aşkta çekim gerçektir ama ritimler farklıdır. Boğa sürekli bir sevgi, Koç heyecan sunar. Koç, Boğa'nın güven ihtiyacına saygı gösterdiğinde ve Boğa, Koç'a hareket alanı bıraktığında ilişki işler.",
+    "together": "İş hayatında bu ikili etkili olabilir: Koç kapıları açar, Boğa kazanılanı korur. Arkadaş olarak birlikte yemekten, spordan ve doğadan keyif alırlar."
+  },
+  "aries-gemini": {
+    "intro": "Koç ile İkizler iki burç arayla, yani sekstil açısındadır; astroloji bu açıyı kolay ve iş birliğine açık sayar. Ateş ve hava ikisi de dışa dönüktür; Koç'u Mars, İkizler'i Merkür yönetir. Koç harekete geçer, İkizler konuşur ve birbirlerini sürekli hareket hâlinde tutarlar. Geleneksel olarak zodyağın en canlı ikililerinden biridir.",
+    "works": [
+      "İkizler'in fikirleri Koç'a yeni hedefler verir; Koç'un azmi bu fikirleri eyleme dönüştürür.",
+      "İkisi de meraklı, hızlı ve çabuk sıkılan yapıdadır; hayat hep çeşitli kalır.",
+      "Mizah ikisine de doğal gelir ve anlaşmazlıkların ateşini düşürür."
+    ],
+    "friction": [
+      "İkisi de rutini sevmez; pratik işler başıboş kalabilir.",
+      "Koç, İkizler'i dağınık; İkizler, Koç'u fazla sert bulabilir.",
+      "İkizler sırf eğlencesine tartışır, Koç da her seferinde yemi yutar."
+    ],
+    "love": "Aşkta gelenek eğlenceli, flörtöz ve genç ruhlu, bol sohbetli ve maceralı bir uyum görür. İkisi de sakin anlara yer açtığında ve bir duygunun içinde kalıp hemen sonrakine geçmediğinde ilişki derinleşir.",
+    "together": "Arkadaş olarak seyahat ve yeni deneyimler için harika bir ikilidirler; iş hayatında sabırdan çok fikir ve enerji isteyen hızlı projelerde parlarlar."
+  },
+  "aries-cancer": {
+    "intro": "Koç ile Yengeç üç burç arayla, yani kare açısındadır; astroloji bu açıyı gerilim ve itici güç olarak okur. İkisi de öncü burçtur, liderliği almaktan hoşlanır; ama ateş ve su bunu çok farklı biçimde yapar. Mars'ın yönettiği Koç dışa doğru hareket eder; Ay'ın yönettiği Yengeç değer verdiklerini korur.",
+    "works": [
+      "İkisi de koruyucudur: Koç sevdikleri için savaşır, Yengeç onlara bakar.",
+      "Yengeç'in şefkati Koç'u yumuşatır; Koç'un cesareti Yengeç'in kabuğundan çıkmasına yardım eder.",
+      "Öncü burçlar olarak ikisi de beklemek yerine işleri başlatır."
+    ],
+    "friction": [
+      "Koç'un açık sözlülüğü Yengeç'i, Koç'un sandığından çok daha fazla incitebilir.",
+      "Yengeç'in ruh hâli, sorunları doğrudan çözmeyi seven Koç'un kafasını karıştırabilir.",
+      "İkisi de yönetmek ister: Koç dış dünyada, Yengeç evde; bu iki alan da kesişir."
+    ],
+    "love": "Aşkta astroloji güçlü duygular ve gerçek sürtüşmeler anlatır. Yengeç duygusal güven, Koç özgürlük ve açıklık ister. Koç nezaketi öğrendiğinde ve Yengeç geri çekilmek yerine neye ihtiyacı olduğunu açıkça söylediğinde bağ güçlenir.",
+    "together": "Arkadaş ya da iş arkadaşı olarak net rollerle en iyi sonucu alırlar: Koç dış dünyayı ve itici gücü üstlenir, Yengeç insanlarla ilgilenir ve ekibi bir arada tutar."
+  },
+  "aries-leo": {
+    "intro": "Koç ile Aslan dört burç arayla, yani üçgen açısındadır; astroloji bu açıyı doğal uyum olarak okur. İkisi de ateş burcudur: Koç'u Mars, Aslan'ı Güneş yönetir. Koç öncüdür ve işleri başlatır; Aslan sabittir ve ateşi canlı tutar. Gelenek bu ikiliyi zodyağın en sıcak ve en coşkulu eşleşmeleri arasında sayar.",
+    "works": [
+      "Enerjiyi, iyimserliği ve macera tutkusunu paylaşırlar.",
+      "Aslan, Koç'un cesaretine; Koç, Aslan'ın cömertliğine ve özgüvenine hayrandır.",
+      "İkisi de dolaysızdır; sorunlar hızla açığa çıkar."
+    ],
+    "friction": [
+      "İkisi de birinci olmayı ve beğenilmeyi sever; bu rekabete dönüşebilir.",
+      "İki taraftaki gurur özürleri geciktirir.",
+      "Koç'un sabırsızlığı, Aslan'ın ilgi ve sadakat ihtiyacıyla çatışabilir."
+    ],
+    "love": "Aşkta gelenek tutkulu, oyunbaz ve cömert bir uyum görür. Aslan tapılmak, Koç özgür hissetmek ister; ikisi de bunu karşısındakine verdiğinde ilişki uzun süre canlı kalır.",
+    "together": "Arkadaş olarak sadık ve eğlencelidirler; iş arkadaşı olarak başkalarına ilham verirler: Koç yeni alanlar açar, Aslan projeye duruş ve yürek katar."
+  },
+  "aries-virgo": {
+    "intro": "Koç ile Başak beş burç arayla, yani quincunx açısındadır; astroloji bu açıyı uyumsuz ve ayar gerektiren bir açı olarak okur. Ateş toprakla, öncü değişkenle buluşur: Mars'ın yönettiği Koç hemen harekete geçmek ister; Merkür'ün yönettiği Başak doğru yapmak ister. Dünyayı farklı görürler, ama her biri diğerinde eksik olan beceriye sahiptir.",
+    "works": [
+      "Başak, Koç'un hızla geçtiği ayrıntıları fark eder; Koç, Başak'a başlama cesareti verir.",
+      "İkisi de işe yaramayı sever ve zaman kaybından nefret eder.",
+      "Başak'ın pratik yardımı ve Koç'un cesareti güçlü bir sorun çözme ekibi oluşturur."
+    ],
+    "friction": [
+      "Başak'ın düzeltmeleri Koç'a eleştiri gibi gelebilir.",
+      "Koç'un aceleciliği Başak'a özensizlik gibi görünebilir.",
+      "Koç kendiliğindenlik, Başak plan ister; ikisi de kolay değişmez."
+    ],
+    "love": "Gelenek bunu kolay bir uyum saymaz, ama büyüten bir uyum olabilir. Başak sevgisini özen ve küçük hizmetlerle, Koç tutku ve korumayla gösterir. Her biri diğerinin sevgi gösterme biçimini okumayı öğrendiğinde ilişki işler.",
+    "together": "İş hayatında şaşırtıcı derecede iyi bir ikili olabilirler: Koç temposu belirler ve riski alır, Başak kontrol eder, düzenler ve sonucu güvenilir kılar."
+  },
   "aries-libra": {
     "intro": "Koç ve Terazi, ilkbahar ve sonbahar ekinokslarında, zodyak çarkında tam karşı karşıya durur. Koç, Mars'ın yönettiği bir ateş burcu; Terazi, Venüs'ün yönettiği bir hava burcudur. Astroloji bu ikiliyi uzun zamandır zıtların klasik çekimi olarak okur: kendi başına yola çıkan ile ortak arayan, savaşçı ile diplomat. İkisi de öncü burçtur; ikisi de işleri başlatmayı sever, ama çok farklı yollarla.",
     "works": [
@@ -13,6 +103,111 @@
     ],
     "love": "Aşkta gelenek güçlü bir kimya görür: Terazi Koç'un dolaysızlığından, Koç da Terazi'nin zarafetinden etkilenir. Koç ikisi adına karar vermeden önce sormayı, Terazi de sadece barışı korumak yerine ne istediğini söylemeyi öğrendiğinde ilişki uzun ömürlü olur.",
     "together": "Arkadaş ya da iş arkadaşı olarak Koç başlatır, Terazi pazarlık eder. Hem girişim hem de insan ilişkileri gerektiren her iş için etkili bir ekiptirler; yeter ki başarıyı paylaşsınlar."
+  },
+  "aries-scorpio": {
+    "intro": "Koç ile Akrep beş burç arayla, yani quincunx açısındadır; astroloji bu açıyı uyumsuz okur. Yine de aynı yöneticiyi paylaşırlar: geleneksel astrolojide iki burç da Mars'a aittir (modern astroloji Akrep'e Plüton'u ekler). Koç, Mars'ı açıkça, ateş ve eylem olarak gösterir; Akrep onu yüzeyin altında, su ve kararlılık olarak tutar.",
+    "works": [
+      "İkisi de cesur, yoğun ve pes etmeyen yapıdadır.",
+      "Her biri diğerinin gücüne saygı duyar; bu da güçlü bir çekim yaratır.",
+      "Koç, Akrep'e açıklık; Akrep, Koç'a derinlik getirir."
+    ],
+    "friction": [
+      "Koç her şeyi bir anda söyler; Akrep az şey açar ve her şeyi fark eder.",
+      "Meydan okunduklarını hissettiklerinde ikisi de kıskanç ya da kavgacı olabilir.",
+      "Koç bir kavgayı çabuk unutur, Akrep hatırlar."
+    ],
+    "love": "Aşkta gelenek manyetik, yoğun ve bazen fırtınalı bir uyum anlatır. Sorun nadiren tutkudur; asıl mesele güvendir. Koç ketumluğu, Akrep de duygularını birikmeden söylemeyi öğrendiğinde ilişki kalıcı olur.",
+    "together": "İş arkadaşı olarak zorlu bir ikili olabilirler: Koç soruna doğrudan saldırır, Akrep araştırır ve zayıf noktayı bulur. Arkadaşlıkta dürüstlüğe ve birbirlerinin mahremiyetine saygıya ihtiyaç duyarlar."
+  },
+  "aries-sagittarius": {
+    "intro": "Koç ile Yay dört burç arayla, yani doğal uyum açısı olan üçgendedir ve ikisi de ateş burcudur. Koç öncüdür, Mars yönetir ve başlatmayı sever; Yay değişkendir, Jüpiter yönetir ve keşfetmeyi sever. Astroloji onlarda birbirinin cesaretini körükleyen iki özgür ruh görür.",
+    "works": [
+      "İkisi de özgürlüğü, seyahati, sporu ve yeni deneyimleri sever.",
+      "Birbirlerine karşı açık sözlüdürler ve dürüstlüğe nadiren alınırlar.",
+      "Yay'ın iyimserliği ve Koç'un azmi ikiliyi hep ileri taşır."
+    ],
+    "friction": [
+      "İkisi de rutinden hoşlanmaz; gündelik sorumluluklardan kaçılabilir.",
+      "İkisi de düşünmeden konuşup birbirini istemeden kırabilir.",
+      "Bağlılık ikisine de kafes gibi gelebilir; bu yüzden açıkça konuşulmalıdır."
+    ],
+    "love": "Aşkta gelenek maceracı, neşeli ve dürüst bir uyum görür. İlişki ortak planlarla ve iki tarafa da alan bırakılmasıyla beslenir. İkisi de coşkularının bir kısmını istikrarlı bir bağlılığa dönüştürdüğünde derinleşir.",
+    "together": "Arkadaş olarak ideal yol arkadaşlarıdır; iş arkadaşı olarak vizyon ve enerji getirirler, ama evrak işleri için sabırlı birine ihtiyaç duyarlar."
+  },
+  "aries-capricorn": {
+    "intro": "Koç ile Oğlak üç burç arayla, yani gerilim ve itici güç açısı olan karededir. İkisi de öncü burçtur, doğuştan liderdir. Koç ateştir, Mars yönetir ve hızlı sonuç ister; Oğlak topraktır, Satürn yönetir ve uzun vadeye inşa eder. Astroloji çok farklı saatlerle yaşayan iki hırslı insan görür.",
+    "works": [
+      "İkisi de hırslıdır; emeğe ve sonuçlara saygı duyar.",
+      "Oğlak, Koç'un enerjisine yapı ve uzun vadeli bir plan verir.",
+      "Koç, Oğlak'a arada bir risk alma cesareti verir."
+    ],
+    "friction": [
+      "Koç, Oğlak'ı fazla temkinli; Oğlak, Koç'u fazla dürtüsel bulur.",
+      "İkisi de yönetmek ister ve kendisine ne yapacağının söylenmesinden hoşlanmaz.",
+      "Oğlak'ın çekingenliği Koç'a soğuk gelebilir; Koç'un parlamaları da Oğlak'ı huzursuz eder."
+    ],
+    "love": "Aşkta gelenek yavaş gelişen ama talepkâr bir uyum anlatır. Genellikle saygı sıcaklıktan önce gelir. Koç, Oğlak'ın güvenilirliğine değer verdiğinde ve Oğlak çoğu zaman içinde tuttuğu sevgiyi gösterdiğinde ilişki işler.",
+    "together": "İş hayatında roller net olursa güçlü bir ikili olabilirler: Koç ileri iter ve yeni alanlar açar, Oğlak planlar, kaynakları yönetir ve kazanımları kalıcı kılar."
+  },
+  "aries-aquarius": {
+    "intro": "Koç ile Kova iki burç arayla, yani astrolojinin kolay ve iş birliğine açık saydığı sekstil açısındadır. Ateş ve hava birbirini besler: Mars'ın yönettiği Koç azim getirir; gelenekte Satürn'ün, modern astrolojide Uranüs'ün yönettiği Kova fikir ve bağımsızlık getirir. İkisi de özgürlüğe değer verir ve nasıl yaşayacaklarının söylenmesinden hoşlanmaz.",
+    "works": [
+      "Birbirlerinin bağımsızlığına ve alan ihtiyacına saygı duyarlar.",
+      "Kova'nın özgün fikirleri ve Koç'un cesareti değişimi gerçekleştirir.",
+      "İkisi de dolaysızdır ve diplomasiden çok dürüstlüğü tercih eder."
+    ],
+    "friction": [
+      "Koç, Kova'yı mesafeli; Kova, Koç'u dürtüsel bulabilir.",
+      "Koç kazanmak, Kova haklı çıkmak ister; ikisi de inatçı olabilir.",
+      "İkisi de özgürlüğe çok değer verdiği için duygusal yakınlık yavaş gelebilir."
+    ],
+    "love": "Aşkta gelenek heyecanlı ve alışılmışın dışında, romantizm kadar arkadaşlığa da benzeyen bir uyum görür. İkisi de yakınlığa zaman ayırdığında ve Kova yalnızca düşüncelerini değil duygularını da gösterdiğinde ilişki uzun sürer.",
+    "together": "Arkadaş ya da iş arkadaşı olarak doğal yenilikçilerdir: yeni projeler başlatmakta, eski kurallara meydan okumakta ve başkalarını dahil etmekte başarılıdırlar."
+  },
+  "aries-pisces": {
+    "intro": "Koç ile Balık zodyağın dönüm noktasında komşudur, aralarında bir burç vardır: yarım sekstil. Balık zodyağı kapatır, Koç yeniden başlatır. Ateş suyla, Mars Jüpiter'le (modern astrolojide Neptün) buluşur. Koç isteklerinde dolaysız ve pratiktir; Balık hassas ve hayal gücü kuvvetlidir.",
+    "works": [
+      "Koç, Balık'ı korur; Balık da Koç'a yumuşaklık ve anlayış verir.",
+      "Balık'ın hayal gücü ve Koç'un enerjisi hayalleri eyleme dönüştürebilir.",
+      "İkisi de sevdiklerine karşı cömert ve idealist olabilir."
+    ],
+    "friction": [
+      "Koç'un açık sözlülüğü, bunu nadiren dile getiren Balık'ı kırabilir.",
+      "Balık'ın dolaylı tavrı, net cevap isteyen Koç'u bunaltabilir.",
+      "Koç bir sonraki hedefe bakarken Balık'ın hissetmek ve düşünmek için zamana ihtiyacı vardır."
+    ],
+    "love": "Aşkta gelenek şefkatli ama dengesiz bir uyum görür: Koç koruyucu, Balık romantiktir. Koç dinlemek için yavaşladığında ve Balık ne istediğini açıkça söylemeyi öğrendiğinde ilişki işler.",
+    "together": "Arkadaş ya da iş arkadaşı olarak yaratıcı işlerde birbirlerini tamamlarlar: Balık sezgi ve vizyon, Koç da bunları hayata geçirme gücü getirir."
+  },
+  "taurus-taurus": {
+    "intro": "İki Boğa aynı burcu paylaşır: toprağın, Venüs'ün ve sabit enerjinin kavuşumu. Boğa, olgun ilkbaharın burcudur; konfor, sabır, duyular ve kalıcı şeylerle ilişkilendirilir. İki Boğa birbirinin güven ihtiyacını açıklamaya gerek kalmadan anlar ve birlikte çok sağlam bir şey kurabilir.",
+    "works": [
+      "İkisi de sadakate, güvenilirliğe ve verilen söze değer verir.",
+      "Aynı keyiflerden hoşlanırlar: iyi yemek, müzik, doğa ve rahat bir ev.",
+      "İkisi de acele etmez; kararlar sakin alınır ve genellikle kalıcı olur."
+    ],
+    "friction": [
+      "İki sabit burç inat edebilir ve hiçbiri önce geri adım atmak istemez.",
+      "Alışkanlık tekdüzeliğe dönüşebilir; ikisi de değişim aramaz.",
+      "Para, zaman ya da birbirleri konusundaki sahiplenme iki katına çıkabilir."
+    ],
+    "love": "Aşkta gelenek duyusal, sadık ve derinden rahatlatıcı bir uyum görür. İlişki yavaş büyür ve uzun sürer. Tehlikesi durağanlıktır; birinin ara sıra yeni bir şey planlaması ve ikisinin de tartışmada esnemeyi öğrenmesi iyi gelir.",
+    "together": "Arkadaş ya da iş arkadaşı olarak güvenilir ve sabırlıdırlar; uzun projeler, finans ve hızlı dönüşlerden çok sağlam eller isteyen her iş için idealdirler."
+  },
+  "taurus-gemini": {
+    "intro": "Boğa ile İkizler komşudur, aralarında bir burç vardır: yarım sekstil. Toprak havayla, sabit değişkenle, Venüs Merkür'le buluşur. Boğa sağlam ve denenmiş olanı sever; İkizler yeni ve ilginç olanı. Astroloji ilk bakışta az ortak nokta görür, ama her biri diğerinde eksik olanı verebilir.",
+    "works": [
+      "İkizler, Boğa'nın hayatına sohbet, mizah ve taze fikirler getirir.",
+      "Boğa, İkizler'e sakinlik ve istikrar duygusu verir.",
+      "Venüs ile Merkür birlikte çekiciliği, zevki ve keyifli birlikteliği destekler."
+    ],
+    "friction": [
+      "İkizler'in huzursuzluğu Boğa'yı güvensiz hissettirebilir.",
+      "Boğa'nın alışkanlıkları İkizler'e sıkıcı gelebilir.",
+      "Boğa yavaş karar verir ve kararından dönmez; İkizler sık fikir değiştirir."
+    ],
+    "love": "Aşkta gelenek zıtlıklardan oluşan bir uyum anlatır: Boğa fiziksel yakınlık ve süreklilik, İkizler çeşitlilik ve zihinsel bağ ister. Boğa biraz öngörülemezliğe izin verdiğinde ve İkizler güvenilir olduğunu gösterdiğinde ilişki işler.",
+    "together": "İş arkadaşı olarak birbirlerini iyi tamamlayabilirler: İkizler iletişim ve fikirlerle, Boğa bütçe ve işi sonuna kadar götürmekle ilgilenir."
   },
   "taurus-cancer": {
     "intro": "Boğa ile Yengeç iki burç arayla, yani sekstil açısındadır ve ikisi de alıcı elementlere aittir: Boğa, Venüs'ün yönettiği bir toprak burcu; Yengeç, Ay'ın yönettiği bir su burcudur. Astroloji onları zodyağın en ev odaklı ikililerinden biri olarak anlatır. İkisi de güvene, konfora ve sadakate değer verir; ikisi de dönebilecekleri sağlam bir yuva olduğunda en mutludur.",
@@ -29,6 +224,456 @@
     "love": "Aşkta gelenek yavaş gelişen, kalıcı bir bağ görür. Boğa yalnızca istikrarıyla Yengeç'e güven verir, Yengeç de Boğa'ya nadiren dile getirdiği şefkati gösterir. Asıl mesele, bir şey canlarını yaktığında içine kapanmak yerine konuşmaktır: Yengeç kabuğuna, Boğa sessizliğe çekilmeden.",
     "together": "Arkadaş ya da iş arkadaşı olarak güvenilir ve destekleyicidirler; özen ve sabır isteyen her iş için iyi bir ikilidirler, ama değişimi zorlayacak başka birine ihtiyaç duyabilirler."
   },
+  "taurus-leo": {
+    "intro": "Boğa ile Aslan üç burç arayla, yani kare açısındadır ve ikisi de sabit burçtur: sadık, kararlı ve yerinden oynatması zor. Boğa topraktır, Venüs yönetir; Aslan ateştir, Güneş yönetir. İkisi de konforu, güzelliği ve biraz lüksü sever, ama Boğa güvenlik, Aslan takdir ister ve hiçbiri kolay geri adım atmaz.",
+    "works": [
+      "Söz verdiklerinde ikisi de sadık ve cömerttir.",
+      "Kaliteye, keyfe ve güzel bir eve olan sevgiyi paylaşırlar.",
+      "İkisi de güvenilirdir: ne söz verirlerse genellikle yaparlar."
+    ],
+    "friction": [
+      "İki sabit burç bir anlaşmazlığı uzun bir inatlaşmaya çevirebilir.",
+      "Aslan ilgi ve büyük jestler ister; Boğa sessiz bir konforu tercih eder.",
+      "Aslan etkilemek için harcar, Boğa kendini güvende hissetmek için biriktirir."
+    ],
+    "love": "Aşkta gelenek güçlü bir çekim ve güçlü iradeler görür. Aslan'ın sıcaklığı ile Boğa'nın duygusallığı iyi gider. Boğa hayranlık, Aslan istikrar sunduğunda ve ikisi de gurur devreye girmeden geri adım atmayı öğrendiğinde ilişki kalıcı olur.",
+    "together": "İş hayatında azimlidirler ve sağlam bir şey kurabilirler; yeter ki kimin neye karar vereceğinde baştan anlaşsınlar."
+  },
+  "taurus-virgo": {
+    "intro": "Boğa ile Başak dört burç arayla, yani üçgen açısındadır ve ikisi de toprak burcudur. Venüs'ün yönettiği Boğa sabit ve istikrarlıdır; Merkür'ün yönettiği Başak değişkendir ve ayrıntılara dikkat eder. Astroloji bunu en pratik ve en rahat ikililerden biri sayar: ikisi de büyük sözlerden çok somut sonuçları tercih eder.",
+    "works": [
+      "Pratik, ayakları yere basan bir bakışı paylaşır ve emeğe değer verirler.",
+      "Başak'ın ayrıntı özeni ve Boğa'nın sabrı güvenilir bir ekip oluşturur.",
+      "İkisi de sevgisini davranışla gösterir: yardım, ilgi ve tutulan sözler."
+    ],
+    "friction": [
+      "Başak'ın endişelenme ve eleştirme eğilimi Boğa'yı yorabilir.",
+      "Boğa'nın yavaşlığı ya da inadı, Başak'ın işleri iyileştirme isteğini engelleyebilir.",
+      "İkisi de içine kapanık olabilir; duygular söylenmeden kalabilir."
+    ],
+    "love": "Aşkta gelenek sakin, sadık ve kalıcı bir uyum görür. Tutku güvenle birlikte yavaş yavaş büyür. İkisi de kendiliğindenliğe yer açtığında ve sevgi dolu şeyleri yalnızca göstermek yerine sesli söylediğinde derinleşir.",
+    "together": "İş arkadaşı olarak işleri yürütmekte mükemmeldirler: düzenli, paraya dikkatli ve güvenilir. Arkadaş olarak ömür boyu sadıktırlar."
+  },
+  "taurus-libra": {
+    "intro": "Boğa ile Terazi beş burç arayla, yani astrolojinin uyumsuz saydığı quincunx açısındadır. Yine de aynı yöneticiyi, Venüs'ü paylaşırlar. Boğa, Venüs'ün toprak yanını gösterir: konfor, duyular, sahip olunanlar. Terazi onun hava yanını gösterir: uyum, güzellik, ilişkiler. İkisi de güzel şeyleri sever; sadece bundan farklı şeyler anlarlar.",
+    "works": [
+      "Sanata, müziğe, iyi yemeğe ve hoş ortamlara olan sevgiyi paylaşırlar.",
+      "İkisi de çatışmadan hoşlanmaz ve huzurlu bir hayatı tercih eder.",
+      "Terazi'nin sosyal zarafeti ve Boğa'nın istikrarı zarif bir yuva kurabilir."
+    ],
+    "friction": [
+      "Terazi'nin kararsızlığı, net cevap seven Boğa'yı bunaltabilir.",
+      "Boğa'nın inadı, Terazi'nin karşılıklı uzlaşma isteğiyle çatışabilir.",
+      "Terazi'nin hareketli bir sosyal hayata ihtiyacı vardır; Boğa evi tercih eder."
+    ],
+    "love": "Aşkta gelenek romantik ve zarif ama zahmetsiz olmayan bir uyum anlatır. İkisi de kur yapmayı ve sevgiyi sever. Boğa ara sıra Terazi'nin sosyal dünyasına katıldığında ve Terazi, Boğa'ya ihtiyaç duyduğu istikrarı sunduğunda ilişki işler.",
+    "together": "Arkadaş olarak iyi zevki paylaşır ve güzel yerlerden keyif alırlar; iş arkadaşı olarak tasarımda, konaklama sektöründe ya da kalitenin ve insanların önemli olduğu her işte iyi çalışırlar."
+  },
+  "taurus-scorpio": {
+    "intro": "Boğa ile Akrep çarkta karşı karşıyadır: karşıtlık. İkisi de sabit burçtur ve elementleri, toprak ile su, birbirini tamamlar. Boğa'yı Venüs, Akrep'i Mars (modern astrolojide Plüton) yönetir. Astroloji burada konfor ile yoğunluk, görünen ile gizli olan arasında güçlü bir çekim görür.",
+    "works": [
+      "İkisi de birini seçtiğinde sadık, kararlı ve bağlıdır.",
+      "Fiziksel ve duygusal çekim gelenekte çok güçlü sayılır.",
+      "Boğa, Akrep'i dengeler; Akrep, Boğa'ya duygusal derinlik verir."
+    ],
+    "friction": [
+      "İki sabit burç: anlaşamadıklarında hiçbiri kımıldamaz.",
+      "İkisi de sahiplenici ve kıskanç olabilir.",
+      "Boğa sadelik ister; Akrep altta ne yattığını anlamak ister."
+    ],
+    "love": "Aşkta gelenek en manyetik karşıtlıklardan birini görür: duyusal, yoğun ve sadık. Zorluk kontroldür. İkisi de son sözü söyleme ihtiyacını bırakacak kadar birbirine güvendiğinde ilişki işler.",
+    "together": "İş arkadaşı olarak Boğa'nın sabrını Akrep'in stratejisiyle birleştirirler; bu finans ve uzun araştırmalar için uygundur. Arkadaş olarak derinden sadıktırlar ama zor affederler."
+  },
+  "taurus-sagittarius": {
+    "intro": "Boğa ile Yay beş burç arayla, yani astrolojinin uyumsuz bir açı saydığı quincunx açısındadır. Toprak ateşle, sabit değişkenle buluşur: Venüs'ün yönettiği Boğa kök salmak, Jüpiter'in yönettiği Yay ufuk görmek ister. İkisi de hayatın keyiflerini sever, ama biri evde, diğeri yolda yaşamayı tercih eder.",
+    "works": [
+      "İkisi de iyi yemekten, doğadan ve hayatın basit zevklerinden hoşlanır.",
+      "Yay iyimserlik ve macera, Boğa istikrar getirir.",
+      "Jüpiter'in cömertliği ve Venüs'ün sıcaklığı rahat bir atmosfer yaratır."
+    ],
+    "friction": [
+      "Yay'ın özgürlük ihtiyacı Boğa'yı güvensiz hissettirebilir.",
+      "Boğa'nın alışkanlıkları Yay'a kısıtlayıcı gelebilir.",
+      "Yay deneyimlere, Boğa güvenliğe harcar."
+    ],
+    "love": "Aşkta gelenek tempo ve öncelik bakımından zıtların çekimini görür. Boğa, Yay'ın gezmesine izin verdiğinde ve Yay eve güvenilir biçimde döndüğünde ilişki işler; böylece hem özgürlüğün hem güvenin yeri olur.",
+    "together": "Arkadaş olarak doğadan, Boğa'nın temposunda planlanmış gezilerden ve uzun akşam yemeklerinden keyif alırlar. İş hayatında Yay fırsatları görür, Boğa onları uygulanabilir kılar."
+  },
+  "taurus-capricorn": {
+    "intro": "Boğa ile Oğlak dört burç arayla, yani üçgen açısındadır ve ikisi de toprak burcudur. Venüs'ün yönettiği Boğa kurduğunun tadını çıkarır; Satürn'ün yönettiği Oğlak tırmanmaya devam eder. Astroloji burada zodyağın en sağlam ikililerinden birini görür: sabırlı, hırslı ve sadık; iş ve güvenlik konusunda ortak değerlere sahip.",
+    "works": [
+      "Uzun vadeli hedefleri ve paraya temkinli yaklaşımı paylaşırlar.",
+      "İkisi de güvenilirdir ve bağlılığı ciddiye alır.",
+      "Boğa, Oğlak'ın ciddiyetini sıcaklık ve keyifle yumuşatır."
+    ],
+    "friction": [
+      "Hayat çok fazla iş ve çok az eğlenceye dönüşebilir.",
+      "İkisi de inatçıdır ve duygusal konuşmalardan kaçabilir.",
+      "Oğlak'ın hırsı, Boğa'nın kendini işten sonra geliyormuş gibi hissetmesine yol açabilir."
+    ],
+    "love": "Aşkta gelenek güvene dayanan yavaş, istikrarlı ve kalıcı bir uyum anlatır. Boğa, Oğlak'ı ofisinden çıkardığında ve Oğlak çekingenliğinin altında sakladığı şefkati gösterdiğinde ilişki çiçek açar.",
+    "together": "İş arkadaşı olarak iş dünyasında, finansta ve kalıcı olması gereken her şeyi inşa etmekte güçlü bir ekiptirler. Arkadaş olarak az konuşur, çok sadık olurlar."
+  },
+  "taurus-aquarius": {
+    "intro": "Boğa ile Kova üç burç arayla, yani kare açısındadır ve ikisi de sabit burçtur. Boğa topraktır, Venüs yönetir; geleneğe ve konfora değer verir. Kova havadır, Satürn ve modern astrolojide Uranüs yönetir; fikirlere ve bağımsızlığa değer verir. Astroloji hayattan farklı şeyler isteyen iki çok kararlı insan görür.",
+    "works": [
+      "İkisi de seçtiği insanlara ve ilkelere sadıktır.",
+      "Kova yeni bakış açıları, Boğa pratik akıl getirir.",
+      "İkisi de tutarlıdır; birbirleriyle nerede durduklarını bilirler."
+    ],
+    "friction": [
+      "İki sabit burç, hiçbiri geri adım atmadan tartışabilir.",
+      "Boğa yakınlık ve düzen, Kova alan ve yenilik ister.",
+      "Kova, Boğa'ya mesafeli; Boğa, Kova'ya fazla geleneksel görünebilir."
+    ],
+    "love": "Aşkta bu, gelenekte zor ama imkânsız olmayan bir eşleşmedir. Boğa tehdit altında hissetmeden Kova'ya özgürlük tanıdığında ve Kova, Boğa'ya güvenilirlik ve sıcaklık sunduğunda ilişki işler.",
+    "together": "İş hayatında rolleri paylaşırlarsa çok şey başarabilirler: Kova yeni fikri tasarlar, Boğa onu pratikte işler hâle getirir."
+  },
+  "taurus-pisces": {
+    "intro": "Boğa ile Balık iki burç arayla, yani kolay iş birliği açısı olan sekstildedir. Toprak ve su birbirini besler: Venüs'ün yönettiği Boğa istikrarlı ve duyusaldır; Jüpiter'in (modern astrolojide Neptün) yönettiği Balık hayalperest ve şefkatlidir. Astroloji yumuşak, romantik ve destekleyici bir ikili görür.",
+    "works": [
+      "Boğa, Balık'a güven; Balık, Boğa'ya hayal gücü ve şefkat sunar.",
+      "İkisi de nazik, sabırlıdır; sanattan, müzikten ve doğadan hoşlanır.",
+      "Nadiren rekabet ederler; ikisine de kendisi olabileceği bir alan kalır."
+    ],
+    "friction": [
+      "Balık'ın değişken ruh hâli Boğa'nın kafasını karıştırabilir.",
+      "Balık anlayış beklerken Boğa fazla pratik davranabilir.",
+      "İkisi de sorunlar büyüyene kadar çatışmadan kaçabilir."
+    ],
+    "love": "Aşkta gelenek yumuşak, bağlı ve bol sevgili bir uyum görür. Balık neye ihtiyacı olduğunu açıkça söylediğinde ve Boğa her şeyi hemen düzeltmeye çalışmadan dinlediğinde ilişki kalıcı olur.",
+    "together": "Arkadaş olarak sakin ve destekleyicidirler; iş arkadaşı olarak Balık'ın vizyonu getirdiği, Boğa'nın da onu tamamladığı yaratıcı işlere uygundurlar."
+  },
+  "gemini-gemini": {
+    "intro": "İki İkizler aynı burcu paylaşır: havanın, Merkür'ün ve değişken enerjinin kavuşumu. İkizler; iletişimin, merakın ve değişimin burcudur. İki İkizler bitmeyen sohbetler, ortak şakalar ve sürekli akan planlar demektir. Astroloji, birbirinden nadiren sıkılan canlı ve genç ruhlu bir ikili görür.",
+    "works": [
+      "Birbirlerinin çeşitlilik ve zihinsel uyarım ihtiyacını anlarlar.",
+      "Sohbet hiç tükenmez; mizah her şeyi hafifletir.",
+      "İkisi de kolay uyum sağlar; planlar dram olmadan değişebilir."
+    ],
+    "friction": [
+      "İki dağınık zihin pratik işleri yarım bırakabilir.",
+      "Duygular hissedilmekten çok konuşulabilir.",
+      "İki taraftaki huzursuzluk bağlılığın oturmasını zorlaştırabilir."
+    ],
+    "love": "Aşkta gelenek oyunbaz, flörtöz ve dostane bir uyum görür. İlişki uzun bir sohbet gibidir. İkisi de yalnızca düşündüklerini değil hissettiklerini de paylaşacak kadar yavaşladığında derinleşir.",
+    "together": "Arkadaş olarak keyifli ve fikir doludurlar; iş arkadaşı olarak iletişimde, medyada ya da satışta parlarlar, yeter ki biri teslim tarihlerini takip etsin."
+  },
+  "gemini-cancer": {
+    "intro": "İkizler ile Yengeç komşudur, aralarında bir burç vardır: yarım sekstil. Hava suyla buluşur: Merkür'ün yönettiği İkizler düşünür ve konuşur; Ay'ın yönettiği Yengeç hisseder ve hatırlar. Yengeç yazı gündönümünde başlatır, tam İkizler'in ilkbaharı biterken. Astroloji öğrenilebilecek iki farklı dil görür.",
+    "works": [
+      "İkizler, Yengeç'in duygularını kelimelere dökmesine yardım eder.",
+      "Yengeç, İkizler'e dönebileceği sıcak bir yuva verir.",
+      "İkisi de insanlara meraklıdır; aileden ve arkadaşlardan hoşlanır."
+    ],
+    "friction": [
+      "İkizler'in hafif tonu hassas Yengeç'e umursamazlık gibi gelebilir.",
+      "Yengeç'in ruh hâlleri ve güvence ihtiyacı İkizler'i yorabilir.",
+      "İkizler gezmeyi, Yengeç yuva kurmayı sever."
+    ],
+    "love": "Aşkta gelenek şefkatli ama dengesiz bir uyum görür. Yengeç duygusal güven, İkizler özgürlük ve uyarım ister. İkizler tutarlılık gösterdiğinde ve Yengeç ona nefes alacak alan bıraktığında ilişki işler.",
+    "together": "Arkadaş ya da iş arkadaşı olarak birbirlerini tamamlarlar: İkizler fikirler ve bağlantılarla, Yengeç insanlarla ilgilenir ve onlar için önemli olanı hatırlar."
+  },
+  "gemini-leo": {
+    "intro": "İkizler ile Aslan iki burç arayla, yani kolay iş birliği açısı olan sekstildedir. Hava ateşi besler: Merkür'ün yönettiği İkizler zekâ ve fikir, Güneş'in yönettiği Aslan sıcaklık ve duruş getirir. Astroloji seyirciden hoşlanan, sosyal ve oyunbaz bir ikili anlatır.",
+    "works": [
+      "İkisi de eğlenceyi sever, sosyaldir ve zamanını cömertçe paylaşır.",
+      "İkizler'in esprileri Aslan'ı eğlendirir; Aslan'ın sıcaklığı İkizler'e güven verir.",
+      "Birlikte her gruba ya da partiye enerji katarlar."
+    ],
+    "friction": [
+      "Aslan sadakat ve hayranlık ister; İkizler'in ilgisi dağılır.",
+      "İkizler takılır, Aslan'ın gururu bunu kötü karşılayabilir.",
+      "Aslan sabittir ve plan ister; İkizler değişkendir ve planı değiştirir."
+    ],
+    "love": "Aşkta gelenek neşeli, romantik ve canlı bir uyum görür. Aslan, İkizler'e sıcaklık verir; İkizler, Aslan'ı eğlendirir. İkizler hayranlığını açıkça gösterdiğinde ve Aslan ona özgürlüğünü tanıdığında ilişki kalıcı olur.",
+    "together": "İş arkadaşı olarak yaratıcı ve halkla yüz yüze işlerde mükemmeldirler: İkizler yazar ve konuşur, Aslan yönetir ve sahneye çıkar."
+  },
+  "gemini-virgo": {
+    "intro": "İkizler ile Başak üç burç arayla, yani kare açısındadır; yine de aynı yöneticiyi, Merkür'ü paylaşırlar. İkisi de değişken burçtur; uyumlu ve analitiktir. İkizler, Merkür'ü fikirleri ve insanları birbirine bağlamak için (hava), Başak ise analiz etmek ve iyileştirmek için (toprak) kullanır. Astroloji çok farklı düşünen iki hızlı zihin görür.",
+    "works": [
+      "İkisi de zeki, meraklıdır ve fikirleri tartışmayı sever.",
+      "Başak, İkizler'in odaklanmasına; İkizler, Başak'ın gevşemesine yardım eder.",
+      "Değişken burçlar olarak ikisi de gerektiğinde uyum sağlayabilir."
+    ],
+    "friction": [
+      "Başak'ın titizliği İkizler'e kılı kırk yarmak gibi gelebilir.",
+      "İkizler'in dağınık tarzı Başak'a özensiz görünebilir.",
+      "İkisi de fazla düşünüp endişelenebilir ve birbirinin gerginliğini besleyebilir."
+    ],
+    "love": "Aşkta gelenek zihinsel olarak uyarıcı ama zaman zaman kaygılı bir uyum görür. Bağ önce kafada başlar. Analizi bir kenara bırakıp sevgiye ve rahatlamaya yer açtıklarında büyür.",
+    "together": "İş hayatında bilgiyle ilgili her konuda güçlü bir ekiptirler: İkizler toplar ve iletir, Başak kontrol eder ve düzenler."
+  },
+  "gemini-libra": {
+    "intro": "İkizler ile Terazi dört burç arayla, yani üçgen açısındadır ve ikisi de hava burcudur. Merkür'ün yönettiği İkizler değişken ve meraklıdır; Venüs'ün yönettiği Terazi öncüdür ve uyum arar. Astroloji sohbet, kültür ve sosyal hayatla yaşayan kolay, sosyal ve zarif bir ikili görür.",
+    "works": [
+      "Fikirlere, sohbete ve sosyal hayata olan sevgiyi paylaşırlar.",
+      "İkisi de nazik, neşelidir ve ağır sahnelerden hoşlanmaz.",
+      "Terazi çekicilik ve denge, İkizler zekâ ve çeşitlilik getirir."
+    ],
+    "friction": [
+      "İkisi de zor kararlardan ve ağır duygulardan kaçabilir.",
+      "İkizler'in huzursuzluğu ve Terazi'nin kararsızlığı planları durdurabilir.",
+      "Pratik işler eğlenceye kurban gidebilir."
+    ],
+    "love": "Aşkta gelenek romantik, flörtöz ve uyumlu bir eşleşme görür. Birbirlerini kolayca etkilerler. Sorunları yumuşatıp geçmek yerine gerçek sorunlarla birlikte yüzleştiklerinde ilişki derinleşir.",
+    "together": "Arkadaş olarak harika bir arkadaşlıktırlar; iş arkadaşı olarak iletişimde, tasarımda, diplomaside ve etkinliklerde parlarlar."
+  },
+  "gemini-scorpio": {
+    "intro": "İkizler ile Akrep beş burç arayla, yani astrolojinin uyumsuz okuduğu quincunx açısındadır. Hava suyla, değişken sabitle buluşur: Merkür'ün yönettiği İkizler her şey hakkında biraz bilgi ister; Mars'ın ve modern astrolojide Plüton'un yönettiği Akrep tek bir şey hakkında her şeyi bilmek ister.",
+    "works": [
+      "İkisi de keskin gözlemcidir ve insanları neyin harekete geçirdiğini merak eder.",
+      "Akrep, İkizler'in merakına derinlik katar.",
+      "İkizler, Akrep'in yoğunluğuna hafiflik ve mizah getirir."
+    ],
+    "friction": [
+      "Akrep bağlılık ve derinlik, İkizler özgürlük ve çeşitlilik ister.",
+      "İkizler'in flörtleri Akrep'in kıskançlığını tetikleyebilir.",
+      "Akrep sır saklar, İkizler haber yayar; bu güvensizlik yaratabilir."
+    ],
+    "love": "Aşkta gelenek büyüleyici ama zor bir uyum görür. Merak karşılıklıdır ve çekim güçlü olabilir. İkizler sadakatini kanıtladığında ve Akrep kontrol etmeden güvenmeyi öğrendiğinde ilişki işler.",
+    "together": "İş arkadaşı olarak araştırmada, gazetecilikte ya da soruşturmada etkili olabilirler: İkizler çok soru sorar, Akrep doğru olanın peşine düşer."
+  },
+  "gemini-sagittarius": {
+    "intro": "İkizler ile Yay çarkta karşı karşıyadır, yani karşıtlık açısındadır ve ikisi de değişken burçtur. Hava ve ateş birbirini tamamlar. Merkür'ün yönettiği İkizler gerçekleri ve ayrıntıları toplar; Jüpiter'in yönettiği Yay anlamı ve büyük resmi arar. Astroloji karşı karşıya duran iki meraklı yolcu görür.",
+    "works": [
+      "İkisi de öğrenmeyi, seyahati, mizahı ve özgürlüğü sever.",
+      "İkizler ayrıntıyı, Yay vizyonu getirir.",
+      "İkisi de sahiplenici değildir; ilişkide ikisi de kendini özgür hisseder."
+    ],
+    "friction": [
+      "İkisi de huzursuz olup bağlılıktan kaçabilir.",
+      "Yay sert ve vaaz verici, İkizler yüzeysel ve tutarsız olabilir.",
+      "Pratik işler bir sonraki macera uğruna ihmal edilebilir."
+    ],
+    "love": "Aşkta gelenek canlı, maceracı ve esprili bir uyum anlatır: aynı şeyleri seven zıtlar. İkisi de bağlılığı özgürce seçip birlikte keşfetmeye devam ettiğinde ilişki kalıcı olur.",
+    "together": "Arkadaş olarak seyahat ve tartışma için ideal yoldaşlardır; iş arkadaşı olarak öğretmenliğe, yayıncılığa ve uluslararası her işe uygundurlar."
+  },
+  "gemini-capricorn": {
+    "intro": "İkizler ile Oğlak beş burç arayla, yani astrolojinin uyumsuz okuduğu quincunx açısındadır. Hava toprakla buluşur: Merkür'ün yönettiği İkizler değişken, oyunbaz ve hızlıdır; Satürn'ün yönettiği Oğlak öncü, ciddi ve sabırlıdır. Farklı hızlarda yaşıyor gibidirler, ama her biri diğerine işe yarar bir şey öğretebilir.",
+    "works": [
+      "Oğlak, İkizler'e yapı ve yön verir.",
+      "İkizler, Oğlak'a hafiflik, mizah ve yeni bağlantılar getirir.",
+      "İkisi de akıllıdır ve birbirinin becerilerine saygı duyabilir."
+    ],
+    "friction": [
+      "Oğlak, İkizler'i güvenilmez; İkizler, Oğlak'ı katı bulabilir.",
+      "İkizler çeşitliliği hemen ister; Oğlak sonrası için plan yapar.",
+      "Oğlak'ın çekingenliği ile İkizler'in konuşkanlığı birbirini yanlış anlayabilir."
+    ],
+    "love": "Aşkta gelenek emek isteyen yavaş ve alışılmadık bir uyum görür. İkizler bağlılık gösterdiğinde ve Oğlak anın tadını çıkarıp gülecek kadar gevşediğinde ilişki işler.",
+    "together": "İş hayatında birbirlerini tamamlayabilirler: İkizler ağ kurar ve iletişimi sağlar, Oğlak yönetir ve teslim eder. Arkadaşlıkta birbirlerinin temposuna sabır gerekir."
+  },
+  "gemini-aquarius": {
+    "intro": "İkizler ile Kova dört burç arayla, yani üçgen açısındadır ve ikisi de hava burcudur. Merkür'ün yönettiği İkizler değişken ve meraklıdır; Satürn'ün ve modern astrolojide Uranüs'ün yönettiği Kova sabit ve özgündür. Astroloji zihinlerin buluşmasını görür: yaratıcı, bağımsız ve fikir dolu.",
+    "works": [
+      "Entelektüel merakı ve alışılmadık fikirlere sevgiyi paylaşırlar.",
+      "İkisi de özgürlüğe değer verir ve birbirine alan tanır.",
+      "Bağın merkezinde arkadaşlık vardır."
+    ],
+    "friction": [
+      "İkisi de mesafeli olup duygusal konulardan kaçabilir.",
+      "Kova'nın sabit fikirleri İkizler'in değişkenliğiyle çatışabilir.",
+      "Gündelik pratiklik göz ardı edilebilir."
+    ],
+    "love": "Aşkta gelenek uyarıcı, dostane ve alışılmadık bir uyum görür. Romantizm sohbetten doğar. İkisi de yalnızca zihinsel değil duygusal olarak da açılmaya izin verdiğinde derinleşir.",
+    "together": "Arkadaş ya da iş arkadaşı olarak yaratıcı ve ilericidirler; teknolojide, bilimde, medyada ve yeni olan her şeyde başarılıdırlar."
+  },
+  "gemini-pisces": {
+    "intro": "İkizler ile Balık üç burç arayla, yani kare açısındadır ve ikisi de değişken burçtur: uyumlu ve değişken. İkizler havadır, Merkür yönetir; mantık ve kelimelerle çalışır. Balık sudur, Jüpiter ve modern astrolojide Neptün yönetir; duygu ve sezgiyle çalışır. Astroloji farklı diller konuşan iki hayalperest görür.",
+    "works": [
+      "İkisi de hayal gücü kuvvetli, esnek ve yeni fikirlere açıktır.",
+      "İkizler, Balık'ın kendini ifade etmesine yardım eder; Balık, İkizler'e empatiyi öğretir.",
+      "İkisi de katı değildir; birbirlerine kolayca uyum sağlarlar."
+    ],
+    "friction": [
+      "İkizler'in mantığı Balık'a soğuk gelebilir.",
+      "Balık'ın ruh hâlleri İkizler'in kafasını karıştırabilir.",
+      "İki değişken burçla planlar ve sözler savrulabilir."
+    ],
+    "love": "Aşkta gelenek romantik ama istikrarsız bir uyum görür. Gerçek bir çekicilik ve yaratıcılık vardır. İkisi de açıklığa söz verdiğinde ilişki işler: İkizler duygular konusunda, Balık pratik konularda.",
+    "together": "İş arkadaşı olarak yazı, müzik ya da film gibi yaratıcı alanlara uygundurlar; yeter ki takvimi başka biri yönetsin."
+  },
+  "cancer-cancer": {
+    "intro": "İki Yengeç aynı burcu paylaşır: suyun, Ay'ın ve öncü enerjinin kavuşumu. Yengeç yazı gündönümünde başlatır; evin, ailenin, hafızanın ve özenin burcudur. İki Yengeç birbirinin duygularını neredeyse kelimesiz anlar ve ikisi de aynı şeyi ister: ait olunacak sıcak ve güvenli bir yer.",
+    "works": [
+      "Derin duygusal anlayış: her biri diğerinin ne hissettiğini sezer.",
+      "İkisi de eve, aileye ve geleneğe önem verir.",
+      "Birbirlerine cömertçe ve sadakatle bakarlar."
+    ],
+    "friction": [
+      "Ruh hâlleri birbirini büyütebilir, özellikle kötü günlerde.",
+      "İkisi de incindiğinde neyin yanlış olduğunu söylemek yerine içine kapanabilir.",
+      "İki koruyucu burç birbirine ya da çocuklarına karşı aşırı koruyucu olabilir."
+    ],
+    "love": "Aşkta gelenek şefkatli, bağlı ve besleyici bir uyum görür. İlişki bir yuva gibi hissettirir. İkisi de kırgınlıklarını açıkça konuştuğunda ve birbirini konfor alanının dışına çıkmaya cesaretlendirdiğinde sağlıklı kalır.",
+    "together": "Arkadaş olarak sadık ve ilgilidirler; iş arkadaşı olarak destekleyici bir ortam yaratır, bakım, konaklama ve aile işletmelerinde iyi olurlar."
+  },
+  "cancer-leo": {
+    "intro": "Yengeç ile Aslan komşudur, aralarında bir burç vardır: yarım sekstil. Astrolojinin iki ışığı, Ay ve Güneş tarafından yönetilirler. Su ateşle buluşur: Yengeç öncü ve koruyucu, Aslan sabit ve dışavurumcudur. Astroloji iki tarafı da sıcak kalpli, ama bunu farklı biçimde gösteren bir ikili görür.",
+    "works": [
+      "İkisi de sadık, sevecen ve ailesine bağlıdır.",
+      "Aslan'ın özgüveni Yengeç'e güven verir; Yengeç'in ilgisi Aslan'ı değerli hissettirir.",
+      "Ay ile Güneş birbirini tamamlar: içteki duygu ve dışa yansıyan sıcaklık."
+    ],
+    "friction": [
+      "Aslan sahneyi ister; Yengeç mahremiyeti tercih eder.",
+      "Yengeç'in hassasiyeti Aslan'ın gururuna eleştiri gibi gelebilir.",
+      "İkisi de takdir edilmediğini hissettiğinde küsebilir."
+    ],
+    "love": "Aşkta gelenek her birinin özel hissetmeye ihtiyaç duyduğu romantik ve sevecen bir uyum görür. Aslan yalnızca büyük jestler değil şefkat de gösterdiğinde ve Yengeç, Aslan'a hayranlığını açıkça sunduğunda ilişki işler.",
+    "together": "İş arkadaşı olarak Aslan'ın liderliğini Yengeç'in insanlara gösterdiği özenle birleştirirler; arkadaş olarak birlikte cömert ev sahipleridir."
+  },
+  "cancer-virgo": {
+    "intro": "Yengeç ile Başak iki burç arayla, yani kolay iş birliği açısı olan sekstildedir. Su ve toprak birbirini besler: Ay'ın yönettiği Yengeç duygusal özen, Merkür'ün yönettiği Başak pratik yardım sunar. Astroloji alçakgönüllü, yardımsever ve ilgili bir ikili görür.",
+    "works": [
+      "İkisi de ilgilidir: Yengeç duygusal, Başak pratik olarak.",
+      "Güvenliğe, düzene ve bakımlı bir eve değer verirler.",
+      "İkisi de sadık, dikkatli ve güvenilirdir."
+    ],
+    "friction": [
+      "Başak'ın eleştirileri Yengeç'in duygularını incitebilir.",
+      "Yengeç'in ruh hâlleri Başak'a mantıksız görünebilir.",
+      "İkisi de endişelenir; iki kaygılı insan birbirinin kaygısını besleyebilir."
+    ],
+    "love": "Aşkta gelenek küçük gündelik özenlerle büyüyen yumuşak ve sadık bir uyum görür. Başak sıcaklığını açıkça gösterdiğinde ve Yengeç, Başak'ın pratik sevme biçimini takdir ettiğinde derinleşir.",
+    "together": "İş arkadaşı olarak sağlıkta, bakımda ve hem insanların hem ayrıntıların önemli olduğu her hizmette mükemmeldirler."
+  },
+  "cancer-libra": {
+    "intro": "Yengeç ile Terazi üç burç arayla, yani kare açısındadır ve ikisi de havayı belirlemeyi seven öncü burçlardır. Yengeç sudur, Ay yönetir ve duygusal güven arar; Terazi havadır, Venüs yönetir ve uyum ile denge arar. Astroloji huzur isteyen ama onu farklı tanımlayan iki insan görür.",
+    "works": [
+      "İkisi de ilişkilere, konfora ve hoş bir eve değer verir.",
+      "İkisi de düşüncelidir ve açık çatışmadan hoşlanmaz.",
+      "Terazi'nin inceliği ve Yengeç'in sıcaklığı davetkâr bir atmosfer yaratabilir."
+    ],
+    "friction": [
+      "Yengeç duygusal derinlik ister; Terazi işleri hafif ve adil tutmayı tercih eder.",
+      "Terazi'nin sosyalliği Yengeç'i ihmal edilmiş hissettirebilir.",
+      "İkisi de sorunlarla yüzleşmek yerine onlardan kaçabilir."
+    ],
+    "love": "Aşkta gelenek romantik ama hassas bir uyum görür. Birbirlerine karşı naziktirler ama zor konuşmalardan kaçabilirler. Yengeç ne hissettiğini söylediğinde ve Terazi yalnızca adalet fikriyle değil duygularla da ilgilendiğinde ilişki işler.",
+    "together": "İş arkadaşı olarak insanlarla çalışılan işlere uygundurlar: Terazi pazarlık yapar ve sunar, Yengeç dinler ve ilgilenir."
+  },
+  "cancer-scorpio": {
+    "intro": "Yengeç ile Akrep dört burç arayla, yani üçgen açısındadır ve ikisi de su burcudur. Ay'ın yönettiği Yengeç öncü ve besleyicidir; Mars'ın ve modern astrolojide Plüton'un yönettiği Akrep sabit ve yoğundur. Astroloji bunu duygusal açıdan en derin ikililerden biri sayar: ikisi de güçlü hisseder ve sadakati her şeyin üstünde tutar.",
+    "works": [
+      "Derin duygusal anlayış ve sadakat.",
+      "Akrep, Yengeç'i korur; Yengeç, Akrep'e açılabileceği güvenli bir yer sunar.",
+      "İkisi de sezgiseldir ve söylenmeyeni hisseder."
+    ],
+    "friction": [
+      "İkisi de kıskanç ve sahiplenici olabilir.",
+      "İncindiğinde Yengeç geri çekilir, Akrep karşılık verir.",
+      "Kin ve eski yaralar yeniden su yüzüne çıkabilir."
+    ],
+    "love": "Aşkta gelenek yoğun, bağlı ve koruyucu bir uyum görür. Bağ çok güçlü olabilir. İkisi de birbirini sınamak yerine korkularını açıkça konuştuğunda ilişki kalıcı olur.",
+    "together": "Arkadaş olarak son derece sadıktırlar; iş arkadaşı olarak sezgisel ve azimlidirler, psikolojide, araştırmada ya da bakım işlerinde iyidirler."
+  },
+  "cancer-sagittarius": {
+    "intro": "Yengeç ile Yay beş burç arayla, yani astrolojinin uyumsuz okuduğu quincunx açısındadır. Su ateşle buluşur: Ay'ın yönettiği Yengeç eve ve geçmişe, Jüpiter'in yönettiği Yay yola ve geleceğe çekilir. Hayata çok farklı açılardan bakarlar.",
+    "works": [
+      "Yay'ın iyimserliği Yengeç'in moralini yükseltir.",
+      "Yengeç'in sıcaklığı Yay'a dönebileceği sıcak bir yer verir.",
+      "İkisi de kendi tarzında cömert ve ilgili olabilir."
+    ],
+    "friction": [
+      "Yay'ın özgürlük ihtiyacı Yengeç'i güvensiz hissettirebilir.",
+      "Yengeç'in yakınlık ihtiyacı Yay'a kısıtlayıcı gelebilir.",
+      "Yay'ın açık sözlülüğü Yengeç'i derinden incitebilir."
+    ],
+    "love": "Aşkta gelenek uyum gerektiren alışılmadık bir eşleşme görür. Yay güvenilirlik ve incelik gösterdiğinde ve Yengeç sevginin her zaman birlikte olmak anlamına gelmediğini kabul ettiğinde ilişki işler.",
+    "together": "Arkadaş olarak birbirlerinin arkadaşlığından küçük dozlarda keyif alırlar; iş arkadaşı olarak Yay'ın vizyonunu Yengeç'in insanlara gösterdiği özenle birleştirirler."
+  },
+  "cancer-capricorn": {
+    "intro": "Yengeç ile Oğlak karşı karşıyadır, yani karşıtlık açısındadır ve ikisi de öncü burçtur. Su ve toprak birbirini tamamlar. Ay'ın yönettiği Yengeç evi ve duyguyu, Satürn'ün yönettiği Oğlak kariyeri ve sorumluluğu temsil eder. Astroloji özel hayat ile kamusal hayatın klasik eksenini görür.",
+    "works": [
+      "İkisi de aileye, geleneğe ve güvenliğe değer verir.",
+      "Oğlak yapı, Yengeç duygusal özen sağlar.",
+      "İkisi de sadıktır ve bağlılığı ciddiye alır."
+    ],
+    "friction": [
+      "Oğlak'ın çekingenliği Yengeç'e soğuk görünebilir.",
+      "Yengeç'in ruh hâlleri Oğlak'a öngörülemez gelebilir.",
+      "İş ve ev zaman ve ilgi için yarışabilir."
+    ],
+    "love": "Aşkta gelenek ciddi, koruyucu ve kalıcı bir uyum görür: birbirini tamamlayan zıtlar. Oğlak duygularını gösterdiğinde ve Yengeç, Oğlak'ın başarma ihtiyacına saygı duyduğunda ilişki işler.",
+    "together": "İş arkadaşı olarak bir aile işletmesi ya da istikrarlı bir ekip kurabilirler: Oğlak yönetir, Yengeç insanlarla ilgilenir."
+  },
+  "cancer-aquarius": {
+    "intro": "Yengeç ile Kova beş burç arayla, yani astrolojinin uyumsuz okuduğu quincunx açısındadır. Su havayla buluşur: Ay'ın yönettiği Yengeç aileye ve duygulara, Satürn'ün ve modern astrolojide Uranüs'ün yönettiği Kova fikirlere, arkadaşlara ve geniş dünyaya odaklanır. Başlangıçta öncelikleri pek örtüşmez.",
+    "works": [
+      "İkisi de insanları önemser: Yengeç yakınlarını, Kova toplumu.",
+      "Kova yeni bakış açıları, Yengeç duygusal sıcaklık getirir.",
+      "Her biri diğerinin hayat görüşünden çok şey öğrenebilir."
+    ],
+    "friction": [
+      "Kova, Yengeç'e duygusal olarak uzak görünebilir.",
+      "Yengeç'in yakınlık ihtiyacı Kova'ya boğucu gelebilir.",
+      "Yengeç geleneğe, Kova değişime değer verir."
+    ],
+    "love": "Aşkta gelenek sabır isteyen, beklenmedik bir uyum görür. Kova ilgisini yanında olarak gösterdiğinde ve Yengeç, Kova'nın bağımsız ruhunu kabul ettiğinde ilişki işler.",
+    "together": "İş arkadaşı olarak toplumsal ya da sosyal projelerde iyi çalışabilirler: Kova vizyonu tasarlar, Yengeç sürece dahil olan insanlarla ilgilenir."
+  },
+  "cancer-pisces": {
+    "intro": "Yengeç ile Balık dört burç arayla, yani üçgen açısındadır ve ikisi de su burcudur. Ay'ın yönettiği Yengeç öncü ve koruyucudur; Jüpiter'in ve modern astrolojide Neptün'ün yönettiği Balık değişken ve hayalperesttir. Astroloji zodyağın en şefkatli ve sezgisel ikililerinden birini görür.",
+    "works": [
+      "Çoğu zaman kelimelere gerek kalmadan derin duygusal anlayış.",
+      "İkisi de nazik, romantik ve ilgilidir.",
+      "Yengeç, Balık'a güven; Balık, Yengeç'e kabul sunar."
+    ],
+    "friction": [
+      "İkisi de aşırı hassas olabilir ve pratik sorunlardan kaçabilir.",
+      "İki duygusal burç birlikte ruh hâllerinde kaybolabilir.",
+      "İkisi de yüzleşmeyi sevmez; sorunlar çözülmeden kalabilir."
+    ],
+    "love": "Aşkta gelenek yumuşak, romantik ve derinden ilgili bir uyum görür. İkisi de ayaklarını yere bastığında ve duygulara kaçmak yerine pratik konularla birlikte ilgilendiğinde ilişki kalıcı olur.",
+    "together": "Arkadaş olarak şefkatli ve sadıktırlar; iş arkadaşı olarak yaratıcı, iyileştirici ve bakım odaklı işlere uygundurlar."
+  },
+  "leo-leo": {
+    "intro": "İki Aslan aynı burcu paylaşır: ateşin, Güneş'in ve sabit enerjinin kavuşumu. Aslan, yaz ortasının burcudur; yaratıcılık, gurur, cömertlik ve kalple ilişkilendirilir. İki Aslan sıcak, gösterişli ve parlak bir ikili oluşturur; hayranlık karşılıklı olduğu sürece her biri diğerini alkışlamaya hazırdır.",
+    "works": [
+      "İkisi de cömert, sıcak kalpli ve sadıktır.",
+      "Eğlenceden, kutlamalardan ve hayatın güzel şeylerinden birlikte keyif alırlar.",
+      "Her biri diğerinin takdir edilme ihtiyacını anlar."
+    ],
+    "friction": [
+      "İkisi de sahnenin ortasında olmak ister.",
+      "Gurur, ikisinin de hatayı önce kabul etmesini zorlaştırır.",
+      "Sabit burçlar: anlaşmazlıklar uzayabilir."
+    ],
+    "love": "Aşkta gelenek tutkulu, sevecen ve gösterişli bir uyum görür. Rekabet etmek yerine birbirlerine tezahürat yaptıklarında ve ikisi de özür dilemenin kaybetmek olmadığını öğrendiğinde harika işler.",
+    "together": "Arkadaş olarak sadık ve keyiflidirler; iş arkadaşı olarak başkalarına ilham verirler ama başarıyı adil paylaşmaları gerekir."
+  },
+  "leo-virgo": {
+    "intro": "Aslan ile Başak komşudur, aralarında bir burç vardır: yarım sekstil. Ateş toprakla, sabit değişkenle buluşur: Güneş'in yönettiği Aslan parlamak, Merkür'ün yönettiği Başak işe yaramak ister. Astroloji sahne insanı ile mükemmeliyetçi arasında tuhaf ama verimli olabilecek bir ikili görür.",
+    "works": [
+      "Başak'ın ayrıntı özeni Aslan'ın büyük fikirlerini destekler.",
+      "Aslan, Başak'ı daha özgüvenli ve görünür olmaya cesaretlendirir.",
+      "İkisi de çalışkandır ve söz verdiğinde sadıktır."
+    ],
+    "friction": [
+      "Başak'ın eleştirileri Aslan'ın gururunu yaralayabilir.",
+      "Aslan'ın gösterişi alçakgönüllü Başak'a abartılı gelebilir.",
+      "Aslan övgü ister; Başak sevgisini neyin daha iyi olabileceğini göstererek ifade eder."
+    ],
+    "love": "Aşkta gelenek özenle işleyebilecek dengesiz bir uyum görür. Aslan açık hayranlığa, Başak işe yaradığını hissetmeye ihtiyaç duyar. Başak düzeltmeden önce övdüğünde ve Aslan, Başak'ın sessiz bağlılığını fark ettiğinde ilişki işler.",
+    "together": "İş hayatında birbirlerini iyi tamamlarlar: Aslan yönetir ve temsil eder, Başak planlar ve mükemmelleştirir."
+  },
+  "leo-libra": {
+    "intro": "Aslan ile Terazi iki burç arayla, yani kolay iş birliği açısı olan sekstildedir. Ateş ve hava birbirini besler: Güneş'in yönettiği Aslan sıcaklık ve özgüven, Venüs'ün yönettiği Terazi zarafet ve çekicilik getirir. Astroloji güzellikten ve iyi arkadaşlıktan hoşlanan zarif, sosyal ve romantik bir ikili görür.",
+    "works": [
+      "İkisi de güzelliği, sanatı, stili ve sosyal hayatı sever.",
+      "Terazi, Aslan'ın özgüvenine hayrandır; Aslan, Terazi'nin çekiciliğinden keyif alır.",
+      "Birlikte olunmasından keyif alınan zarif ve cömert bir çift olurlar."
+    ],
+    "friction": [
+      "Aslan sadakat ve odaklanma ister; Terazi herkesi memnun etmek ister.",
+      "Terazi'nin kararsızlığı kararlı Aslan'ı bunaltabilir.",
+      "İkisi de lükse cömertçe harcayabilir."
+    ],
+    "love": "Aşkta gelenek romantik, sevecen ve uyumlu bir eşleşme görür. Kur yapmaktan ve kutlamalardan hoşlanırlar. Terazi ihtiyaçları konusunda dolaysız olduğunda ve Aslan yönetmek yerine dinlediğinde ilişki derinleşir.",
+    "together": "İş arkadaşı olarak yaratıcı ve halka açık rollerde parlarlar: etkinlikler, moda, tasarım ve sanat."
+  },
   "leo-scorpio": {
     "intro": "Aslan ile Akrep üç burç arayla, yani kare açısındadır ve ikisi de sabit burçtur: Aslan, Güneş'in yönettiği bir ateş burcu; Akrep, geleneksel olarak Mars'ın, modern astrolojide ayrıca Plüton'un yönettiği bir su burcudur. Astroloji bu ikiliyi zodyağın en yoğun eşleşmelerinden biri olarak anlatır. İkisi de gururlu, sadık ve kararlıdır; hiçbiri kolay kolay geri adım atmaz.",
     "works": [
@@ -43,5 +688,485 @@
     ],
     "love": "Aşkta gelenek güçlü bir çekim ve zorlu sınavlar görür. Aslan açıkça hayranlık görmek, Akrep ise tamamen güvenebilmek ister. Aslan, Akrep'in mahremiyet ihtiyacına saygı duyduğunda ve Akrep, Aslan'ın herkese bu kadar kolay gösterdiği sıcaklığı ona gösterdiğinde yürür.",
     "together": "Arkadaş ya da iş arkadaşı olarak ortak bir hedefleri olduğunda müthiş bir ekip, olmadığında inatçı rakiplerdir. Net roller işe yarar."
+  },
+  "leo-sagittarius": {
+    "intro": "Aslan ile Yay dört burç arayla, yani üçgen açısındadır ve ikisi de ateş burcudur. Güneş'in yönettiği Aslan sabit ve sadık; Jüpiter'in yönettiği Yay değişken ve maceracıdır. Astroloji kahkaha dolu, neşeli, cömert ve iyimser bir ikili anlatır.",
+    "works": [
+      "İkisi de sıcak, coşkulu ve eğlenceyi seven yapıdadır.",
+      "Hayata cömert ve geniş yürekli bir bakışı paylaşırlar.",
+      "Yay'ın mizahı ve Aslan'ın sıcaklığı moralleri hep yüksek tutar."
+    ],
+    "friction": [
+      "Yay'ın açık sözlülüğü Aslan'ın gururunu zedeleyebilir.",
+      "Aslan sadakat ve ilgi, Yay özgürlük ister.",
+      "İkisi de gösterişli ve aşırı özgüvenli olabilir."
+    ],
+    "love": "Aşkta gelenek bol maceralı, tutkulu ve oyunbaz bir uyum görür. Yay bağlılık gösterdiğinde ve Aslan, Yay'a keşfedecek alan tanıdığında ilişki kalıcı olur.",
+    "together": "Arkadaş olarak harika yol arkadaşlarıdır; iş arkadaşı olarak her projeye iyimserlik ve vizyon katarlar."
+  },
+  "leo-capricorn": {
+    "intro": "Aslan ile Oğlak beş burç arayla, yani astrolojinin uyumsuz okuduğu quincunx açısındadır. Ateş toprakla buluşur: Güneş'in yönettiği Aslan takdiri duruş ve sıcaklıkla, Satürn'ün yönettiği Oğlak başarı ve statüyle arar. İkisi de hırslıdır, ama tarzları çok farklıdır.",
+    "works": [
+      "İkisi de hırslıdır ve başarıya saygı duyar.",
+      "Oğlak disiplin, Aslan karizma sağlar.",
+      "Her biri kendi tarzında sadık ve sorumluluk sahibidir."
+    ],
+    "friction": [
+      "Aslan, Oğlak'ı fazla ciddi; Oğlak, Aslan'ı savurgan bulabilir.",
+      "Aslan açık sevgi ister, Oğlak çekingendir.",
+      "İkisi de yönetmek ister."
+    ],
+    "love": "Aşkta gelenek saygıyla işleyebilecek beklenmedik bir uyum görür. Oğlak hayattan keyif almaya izin verdiğinde ve Aslan, Oğlak'ın istikrarlı bağlılığını takdir ettiğinde ilişki çiçek açar.",
+    "together": "İş hayatında etkileyici bir şey kurabilirler: Aslan yüzü, Oğlak yapıyı oluşturur."
+  },
+  "leo-aquarius": {
+    "intro": "Aslan ile Kova karşı karşıyadır, yani karşıtlık açısındadır ve ikisi de sabit burçtur. Ateş ve hava birbirini tamamlar. Güneş'in yönettiği Aslan bireyle ve kalple, Satürn'ün ve modern astrolojide Uranüs'ün yönettiği Kova grupla ve fikirlerle ilgilidir. Astroloji kişisel sıcaklık ile kolektif vizyon arasında güçlü bir çekim görür.",
+    "works": [
+      "İkisi de sadık ve ilkelidir.",
+      "Kova özgünlük, Aslan sıcaklık ve liderlik getirir.",
+      "Her biri diğerini kendinde eksik olanla büyüler."
+    ],
+    "friction": [
+      "İki sabit burç: ikisi de inatçı.",
+      "Aslan kişisel ilgi ister; Kova ilgisini herkese dağıtır.",
+      "Kova, Aslan'a soğuk; Aslan, Kova'ya bencil görünebilir."
+    ],
+    "love": "Aşkta gelenek canlı ve zorlayıcı bir zıtlar çekimi görür. Kova, Aslan'ı özel hissettirdiğinde ve Aslan, Kova'nın bağımsızlığına saygı duyduğunda ilişki işler.",
+    "together": "İş arkadaşı olarak değişime öncülük edebilirler: Kova fikri tasarlar, Aslan insanları onu izlemeye yüreklendirir."
+  },
+  "leo-pisces": {
+    "intro": "Aslan ile Balık beş burç arayla, yani astrolojinin uyumsuz okuduğu quincunx açısındadır. Ateş suyla buluşur: Güneş'in yönettiği Aslan cesur ve dışavurumcu; Jüpiter'in ve modern astrolojide Neptün'ün yönettiği Balık yumuşak ve hayalperesttir. İkisi de romantik ve yaratıcıdır, ama bunu çok farklı biçimde ifade eder.",
+    "works": [
+      "İkisi de romantik, cömert ve yaratıcıdır.",
+      "Aslan, Balık'ı korur; Balık, Aslan'a hayrandır.",
+      "Balık'ın hayal gücü ve Aslan'ın özgüveni yaratıcı işler ortaya çıkarabilir."
+    ],
+    "friction": [
+      "Aslan'ın doğrudanlığı hassas Balık'ı bunaltabilir.",
+      "Balık'ın kararsızlığı Aslan'ı sıkabilir.",
+      "Aslan ilgi ister; Balık'ın sessizliğe ihtiyacı vardır."
+    ],
+    "love": "Aşkta gelenek dengeye ihtiyaç duyan şefkatli ve hayalperest bir uyum görür. Aslan nazik ve dikkatli olduğunda ve Balık ihtiyaçlarını açıkça ifade ettiğinde ilişki işler.",
+    "together": "İş arkadaşı olarak vizyonun ve sahne duruşunun önemli olduğu tiyatro, müzik ya da film gibi yaratıcı alanlara uygundurlar."
+  },
+  "virgo-virgo": {
+    "intro": "İki Başak aynı burcu paylaşır: toprağın, Merkür'ün ve değişken enerjinin kavuşumu. Başak, hasat burcudur; analiz, hizmet, sağlık ve işi doğru yapmakla ilişkilendirilir. İki Başak birbirinin standartlarını ve alışkanlıklarını anlar; birlikte sakin, verimli ve düzenli bir hayat kurabilirler.",
+    "works": [
+      "Aynı değerleri paylaşırlar: düzen, faydalılık ve dürüstlük.",
+      "İkisi de düşünceli, yardımsever ve güvenilirdir.",
+      "Her biri diğerinin ayrıntılara gösterdiği özeni takdir eder."
+    ],
+    "friction": [
+      "İki eleştirmen küçük ayrıntıları büyük tartışmalara çevirebilir.",
+      "Endişe yarıya inmek yerine ikiye katlanabilir.",
+      "Romantizm ve kendiliğindenlik rutinde kaybolabilir."
+    ],
+    "love": "Aşkta gelenek sessiz, sadık ve ilgili bir uyum görür. Sevgi pratik yardımla gösterilir. İkisi de standartlarını gevşettiğinde, hatalara güldüğünde ve sevgiye yer açtığında derinleşir.",
+    "together": "İş arkadaşı olarak titiz ve verimlidirler; sağlık, araştırma, editörlük ya da kalitenin önemli olduğu her iş için idealdirler."
+  },
+  "virgo-libra": {
+    "intro": "Başak ile Terazi komşudur, aralarında bir burç vardır: yarım sekstil. Toprak havayla buluşur: Merkür'ün yönettiği Başak kesinliğe ve faydaya, Venüs'ün yönettiği Terazi güzelliğe ve dengeye değer verir. Astroloji, ikisi de birbirinin önceliklerine saygı duyduğunda iyi işleyen zarif bir ikili görür.",
+    "works": [
+      "İkisi de kibar, düşüncelidir ve düzeni takdir eder.",
+      "Terazi çekicilik ve sosyal rahatlık, Başak pratik yardım getirir.",
+      "İkisi de işleri iyileştirmeyi sever: Başak işlevde, Terazi biçimde."
+    ],
+    "friction": [
+      "Başak'ın açık sözlülüğü Terazi'nin uyum isteğini bozabilir.",
+      "Terazi'nin kararsızlığı Başak'ı bunaltabilir.",
+      "Başak mütevazı alışkanlıkları, Terazi sosyalleşmeyi ve lüksü tercih eder."
+    ],
+    "love": "Aşkta gelenek nazik ve düşünceli bir uyum görür. Başak eleştirilerini yumuşattığında ve Terazi pratik konuları ciddiye aldığında ilişki işler.",
+    "together": "İş arkadaşı olarak tasarımda, editörlükte ya da güzellik ile kesinliğin buluştuğu her işte iyi bir birleşim oluştururlar."
+  },
+  "virgo-scorpio": {
+    "intro": "Başak ile Akrep iki burç arayla, yani kolay iş birliği açısı olan sekstildedir. Toprak ve su birbirini destekler: Merkür'ün yönettiği Başak analiz eder; Mars'ın ve modern astrolojide Plüton'un yönettiği Akrep araştırır. Astroloji sezgili, sadık ve ciddi bir ikili görür.",
+    "works": [
+      "İkisi de dikkatli, titizdir ve sadakate değer verir.",
+      "Akrep'in yoğunluğu Başak'ın sakinliğiyle dengelenir.",
+      "Birbirlerinin yetkinliğine ve ketumluğuna güvenirler."
+    ],
+    "friction": [
+      "Başak'ın eleştirileri Akrep'in gururunu kışkırtabilir.",
+      "Akrep'in gizliliği, açıklık seven Başak'ı huzursuz edebilir.",
+      "İkisi de şüpheci olabilir ve geç açılır."
+    ],
+    "love": "Aşkta gelenek güvenle büyüyen derin, sessiz ve sadık bir uyum görür. İkisi de duygularını açıkça paylaştığında ve kontrolü bıraktığında çiçek açar.",
+    "together": "İş arkadaşı olarak araştırmada, tıpta, finansta ya da soruşturma gerektiren her işte mükemmeldirler."
+  },
+  "virgo-sagittarius": {
+    "intro": "Başak ile Yay üç burç arayla, yani kare açısındadır ve ikisi de değişken burçtur. Toprak ateşle buluşur: Merkür'ün yönettiği Başak ayrıntılara ve yönteme, Jüpiter'in yönettiği Yay anlama ve büyük resme önem verir. İkisi de öğrenmeyi sever, ama tamamen farklı biçimlerde öğrenirler.",
+    "works": [
+      "İkisi de meraklıdır ve öğrenmeyi sever.",
+      "Başak, Yay'ın düzene girmesine; Yay, Başak'ın büyük resmi görmesine yardım eder.",
+      "İkisi de uyumludur ve rota değiştirebilir."
+    ],
+    "friction": [
+      "Yay'ın dikkatsizliği Başak'ı çileden çıkarabilir.",
+      "Başak'ın temkinliliği Yay'a kısıtlayıcı gelebilir.",
+      "Yay abartır; Başak gerçekleri kontrol eder."
+    ],
+    "love": "Aşkta gelenek emek isteyen alışılmadık bir uyum görür. Başak gevşediğinde ve Yay, Başak için önemli olan küçük şeylere dikkat ettiğinde ilişki işler.",
+    "together": "İş arkadaşı olarak eğitimde, yayıncılıkta ya da turizmde güçlü olabilirler: Yay vizyonu getirir, Başak onu işler hâle getirir."
+  },
+  "virgo-capricorn": {
+    "intro": "Başak ile Oğlak dört burç arayla, yani üçgen açısındadır ve ikisi de toprak burcudur. Merkür'ün yönettiği Başak değişken ve dikkatli; Satürn'ün yönettiği Oğlak öncü ve hırslıdır. Astroloji ortak değerlere sahip, sorumlu, çalışkan ve güvenilir bir ikili görür.",
+    "works": [
+      "İkisi de pratik, disiplinli ve çalışkandır.",
+      "Sorumluluk duygusunu ve emeğe saygıyı paylaşırlar.",
+      "Her biri diğerine kendini güvende ve anlaşılmış hissettirir."
+    ],
+    "friction": [
+      "Hayat fazla ciddi ve iş odaklı olabilir.",
+      "İkisi de çekingen olabilir ve sevgisini geç ifade eder.",
+      "Başak endişelenir, Oğlak plan yapar; ama ikisi de rahatlamaz."
+    ],
+    "love": "Aşkta gelenek istikrarlı, sadık ve sessizce sevecen bir uyum görür. İkisi de eğlenceye zaman ayırdığında ve sevgi dolu sözleri sesli söylediğinde derinleşir.",
+    "together": "İş arkadaşı olarak en etkili ikililer arasındadırlar: düzenli, güvenilir ve sonuç odaklı."
+  },
+  "virgo-aquarius": {
+    "intro": "Başak ile Kova beş burç arayla, yani astrolojinin uyumsuz okuduğu quincunx açısındadır. Toprak havayla buluşur: Merkür'ün yönettiği Başak pratik iyileştirmelere, Satürn'ün ve modern astrolojide Uranüs'ün yönettiği Kova büyük fikirlere ve ilerlemeye odaklanır. İkisi de akılcıdır ve yardım etmeyi sever, farklı biçimlerde.",
+    "works": [
+      "İkisi de zekidir ve mantığa değer verir.",
+      "Her biri dünyayı iyileştirmek ister: Başak hizmetle, Kova reformla.",
+      "Birbirlerinin bağımsızlığına saygı duyarlar."
+    ],
+    "friction": [
+      "Başak rutin, Kova yenilik ister.",
+      "Kova, Başak'ı titiz; Başak, Kova'yı pratiklikten uzak bulabilir.",
+      "İkisi de duygusal olarak mesafeli görünebilir."
+    ],
+    "love": "Aşkta gelenek sıcaklığa ihtiyaç duyan entelektüel ve alışılmadık bir uyum görür. İkisi de duygusal olarak açıldığında ve birbirinin ilgi gösterme biçimini takdir ettiğinde ilişki işler.",
+    "together": "İş arkadaşı olarak hem fikir hem kesinlik isteyen bilim, teknoloji ve sosyal projelere uygundurlar."
+  },
+  "virgo-pisces": {
+    "intro": "Başak ile Balık karşı karşıyadır, yani karşıtlık açısındadır ve ikisi de değişken burçtur. Toprak ve su birbirini tamamlar. Merkür'ün yönettiği Başak analiz eder ve düzenler; Jüpiter'in ve modern astrolojide Neptün'ün yönettiği Balık hayal eder ve hisseder. Astroloji düzen ile rüya, hizmet ile şefkat eksenini görür.",
+    "works": [
+      "İkisi de ilgilidir ve başkalarına yardım etmeyi sever.",
+      "Başak düzen, Balık hayal gücü ve şefkat getirir.",
+      "Her biri diğerinin yaklaşımındaki boşlukları doldurur."
+    ],
+    "friction": [
+      "Başak'ın eleştirileri Balık'ı derinden incitebilir.",
+      "Balık'ın belirsizliği Başak'ı bunaltabilir.",
+      "Başak net planlar ister; Balık akışa bırakır."
+    ],
+    "love": "Aşkta gelenek zıtların ilgili ve birbirini tamamlayan bir uyumunu görür. Başak, Balık'ın hayalperest doğasını kabul ettiğinde ve Balık, Başak'ın pratik bağlılığını takdir ettiğinde ilişki işler.",
+    "together": "İş arkadaşı olarak sağlık hizmetlerine, sosyal hizmete ve hem vizyon hem düzen isteyen yaratıcı projelere çok uygundurlar."
+  },
+  "libra-libra": {
+    "intro": "İki Terazi aynı burcu paylaşır: havanın, Venüs'ün ve öncü enerjinin kavuşumu. Terazi, gece ile gündüzün eşitlendiği sonbahar ekinoksunda başlar; dengenin, ortaklığın, güzelliğin ve adaletin burcudur. İki Terazi her şeyden önce nezakete değer veren zarif, uyumlu ve sosyal bir ikili oluşturur.",
+    "works": [
+      "İkisi de uyuma, adalete ve görgüye değer verir.",
+      "Sanata, güzelliğe ve sosyal hayata olan sevgiyi paylaşırlar.",
+      "Her biri diğerinin ortaklık ihtiyacını anlar."
+    ],
+    "friction": [
+      "İki kararsız insan her seçimi erteleyebilir.",
+      "İkisi de çatışmadan kaçar; sorunlar sessizce birikebilir.",
+      "Başkalarının ne düşündüğünü fazla önemseyebilirler."
+    ],
+    "love": "Aşkta gelenek romantik, yumuşak ve zarif bir uyum görür. Birbirlerine özenle davranırlar. İkisi de açıkça karşı çıkmaya ve kararları birlikte almaya cesaret ettiğinde derinleşir.",
+    "together": "Arkadaş olarak hoş bir arkadaşlıktırlar; iş arkadaşı olarak diplomaside, hukukta, tasarımda ve etkinliklerde başarılıdırlar."
+  },
+  "libra-scorpio": {
+    "intro": "Terazi ile Akrep komşudur, aralarında bir burç vardır: yarım sekstil. Hava suyla, öncü sabitle buluşur: Venüs'ün yönettiği Terazi uyum ve hafiflik, Mars'ın ve modern astrolojide Plüton'un yönettiği Akrep derinlik ve hakikat arar. Astroloji Venüs ile Mars'ın yeniden buluştuğu ilgi çekici bir ikili görür.",
+    "works": [
+      "Venüs–Mars bağı çoğu zaman güçlü bir çekim getirir.",
+      "Terazi zarafet ve diplomasi, Akrep derinlik ve sadakat getirir.",
+      "İkisi de güzelliğe ve yoğun deneyimlere çekilir."
+    ],
+    "friction": [
+      "Terazi'nin sosyalliği Akrep'in kıskançlığını tetikleyebilir.",
+      "Akrep'in yoğunluğu Terazi'yi bunaltabilir.",
+      "Terazi çatışmadan kaçar; Akrep onunla yüzleşir."
+    ],
+    "love": "Aşkta gelenek güvene ihtiyaç duyan baştan çıkarıcı ve romantik bir uyum görür. Terazi duyguları konusunda dürüst olduğunda ve Akrep, Terazi'ye sosyal özgürlüğünü tanıdığında ilişki işler.",
+    "together": "İş arkadaşı olarak çekiciliği stratejiyle birleştirirler; hukuk, müzakere ve sanat için uygundurlar."
+  },
+  "libra-sagittarius": {
+    "intro": "Terazi ile Yay iki burç arayla, yani kolay iş birliği açısı olan sekstildedir. Hava ateşi besler: Venüs'ün yönettiği Terazi çekicilik ve denge, Jüpiter'in yönettiği Yay coşku ve macera sevgisi getirir. Astroloji neşeli, sosyal ve idealist bir ikili görür.",
+    "works": [
+      "İkisi de sosyal, iyimserdir; kültürü ve seyahati sever.",
+      "Yay heyecan, Terazi incelik getirir.",
+      "İkisi de adalete ve ideallere değer verir."
+    ],
+    "friction": [
+      "Yay'ın açık sözlülüğü nazik Terazi'yi kırabilir.",
+      "Terazi'nin kararsızlığı Yay'ı sıkabilir.",
+      "İkisi de pratik rutinlerle uğraşmaktan hoşlanmaz."
+    ],
+    "love": "Aşkta gelenek hafif, romantik ve maceracı bir uyum görür. İkisi de planlara bağlı kaldığında ve yalnızca fikirleri değil duyguları da konuştuğunda derinleşir.",
+    "together": "Arkadaş olarak mükemmel yol arkadaşlarıdır; iş arkadaşı olarak eğitime, hukuka, yayıncılığa ve uluslararası işlere uygundurlar."
+  },
+  "libra-capricorn": {
+    "intro": "Terazi ile Oğlak üç burç arayla, yani kare açısındadır ve ikisi de inisiyatif almayı seven öncü burçlardır. Terazi havadır, Venüs yönetir ve ilişkiler üzerinden kurar; Oğlak topraktır, Satürn yönetir ve yapı ile emek üzerinden kurar. Astroloji öncelikleri farklı iki lider görür.",
+    "works": [
+      "İkisi de düzene, iyi davranışa ve görünüşe değer verir.",
+      "Oğlak, Terazi'ye istikrar; Terazi, Oğlak'a sosyal zarafet verir.",
+      "İkisi de hırslıdır ve güçlü bir ekip olabilir."
+    ],
+    "friction": [
+      "Oğlak'ın ciddiyeti Terazi'ye ağır gelebilir.",
+      "Terazi'nin kararsızlığı pratik Oğlak'ı bunaltabilir.",
+      "İkisi de farklı yollarla işleri yönetmek ister."
+    ],
+    "love": "Aşkta gelenek yavaş olgunlaşan dikkatli ve zarif bir uyum görür. Oğlak sıcaklık gösterdiğinde ve Terazi, Oğlak'ın güvenilirliğini takdir ettiğinde ilişki işler.",
+    "together": "İş arkadaşı olarak diplomasiyi ve disiplini birleştirirler; iş dünyası, hukuk ve yönetim için uygundurlar."
+  },
+  "libra-aquarius": {
+    "intro": "Terazi ile Kova dört burç arayla, yani üçgen açısındadır ve ikisi de hava burcudur. Venüs'ün yönettiği Terazi öncüdür ve uyum arar; Satürn'ün ve modern astrolojide Uranüs'ün yönettiği Kova sabittir ve ilerleme arar. Astroloji idealist, dostane ve entelektüel bir ikili görür.",
+    "works": [
+      "İkisi de adalete, fikirlere ve arkadaşlığa değer verir.",
+      "Sohbetten, kültürden ve toplumsal davalardan hoşlanırlar.",
+      "Her biri diğerinin bağımsızlığına saygı duyar."
+    ],
+    "friction": [
+      "İkisi de duygusal olarak mesafeli olabilir.",
+      "Kova'nın inadı, Terazi'nin uzlaşma isteğiyle çatışabilir.",
+      "Terazi romantizm ister; Kova önce arkadaşlık ister."
+    ],
+    "love": "Aşkta gelenek uyumlu, dostane ve modern bir eşleşme görür. İkisi de kendilerine duygusal olarak kırılgan olma izni verdiğinde derinleşir.",
+    "together": "İş arkadaşı olarak sosyal projelere, tasarıma ve insanların birlikte yaşama biçimini iyileştiren her şeye uygundurlar."
+  },
+  "libra-pisces": {
+    "intro": "Terazi ile Balık beş burç arayla, yani astrolojinin uyumsuz okuduğu quincunx açısındadır. Hava suyla buluşur: Venüs'ün yönettiği Terazi güzellik ve denge, Jüpiter'in ve modern astrolojide Neptün'ün yönettiği Balık duygusal ve ruhsal bağ arar. İkisi de romantik, yumuşak ve sanatçı ruhludur.",
+    "works": [
+      "İkisi de romantik, naziktir; sanatı ve müziği sever.",
+      "Çatışmadan hoşlanmazlar ve birbirlerine incelikle davranırlar.",
+      "Balık'ın hayal gücü Terazi'nin güzellik duygusuyla buluşur."
+    ],
+    "friction": [
+      "İkisi de kararsız olabilir ve pratik seçimlerden kaçabilir.",
+      "Terazi'nin mantığı Balık'a soğuk gelebilir.",
+      "Balık'ın ruh hâlleri Terazi'nin dengesini bozabilir."
+    ],
+    "love": "Aşkta gelenek ayakları yere basmaya ihtiyaç duyan hayalperest ve romantik bir uyum görür. İkisi de kararların ve pratik konuların sorumluluğunu aldığında ilişki işler.",
+    "together": "İş arkadaşı olarak sanata, tasarıma ve müziğe çok uygundurlar; tercihen ekipte pratik biri olsun."
+  },
+  "scorpio-scorpio": {
+    "intro": "İki Akrep aynı burcu paylaşır: suyun, sabit enerjinin ve Mars'ın (modern astrolojide Plüton) kavuşumu. Akrep, sonbaharın derinliklerinin burcudur; yoğunluk, dönüşüm, sırlar ve sadakatle ilişkilendirilir. İki Akrep birbirinin derinliklerini anlar, ama birbirinin silahlarını da bilir.",
+    "works": [
+      "Derin anlayış ve sarsılmaz sadakat.",
+      "İkisi de dürüstlüğe, mahremiyete ve bağlılığa değer verir.",
+      "Duygusal ve fiziksel bağ çok güçlü olabilir."
+    ],
+    "friction": [
+      "İki kıskanç ve sahiplenici doğa.",
+      "Güç mücadeleleri yoğunlaşabilir.",
+      "İkisi de kolay affetmez."
+    ],
+    "love": "Aşkta gelenek tutkulu, yoğun ve ya hep ya hiç diyen bir uyum görür. İkisi de kontrol yerine güveni seçtiğinde ve korkularını açıkça konuştuğunda gelişir.",
+    "together": "İş arkadaşı olarak araştırmada, stratejide ve kriz yönetiminde güçlüdürler; arkadaş olarak ömür boyu sadıktırlar."
+  },
+  "scorpio-sagittarius": {
+    "intro": "Akrep ile Yay komşudur, aralarında bir burç vardır: yarım sekstil. Su ateşle, sabit değişkenle buluşur: Mars'ın ve modern astrolojide Plüton'un yönettiği Akrep içe ve derine; Jüpiter'in yönettiği Yay dışa ve uzağa bakar. Astroloji derinlik ile özgürlüğün bir araya geldiği bir ikili görür.",
+    "works": [
+      "İkisi de hakikati arar: Akrep insanlarda, Yay fikirlerde.",
+      "Yay, Akrep'e mizah ve iyimserlik getirir.",
+      "Akrep, Yay'a derinlik ve bağlılık getirir."
+    ],
+    "friction": [
+      "Yay'ın özgürlük ihtiyacı Akrep'in kıskançlığını tetikleyebilir.",
+      "Akrep'in yoğunluğu Yay'a ağır gelebilir.",
+      "Yay'ın açık sözlülüğü Akrep'i yaralayabilir."
+    ],
+    "love": "Aşkta gelenek heyecanlı ama zorlayıcı bir uyum görür. Yay güvenilir olduğunda ve Akrep, Yay'a alan tanıdığında ilişki işler.",
+    "together": "İş arkadaşı olarak araştırmada ya da keşifte iyi olabilirler: Akrep araştırır, Yay ufku genişletir."
+  },
+  "scorpio-capricorn": {
+    "intro": "Akrep ile Oğlak iki burç arayla, yani kolay iş birliği açısı olan sekstildedir. Su ve toprak birbirini destekler: Mars'ın ve modern astrolojide Plüton'un yönettiği Akrep stratejik ve yoğun; Satürn'ün yönettiği Oğlak disiplinli ve hırslıdır. Astroloji ciddi, güçlü ve sadık bir ikili görür.",
+    "works": [
+      "İkisi de hırslı, kararlı ve ketumdur.",
+      "Birbirlerinin bağlılığına ve güvenilirliğine güvenirler.",
+      "Akrep'in derinliği Oğlak'ın istikrarıyla buluşur."
+    ],
+    "friction": [
+      "İkisi de kontrolcü olabilir.",
+      "Oğlak'ın soğukluğu Akrep'in duygusal yoğunluğunu hayal kırıklığına uğratabilir.",
+      "İkisi de hataları geç affeder."
+    ],
+    "love": "Aşkta gelenek derin, sadık ve kalıcı bir uyum görür. İkisi de savunmasını indirip kırılganlığını paylaştığında çiçek açar.",
+    "together": "İş arkadaşı olarak iş dünyasında, finansta ve stratejide zorlu bir ekiptirler."
+  },
+  "scorpio-aquarius": {
+    "intro": "Akrep ile Kova üç burç arayla, yani kare açısındadır ve ikisi de sabit burçtur. Su havayla buluşur: Mars'ın ve modern astrolojide Plüton'un yönettiği Akrep duygusal derinlik ve yakınlıkla, Satürn'ün ve modern astrolojide Uranüs'ün yönettiği Kova fikirler ve bağımsızlıkla ilgilidir. Astroloji öncelikleri farklı iki güçlü irade görür.",
+    "works": [
+      "İkisi de kararlı, sadık ve ilkelidir.",
+      "Her biri diğerinin özgünlüğüne hayrandır.",
+      "Birlikte güçlü birer değişim aracı olabilirler."
+    ],
+    "friction": [
+      "İki sabit burç sonsuza kadar direnebilir.",
+      "Akrep yakınlık, Kova alan ister.",
+      "Kova'nın mesafesi Akrep'in şüphesini tetikleyebilir."
+    ],
+    "love": "Aşkta gelenek ilgi çekici ama zor bir uyum görür. Akrep, Kova'nın özgürlüğüne saygı duyduğunda ve Kova duygularını gösterdiğinde ilişki işler.",
+    "together": "İş arkadaşı olarak hedeflerde anlaşırlarsa araştırmada ve teknolojide yenilikçi olabilirler."
+  },
+  "scorpio-pisces": {
+    "intro": "Akrep ile Balık dört burç arayla, yani üçgen açısındadır ve ikisi de su burcudur. Mars'ın ve modern astrolojide Plüton'un yönettiği Akrep sabit ve yoğun; Jüpiter'in ve modern astrolojide Neptün'ün yönettiği Balık değişken ve şefkatlidir. Astroloji en sezgisel ve en ruhani ikililerden birini görür.",
+    "works": [
+      "Derin duygusal ve sezgisel anlayış.",
+      "Akrep, Balık'ı korur; Balık, Akrep'i yumuşatır.",
+      "İkisi de romantik ve sadıktır."
+    ],
+    "friction": [
+      "Akrep'in kontrolü Balık'ı bunaltabilir.",
+      "Balık'ın kaçamaklığı Akrep'in şüphesini tetikleyebilir.",
+      "İkisi de duygular içinde kaybolabilir."
+    ],
+    "love": "Aşkta gelenek tutkulu, ruhani ve bağlı bir uyum görür. İkisi de dürüst kaldığında ve ayaklarını yere bastığında gelişir.",
+    "together": "İş arkadaşı olarak psikolojiye, iyileştirici mesleklere, sanata ve sezgi gerektiren her işe uygundurlar."
+  },
+  "sagittarius-sagittarius": {
+    "intro": "İki Yay aynı burcu paylaşır: ateşin, Jüpiter'in ve değişken enerjinin kavuşumu. Yay, Okçu, keşfin, felsefenin, mizahın ve özgürlüğün burcudur. İki Yay, gidecek yeri ya da tartışacak fikri hiç bitmeyen maceracı, iyimser ve açık sözlü bir ikili oluşturur.",
+    "works": [
+      "Seyahate, öğrenmeye ve özgürlüğe olan sevgiyi paylaşırlar.",
+      "Mizah ve iyimserlik her şeyi hafif tutar.",
+      "İkisi de dürüsttür ve kin tutmaz."
+    ],
+    "friction": [
+      "İkisi de rutinlerle ve sorumluluklarla uğraşmak istemez.",
+      "İkisi de sözlerine dikkat etmeyip sert olabilir.",
+      "Bağlılık süresiz ertelenebilir."
+    ],
+    "love": "Aşkta gelenek eğlenceli, özgür ruhlu ve dürüst bir uyum görür. İkisi de birlikte kalıcı bir şey kurmayı seçtiğinde derinleşir.",
+    "together": "Arkadaş olarak ideal yol arkadaşlarıdır; iş arkadaşı olarak vizyon ve coşku getirirler ama ayrıntılarla ilgilenecek birine ihtiyaç duyarlar."
+  },
+  "sagittarius-capricorn": {
+    "intro": "Yay ile Oğlak komşudur, aralarında bir burç vardır: yarım sekstil. Ateş toprakla, değişken öncüyle buluşur: Jüpiter'in yönettiği Yay geniş ve iyimser; Satürn'ün yönettiği Oğlak temkinli ve gerçekçidir. Astroloji büyümenin gezegeni ile sınırların gezegeninin buluşmasını görür.",
+    "works": [
+      "Yay iyimserlik, Oğlak gerçekçilik getirir.",
+      "İkisi de bilgeliğe ve deneyime değer verir.",
+      "Birlikte vizyonu sonuca dönüştürebilirler."
+    ],
+    "friction": [
+      "Yay, Oğlak'ı fazla ciddi bulur.",
+      "Oğlak, Yay'ı sorumsuz bulur.",
+      "Paraya ve riske karşı farklı tutumlar."
+    ],
+    "love": "Aşkta gelenek alışılmadık ama birbirini tamamlayan bir uyum görür. Yay bağlandığında ve Oğlak biraz gevşediğinde ilişki işler.",
+    "together": "İş arkadaşı olarak iş dünyasında ve eğitimde güçlü olabilirler: biri fırsatları görür, diğeri onları yönetir."
+  },
+  "sagittarius-aquarius": {
+    "intro": "Yay ile Kova iki burç arayla, yani kolay iş birliği açısı olan sekstildedir. Ateş ve hava birbirini besler: Jüpiter'in yönettiği Yay idealist ve maceracı; Satürn'ün ve modern astrolojide Uranüs'ün yönettiği Kova özgün ve ilericidir. Astroloji özgür ruhlu, vizyoner bir ikili görür.",
+    "works": [
+      "İkisi de özgürlüğe, fikirlere ve dürüstlüğe değer verir.",
+      "Geleceğe ve büyük sorulara ilgiyi paylaşırlar.",
+      "Bağlarının merkezinde arkadaşlık vardır."
+    ],
+    "friction": [
+      "İkisi de duygusal derinlikten kaçabilir.",
+      "Kova'nın sabit fikirleri Yay'ın vaaz veren tavrıyla çatışabilir.",
+      "Pratik hayat ihmal edilebilir."
+    ],
+    "love": "Aşkta gelenek heyecanlı ve bağımsız bir uyum görür. İkisi de yakınlığa ve bağlılığa yer açtığında derinleşir.",
+    "together": "İş arkadaşı olarak yeniliğe, toplumsal davalara, seyahate ve eğitime uygundurlar."
+  },
+  "sagittarius-pisces": {
+    "intro": "Yay ile Balık üç burç arayla, yani kare açısındadır ve ikisi de değişken burçtur. Geleneksel yöneticileri ortaktır: Jüpiter (modern astroloji Balık'a Neptün'ü verir). Yay ateştir ve anlamı maceradan arar; Balık sudur ve onu duygu ve hayal gücünde arar. Astroloji farklı rüyalar gören iki idealist görür.",
+    "works": [
+      "İkisi de cömert, idealist ve ruhanidir.",
+      "Güzelliğe, seyahate ve büyük fikirlere olan sevgiyi paylaşırlar.",
+      "İkisi de katı değildir, uyum sağlayabilirler."
+    ],
+    "friction": [
+      "Yay'ın açık sözlülüğü Balık'ı incitebilir.",
+      "Balık'ın hassasiyeti Yay'ı şaşırtabilir.",
+      "İkisi de pratik konularda güvenilmez olabilir."
+    ],
+    "love": "Aşkta gelenek romantik ama huzursuz bir uyum görür. İkisi de pratik sorumluluklara ve dürüst iletişime bağlandığında ilişki işler.",
+    "together": "İş arkadaşı olarak, dışarıdan iyi bir organizasyon desteğiyle yaratıcı, ruhani ve insani işlere uygundurlar."
+  },
+  "capricorn-capricorn": {
+    "intro": "İki Oğlak aynı burcu paylaşır: toprağın, Satürn'ün ve öncü enerjinin kavuşumu. Oğlak, kışı gündönümünde başlatır; hırsın, disiplinin, sorumluluğun ve dayanıklılığın burcudur. İki Oğlak birbirinin hedeflerini ve çalışma ahlakını anlar ve çok sağlam bir şey inşa edebilir.",
+    "works": [
+      "Ortak hırs ve emeğe saygı.",
+      "İkisi de sadık, güvenilir ve sorumludur.",
+      "Uzun vadeyi iyi planlarlar."
+    ],
+    "friction": [
+      "Hayat fazla ciddi olabilir.",
+      "İkisi de duygularını ifade etmekte zorlanır.",
+      "İş ilişkinin önüne geçebilir."
+    ],
+    "love": "Aşkta gelenek istikrarlı, sadık ve dayanıklı bir uyum görür. İkisi de şefkate ve eğlenceye zaman ayırdığında derinleşir.",
+    "together": "İş arkadaşı olarak iş dünyasında, yönetimde ve uzun vadeli her şeyde güçlü bir ekiptirler."
+  },
+  "capricorn-aquarius": {
+    "intro": "Oğlak ile Kova komşudur, aralarında bir burç vardır: yarım sekstil. Geleneksel yöneticileri ortaktır: Satürn (modern astroloji Kova'ya Uranüs'ü verir). Oğlak toprak ve öncüdür, yapıların içinde inşa eder; Kova hava ve sabittir, yapıları yeniden düşünür. Astroloji kurallara farklı bakan iki ciddi zihin görür.",
+    "works": [
+      "İkisi de akılcı, sorumlu ve bağımsızdır.",
+      "Oğlak yapı, Kova yenilik getirir.",
+      "Birbirlerinin zekâsına saygı duyarlar."
+    ],
+    "friction": [
+      "Oğlak geleneğe, Kova değişime değer verir.",
+      "İkisi de duygusal olarak mesafeli olabilir.",
+      "İki tarafta da inat."
+    ],
+    "love": "Aşkta gelenek serin ama sadık bir uyum görür. İkisi de sıcaklık gösterdiğinde ve farklılıklarını takdir ettiğinde büyür.",
+    "together": "İş arkadaşı olarak pratiklik ile vizyonu birleştirirler; teknoloji, bilim ve reform için uygundurlar."
+  },
+  "capricorn-pisces": {
+    "intro": "Oğlak ile Balık iki burç arayla, yani kolay iş birliği açısı olan sekstildedir. Toprak ve su birbirini destekler: Satürn'ün yönettiği Oğlak yapılı ve gerçekçi; Jüpiter'in ve modern astrolojide Neptün'ün yönettiği Balık sezgisel ve şefkatlidir. Astroloji destekleyici, birbirini tamamlayan bir ikili görür.",
+    "works": [
+      "Oğlak, Balık'a güven; Balık, Oğlak'a şefkat verir.",
+      "İkisi de kendi tarzında bağlı ve ilgilidir.",
+      "Pratiklik ile hayal gücünü dengelerler."
+    ],
+    "friction": [
+      "Oğlak'ın gerçekçiliği Balık'ın hayallerini söndürebilir.",
+      "Balık'ın belirsizliği Oğlak'ı bunaltabilir.",
+      "Oğlak'ın çekingenliği Balık'ı sevilmediğini hissettirebilir."
+    ],
+    "love": "Aşkta gelenek yumuşak, istikrarlı ve ilgili bir uyum görür. Oğlak duygularını gösterdiğinde ve Balık ayaklarını yere bastığında gelişir.",
+    "together": "İş arkadaşı olarak pratik bir yöneticiye ihtiyaç duyan yaratıcı projelere ya da bakım mesleklerine uygundurlar."
+  },
+  "aquarius-aquarius": {
+    "intro": "İki Kova aynı burcu paylaşır: havanın, sabit enerjinin ve Satürn'ün (modern astrolojide Uranüs) kavuşumu. Kova, Sucu, arkadaşlığın, fikirlerin, bağımsızlığın ve geleceğin burcudur. İki Kova, arkadaşlığı geleneklerin üstünde tutan özgün, idealist ve özgürlüğü seven bir ikili oluşturur.",
+    "works": [
+      "Ortak idealler, ilgi alanları ve özgürlük sevgisi.",
+      "İkisi de birbirinin bağımsızlığına saygı duyar.",
+      "İlişkinin temeli arkadaşlıktır."
+    ],
+    "friction": [
+      "İkisi de duygusal olarak mesafeli olabilir.",
+      "İki sabit burç fikirleri konusunda inatçı olabilir.",
+      "Romantizm geri planda kalabilir."
+    ],
+    "love": "Aşkta gelenek alışılmadık, dostane ve sadık bir uyum görür. İkisi de duygusal yakınlığa yer açtığında derinleşir.",
+    "together": "İş arkadaşı olarak yenilikçidirler; teknoloji, bilim ve toplumsal değişim için idealdirler."
+  },
+  "aquarius-pisces": {
+    "intro": "Kova ile Balık komşudur, aralarında bir burç vardır: yarım sekstil. Hava suyla, sabit değişkenle buluşur: Satürn'ün ve modern astrolojide Uranüs'ün yönettiği Kova akılcı ve bağımsız; Jüpiter'in ve modern astrolojide Neptün'ün yönettiği Balık sezgisel ve şefkatlidir. İkisi de idealisttir ve insanlığı önemser.",
+    "works": [
+      "İkisi de idealist ve şefkatlidir.",
+      "Kova açıklık, Balık empati getirir.",
+      "Alışılmadık olana ve ruhani olana ilgiyi paylaşırlar."
+    ],
+    "friction": [
+      "Kova'nın mesafesi Balık'ı incitebilir.",
+      "Balık'ın duyguları Kova'yı bunaltabilir.",
+      "Yakınlık ihtiyaçları farklıdır."
+    ],
+    "love": "Aşkta gelenek anlayışa ihtiyaç duyan yumuşak ve idealist bir uyum görür. Kova sıcaklık gösterdiğinde ve Balık, Kova'nın bağımsızlığına saygı duyduğunda ilişki işler.",
+    "together": "İş arkadaşı olarak insani, yaratıcı ve ruhani işlere uygundurlar."
+  },
+  "pisces-pisces": {
+    "intro": "İki Balık aynı burcu paylaşır: suyun, değişken enerjinin ve Jüpiter'in (modern astrolojide Neptün) kavuşumu. Balık zodyağı kapatır; hayal gücünün, şefkatin, rüyaların ve ruhaniyetin burcudur. İki Balık birbirinin iç dünyasını derinden anlar.",
+    "works": [
+      "Derin empati ve duygusal anlayış.",
+      "İkisi de romantik, yaratıcı ve naziktir.",
+      "Birbirlerini yargılamadan kabul ederler."
+    ],
+    "friction": [
+      "İkisi de gerçeklikten ve pratik konulardan kaçabilir.",
+      "Ruh hâlleri birlikte inip çıkabilir.",
+      "İkisi de kararlarda öncülük etmekten hoşlanmaz."
+    ],
+    "love": "Aşkta gelenek hayalperest, şefkatli ve ruhani bir uyum görür. İkisi de bir ayağını yere bastığında ve sorumlulukları paylaştığında kalıcı olur.",
+    "together": "İş arkadaşı olarak sanata, müziğe, iyileştirici ve bakım mesleklerine uygundurlar; tercihen pratik bir destekle."
   }
 }

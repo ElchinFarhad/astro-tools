@@ -1,5 +1,6 @@
 ---
 import Glyph from '../components/Glyph.astro';
+import PartnerGrid from '../components/PartnerGrid.astro';
 import constellations from '../data/sun-constellations.json';
 import { signDates, signAt } from '../lib/sign-data';
 import { dayMonth } from '../lib/format';
@@ -38,7 +39,6 @@ const same = SIGNS.filter((s) => s !== sign && signFacts(s).element === f.elemen
 const COMPLEMENT: Record<Element, Element> = { fire: 'air', air: 'fire', earth: 'water', water: 'earth' };
 const complementary = SIGNS.filter((s) => signFacts(s).element === COMPLEMENT[f.element]);
 const prev = signAt(f.index - 1), next = signAt(f.index + 1);
-const pairs = PAIRS.filter(([x, y]) => x === sign || y === sign);
 const wheelSegments = SIGNS.map((s, i) => ({ s, d: wedge(30, 48, i * 30, i * 30 + 30) }));
 ---
 <section class={`band sign-hero el-${f.element}`}>
@@ -97,13 +97,7 @@ const wheelSegments = SIGNS.map((s, i) => ({ s, d: wedge(30, 48, i * 30, i * 30 
   <p class="small">{p.relationsNote}</p>
 
   <h2>{fmt(p.compatH, { sign: name })}</h2>
-  <ul class="pair-list">
-    {pairs.map(([x, y]) => (
-      <li><a href={pathFor(pairRoute(x, y)!, locale)}>
-        <Glyph sign={x} class={`glyph-${signFacts(x).element}`} /><Glyph sign={y} class={`glyph-${signFacts(y).element}`} />
-        {fmt(t.compat.resultHeading, { a: z.signs[x].name, b: z.signs[y].name })}</a></li>
-    ))}
-  </ul>
+  <PartnerGrid locale={locale} sign={sign} />
   <p><a class="cta-check" href={pathFor('compatibility', locale) + '#' + SIGN_SLUGS[sign][locale] + '-' + SIGN_SLUGS[opposite][locale]}>{t.pairPage.toolCta}</a></p>
 
   <nav class="pager" aria-label={t.common.allSigns}>

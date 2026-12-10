@@ -1,4 +1,94 @@
 {
+  "aries-aries": {
+    "intro": "Due Ariete condividono lo stesso segno, quindi l'astrologia legge la coppia come una congiunzione: doppio fuoco, doppio Marte, doppia energia cardinale. L'Ariete apre lo zodiaco all'equinozio di primavera e rappresenta inizi, coraggio e impulso. Due insieme si capiscono al volo e vanno veloci, spesso nella stessa direzione, a volte l'uno contro l'altro.",
+    "works": [
+      "Riconoscono la sincerità reciproca: nessuno deve indovinare cosa pensa l'altro.",
+      "Entrambi amano l'azione, lo sport e i progetti nuovi, quindi la noia è rara.",
+      "Le liti scoppiano e finiscono in fretta: nessuno dei due porta rancore a lungo."
+    ],
+    "friction": [
+      "Due persone che vogliono guidare possono trasformare piccole scelte in gare.",
+      "La pazienza scarseggia da entrambe le parti, soprattutto quando i piani si bloccano.",
+      "Ognuno può essere così concentrato sul proprio obiettivo che l'altro si sente trascurato."
+    ],
+    "love": "In amore la tradizione descrive un'intesa passionale, giocosa e competitiva. La scintilla si mantiene facilmente; la sfida è la tenerezza. Dura quando entrambi imparano a rallentare, a decidere a turno e, ogni tanto, a chiedere scusa per primi.",
+    "together": "Da amici o colleghi due Ariete sono una squadra di lancio senza paura, rapida a partire e difficile da scoraggiare, purché ci sia qualcun altro a curare i dettagli."
+  },
+  "aries-taurus": {
+    "intro": "Ariete e Toro sono vicini sulla ruota, a un segno di distanza: un semisestile. Il fuoco incontra la terra, il cardinale incontra il fisso, Marte incontra Venere. L'Ariete vuole iniziare subito; il Toro vuole sapere che durerà. L'astrologia vede pochi punti in comune naturali, ma i segni vicini spesso sono quelli che imparano di più l'uno dall'altro.",
+    "works": [
+      "Il Toro dà alle idee dell'Ariete una base solida e la pazienza di portarle a termine.",
+      "L'Ariete porta al Toro energia e il coraggio di provare cose nuove.",
+      "Marte e Venere, la coppia di amanti per eccellenza, governano i due segni: l'attrazione fisica è spesso forte."
+    ],
+    "friction": [
+      "La velocità dell'Ariete può sembrare avventata al Toro; il ritmo del Toro può sembrare un freno all'Ariete.",
+      "Il Toro vuole comodità e abitudini, l'Ariete novità, ed entrambi possono essere testardi.",
+      "L'Ariete spende in fretta, il Toro risparmia con cura: il denaro diventa un tema frequente."
+    ],
+    "love": "In amore l'attrazione è reale ma i ritmi sono diversi. Il Toro offre affetto costante e l'Ariete porta entusiasmo. La coppia funziona quando l'Ariete rispetta il bisogno di sicurezza del Toro e il Toro lascia all'Ariete spazio per muoversi.",
+    "together": "Sul lavoro la combinazione può essere efficace: l'Ariete apre le porte e il Toro conserva ciò che si è ottenuto. Da amici amano insieme il buon cibo, lo sport e la vita all'aria aperta."
+  },
+  "aries-gemini": {
+    "intro": "Ariete e Gemelli distano due segni, un sestile, l'aspetto che l'astrologia considera facile e collaborativo. Fuoco e aria sono entrambi estroversi; l'Ariete è governato da Marte, i Gemelli da Mercurio. L'Ariete agisce e i Gemelli parlano, e si tengono in movimento a vicenda. Tradizionalmente è una delle coppie più vivaci dello zodiaco.",
+    "works": [
+      "Le idee dei Gemelli danno all'Ariete nuovi obiettivi; la grinta dell'Ariete le trasforma in azione.",
+      "Entrambi sono curiosi, rapidi e si annoiano facilmente, quindi la vita resta varia.",
+      "L'umorismo viene naturale a tutti e due e sdrammatizza i disaccordi."
+    ],
+    "friction": [
+      "Nessuno dei due ama la routine, quindi le questioni pratiche possono restare in sospeso.",
+      "L'Ariete può trovare i Gemelli dispersivi; i Gemelli possono trovare l'Ariete troppo brusco.",
+      "I Gemelli discutono per il gusto di farlo, e l'Ariete abbocca ogni volta."
+    ],
+    "love": "In amore la tradizione vede un'intesa divertente, civettuola e giovane, con tante chiacchiere e avventure. Si approfondisce quando entrambi lasciano spazio ai momenti tranquilli e restano dentro un'emozione invece di passare subito alla prossima cosa.",
+    "together": "Da amici sono ottimi compagni di viaggio e di nuove esperienze; sul lavoro brillano nei progetti rapidi che chiedono idee ed energia più che pazienza."
+  },
+  "aries-cancer": {
+    "intro": "Ariete e Cancro distano tre segni, una quadratura, l'aspetto che l'astrologia legge come tensione e spinta. Sono entrambi segni cardinali, che amano prendere l'iniziativa, ma fuoco e acqua lo fanno in modi molto diversi. L'Ariete, governato da Marte, agisce verso l'esterno; il Cancro, governato dalla Luna, protegge ciò che ama.",
+    "works": [
+      "Entrambi sono protettivi: l'Ariete combatte per le persone che ama, il Cancro se ne prende cura.",
+      "La dolcezza del Cancro ammorbidisce l'Ariete; il coraggio dell'Ariete aiuta il Cancro a uscire dal guscio.",
+      "Da segni cardinali, tutti e due mettono in moto le cose invece di aspettare."
+    ],
+    "friction": [
+      "La franchezza dell'Ariete può ferire il Cancro più di quanto l'Ariete immagini.",
+      "Gli sbalzi d'umore del Cancro possono confondere l'Ariete, che preferisce problemi da risolvere in modo diretto.",
+      "Ognuno vuole guidare, l'Ariete nel mondo e il Cancro in casa, e i due ambiti si sovrappongono."
+    ],
+    "love": "In amore l'astrologia descrive sentimenti forti e attriti veri. Il Cancro vuole sicurezza emotiva, l'Ariete libertà e chiarezza. Il legame cresce quando l'Ariete impara la delicatezza e il Cancro dice apertamente ciò di cui ha bisogno invece di ritirarsi.",
+    "together": "Da amici o colleghi funzionano meglio con ruoli chiari: l'Ariete si occupa del mondo esterno e della spinta, il Cancro delle persone e della coesione del gruppo."
+  },
+  "aries-leo": {
+    "intro": "Ariete e Leone distano quattro segni, un trigono, l'aspetto che l'astrologia legge come armonia naturale. Sono entrambi segni di fuoco: l'Ariete è governato da Marte, il Leone dal Sole. L'Ariete è cardinale e avvia le cose; il Leone è fisso e le mantiene accese. La tradizione la considera una delle coppie più calorose ed entusiaste dello zodiaco.",
+    "works": [
+      "Condividono energia, ottimismo e gusto per l'avventura.",
+      "Il Leone ammira il coraggio dell'Ariete, l'Ariete la generosità e la sicurezza del Leone.",
+      "Entrambi sono diretti, quindi i problemi emergono subito."
+    ],
+    "friction": [
+      "A entrambi piace essere primi e ammirati, e ciò può diventare competizione.",
+      "L'orgoglio di tutti e due rende lente le scuse.",
+      "L'impazienza dell'Ariete può scontrarsi con il bisogno di attenzione e lealtà del Leone."
+    ],
+    "love": "In amore la tradizione vede un'intesa passionale, giocosa e generosa. Il Leone vuole sentirsi adorato e l'Ariete libero; quando ciascuno lo concede all'altro, la relazione resta viva a lungo.",
+    "together": "Da amici sono leali e divertenti; da colleghi ispirano gli altri, con l'Ariete che apre nuove strade e il Leone che dà al progetto presenza e cuore."
+  },
+  "aries-virgo": {
+    "intro": "Ariete e Vergine distano cinque segni, un quinconce, l'aspetto che l'astrologia legge come scomodo e bisognoso di aggiustamenti. Il fuoco incontra la terra, il cardinale incontra il mobile: l'Ariete, governato da Marte, vuole agire subito; la Vergine, governata da Mercurio, vuole fare le cose per bene. Vedono il mondo in modo diverso, ma ciascuno ha proprio l'abilità che manca all'altro.",
+    "works": [
+      "La Vergine nota i dettagli che l'Ariete salta; l'Ariete dà alla Vergine la spinta per cominciare.",
+      "A entrambi piace essere utili e odiano perdere tempo.",
+      "L'aiuto pratico della Vergine e il coraggio dell'Ariete formano una buona squadra per risolvere problemi."
+    ],
+    "friction": [
+      "Le correzioni della Vergine possono sembrare critiche all'Ariete.",
+      "La fretta dell'Ariete può apparire trascuratezza alla Vergine.",
+      "L'Ariete vuole spontaneità, la Vergine un piano, e nessuno dei due cambia facilmente."
+    ],
+    "love": "In amore per tradizione non è un'intesa facile, ma può essere una che fa crescere. La Vergine dimostra amore con cure e piccoli gesti, l'Ariete con passione e protezione. Funziona quando ciascuno impara a leggere il modo in cui l'altro esprime affetto.",
+    "together": "Sul lavoro può essere una coppia sorprendentemente buona: l'Ariete detta il ritmo e si prende i rischi, la Vergine controlla, organizza e rende il risultato affidabile."
+  },
   "aries-libra": {
     "intro": "Ariete e Bilancia si trovano esattamente uno di fronte all'altra sulla ruota dello zodiaco, agli equinozi di primavera e d'autunno. L'Ariete è un segno di fuoco governato da Marte, la Bilancia un segno d'aria governato da Venere. L'astrologia legge da sempre questa coppia come la classica attrazione degli opposti: chi parte da solo e chi cerca un compagno, il guerriero e il diplomatico. Entrambi sono segni cardinali, quindi a entrambi piace mettere le cose in moto, ma in modi molto diversi.",
     "works": [
@@ -13,6 +103,111 @@
     ],
     "love": "In amore la tradizione vede una forte attrazione: la Bilancia è conquistata dalla schiettezza dell'Ariete, l'Ariete dalla grazia della Bilancia. La coppia dura quando l'Ariete impara a chiedere prima di decidere per tutti e due, e la Bilancia impara a dire ciò che vuole invece di limitarsi a mantenere la pace.",
     "together": "Da amici o colleghi, l'Ariete avvia e la Bilancia negozia. È una squadra efficace per tutto ciò che richiede sia iniziativa sia capacità di trattare con le persone, a patto di condividere i meriti."
+  },
+  "aries-scorpio": {
+    "intro": "Ariete e Scorpione distano cinque segni, un quinconce, un aspetto che l'astrologia legge come scomodo. Eppure condividono un governatore: nell'astrologia tradizionale entrambi appartengono a Marte (l'astrologia moderna aggiunge Plutone per lo Scorpione). L'Ariete mostra Marte apertamente, come fuoco e azione; lo Scorpione lo tiene sotto la superficie, come acqua e determinazione.",
+    "works": [
+      "Entrambi sono coraggiosi, intensi e non si arrendono.",
+      "Ciascuno rispetta la forza dell'altro, e questo crea una forte attrazione.",
+      "L'Ariete porta apertura allo Scorpione, lo Scorpione porta profondità all'Ariete."
+    ],
+    "friction": [
+      "L'Ariete dice tutto subito; lo Scorpione rivela poco e nota tutto.",
+      "Entrambi possono diventare gelosi o combattivi quando si sentono sfidati.",
+      "L'Ariete dimentica presto una lite, lo Scorpione la ricorda."
+    ],
+    "love": "In amore la tradizione descrive un'intesa magnetica, intensa e a volte tempestosa. La passione raramente è il problema; la fiducia sì. La coppia dura quando l'Ariete impara la discrezione e lo Scorpione impara a dire ciò che prova prima che si accumuli.",
+    "together": "Da colleghi possono essere formidabili: l'Ariete affronta il problema di petto, lo Scorpione indaga e trova il punto debole. Da amici hanno bisogno di sincerità e rispetto della privacy reciproca."
+  },
+  "aries-sagittarius": {
+    "intro": "Ariete e Sagittario distano quattro segni, un trigono, l'aspetto dell'armonia naturale, e sono entrambi segni di fuoco. L'Ariete è cardinale, governato da Marte, e ama iniziare; il Sagittario è mobile, governato da Giove, e ama esplorare. L'astrologia vede in loro due spiriti liberi che incoraggiano l'audacia reciproca.",
+    "works": [
+      "Entrambi amano la libertà, i viaggi, lo sport e le esperienze nuove.",
+      "Sono schietti tra loro e raramente si offendono per la sincerità.",
+      "L'ottimismo del Sagittario e la grinta dell'Ariete fanno avanzare la coppia."
+    ],
+    "friction": [
+      "A nessuno dei due piace la routine, quindi le responsabilità quotidiane rischiano di essere evitate.",
+      "Entrambi possono parlare senza pensare e ferirsi senza volerlo.",
+      "L'impegno può sembrare una gabbia a tutti e due, quindi va discusso apertamente."
+    ],
+    "love": "In amore la tradizione vede un'intesa avventurosa, allegra e sincera. La relazione vive di progetti comuni e di spazio per ciascuno. Si approfondisce quando entrambi trasformano parte del loro entusiasmo in un impegno costante.",
+    "together": "Da amici sono compagni di viaggio ideali; da colleghi portano visione ed energia, ma serve qualcuno di paziente per le pratiche."
+  },
+  "aries-capricorn": {
+    "intro": "Ariete e Capricorno distano tre segni, una quadratura, l'aspetto della tensione e della spinta. Sono entrambi segni cardinali, leader nati. L'Ariete è fuoco, governato da Marte, e vuole risultati rapidi; il Capricorno è terra, governato da Saturno, e costruisce per il lungo periodo. L'astrologia vede due ambiziosi con orologi molto diversi.",
+    "works": [
+      "Entrambi sono ambiziosi e rispettano il lavoro duro e i risultati.",
+      "Il Capricorno dà all'energia dell'Ariete struttura e un piano a lungo termine.",
+      "L'Ariete dà al Capricorno il coraggio di rischiare ogni tanto."
+    ],
+    "friction": [
+      "L'Ariete trova il Capricorno troppo prudente; il Capricorno trova l'Ariete troppo impulsivo.",
+      "Entrambi vogliono comandare e non amano ricevere ordini.",
+      "Il riserbo del Capricorno può sembrare freddo all'Ariete, e gli scatti dell'Ariete turbano il Capricorno."
+    ],
+    "love": "In amore la tradizione descrive un'intesa che cresce piano ma è esigente. Di solito il rispetto arriva prima del calore. Funziona quando l'Ariete apprezza l'affidabilità del Capricorno e il Capricorno mostra l'affetto che spesso tiene per sé.",
+    "together": "Sul lavoro possono essere una coppia potente se i ruoli sono chiari: l'Ariete spinge avanti e apre nuove strade, il Capricorno pianifica, gestisce le risorse e rende duraturi i risultati."
+  },
+  "aries-aquarius": {
+    "intro": "Ariete e Acquario distano due segni, un sestile, l'aspetto che l'astrologia considera facile e collaborativo. Fuoco e aria si alimentano: l'Ariete, governato da Marte, porta grinta; l'Acquario, governato da Saturno nella tradizione e da Urano nell'astrologia moderna, porta idee e indipendenza. Entrambi tengono alla libertà e non sopportano che qualcuno dica loro come vivere.",
+    "works": [
+      "Rispettano l'indipendenza e il bisogno di spazio dell'altro.",
+      "Le idee originali dell'Acquario e il coraggio dell'Ariete fanno accadere il cambiamento.",
+      "Entrambi sono diretti e preferiscono la sincerità alla diplomazia."
+    ],
+    "friction": [
+      "L'Ariete può trovare l'Acquario distaccato; l'Acquario può trovare l'Ariete impulsivo.",
+      "L'Ariete vuole vincere, l'Acquario vuole avere ragione, ed entrambi sanno essere testardi.",
+      "La vicinanza emotiva può arrivare lentamente, perché tutti e due tengono molto alla libertà."
+    ],
+    "love": "In amore la tradizione vede un'intesa stimolante e anticonvenzionale, che somiglia all'amicizia quanto al romanticismo. Dura quando entrambi trovano tempo per l'intimità e l'Acquario mostra i suoi sentimenti, non solo i suoi pensieri.",
+    "together": "Da amici o colleghi sono riformatori naturali: bravi ad avviare progetti nuovi, a sfidare vecchie regole e a coinvolgere gli altri."
+  },
+  "aries-pisces": {
+    "intro": "Ariete e Pesci sono vicini al punto in cui lo zodiaco ricomincia, a un segno di distanza: un semisestile. I Pesci chiudono lo zodiaco e l'Ariete lo riapre. Il fuoco incontra l'acqua, Marte incontra Giove (Nettuno nell'astrologia moderna). L'Ariete è diretto e pratico nei desideri; i Pesci sono sensibili e fantasiosi.",
+    "works": [
+      "L'Ariete protegge i Pesci, e i Pesci danno all'Ariete dolcezza e comprensione.",
+      "La fantasia dei Pesci e l'energia dell'Ariete possono trasformare i sogni in azione.",
+      "Entrambi sanno essere generosi e idealisti con chi amano."
+    ],
+    "friction": [
+      "La franchezza dell'Ariete può ferire i Pesci, che raramente lo dicono apertamente.",
+      "Il modo indiretto dei Pesci può frustrare l'Ariete, che vuole risposte chiare.",
+      "L'Ariete guarda già al prossimo obiettivo mentre i Pesci hanno bisogno di tempo per sentire e riflettere."
+    ],
+    "love": "In amore la tradizione vede un'intesa tenera ma squilibrata: l'Ariete protettore, i Pesci romantici. Funziona quando l'Ariete rallenta per ascoltare e i Pesci imparano a dire chiaramente cosa vogliono.",
+    "together": "Da amici o colleghi si completano nel lavoro creativo: i Pesci portano intuizione e visione, l'Ariete la spinta per realizzarle."
+  },
+  "taurus-taurus": {
+    "intro": "Due Toro condividono lo stesso segno: una congiunzione di terra, Venere ed energia fissa. Il Toro è il segno della primavera piena, legato al comfort, alla pazienza, ai sensi e alle cose che durano. Due insieme capiscono senza spiegazioni il bisogno di sicurezza dell'altro e possono costruire qualcosa di molto stabile.",
+    "works": [
+      "Entrambi danno valore alla lealtà, all'affidabilità e alla parola data.",
+      "Amano gli stessi piaceri: buona cucina, musica, natura e una casa accogliente.",
+      "Nessuno dei due ha fretta, quindi le decisioni si prendono con calma e di solito reggono."
+    ],
+    "friction": [
+      "Due segni fissi possono impuntarsi, e nessuno vuole cedere per primo.",
+      "L'abitudine può diventare monotonia, perché nessuno dei due cerca il cambiamento.",
+      "La possessività, per soldi, tempo o l'uno per l'altro, può raddoppiare."
+    ],
+    "love": "In amore la tradizione vede un'intesa sensuale, fedele e profondamente rassicurante. La relazione cresce piano e dura. Il rischio è la stasi: aiuta che uno dei due proponga ogni tanto qualcosa di nuovo e che entrambi imparino a cedere in una discussione.",
+    "together": "Da amici o colleghi sono affidabili e pazienti, ideali per progetti lunghi, finanze e tutto ciò che richiede mani salde più che cambi rapidi."
+  },
+  "taurus-gemini": {
+    "intro": "Toro e Gemelli sono vicini, a un segno di distanza: un semisestile. La terra incontra l'aria, il fisso incontra il mobile, Venere incontra Mercurio. Il Toro ama ciò che è solido e collaudato; i Gemelli amano ciò che è nuovo e interessante. A prima vista l'astrologia vede poco in comune, ma ognuno può offrire ciò che manca all'altro.",
+    "works": [
+      "I Gemelli portano nella vita del Toro conversazione, umorismo e idee fresche.",
+      "Il Toro dà ai Gemelli calma e un senso di stabilità.",
+      "Venere e Mercurio insieme favoriscono fascino, gusto e buona compagnia."
+    ],
+    "friction": [
+      "L'irrequietezza dei Gemelli può far sentire insicuro il Toro.",
+      "Le abitudini del Toro possono annoiare i Gemelli.",
+      "Il Toro decide piano e non cambia; i Gemelli cambiano idea spesso."
+    ],
+    "love": "In amore la tradizione descrive un'intesa di contrasti: il Toro vuole vicinanza fisica e costanza, i Gemelli varietà e intesa mentale. Funziona quando il Toro accetta un po' di imprevedibilità e i Gemelli dimostrano di essere affidabili.",
+    "together": "Da colleghi possono completarsi bene: i Gemelli si occupano di comunicazione e idee, il Toro di budget e di portare a termine il lavoro."
   },
   "taurus-cancer": {
     "intro": "Toro e Cancro distano due segni, un sestile, ed entrambi appartengono agli elementi ricettivi: il Toro è terra, governato da Venere, il Cancro è acqua, governato dalla Luna. L'astrologia li descrive come una delle coppie più casalinghe dello zodiaco. Entrambi danno valore a sicurezza, comodità e lealtà, ed entrambi sono più felici con una base stabile a cui tornare.",
@@ -29,6 +224,456 @@
     "love": "In amore la tradizione vede un legame che cresce lentamente e dura. Il Toro rassicura il Cancro semplicemente con la sua costanza, e il Cancro dà al Toro la tenerezza che raramente chiede. Il compito principale è parlare quando qualcosa fa male invece di chiudersi: il Cancro nel suo guscio, il Toro nel silenzio.",
     "together": "Da amici o colleghi sono affidabili e di supporto, una buona coppia per tutto ciò che richiede cura e pazienza, anche se può servire qualcun altro che spinga verso il cambiamento."
   },
+  "taurus-leo": {
+    "intro": "Toro e Leone distano tre segni, una quadratura, e sono entrambi segni fissi: leali, determinati e difficili da smuovere. Il Toro è terra, governato da Venere; il Leone è fuoco, governato dal Sole. Entrambi amano il comfort, la bellezza e un po' di lusso, ma il Toro cerca sicurezza e il Leone riconoscimento, e nessuno dei due cede facilmente.",
+    "works": [
+      "Entrambi sono leali e generosi una volta presi gli impegni.",
+      "Condividono l'amore per la qualità, il piacere e una bella casa.",
+      "Sono affidabili: ciò che promettono, di solito lo fanno."
+    ],
+    "friction": [
+      "Due segni fissi possono trasformare un disaccordo in un lungo braccio di ferro.",
+      "Il Leone vuole attenzione e grandi gesti; il Toro preferisce un comfort tranquillo.",
+      "Il Leone spende per impressionare, il Toro risparmia per sentirsi al sicuro."
+    ],
+    "love": "In amore la tradizione vede forte attrazione e volontà forti. Il calore del Leone e la sensualità del Toro stanno bene insieme. La coppia dura quando il Toro offre ammirazione e il Leone stabilità, e quando entrambi imparano a cedere prima che entri in gioco l'orgoglio.",
+    "together": "Sul lavoro sono tenaci e possono costruire qualcosa di solido, purché decidano presto chi decide cosa."
+  },
+  "taurus-virgo": {
+    "intro": "Toro e Vergine distano quattro segni, un trigono, e sono entrambi segni di terra. Il Toro, governato da Venere, è fisso e costante; la Vergine, governata da Mercurio, è mobile e attenta ai dettagli. L'astrologia la considera una delle coppie più pratiche e serene: entrambi preferiscono i risultati concreti alle grandi parole.",
+    "works": [
+      "Condividono una visione pratica e concreta e danno valore al lavoro.",
+      "La cura dei dettagli della Vergine e la pazienza del Toro formano una squadra affidabile.",
+      "Entrambi dimostrano amore con i fatti: aiuto, attenzione e promesse mantenute."
+    ],
+    "friction": [
+      "La tendenza della Vergine a preoccuparsi e criticare può stancare il Toro.",
+      "La lentezza o la testardaggine del Toro può frustrare il desiderio della Vergine di migliorare le cose.",
+      "Entrambi possono essere riservati, e i sentimenti restano non detti."
+    ],
+    "love": "In amore la tradizione vede un'intesa tranquilla, leale e duratura. La passione cresce gradualmente dalla fiducia. Si approfondisce quando entrambi lasciano spazio alla spontaneità e dicono a voce le cose affettuose invece di limitarsi a dimostrarle.",
+    "together": "Da colleghi sono eccellenti nel gestire le cose: organizzati, attenti al denaro e affidabili. Da amici sono leali per tutta la vita."
+  },
+  "taurus-libra": {
+    "intro": "Toro e Bilancia distano cinque segni, un quinconce, un aspetto che l'astrologia definisce scomodo. Eppure condividono un governatore, Venere. Il Toro ne esprime il lato terreno: comfort, sensi, beni materiali. La Bilancia ne esprime il lato aereo: armonia, bellezza, relazioni. Entrambi amano le cose belle, ma intendono cose diverse.",
+    "works": [
+      "Condividono l'amore per l'arte, la musica, la buona cucina e gli ambienti piacevoli.",
+      "Entrambi detestano i conflitti e preferiscono una vita serena.",
+      "La grazia sociale della Bilancia e la costanza del Toro possono creare una casa elegante."
+    ],
+    "friction": [
+      "L'indecisione della Bilancia può frustrare il Toro, che vuole risposte chiare.",
+      "La testardaggine del Toro può scontrarsi con il desiderio di compromesso della Bilancia.",
+      "La Bilancia ha bisogno di una vita sociale intensa; il Toro preferisce casa."
+    ],
+    "love": "In amore la tradizione descrive un'intesa romantica e raffinata, ma non senza sforzo. A entrambi piacciono il corteggiamento e l'affetto. La coppia funziona quando il Toro entra ogni tanto nel mondo sociale della Bilancia e la Bilancia offre al Toro la costanza di cui ha bisogno.",
+    "together": "Da amici condividono il buon gusto e amano i bei luoghi; da colleghi lavorano bene nel design, nell'ospitalità o dove contano qualità e persone."
+  },
+  "taurus-scorpio": {
+    "intro": "Toro e Scorpione si trovano uno di fronte all'altro sulla ruota: un'opposizione. Sono entrambi segni fissi, e i loro elementi, terra e acqua, si completano. Il Toro è governato da Venere, lo Scorpione da Marte (Plutone nell'astrologia moderna). L'astrologia vede qui una forte attrazione tra comfort e intensità, il visibile e il nascosto.",
+    "works": [
+      "Entrambi sono leali, determinati e fedeli una volta scelta una persona.",
+      "L'attrazione fisica ed emotiva è, per tradizione, molto forte.",
+      "Il Toro dà stabilità allo Scorpione, lo Scorpione dà profondità emotiva al Toro."
+    ],
+    "friction": [
+      "Due segni fissi: quando non sono d'accordo, nessuno si muove.",
+      "Entrambi possono essere possessivi e gelosi.",
+      "Il Toro vuole semplicità; lo Scorpione vuole capire cosa c'è sotto."
+    ],
+    "love": "In amore la tradizione vede una delle opposizioni più magnetiche: sensuale, intensa e leale. La sfida è il controllo. Funziona quando entrambi si fidano abbastanza da rinunciare a dire l'ultima parola.",
+    "together": "Da colleghi uniscono la pazienza del Toro e la strategia dello Scorpione, adatte alla finanza e alle indagini lunghe. Da amici sono molto leali ma perdonano lentamente."
+  },
+  "taurus-sagittarius": {
+    "intro": "Toro e Sagittario distano cinque segni, un quinconce, che l'astrologia legge come un angolo scomodo. La terra incontra il fuoco, il fisso incontra il mobile: il Toro, governato da Venere, vuole radici; il Sagittario, governato da Giove, vuole orizzonti. Entrambi amano i piaceri della vita, ma uno li preferisce a casa e l'altro in viaggio.",
+    "works": [
+      "Entrambi apprezzano il buon cibo, la natura e i piaceri semplici.",
+      "Il Sagittario porta ottimismo e avventura, il Toro stabilità.",
+      "La generosità di Giove e il calore di Venere creano un clima rilassato."
+    ],
+    "friction": [
+      "Il bisogno di libertà del Sagittario può far sentire insicuro il Toro.",
+      "Le abitudini del Toro possono sembrare limitanti al Sagittario.",
+      "Il Sagittario spende in esperienze, il Toro in sicurezza."
+    ],
+    "love": "In amore la tradizione vede un'attrazione tra opposti per ritmo e priorità. Funziona quando il Toro lascia il Sagittario libero di girare e il Sagittario torna a casa in modo affidabile, così libertà e sicurezza hanno entrambe il loro posto.",
+    "together": "Da amici amano la natura, viaggi organizzati con i tempi del Toro e lunghe cene. Sul lavoro il Sagittario vede le opportunità e il Toro le rende concrete."
+  },
+  "taurus-capricorn": {
+    "intro": "Toro e Capricorno distano quattro segni, un trigono, e sono entrambi segni di terra. Il Toro, governato da Venere, si gode ciò che ha costruito; il Capricorno, governato da Saturno, continua a salire. L'astrologia vede una delle coppie più solide dello zodiaco: paziente, ambiziosa e leale, con valori comuni sul lavoro e sulla sicurezza.",
+    "works": [
+      "Condividono obiettivi a lungo termine e un approccio prudente al denaro.",
+      "Entrambi sono affidabili e prendono sul serio gli impegni.",
+      "Il Toro addolcisce la serietà del Capricorno con calore e piacere."
+    ],
+    "friction": [
+      "La vita può diventare tutta lavoro e poco svago.",
+      "Entrambi sono testardi e possono evitare i discorsi emotivi.",
+      "L'ambizione del Capricorno può far sentire il Toro secondo al lavoro."
+    ],
+    "love": "In amore la tradizione descrive un'intesa lenta, costante e duratura, basata sulla fiducia. Fiorisce quando il Toro porta il Capricorno fuori dall'ufficio e il Capricorno mostra la tenerezza nascosta sotto il riserbo.",
+    "together": "Da colleghi sono una squadra forte negli affari, nella finanza e nel costruire qualsiasi cosa debba durare. Da amici parlano poco e sono molto leali."
+  },
+  "taurus-aquarius": {
+    "intro": "Toro e Acquario distano tre segni, una quadratura, e sono entrambi segni fissi. Il Toro è terra, governato da Venere, e apprezza tradizione e comfort; l'Acquario è aria, governato da Saturno e nell'astrologia moderna da Urano, e apprezza idee e indipendenza. L'astrologia vede due persone molto determinate che vogliono cose diverse dalla vita.",
+    "works": [
+      "Entrambi sono leali verso le persone e i principi che scelgono.",
+      "L'Acquario porta nuove prospettive; il Toro senso pratico.",
+      "Sono coerenti, quindi sanno sempre a che punto sono l'uno con l'altro."
+    ],
+    "friction": [
+      "Due segni fissi possono discutere senza che nessuno ceda.",
+      "Il Toro vuole vicinanza e abitudini; l'Acquario spazio e novità.",
+      "L'Acquario può sembrare distaccato al Toro; il Toro troppo convenzionale all'Acquario."
+    ],
+    "love": "In amore è tradizionalmente una delle combinazioni più difficili, ma non impossibile. Funziona quando il Toro concede libertà all'Acquario senza sentirsi minacciato e l'Acquario offre al Toro affidabilità e calore.",
+    "together": "Sul lavoro possono ottenere molto se si dividono i ruoli: l'Acquario progetta l'idea nuova e il Toro la fa funzionare nella pratica."
+  },
+  "taurus-pisces": {
+    "intro": "Toro e Pesci distano due segni, un sestile, l'aspetto della collaborazione facile. Terra e acqua si nutrono a vicenda: il Toro, governato da Venere, è costante e sensuale; i Pesci, governati da Giove (Nettuno nell'astrologia moderna), sono fantasiosi e teneri. L'astrologia vede una coppia dolce, romantica e di sostegno reciproco.",
+    "works": [
+      "Il Toro offre ai Pesci sicurezza; i Pesci offrono al Toro fantasia e tenerezza.",
+      "Entrambi sono gentili, pazienti e amano l'arte, la musica e la natura.",
+      "Raramente competono, quindi c'è spazio perché ciascuno sia se stesso."
+    ],
+    "friction": [
+      "Gli umori mutevoli dei Pesci possono confondere il Toro.",
+      "Il Toro può essere troppo pratico quando i Pesci hanno bisogno di comprensione.",
+      "Entrambi possono evitare il conflitto finché i problemi crescono."
+    ],
+    "love": "In amore la tradizione vede un'intesa morbida e devota, con tanto affetto. Dura quando i Pesci dicono chiaramente di cosa hanno bisogno e il Toro ascolta senza voler sistemare subito tutto.",
+    "together": "Da amici sono calmi e solidali; da colleghi sono adatti al lavoro creativo in cui i Pesci portano la visione e il Toro la realizza."
+  },
+  "gemini-gemini": {
+    "intro": "Due Gemelli condividono lo stesso segno: una congiunzione di aria, Mercurio ed energia mobile. I Gemelli sono il segno della comunicazione, della curiosità e del cambiamento. Due insieme significano conversazioni infinite, battute condivise e un flusso continuo di progetti. L'astrologia vede una coppia vivace e giovane che raramente si annoia.",
+    "works": [
+      "Capiscono il bisogno reciproco di varietà e stimoli mentali.",
+      "La conversazione non si esaurisce mai e l'umorismo alleggerisce tutto.",
+      "Entrambi si adattano facilmente, quindi i piani cambiano senza drammi."
+    ],
+    "friction": [
+      "Due menti dispersive possono lasciare a metà le faccende pratiche.",
+      "Dei sentimenti si rischia di parlare più che provarli.",
+      "L'irrequietezza di entrambi può rendere difficile un impegno stabile."
+    ],
+    "love": "In amore la tradizione vede un'intesa giocosa, civettuola e amichevole. La relazione è come una lunga conversazione. Si approfondisce quando entrambi rallentano abbastanza da condividere ciò che sentono, non solo ciò che pensano.",
+    "together": "Da amici sono ottima compagnia e pieni di idee; da colleghi eccellono nella comunicazione, nei media o nelle vendite, purché qualcuno tenga d'occhio le scadenze."
+  },
+  "gemini-cancer": {
+    "intro": "Gemelli e Cancro sono vicini, a un segno di distanza: un semisestile. L'aria incontra l'acqua: i Gemelli, governati da Mercurio, pensano e parlano; il Cancro, governato dalla Luna, sente e ricorda. Il Cancro apre l'estate al solstizio, proprio quando finisce la primavera dei Gemelli. L'astrologia vede due lingue diverse che si possono imparare.",
+    "works": [
+      "I Gemelli aiutano il Cancro a mettere in parole i sentimenti.",
+      "Il Cancro dà ai Gemelli una casa calda a cui tornare.",
+      "Entrambi sono curiosi delle persone e amano famiglia e amici."
+    ],
+    "friction": [
+      "Il tono leggero dei Gemelli può sembrare superficiale al sensibile Cancro.",
+      "Gli umori del Cancro e il suo bisogno di rassicurazioni possono stancare i Gemelli.",
+      "I Gemelli amano girare, il Cancro ama il nido."
+    ],
+    "love": "In amore la tradizione vede un'intesa tenera ma squilibrata. Il Cancro vuole sicurezza emotiva e i Gemelli libertà e stimoli. Funziona quando i Gemelli si mostrano costanti e il Cancro lascia loro respiro.",
+    "together": "Da amici o colleghi si completano: i Gemelli curano idee e contatti, il Cancro si occupa delle persone e ricorda ciò che conta per loro."
+  },
+  "gemini-leo": {
+    "intro": "Gemelli e Leone distano due segni, un sestile, l'aspetto della collaborazione facile. L'aria alimenta il fuoco: i Gemelli, governati da Mercurio, portano spirito e idee; il Leone, governato dal Sole, porta calore e presenza. L'astrologia descrive una coppia socievole e giocosa che ama avere un pubblico.",
+    "works": [
+      "Entrambi amano divertirsi, la compagnia e sono generosi con il loro tempo.",
+      "Lo spirito dei Gemelli diverte il Leone; il calore del Leone rassicura i Gemelli.",
+      "Insieme danno energia a qualsiasi gruppo o festa."
+    ],
+    "friction": [
+      "Il Leone vuole lealtà e ammirazione; l'attenzione dei Gemelli vaga.",
+      "I Gemelli prendono in giro, e l'orgoglio del Leone può non gradire.",
+      "Il Leone è fisso e vuole un piano; i Gemelli sono mobili e lo cambiano."
+    ],
+    "love": "In amore la tradizione vede un'intesa allegra, romantica e vivace. Il Leone dà calore ai Gemelli e i Gemelli tengono il Leone di buon umore. Dura quando i Gemelli mostrano apertamente la loro ammirazione e il Leone concede loro libertà.",
+    "together": "Da colleghi eccellono nel lavoro creativo e a contatto con il pubblico: i Gemelli scrivono e parlano, il Leone guida e si esibisce."
+  },
+  "gemini-virgo": {
+    "intro": "Gemelli e Vergine distano tre segni, una quadratura, eppure hanno lo stesso governatore, Mercurio. Sono entrambi segni mobili, adattabili e analitici. I Gemelli usano Mercurio per collegare idee e persone (aria); la Vergine per analizzare e migliorare (terra). L'astrologia vede due menti rapide che ragionano in modi molto diversi.",
+    "works": [
+      "Entrambi sono intelligenti, curiosi e amano discutere di idee.",
+      "La Vergine aiuta i Gemelli a concentrarsi; i Gemelli aiutano la Vergine a sciogliersi.",
+      "Da segni mobili, sanno adattarsi quando serve."
+    ],
+    "friction": [
+      "La precisione della Vergine può sembrare pignoleria ai Gemelli.",
+      "Lo stile dispersivo dei Gemelli può sembrare negligente alla Vergine.",
+      "Entrambi rimuginano e si preoccupano, alimentando il nervosismo reciproco."
+    ],
+    "love": "In amore la tradizione vede un'intesa mentalmente stimolante ma a volte ansiosa. Il legame nasce nella testa. Cresce quando mettono da parte l'analisi e lasciano spazio all'affetto e al relax.",
+    "together": "Sul lavoro sono una squadra forte per tutto ciò che riguarda l'informazione: i Gemelli raccolgono e comunicano, la Vergine verifica e organizza."
+  },
+  "gemini-libra": {
+    "intro": "Gemelli e Bilancia distano quattro segni, un trigono, e sono entrambi segni d'aria. I Gemelli, governati da Mercurio, sono mobili e curiosi; la Bilancia, governata da Venere, è cardinale e cerca armonia. L'astrologia vede una coppia facile, socievole ed elegante che vive di conversazione, cultura e compagnia.",
+    "works": [
+      "Condividono l'amore per le idee, la conversazione e la vita sociale.",
+      "Entrambi sono garbati, leggeri e non amano le scenate.",
+      "La Bilancia porta fascino ed equilibrio; i Gemelli spirito e varietà."
+    ],
+    "friction": [
+      "Entrambi possono evitare le decisioni difficili e le emozioni pesanti.",
+      "L'irrequietezza dei Gemelli e l'indecisione della Bilancia possono bloccare i piani.",
+      "Le questioni pratiche rischiano di passare in secondo piano rispetto al divertimento."
+    ],
+    "love": "In amore la tradizione vede un'intesa romantica, civettuola e armoniosa. Si conquistano facilmente. La relazione si approfondisce quando affrontano insieme i problemi veri invece di appianarli.",
+    "together": "Da amici sono una compagnia splendida; da colleghi brillano nella comunicazione, nel design, nella diplomazia e negli eventi."
+  },
+  "gemini-scorpio": {
+    "intro": "Gemelli e Scorpione distano cinque segni, un quinconce, un aspetto che l'astrologia legge come scomodo. L'aria incontra l'acqua, il mobile incontra il fisso: i Gemelli, governati da Mercurio, vogliono sapere un po' di tutto; lo Scorpione, governato da Marte e nell'astrologia moderna da Plutone, vuole sapere tutto di una cosa sola.",
+    "works": [
+      "Entrambi sono osservatori acuti e curiosi di ciò che muove le persone.",
+      "Lo Scorpione dà profondità alla curiosità dei Gemelli.",
+      "I Gemelli portano leggerezza e umorismo all'intensità dello Scorpione."
+    ],
+    "friction": [
+      "Lo Scorpione vuole impegno e profondità; i Gemelli libertà e varietà.",
+      "La civetteria dei Gemelli può scatenare la gelosia dello Scorpione.",
+      "Lo Scorpione custodisce segreti, i Gemelli diffondono notizie: ne può nascere sfiducia."
+    ],
+    "love": "In amore la tradizione vede un'intesa affascinante ma difficile. La curiosità è reciproca e l'attrazione può essere forte. Funziona quando i Gemelli si dimostrano leali e lo Scorpione impara a fidarsi senza controllare.",
+    "together": "Da colleghi possono essere efficaci nella ricerca, nel giornalismo o nelle indagini: i Gemelli fanno molte domande, lo Scorpione approfondisce quella giusta."
+  },
+  "gemini-sagittarius": {
+    "intro": "Gemelli e Sagittario si trovano uno di fronte all'altro sulla ruota, un'opposizione, e sono entrambi segni mobili. Aria e fuoco si completano. I Gemelli, governati da Mercurio, raccolgono fatti e dettagli; il Sagittario, governato da Giove, cerca il senso e il quadro generale. L'astrologia vede due viaggiatori curiosi l'uno di fronte all'altro.",
+    "works": [
+      "Entrambi amano imparare, viaggiare, ridere e la libertà.",
+      "I Gemelli portano i dettagli, il Sagittario la visione.",
+      "Nessuno dei due è possessivo, quindi entrambi si sentono liberi nella relazione."
+    ],
+    "friction": [
+      "Entrambi possono essere irrequieti ed evitare l'impegno.",
+      "Il Sagittario può essere brusco e predicatore; i Gemelli superficiali e incostanti.",
+      "Le questioni pratiche possono essere trascurate per la prossima avventura."
+    ],
+    "love": "In amore la tradizione descrive un'intesa vivace, avventurosa e piena di umorismo: opposti a cui piacciono le stesse cose. Dura quando entrambi scelgono liberamente l'impegno e continuano a esplorare insieme.",
+    "together": "Da amici sono compagni ideali per viaggi e discussioni; da colleghi sono adatti all'insegnamento, all'editoria e a tutto ciò che è internazionale."
+  },
+  "gemini-capricorn": {
+    "intro": "Gemelli e Capricorno distano cinque segni, un quinconce, che l'astrologia legge come scomodo. L'aria incontra la terra: i Gemelli, governati da Mercurio, sono mobili, giocosi e rapidi; il Capricorno, governato da Saturno, è cardinale, serio e paziente. Sembrano vivere a velocità diverse, ma ognuno può insegnare all'altro qualcosa di utile.",
+    "works": [
+      "Il Capricorno dà ai Gemelli struttura e direzione.",
+      "I Gemelli portano al Capricorno leggerezza, umorismo e nuovi contatti.",
+      "Entrambi sono intelligenti e possono rispettare le capacità dell'altro."
+    ],
+    "friction": [
+      "Il Capricorno può trovare i Gemelli inaffidabili; i Gemelli possono trovare il Capricorno rigido.",
+      "I Gemelli vogliono varietà subito; il Capricorno pianifica per dopo.",
+      "Il riserbo del Capricorno e la parlantina dei Gemelli possono fraintendersi."
+    ],
+    "love": "In amore la tradizione vede un'intesa lenta e insolita che richiede impegno. Funziona quando i Gemelli dimostrano costanza e il Capricorno si rilassa abbastanza da godersi il momento e ridere.",
+    "together": "Sul lavoro possono completarsi: i Gemelli creano relazioni e comunicano, il Capricorno gestisce e consegna. Da amici serve pazienza per i ritmi dell'altro."
+  },
+  "gemini-aquarius": {
+    "intro": "Gemelli e Acquario distano quattro segni, un trigono, e sono entrambi segni d'aria. I Gemelli, governati da Mercurio, sono mobili e curiosi; l'Acquario, governato da Saturno e nell'astrologia moderna da Urano, è fisso e originale. L'astrologia vede un incontro di menti: inventivo, indipendente e pieno di idee.",
+    "works": [
+      "Condividono la curiosità intellettuale e l'amore per le idee insolite.",
+      "Entrambi tengono alla libertà e si lasciano spazio.",
+      "L'amicizia è il cuore del legame."
+    ],
+    "friction": [
+      "Entrambi possono essere distaccati ed evitare i temi emotivi.",
+      "Le opinioni ferme dell'Acquario possono scontrarsi con la mutevolezza dei Gemelli.",
+      "Le praticità quotidiane rischiano di essere ignorate."
+    ],
+    "love": "In amore la tradizione vede un'intesa stimolante, amichevole e anticonvenzionale. Il romanticismo nasce dalla conversazione. Si approfondisce quando entrambi si permettono di aprirsi emotivamente, non solo intellettualmente.",
+    "together": "Da amici o colleghi sono inventivi e progressisti, ottimi nella tecnologia, nella scienza, nei media e in tutto ciò che è nuovo."
+  },
+  "gemini-pisces": {
+    "intro": "Gemelli e Pesci distano tre segni, una quadratura, e sono entrambi segni mobili, adattabili e mutevoli. I Gemelli sono aria, governati da Mercurio, e ragionano con logica e parole; i Pesci sono acqua, governati da Giove e nell'astrologia moderna da Nettuno, e procedono per sentimento e intuito. L'astrologia vede due sognatori che parlano lingue diverse.",
+    "works": [
+      "Entrambi sono fantasiosi, flessibili e aperti alle idee nuove.",
+      "I Gemelli aiutano i Pesci a esprimersi; i Pesci insegnano ai Gemelli l'empatia.",
+      "Nessuno dei due è rigido, quindi si adattano facilmente l'uno all'altro."
+    ],
+    "friction": [
+      "La logica dei Gemelli può sembrare fredda ai Pesci.",
+      "Gli umori dei Pesci possono confondere i Gemelli.",
+      "Con due segni mutevoli, piani e promesse rischiano di sfumare."
+    ],
+    "love": "In amore la tradizione vede un'intesa romantica ma instabile. Ci sono fascino e creatività veri. Funziona quando entrambi si impegnano alla chiarezza: i Gemelli sui sentimenti, i Pesci sulle questioni pratiche.",
+    "together": "Da colleghi sono adatti ai campi creativi come scrittura, musica o cinema, purché qualcun altro gestisca il calendario."
+  },
+  "cancer-cancer": {
+    "intro": "Due Cancro condividono lo stesso segno: una congiunzione di acqua, Luna ed energia cardinale. Il Cancro apre l'estate al solstizio ed è il segno della casa, della famiglia, della memoria e della cura. Due insieme capiscono i sentimenti dell'altro quasi senza parole, e vogliono la stessa cosa: un posto caldo e sicuro a cui appartenere.",
+    "works": [
+      "Profonda comprensione emotiva: ciascuno percepisce ciò che prova l'altro.",
+      "Entrambi tengono alla casa, alla famiglia e alle tradizioni.",
+      "Si prendono cura l'uno dell'altro con generosità e lealtà."
+    ],
+    "friction": [
+      "Gli umori si amplificano a vicenda, soprattutto nelle giornate no.",
+      "Entrambi possono chiudersi quando sono feriti invece di dire cosa non va.",
+      "Due segni protettivi possono diventare iperprotettivi tra loro o con i figli."
+    ],
+    "love": "In amore la tradizione vede un'intesa tenera, devota e premurosa. La relazione è come una casa. Resta sana quando entrambi parlano apertamente delle ferite e si incoraggiano a uscire dalla zona di comfort.",
+    "together": "Da amici sono leali e premurosi; da colleghi creano un clima di sostegno e sono adatti alla cura, all'ospitalità e alle imprese di famiglia."
+  },
+  "cancer-leo": {
+    "intro": "Cancro e Leone sono vicini, a un segno di distanza: un semisestile. Sono governati dai due luminari dell'astrologia, la Luna e il Sole. L'acqua incontra il fuoco: il Cancro è cardinale e protettivo; il Leone è fisso ed espansivo. L'astrologia vede una coppia generosa di cuore da entrambe le parti, con modi diversi di mostrarlo.",
+    "works": [
+      "Entrambi sono leali, affettuosi e devoti alla famiglia.",
+      "La sicurezza del Leone rassicura il Cancro; le cure del Cancro fanno sentire apprezzato il Leone.",
+      "Luna e Sole si completano: sentimento privato e calore pubblico."
+    ],
+    "friction": [
+      "Il Leone vuole la ribalta; il Cancro preferisce la riservatezza.",
+      "La sensibilità del Cancro può sembrare una critica all'orgoglio del Leone.",
+      "Entrambi possono tenere il broncio quando non si sentono apprezzati."
+    ],
+    "love": "In amore la tradizione vede un'intesa romantica e affettuosa in cui ciascuno ha bisogno di sentirsi speciale. Funziona quando il Leone mostra tenerezza, non solo grandi gesti, e il Cancro offre al Leone un'ammirazione aperta.",
+    "together": "Da colleghi uniscono la leadership del Leone e la cura del Cancro per le persone; da amici sono padroni di casa generosi."
+  },
+  "cancer-virgo": {
+    "intro": "Cancro e Vergine distano due segni, un sestile, l'aspetto della collaborazione facile. Acqua e terra si nutrono: il Cancro, governato dalla Luna, offre cura emotiva; la Vergine, governata da Mercurio, aiuto pratico. L'astrologia vede una coppia modesta, disponibile e premurosa.",
+    "works": [
+      "Entrambi si prendono cura degli altri: il Cancro con il cuore, la Vergine con i fatti.",
+      "Danno valore alla sicurezza, all'ordine e a una casa ben tenuta.",
+      "Sono leali, attenti e affidabili."
+    ],
+    "friction": [
+      "Le critiche della Vergine possono ferire il Cancro.",
+      "Gli umori del Cancro possono sembrare irrazionali alla Vergine.",
+      "Entrambi si preoccupano, e due ansiosi possono alimentarsi a vicenda."
+    ],
+    "love": "In amore la tradizione vede un'intesa dolce e leale che cresce con piccoli gesti quotidiani. Si approfondisce quando la Vergine mostra apertamente il suo calore e il Cancro apprezza il modo pratico in cui la Vergine ama.",
+    "together": "Da colleghi sono eccellenti nella sanità, nell'assistenza e in ogni servizio in cui contano sia le persone sia i dettagli."
+  },
+  "cancer-libra": {
+    "intro": "Cancro e Bilancia distano tre segni, una quadratura, e sono entrambi segni cardinali che amano dare il tono. Il Cancro è acqua, governato dalla Luna, e cerca sicurezza emotiva; la Bilancia è aria, governata da Venere, e cerca armonia ed equilibrio. L'astrologia vede due persone che vogliono la pace ma la intendono in modo diverso.",
+    "works": [
+      "Entrambi tengono alle relazioni, al comfort e a una casa piacevole.",
+      "Sono premurosi e non amano i conflitti aperti.",
+      "Il tatto della Bilancia e il calore del Cancro creano un'atmosfera accogliente."
+    ],
+    "friction": [
+      "Il Cancro vuole profondità emotiva; la Bilancia preferisce mantenere le cose leggere ed eque.",
+      "La socievolezza della Bilancia può far sentire trascurato il Cancro.",
+      "Entrambi possono evitare i problemi invece di affrontarli."
+    ],
+    "love": "In amore la tradizione vede un'intesa romantica ma delicata. Sono gentili tra loro ma possono evitare i discorsi difficili. Funziona quando il Cancro dice ciò che prova e la Bilancia si confronta con le emozioni, non solo con l'idea di giustizia.",
+    "together": "Da colleghi sono adatti ai lavori a contatto con le persone: la Bilancia negozia e presenta, il Cancro ascolta e si prende cura."
+  },
+  "cancer-scorpio": {
+    "intro": "Cancro e Scorpione distano quattro segni, un trigono, e sono entrambi segni d'acqua. Il Cancro, governato dalla Luna, è cardinale e premuroso; lo Scorpione, governato da Marte e nell'astrologia moderna da Plutone, è fisso e intenso. L'astrologia la considera una delle coppie emotivamente più profonde: entrambi sentono molto e mettono la lealtà sopra ogni cosa.",
+    "works": [
+      "Profonda comprensione emotiva e lealtà.",
+      "Lo Scorpione protegge il Cancro; il Cancro offre allo Scorpione un luogo sicuro in cui aprirsi.",
+      "Entrambi sono intuitivi e colgono ciò che non viene detto."
+    ],
+    "friction": [
+      "Entrambi possono essere gelosi e possessivi.",
+      "Quando è ferito il Cancro si ritira e lo Scorpione contrattacca.",
+      "Rancori e vecchie ferite possono riaffiorare."
+    ],
+    "love": "In amore la tradizione vede un'intesa intensa, devota e protettiva. Il legame può essere fortissimo. Dura quando entrambi parlano apertamente delle loro paure invece di mettersi alla prova a vicenda.",
+    "together": "Da amici sono lealissimi; da colleghi sono intuitivi e tenaci, adatti alla psicologia, alla ricerca o alla cura."
+  },
+  "cancer-sagittarius": {
+    "intro": "Cancro e Sagittario distano cinque segni, un quinconce, un aspetto che l'astrologia legge come scomodo. L'acqua incontra il fuoco: il Cancro, governato dalla Luna, è attratto dalla casa e dal passato; il Sagittario, governato da Giove, dalla strada e dal futuro. Guardano la vita da angolazioni molto diverse.",
+    "works": [
+      "L'ottimismo del Sagittario solleva il morale del Cancro.",
+      "Il calore del Cancro dà al Sagittario un posto accogliente a cui tornare.",
+      "Entrambi sanno essere generosi e premurosi a modo loro."
+    ],
+    "friction": [
+      "Il bisogno di libertà del Sagittario può far sentire insicuro il Cancro.",
+      "Il bisogno di vicinanza del Cancro può sembrare soffocante al Sagittario.",
+      "La schiettezza del Sagittario può ferire profondamente il Cancro."
+    ],
+    "love": "In amore la tradizione vede un'intesa insolita che richiede adattamento. Funziona quando il Sagittario si mostra affidabile e delicato e il Cancro accetta che amare non significhi stare sempre insieme.",
+    "together": "Da amici si godono la compagnia a piccole dosi; da colleghi uniscono la visione del Sagittario all'attenzione del Cancro per le persone."
+  },
+  "cancer-capricorn": {
+    "intro": "Cancro e Capricorno si trovano uno di fronte all'altro, un'opposizione, e sono entrambi segni cardinali. Acqua e terra si completano. Il Cancro, governato dalla Luna, rappresenta la casa e le emozioni; il Capricorno, governato da Saturno, la carriera e la responsabilità. L'astrologia vede il classico asse tra vita privata e vita pubblica.",
+    "works": [
+      "Entrambi danno valore alla famiglia, alla tradizione e alla sicurezza.",
+      "Il Capricorno offre struttura; il Cancro cura emotiva.",
+      "Sono leali e prendono sul serio gli impegni."
+    ],
+    "friction": [
+      "Il riserbo del Capricorno può sembrare freddo al Cancro.",
+      "Gli umori del Cancro possono sembrare imprevedibili al Capricorno.",
+      "Lavoro e casa possono contendersi tempo e attenzione."
+    ],
+    "love": "In amore la tradizione vede un'intesa seria, protettiva e duratura: opposti che si completano. Funziona quando il Capricorno mostra i suoi sentimenti e il Cancro rispetta il suo bisogno di realizzarsi.",
+    "together": "Da colleghi possono costruire un'impresa di famiglia o una squadra stabile: il Capricorno gestisce, il Cancro si prende cura delle persone."
+  },
+  "cancer-aquarius": {
+    "intro": "Cancro e Acquario distano cinque segni, un quinconce, un aspetto che l'astrologia legge come scomodo. L'acqua incontra l'aria: il Cancro, governato dalla Luna, si concentra su famiglia e sentimenti; l'Acquario, governato da Saturno e nell'astrologia moderna da Urano, su idee, amici e mondo esterno. All'inizio le loro priorità si toccano poco.",
+    "works": [
+      "Entrambi tengono alle persone: il Cancro a quelle vicine, l'Acquario alla società.",
+      "L'Acquario porta nuove prospettive; il Cancro calore emotivo.",
+      "Ciascuno può imparare molto dalla visione dell'altro."
+    ],
+    "friction": [
+      "L'Acquario può sembrare emotivamente distante al Cancro.",
+      "Il bisogno di vicinanza del Cancro può sembrare opprimente all'Acquario.",
+      "Il Cancro ama la tradizione, l'Acquario il cambiamento."
+    ],
+    "love": "In amore la tradizione vede un'intesa improbabile che richiede pazienza. Funziona quando l'Acquario dimostra cura con la presenza e il Cancro accetta il suo spirito indipendente.",
+    "together": "Da colleghi possono lavorare bene in progetti sociali o di comunità: l'Acquario disegna la visione, il Cancro si occupa delle persone coinvolte."
+  },
+  "cancer-pisces": {
+    "intro": "Cancro e Pesci distano quattro segni, un trigono, e sono entrambi segni d'acqua. Il Cancro, governato dalla Luna, è cardinale e protettivo; i Pesci, governati da Giove e nell'astrologia moderna da Nettuno, sono mobili e fantasiosi. L'astrologia vede una delle coppie più tenere e intuitive dello zodiaco.",
+    "works": [
+      "Profonda comprensione emotiva, spesso senza parole.",
+      "Entrambi sono gentili, romantici e premurosi.",
+      "Il Cancro dà ai Pesci sicurezza; i Pesci danno al Cancro accettazione."
+    ],
+    "friction": [
+      "Entrambi possono essere ipersensibili ed evitare i problemi pratici.",
+      "Due segni emotivi possono perdersi insieme negli umori.",
+      "A nessuno dei due piace lo scontro, quindi le questioni restano irrisolte."
+    ],
+    "love": "In amore la tradizione vede un'intesa dolce, romantica e profondamente premurosa. Dura quando entrambi restano con i piedi per terra e affrontano insieme le questioni pratiche invece di rifugiarsi nei sentimenti.",
+    "together": "Da amici sono compassionevoli e leali; da colleghi sono adatti al lavoro creativo, terapeutico e di cura."
+  },
+  "leo-leo": {
+    "intro": "Due Leone condividono lo stesso segno: una congiunzione di fuoco, Sole ed energia fissa. Il Leone è il segno della piena estate, legato a creatività, orgoglio, generosità e cuore. Due insieme formano una coppia calorosa, teatrale e brillante, ciascuno pronto ad ammirare l'altro purché l'ammirazione sia reciproca.",
+    "works": [
+      "Entrambi sono generosi, di buon cuore e leali.",
+      "Amano insieme il divertimento, le feste e le cose belle della vita.",
+      "Ciascuno capisce il bisogno dell'altro di sentirsi apprezzato."
+    ],
+    "friction": [
+      "Due persone che vogliono entrambe la ribalta.",
+      "L'orgoglio rende difficile ammettere per primi un errore.",
+      "Segni fissi: i disaccordi possono trascinarsi."
+    ],
+    "love": "In amore la tradizione vede un'intesa passionale, affettuosa e teatrale. Funziona benissimo quando si fanno il tifo invece di competere e quando entrambi capiscono che chiedere scusa non è perdere.",
+    "together": "Da amici sono leali e divertenti; da colleghi ispirano gli altri ma devono dividere i meriti in modo equo."
+  },
+  "leo-virgo": {
+    "intro": "Leone e Vergine sono vicini, a un segno di distanza: un semisestile. Il fuoco incontra la terra, il fisso incontra il mobile: il Leone, governato dal Sole, vuole brillare; la Vergine, governata da Mercurio, vuole essere utile. L'astrologia vede una coppia strana ma potenzialmente fruttuosa tra l'artista e il perfezionista.",
+    "works": [
+      "L'attenzione della Vergine ai dettagli sostiene le grandi idee del Leone.",
+      "Il Leone incoraggia la Vergine a essere più sicura e visibile.",
+      "Entrambi lavorano sodo e sono leali una volta presi gli impegni."
+    ],
+    "friction": [
+      "Le critiche della Vergine possono ferire l'orgoglio del Leone.",
+      "L'esuberanza del Leone può sembrare eccessiva alla modesta Vergine.",
+      "Il Leone vuole lodi; la Vergine dimostra amore indicando cosa si può migliorare."
+    ],
+    "love": "In amore la tradizione vede un'intesa squilibrata che può funzionare con attenzione. Il Leone ha bisogno di ammirazione aperta e la Vergine di sentirsi utile. Funziona quando la Vergine loda prima di correggere e il Leone nota la sua devozione silenziosa.",
+    "together": "Sul lavoro si completano bene: il Leone guida e rappresenta, la Vergine pianifica e perfeziona."
+  },
+  "leo-libra": {
+    "intro": "Leone e Bilancia distano due segni, un sestile, l'aspetto della collaborazione facile. Fuoco e aria si alimentano: il Leone, governato dal Sole, porta calore e sicurezza; la Bilancia, governata da Venere, grazia e fascino. L'astrologia vede una coppia elegante, socievole e romantica che ama la bellezza e la buona compagnia.",
+    "works": [
+      "Entrambi amano la bellezza, l'arte, lo stile e la vita sociale.",
+      "La Bilancia ammira la sicurezza del Leone; il Leone si gode il fascino della Bilancia.",
+      "Sono una coppia elegante e generosa con cui stare."
+    ],
+    "friction": [
+      "Il Leone vuole lealtà e attenzione esclusiva; la Bilancia vuole piacere a tutti.",
+      "L'indecisione della Bilancia può frustrare il deciso Leone.",
+      "Entrambi possono spendere molto in lussi."
+    ],
+    "love": "In amore la tradizione vede un'intesa romantica, affettuosa e armoniosa. Amano il corteggiamento e le celebrazioni. Si approfondisce quando la Bilancia è diretta sui suoi bisogni e il Leone ascolta invece di guidare.",
+    "together": "Da colleghi brillano nei ruoli creativi e pubblici: eventi, moda, design e arti."
+  },
   "leo-scorpio": {
     "intro": "Leone e Scorpione distano tre segni, una quadratura, ed entrambi sono segni fissi: il Leone è fuoco, governato dal Sole; lo Scorpione è acqua, governato tradizionalmente da Marte e nell'astrologia moderna anche da Plutone. L'astrologia descrive questa coppia come una delle più intense dello zodiaco. Entrambi sono orgogliosi, leali e determinati, e nessuno dei due cede facilmente.",
     "works": [
@@ -43,5 +688,485 @@
     ],
     "love": "In amore la tradizione vede una forte attrazione e prove impegnative. Il Leone ha bisogno di essere ammirato apertamente, lo Scorpione di potersi fidare completamente. Funziona quando il Leone rispetta il bisogno di riservatezza dello Scorpione e lo Scorpione mostra al Leone il calore che il Leone dà così facilmente a tutti gli altri.",
     "together": "Da amici o colleghi sono una squadra formidabile quando condividono un obiettivo, e rivali testardi quando non succede. Ruoli chiari aiutano."
+  },
+  "leo-sagittarius": {
+    "intro": "Leone e Sagittario distano quattro segni, un trigono, e sono entrambi segni di fuoco. Il Leone, governato dal Sole, è fisso e leale; il Sagittario, governato da Giove, è mobile e avventuroso. L'astrologia descrive una coppia gioiosa, generosa e ottimista, piena di risate.",
+    "works": [
+      "Entrambi sono calorosi, entusiasti e amanti del divertimento.",
+      "Condividono una visione della vita generosa e di cuore.",
+      "L'umorismo del Sagittario e il calore del Leone tengono alto il morale."
+    ],
+    "friction": [
+      "La schiettezza del Sagittario può ferire l'orgoglio del Leone.",
+      "Il Leone vuole lealtà e attenzione; il Sagittario libertà.",
+      "Entrambi possono essere teatrali e troppo sicuri di sé."
+    ],
+    "love": "In amore la tradizione vede un'intesa passionale e giocosa, con tanta avventura. Dura quando il Sagittario dimostra impegno e il Leone gli lascia spazio per esplorare.",
+    "together": "Da amici sono ottimi compagni di viaggio; da colleghi portano ottimismo e visione a ogni progetto."
+  },
+  "leo-capricorn": {
+    "intro": "Leone e Capricorno distano cinque segni, un quinconce, un aspetto che l'astrologia legge come scomodo. Il fuoco incontra la terra: il Leone, governato dal Sole, cerca riconoscimento attraverso presenza e calore; il Capricorno, governato da Saturno, attraverso risultati e prestigio. Entrambi sono ambiziosi, ma con stili molto diversi.",
+    "works": [
+      "Entrambi sono ambiziosi e rispettano il successo.",
+      "Il Capricorno porta disciplina; il Leone carisma.",
+      "Ciascuno è leale e responsabile a modo suo."
+    ],
+    "friction": [
+      "Il Leone può trovare il Capricorno troppo serio; il Capricorno può trovare il Leone stravagante.",
+      "Il Leone vuole affetto esplicito, il Capricorno è riservato.",
+      "Entrambi vogliono comandare."
+    ],
+    "love": "In amore la tradizione vede un'intesa inattesa che può funzionare grazie al rispetto. Fiorisce quando il Capricorno si concede di godersi la vita e il Leone apprezza il suo impegno costante.",
+    "together": "Sul lavoro possono costruire qualcosa di notevole: il Leone è il volto, il Capricorno la struttura."
+  },
+  "leo-aquarius": {
+    "intro": "Leone e Acquario si trovano uno di fronte all'altro, un'opposizione, e sono entrambi segni fissi. Fuoco e aria si completano. Il Leone, governato dal Sole, riguarda l'individuo e il cuore; l'Acquario, governato da Saturno e nell'astrologia moderna da Urano, il gruppo e le idee. L'astrologia vede una forte attrazione tra calore personale e visione collettiva.",
+    "works": [
+      "Entrambi sono leali e fedeli ai propri principi.",
+      "L'Acquario porta originalità; il Leone calore e leadership.",
+      "Ciascuno affascina l'altro con ciò che gli manca."
+    ],
+    "friction": [
+      "Due segni fissi: entrambi testardi.",
+      "Il Leone vuole attenzione personale; l'Acquario la distribuisce a tutti.",
+      "L'Acquario può sembrare freddo al Leone; il Leone egocentrico all'Acquario."
+    ],
+    "love": "In amore la tradizione vede un'attrazione tra opposti, vivace e impegnativa. Funziona quando l'Acquario fa sentire speciale il Leone e il Leone rispetta l'indipendenza dell'Acquario.",
+    "together": "Da colleghi possono guidare il cambiamento: l'Acquario progetta l'idea, il Leone ispira le persone a seguirla."
+  },
+  "leo-pisces": {
+    "intro": "Leone e Pesci distano cinque segni, un quinconce, che l'astrologia legge come scomodo. Il fuoco incontra l'acqua: il Leone, governato dal Sole, è audace ed espansivo; i Pesci, governati da Giove e nell'astrologia moderna da Nettuno, sono dolci e sognanti. Entrambi sono romantici e creativi, ma lo esprimono in modi molto diversi.",
+    "works": [
+      "Entrambi sono romantici, generosi e creativi.",
+      "Il Leone protegge i Pesci; i Pesci adorano il Leone.",
+      "La fantasia dei Pesci e la sicurezza del Leone possono produrre opere creative."
+    ],
+    "friction": [
+      "La franchezza del Leone può travolgere i sensibili Pesci.",
+      "L'indecisione dei Pesci può frustrare il Leone.",
+      "Il Leone vuole attenzione; i Pesci hanno bisogno di quiete."
+    ],
+    "love": "In amore la tradizione vede un'intesa tenera e sognante che ha bisogno di equilibrio. Funziona quando il Leone è delicato e attento e i Pesci esprimono chiaramente i propri bisogni.",
+    "together": "Da colleghi sono adatti ai campi creativi come teatro, musica o cinema, dove contano visione e presenza."
+  },
+  "virgo-virgo": {
+    "intro": "Due Vergine condividono lo stesso segno: una congiunzione di terra, Mercurio ed energia mobile. La Vergine è il segno del raccolto, associato ad analisi, servizio, salute e precisione. Due insieme capiscono gli standard e le abitudini dell'altro e possono creare una vita calma, efficiente e ben organizzata.",
+    "works": [
+      "Condividono gli stessi valori: ordine, utilità e sincerità.",
+      "Entrambi sono riflessivi, disponibili e affidabili.",
+      "Ciascuno apprezza l'attenzione ai dettagli dell'altro."
+    ],
+    "friction": [
+      "Due critici possono trasformare piccoli dettagli in grandi discussioni.",
+      "Le preoccupazioni possono raddoppiare invece di dimezzarsi.",
+      "Romanticismo e spontaneità rischiano di perdersi nella routine."
+    ],
+    "love": "In amore la tradizione vede un'intesa tranquilla, leale e premurosa. L'amore si mostra con l'aiuto concreto. Si approfondisce quando entrambi allentano i propri standard, ridono degli errori e fanno spazio all'affetto.",
+    "together": "Da colleghi sono meticolosi ed efficienti, ideali per sanità, ricerca, redazione o qualsiasi lavoro in cui conta la qualità."
+  },
+  "virgo-libra": {
+    "intro": "Vergine e Bilancia sono vicine, a un segno di distanza: un semisestile. La terra incontra l'aria: la Vergine, governata da Mercurio, apprezza precisione e utilità; la Bilancia, governata da Venere, bellezza ed equilibrio. L'astrologia vede una coppia raffinata che funziona bene quando ciascuno rispetta le priorità dell'altro.",
+    "works": [
+      "Entrambe sono educate, riflessive e amano l'ordine.",
+      "La Bilancia porta fascino e disinvoltura sociale; la Vergine aiuto pratico.",
+      "A entrambe piace migliorare le cose: la Vergine nella funzione, la Bilancia nella forma."
+    ],
+    "friction": [
+      "La franchezza della Vergine può turbare il desiderio di armonia della Bilancia.",
+      "L'indecisione della Bilancia può frustrare la Vergine.",
+      "La Vergine preferisce abitudini modeste; la Bilancia ama la vita sociale e il lusso."
+    ],
+    "love": "In amore la tradizione vede un'intesa gentile e attenta. Funziona quando la Vergine addolcisce le critiche e la Bilancia prende sul serio le questioni pratiche.",
+    "together": "Da colleghe si combinano bene nel design, nella redazione o dove bellezza e precisione si incontrano."
+  },
+  "virgo-scorpio": {
+    "intro": "Vergine e Scorpione distano due segni, un sestile, l'aspetto della collaborazione facile. Terra e acqua si sostengono: la Vergine, governata da Mercurio, analizza; lo Scorpione, governato da Marte e nell'astrologia moderna da Plutone, indaga. L'astrologia vede una coppia perspicace, leale e seria.",
+    "works": [
+      "Entrambi sono attenti, scrupolosi e danno valore alla lealtà.",
+      "L'intensità dello Scorpione è bilanciata dalla calma della Vergine.",
+      "Si fidano della competenza e della discrezione reciproche."
+    ],
+    "friction": [
+      "Le critiche della Vergine possono provocare l'orgoglio dello Scorpione.",
+      "La segretezza dello Scorpione può inquietare la Vergine, che ama la chiarezza.",
+      "Entrambi possono essere sospettosi e lenti ad aprirsi."
+    ],
+    "love": "In amore la tradizione vede un'intesa profonda, silenziosa e leale che cresce con la fiducia. Fiorisce quando entrambi condividono apertamente i sentimenti e rinunciano al controllo.",
+    "together": "Da colleghi sono eccellenti nella ricerca, nella medicina, nella finanza o in qualsiasi lavoro investigativo."
+  },
+  "virgo-sagittarius": {
+    "intro": "Vergine e Sagittario distano tre segni, una quadratura, e sono entrambi segni mobili. La terra incontra il fuoco: la Vergine, governata da Mercurio, tiene ai dettagli e al metodo; il Sagittario, governato da Giove, al senso e al quadro generale. Entrambi amano imparare, ma in modi completamente diversi.",
+    "works": [
+      "Entrambi sono curiosi e amano imparare.",
+      "La Vergine aiuta il Sagittario a organizzarsi; il Sagittario aiuta la Vergine a vedere il quadro più ampio.",
+      "Entrambi sono adattabili e sanno cambiare rotta."
+    ],
+    "friction": [
+      "La distrazione del Sagittario può far impazzire la Vergine.",
+      "La prudenza della Vergine può sembrare limitante al Sagittario.",
+      "Il Sagittario esagera; la Vergine verifica i fatti."
+    ],
+    "love": "In amore la tradizione vede un'intesa insolita che richiede impegno. Funziona quando la Vergine si rilassa e il Sagittario presta attenzione alle piccole cose che per lei contano.",
+    "together": "Da colleghi possono essere forti nell'istruzione, nell'editoria o nel turismo: il Sagittario porta la visione, la Vergine la rende concreta."
+  },
+  "virgo-capricorn": {
+    "intro": "Vergine e Capricorno distano quattro segni, un trigono, e sono entrambi segni di terra. La Vergine, governata da Mercurio, è mobile e attenta; il Capricorno, governato da Saturno, è cardinale e ambizioso. L'astrologia vede una coppia responsabile, laboriosa e affidabile con valori comuni.",
+    "works": [
+      "Entrambi sono pratici, disciplinati e grandi lavoratori.",
+      "Condividono il senso di responsabilità e il rispetto per l'impegno.",
+      "Ciascuno fa sentire l'altro al sicuro e compreso."
+    ],
+    "friction": [
+      "La vita può diventare troppo seria e centrata sul lavoro.",
+      "Entrambi possono essere riservati e lenti a esprimere affetto.",
+      "La Vergine si preoccupa e il Capricorno pianifica, ma nessuno dei due si rilassa."
+    ],
+    "love": "In amore la tradizione vede un'intesa stabile, leale e affettuosa in modo discreto. Si approfondisce quando entrambi trovano tempo per divertirsi e dicono a voce le cose belle.",
+    "together": "Da colleghi sono tra le coppie più efficaci: organizzati, affidabili e concentrati sui risultati."
+  },
+  "virgo-aquarius": {
+    "intro": "Vergine e Acquario distano cinque segni, un quinconce, che l'astrologia legge come scomodo. La terra incontra l'aria: la Vergine, governata da Mercurio, si concentra sui miglioramenti pratici; l'Acquario, governato da Saturno e nell'astrologia moderna da Urano, sulle grandi idee e sul progresso. Entrambi sono razionali e amano aiutare, in modi diversi.",
+    "works": [
+      "Entrambi sono intelligenti e danno valore alla logica.",
+      "Ciascuno vuole migliorare il mondo: la Vergine con il servizio, l'Acquario con le riforme.",
+      "Rispettano l'indipendenza reciproca."
+    ],
+    "friction": [
+      "La Vergine vuole routine; l'Acquario novità.",
+      "L'Acquario può trovare la Vergine pignola; la Vergine può trovare l'Acquario poco pratico.",
+      "Entrambi possono sembrare emotivamente distaccati."
+    ],
+    "love": "In amore la tradizione vede un'intesa intellettuale e insolita che ha bisogno di calore. Funziona quando entrambi si aprono emotivamente e apprezzano il modo in cui l'altro si prende cura.",
+    "together": "Da colleghi sono adatti alla scienza, alla tecnologia e ai progetti sociali che richiedono idee e precisione."
+  },
+  "virgo-pisces": {
+    "intro": "Vergine e Pesci si trovano uno di fronte all'altro, un'opposizione, e sono entrambi segni mobili. Terra e acqua si completano. La Vergine, governata da Mercurio, analizza e organizza; i Pesci, governati da Giove e nell'astrologia moderna da Nettuno, immaginano e sentono. L'astrologia vede l'asse tra ordine e sogno, servizio e compassione.",
+    "works": [
+      "Entrambi sono premurosi e amano aiutare gli altri.",
+      "La Vergine porta ordine; i Pesci fantasia e compassione.",
+      "Ciascuno colma le lacune dell'altro."
+    ],
+    "friction": [
+      "Le critiche della Vergine possono ferire profondamente i Pesci.",
+      "La vaghezza dei Pesci può frustrare la Vergine.",
+      "La Vergine vuole piani chiari; i Pesci si lasciano trasportare."
+    ],
+    "love": "In amore la tradizione vede un'intesa premurosa e complementare tra opposti. Funziona quando la Vergine accetta la natura sognante dei Pesci e i Pesci apprezzano la devozione pratica della Vergine.",
+    "together": "Da colleghi sono molto adatti alla sanità, al lavoro sociale e ai progetti creativi che richiedono visione e organizzazione."
+  },
+  "libra-libra": {
+    "intro": "Due Bilancia condividono lo stesso segno: una congiunzione di aria, Venere ed energia cardinale. La Bilancia apre l'autunno all'equinozio, quando giorno e notte si equivalgono, ed è il segno dell'equilibrio, della coppia, della bellezza e della giustizia. Due insieme formano una coppia aggraziata, armoniosa e socievole che mette la cortesia al primo posto.",
+    "works": [
+      "Entrambe danno valore all'armonia, alla giustizia e alle buone maniere.",
+      "Condividono l'amore per l'arte, la bellezza e la vita sociale.",
+      "Ciascuna capisce il bisogno dell'altra di vivere in coppia."
+    ],
+    "friction": [
+      "Due indecisi possono rimandare ogni scelta.",
+      "Entrambe evitano i conflitti, quindi i problemi possono accumularsi in silenzio.",
+      "Possono dare troppo peso a ciò che pensano gli altri."
+    ],
+    "love": "In amore la tradizione vede un'intesa romantica, dolce ed elegante. Si trattano con attenzione. Si approfondisce quando entrambe osano essere in disaccordo apertamente e prendono decisioni insieme.",
+    "together": "Da amiche sono una compagnia affascinante; da colleghe eccellono nella diplomazia, nel diritto, nel design e negli eventi."
+  },
+  "libra-scorpio": {
+    "intro": "Bilancia e Scorpione sono vicini, a un segno di distanza: un semisestile. L'aria incontra l'acqua, il cardinale incontra il fisso: la Bilancia, governata da Venere, cerca armonia e leggerezza; lo Scorpione, governato da Marte e nell'astrologia moderna da Plutone, cerca profondità e verità. L'astrologia vede una coppia intrigante in cui Venere e Marte si incontrano di nuovo.",
+    "works": [
+      "Il legame Venere–Marte porta spesso una forte attrazione.",
+      "La Bilancia porta grazia e diplomazia; lo Scorpione profondità e lealtà.",
+      "Entrambi sono attratti dalla bellezza e dalle esperienze intense."
+    ],
+    "friction": [
+      "La socievolezza della Bilancia può scatenare la gelosia dello Scorpione.",
+      "L'intensità dello Scorpione può travolgere la Bilancia.",
+      "La Bilancia evita i conflitti; lo Scorpione li affronta."
+    ],
+    "love": "In amore la tradizione vede un'intesa seducente e romantica che ha bisogno di fiducia. Funziona quando la Bilancia è sincera sui suoi sentimenti e lo Scorpione le lascia la sua libertà sociale.",
+    "together": "Da colleghi uniscono fascino e strategia, adatti al diritto, alle trattative e alle arti."
+  },
+  "libra-sagittarius": {
+    "intro": "Bilancia e Sagittario distano due segni, un sestile, l'aspetto della collaborazione facile. L'aria alimenta il fuoco: la Bilancia, governata da Venere, porta fascino ed equilibrio; il Sagittario, governato da Giove, entusiasmo e amore per l'avventura. L'astrologia vede una coppia allegra, socievole e idealista.",
+    "works": [
+      "Entrambi sono socievoli, ottimisti e amano la cultura e i viaggi.",
+      "Il Sagittario porta entusiasmo, la Bilancia raffinatezza.",
+      "Entrambi danno valore alla giustizia e agli ideali."
+    ],
+    "friction": [
+      "La schiettezza del Sagittario può offendere la diplomatica Bilancia.",
+      "L'indecisione della Bilancia può annoiare il Sagittario.",
+      "A nessuno dei due piace occuparsi delle routine pratiche."
+    ],
+    "love": "In amore la tradizione vede un'intesa leggera, romantica e avventurosa. Si approfondisce quando entrambi si impegnano nei progetti e parlano di sentimenti, non solo di idee.",
+    "together": "Da amici sono ottimi compagni di viaggio; da colleghi sono adatti all'istruzione, al diritto, all'editoria e al lavoro internazionale."
+  },
+  "libra-capricorn": {
+    "intro": "Bilancia e Capricorno distano tre segni, una quadratura, e sono entrambi segni cardinali che amano prendere l'iniziativa. La Bilancia è aria, governata da Venere, e costruisce attraverso le relazioni; il Capricorno è terra, governato da Saturno, e costruisce attraverso struttura e lavoro. L'astrologia vede due leader con priorità diverse.",
+    "works": [
+      "Entrambi danno valore all'ordine, al buon comportamento e alle apparenze.",
+      "Il Capricorno dà stabilità alla Bilancia; la Bilancia dà al Capricorno grazia sociale.",
+      "Entrambi sono ambiziosi e possono formare una squadra forte."
+    ],
+    "friction": [
+      "La serietà del Capricorno può pesare alla Bilancia.",
+      "L'indecisione della Bilancia può frustrare il pratico Capricorno.",
+      "Entrambi vogliono dirigere, in modi diversi."
+    ],
+    "love": "In amore la tradizione vede un'intesa prudente ed elegante che matura lentamente. Funziona quando il Capricorno mostra calore e la Bilancia apprezza la sua affidabilità.",
+    "together": "Da colleghi uniscono diplomazia e disciplina, adatte agli affari, al diritto e alla gestione."
+  },
+  "libra-aquarius": {
+    "intro": "Bilancia e Acquario distano quattro segni, un trigono, e sono entrambi segni d'aria. La Bilancia, governata da Venere, è cardinale e cerca armonia; l'Acquario, governato da Saturno e nell'astrologia moderna da Urano, è fisso e cerca il progresso. L'astrologia vede una coppia idealista, amichevole e intellettuale.",
+    "works": [
+      "Entrambi danno valore alla giustizia, alle idee e all'amicizia.",
+      "Amano la conversazione, la cultura e le cause sociali.",
+      "Ciascuno rispetta l'indipendenza dell'altro."
+    ],
+    "friction": [
+      "Entrambi possono essere emotivamente distaccati.",
+      "La testardaggine dell'Acquario può scontrarsi con il desiderio di compromesso della Bilancia.",
+      "La Bilancia vuole romanticismo; l'Acquario prima di tutto amicizia."
+    ],
+    "love": "In amore la tradizione vede un'intesa armoniosa, amichevole e moderna. Si approfondisce quando entrambi si concedono di essere vulnerabili.",
+    "together": "Da colleghi sono adatti ai progetti sociali, al design e a tutto ciò che migliora il modo in cui le persone vivono insieme."
+  },
+  "libra-pisces": {
+    "intro": "Bilancia e Pesci distano cinque segni, un quinconce, un aspetto che l'astrologia legge come scomodo. L'aria incontra l'acqua: la Bilancia, governata da Venere, cerca bellezza ed equilibrio; i Pesci, governati da Giove e nell'astrologia moderna da Nettuno, cercano un legame emotivo e spirituale. Entrambi sono romantici, dolci e artistici.",
+    "works": [
+      "Entrambi sono romantici, gentili e amano l'arte e la musica.",
+      "Non amano i conflitti e si trattano con delicatezza.",
+      "La fantasia dei Pesci incontra il senso estetico della Bilancia."
+    ],
+    "friction": [
+      "Entrambi possono essere indecisi ed evitare le scelte pratiche.",
+      "La logica della Bilancia può sembrare fredda ai Pesci.",
+      "Gli umori dei Pesci possono turbare l'equilibrio della Bilancia."
+    ],
+    "love": "In amore la tradizione vede un'intesa sognante e romantica che ha bisogno di concretezza. Funziona quando entrambi si assumono la responsabilità delle decisioni e delle questioni pratiche.",
+    "together": "Da colleghi sono molto adatti alle arti, al design e alla musica, meglio se con una persona pratica nella squadra."
+  },
+  "scorpio-scorpio": {
+    "intro": "Due Scorpione condividono lo stesso segno: una congiunzione di acqua, energia fissa e Marte (Plutone nell'astrologia moderna). Lo Scorpione è il segno del pieno autunno, associato a intensità, trasformazione, segreti e lealtà. Due insieme capiscono le profondità dell'altro, ma ne conoscono anche le armi.",
+    "works": [
+      "Profonda comprensione e lealtà feroce.",
+      "Entrambi danno valore alla sincerità, alla riservatezza e all'impegno.",
+      "Il legame emotivo e fisico può essere molto forte."
+    ],
+    "friction": [
+      "Due nature gelose e possessive.",
+      "Le lotte di potere possono diventare intense.",
+      "Nessuno dei due perdona facilmente."
+    ],
+    "love": "In amore la tradizione vede un'intesa passionale, intensa e senza mezze misure. Prospera quando entrambi scelgono la fiducia invece del controllo e parlano apertamente delle paure.",
+    "together": "Da colleghi sono potenti nella ricerca, nella strategia e nella gestione delle crisi; da amici sono leali per la vita."
+  },
+  "scorpio-sagittarius": {
+    "intro": "Scorpione e Sagittario sono vicini, a un segno di distanza: un semisestile. L'acqua incontra il fuoco, il fisso incontra il mobile: lo Scorpione, governato da Marte e nell'astrologia moderna da Plutone, guarda dentro e in profondità; il Sagittario, governato da Giove, guarda fuori e lontano. L'astrologia vede una coppia di profondità e libertà.",
+    "works": [
+      "Entrambi cercano la verità: lo Scorpione nelle persone, il Sagittario nelle idee.",
+      "Il Sagittario porta allo Scorpione umorismo e ottimismo.",
+      "Lo Scorpione porta al Sagittario profondità e impegno."
+    ],
+    "friction": [
+      "Il bisogno di libertà del Sagittario può scatenare la gelosia dello Scorpione.",
+      "L'intensità dello Scorpione può pesare al Sagittario.",
+      "La schiettezza del Sagittario può ferire lo Scorpione."
+    ],
+    "love": "In amore la tradizione vede un'intesa emozionante ma impegnativa. Funziona quando il Sagittario è affidabile e lo Scorpione gli lascia spazio.",
+    "together": "Da colleghi possono essere bravi nella ricerca o nell'esplorazione: lo Scorpione indaga, il Sagittario allarga l'orizzonte."
+  },
+  "scorpio-capricorn": {
+    "intro": "Scorpione e Capricorno distano due segni, un sestile, l'aspetto della collaborazione facile. Acqua e terra si sostengono: lo Scorpione, governato da Marte e nell'astrologia moderna da Plutone, è strategico e intenso; il Capricorno, governato da Saturno, è disciplinato e ambizioso. L'astrologia vede una coppia seria, potente e leale.",
+    "works": [
+      "Entrambi sono ambiziosi, determinati e riservati.",
+      "Si fidano dell'impegno e dell'affidabilità reciproci.",
+      "La profondità dello Scorpione incontra la stabilità del Capricorno."
+    ],
+    "friction": [
+      "Entrambi possono essere controllanti.",
+      "La freddezza del Capricorno può frustrare l'intensità emotiva dello Scorpione.",
+      "Entrambi perdonano lentamente gli errori."
+    ],
+    "love": "In amore la tradizione vede un'intesa profonda, leale e duratura. Fiorisce quando entrambi abbassano la guardia e condividono le proprie fragilità.",
+    "together": "Da colleghi sono una squadra formidabile negli affari, nella finanza e nella strategia."
+  },
+  "scorpio-aquarius": {
+    "intro": "Scorpione e Acquario distano tre segni, una quadratura, e sono entrambi segni fissi. L'acqua incontra l'aria: lo Scorpione, governato da Marte e nell'astrologia moderna da Plutone, riguarda profondità emotiva e intimità; l'Acquario, governato da Saturno e nell'astrologia moderna da Urano, idee e indipendenza. L'astrologia vede due volontà forti con priorità diverse.",
+    "works": [
+      "Entrambi sono determinati, leali e di principio.",
+      "Ciascuno è affascinato dall'originalità dell'altro.",
+      "Insieme possono essere potenti motori di cambiamento."
+    ],
+    "friction": [
+      "Due segni fissi possono impuntarsi all'infinito.",
+      "Lo Scorpione vuole vicinanza; l'Acquario spazio.",
+      "Il distacco dell'Acquario può scatenare i sospetti dello Scorpione."
+    ],
+    "love": "In amore la tradizione vede un'intesa intrigante ma difficile. Funziona quando lo Scorpione rispetta la libertà dell'Acquario e l'Acquario mostra i suoi sentimenti.",
+    "together": "Da colleghi possono essere innovativi nella ricerca e nella tecnologia, se concordano sugli obiettivi."
+  },
+  "scorpio-pisces": {
+    "intro": "Scorpione e Pesci distano quattro segni, un trigono, e sono entrambi segni d'acqua. Lo Scorpione, governato da Marte e nell'astrologia moderna da Plutone, è fisso e intenso; i Pesci, governati da Giove e nell'astrologia moderna da Nettuno, sono mobili e compassionevoli. L'astrologia vede una delle coppie più intuitive e profonde.",
+    "works": [
+      "Profonda comprensione emotiva e intuitiva.",
+      "Lo Scorpione protegge i Pesci; i Pesci addolciscono lo Scorpione.",
+      "Entrambi sono romantici e leali."
+    ],
+    "friction": [
+      "Il controllo dello Scorpione può travolgere i Pesci.",
+      "L'evasività dei Pesci può scatenare i sospetti dello Scorpione.",
+      "Entrambi possono perdersi nelle emozioni."
+    ],
+    "love": "In amore la tradizione vede un'intesa passionale, spirituale e devota. Prospera quando entrambi restano sinceri e con i piedi per terra.",
+    "together": "Da colleghi sono adatti alla psicologia, alle professioni di cura, all'arte e a ogni lavoro che richiede intuito."
+  },
+  "sagittarius-sagittarius": {
+    "intro": "Due Sagittario condividono lo stesso segno: una congiunzione di fuoco, Giove ed energia mobile. Il Sagittario, l'Arciere, è il segno dell'esplorazione, della filosofia, dell'umorismo e della libertà. Due insieme formano una coppia avventurosa, ottimista e schietta che non resta mai senza posti da visitare o idee da discutere.",
+    "works": [
+      "Condividono l'amore per i viaggi, lo studio e la libertà.",
+      "Umorismo e ottimismo mantengono tutto leggero.",
+      "Entrambi sono sinceri e non portano rancore."
+    ],
+    "friction": [
+      "Nessuno dei due vuole occuparsi di routine e responsabilità.",
+      "Entrambi possono essere bruschi e poco attenti alle parole.",
+      "L'impegno rischia di essere rimandato all'infinito."
+    ],
+    "love": "In amore la tradizione vede un'intesa divertente, libera e sincera. Si approfondisce quando entrambi scelgono di costruire insieme qualcosa di duraturo.",
+    "together": "Da amici sono compagni di viaggio ideali; da colleghi portano visione ed entusiasmo ma serve qualcuno che curi i dettagli."
+  },
+  "sagittarius-capricorn": {
+    "intro": "Sagittario e Capricorno sono vicini, a un segno di distanza: un semisestile. Il fuoco incontra la terra, il mobile incontra il cardinale: il Sagittario, governato da Giove, è espansivo e ottimista; il Capricorno, governato da Saturno, è prudente e realista. L'astrologia vede l'incontro tra il pianeta della crescita e quello dei limiti.",
+    "works": [
+      "Il Sagittario porta ottimismo; il Capricorno realismo.",
+      "Entrambi danno valore alla saggezza e all'esperienza.",
+      "Insieme possono trasformare la visione in risultati."
+    ],
+    "friction": [
+      "Il Sagittario trova il Capricorno troppo serio.",
+      "Il Capricorno trova il Sagittario irresponsabile.",
+      "Atteggiamenti diversi verso denaro e rischio."
+    ],
+    "love": "In amore la tradizione vede un'intesa insolita ma complementare. Funziona quando il Sagittario si impegna e il Capricorno si scioglie un po'.",
+    "together": "Da colleghi possono essere forti negli affari e nell'istruzione: uno vede le opportunità, l'altro le gestisce."
+  },
+  "sagittarius-aquarius": {
+    "intro": "Sagittario e Acquario distano due segni, un sestile, l'aspetto della collaborazione facile. Fuoco e aria si alimentano: il Sagittario, governato da Giove, è idealista e avventuroso; l'Acquario, governato da Saturno e nell'astrologia moderna da Urano, è originale e progressista. L'astrologia vede una coppia libera e visionaria.",
+    "works": [
+      "Entrambi danno valore alla libertà, alle idee e alla sincerità.",
+      "Condividono l'interesse per il futuro e per le grandi domande.",
+      "L'amicizia è al centro del loro legame."
+    ],
+    "friction": [
+      "Entrambi possono evitare la profondità emotiva.",
+      "Le opinioni ferme dell'Acquario possono scontrarsi con il tono predicatorio del Sagittario.",
+      "La vita pratica rischia di essere trascurata."
+    ],
+    "love": "In amore la tradizione vede un'intesa emozionante e indipendente. Si approfondisce quando entrambi fanno spazio all'intimità e all'impegno.",
+    "together": "Da colleghi sono adatti all'innovazione, alle cause sociali, ai viaggi e all'istruzione."
+  },
+  "sagittarius-pisces": {
+    "intro": "Sagittario e Pesci distano tre segni, una quadratura, e sono entrambi segni mobili. Condividono un governatore tradizionale, Giove (l'astrologia moderna assegna ai Pesci Nettuno). Il Sagittario è fuoco e cerca il senso nell'avventura; i Pesci sono acqua e lo cercano nel sentimento e nella fantasia. L'astrologia vede due idealisti che sognano in modo diverso.",
+    "works": [
+      "Entrambi sono generosi, idealisti e spirituali.",
+      "Condividono l'amore per la bellezza, i viaggi e le grandi idee.",
+      "Nessuno dei due è rigido, quindi sanno adattarsi."
+    ],
+    "friction": [
+      "La schiettezza del Sagittario può ferire i Pesci.",
+      "La sensibilità dei Pesci può sconcertare il Sagittario.",
+      "Entrambi possono essere poco affidabili nelle questioni pratiche."
+    ],
+    "love": "In amore la tradizione vede un'intesa romantica ma irrequieta. Funziona quando entrambi si impegnano nelle responsabilità pratiche e in una comunicazione sincera.",
+    "together": "Da colleghi sono adatti al lavoro creativo, spirituale e umanitario, con una buona organizzazione dall'esterno."
+  },
+  "capricorn-capricorn": {
+    "intro": "Due Capricorno condividono lo stesso segno: una congiunzione di terra, Saturno ed energia cardinale. Il Capricorno apre l'inverno al solstizio ed è il segno dell'ambizione, della disciplina, della responsabilità e della resistenza. Due insieme capiscono gli obiettivi e l'etica del lavoro dell'altro e possono costruire qualcosa di molto solido.",
+    "works": [
+      "Ambizione comune e rispetto per il lavoro duro.",
+      "Entrambi sono leali, affidabili e responsabili.",
+      "Pianificano bene il lungo periodo."
+    ],
+    "friction": [
+      "La vita può diventare troppo seria.",
+      "Entrambi faticano a esprimere le emozioni.",
+      "Il lavoro può passare davanti alla relazione."
+    ],
+    "love": "In amore la tradizione vede un'intesa stabile, leale e duratura. Si approfondisce quando entrambi trovano tempo per la tenerezza e il divertimento.",
+    "together": "Da colleghi sono una forza negli affari, nella gestione e in tutto ciò che è a lungo termine."
+  },
+  "capricorn-aquarius": {
+    "intro": "Capricorno e Acquario sono vicini, a un segno di distanza: un semisestile. Condividono un governatore tradizionale, Saturno (l'astrologia moderna assegna all'Acquario Urano). Il Capricorno è terra e cardinale e costruisce dentro le strutture; l'Acquario è aria e fisso e le ripensa. L'astrologia vede due menti serie con idee diverse sulle regole.",
+    "works": [
+      "Entrambi sono razionali, responsabili e indipendenti.",
+      "Il Capricorno porta struttura; l'Acquario innovazione.",
+      "Rispettano l'intelligenza reciproca."
+    ],
+    "friction": [
+      "Il Capricorno apprezza la tradizione; l'Acquario il cambiamento.",
+      "Entrambi possono essere emotivamente distanti.",
+      "Testardaggine da entrambe le parti."
+    ],
+    "love": "In amore la tradizione vede un'intesa fredda in apparenza ma leale. Cresce quando entrambi mostrano calore e apprezzano le differenze reciproche.",
+    "together": "Da colleghi uniscono senso pratico e visione, adatti alla tecnologia, alla scienza e alle riforme."
+  },
+  "capricorn-pisces": {
+    "intro": "Capricorno e Pesci distano due segni, un sestile, l'aspetto della collaborazione facile. Terra e acqua si sostengono: il Capricorno, governato da Saturno, è strutturato e realista; i Pesci, governati da Giove e nell'astrologia moderna da Nettuno, sono intuitivi e compassionevoli. L'astrologia vede una coppia che si sostiene e si completa.",
+    "works": [
+      "Il Capricorno dà sicurezza ai Pesci; i Pesci danno tenerezza al Capricorno.",
+      "Entrambi sono devoti e premurosi a modo loro.",
+      "Bilanciano concretezza e fantasia."
+    ],
+    "friction": [
+      "Il realismo del Capricorno può spegnere i sogni dei Pesci.",
+      "La vaghezza dei Pesci può frustrare il Capricorno.",
+      "Il riserbo del Capricorno può far sentire i Pesci poco amati."
+    ],
+    "love": "In amore la tradizione vede un'intesa dolce, stabile e premurosa. Prospera quando il Capricorno mostra i suoi sentimenti e i Pesci restano con i piedi per terra.",
+    "together": "Da colleghi sono adatti ai progetti creativi che hanno bisogno di un gestore pratico, o alle professioni di cura."
+  },
+  "aquarius-aquarius": {
+    "intro": "Due Acquario condividono lo stesso segno: una congiunzione di aria, energia fissa e Saturno (Urano nell'astrologia moderna). L'Acquario, il Portatore d'acqua, è il segno dell'amicizia, delle idee, dell'indipendenza e del futuro. Due insieme formano una coppia originale, idealista e amante della libertà, che mette l'amicizia davanti alle convenzioni.",
+    "works": [
+      "Ideali, interessi e amore per la libertà condivisi.",
+      "Entrambi rispettano l'indipendenza dell'altro.",
+      "L'amicizia è il fondamento della relazione."
+    ],
+    "friction": [
+      "Entrambi possono essere emotivamente distaccati.",
+      "Due segni fissi possono essere testardi sulle opinioni.",
+      "Il romanticismo rischia di passare in secondo piano."
+    ],
+    "love": "In amore la tradizione vede un'intesa anticonvenzionale, amichevole e leale. Si approfondisce quando entrambi fanno spazio alla vicinanza emotiva.",
+    "together": "Da colleghi sono innovativi, ideali per la tecnologia, la scienza e il cambiamento sociale."
+  },
+  "aquarius-pisces": {
+    "intro": "Acquario e Pesci sono vicini, a un segno di distanza: un semisestile. L'aria incontra l'acqua, il fisso incontra il mobile: l'Acquario, governato da Saturno e nell'astrologia moderna da Urano, è razionale e indipendente; i Pesci, governati da Giove e nell'astrologia moderna da Nettuno, sono intuitivi e compassionevoli. Entrambi sono idealisti e hanno a cuore l'umanità.",
+    "works": [
+      "Entrambi sono idealisti e compassionevoli.",
+      "L'Acquario porta chiarezza; i Pesci empatia.",
+      "Condividono l'interesse per l'insolito e lo spirituale."
+    ],
+    "friction": [
+      "Il distacco dell'Acquario può ferire i Pesci.",
+      "Le emozioni dei Pesci possono travolgere l'Acquario.",
+      "Bisogni diversi di vicinanza."
+    ],
+    "love": "In amore la tradizione vede un'intesa dolce e idealista che ha bisogno di comprensione. Funziona quando l'Acquario mostra calore e i Pesci rispettano la sua indipendenza.",
+    "together": "Da colleghi sono adatti al lavoro umanitario, creativo e spirituale."
+  },
+  "pisces-pisces": {
+    "intro": "Due Pesci condividono lo stesso segno: una congiunzione di acqua, energia mobile e Giove (Nettuno nell'astrologia moderna). I Pesci chiudono lo zodiaco e sono il segno della fantasia, della compassione, dei sogni e dello spirito. Due insieme comprendono a fondo il mondo interiore dell'altro.",
+    "works": [
+      "Profonda empatia e comprensione emotiva.",
+      "Entrambi sono romantici, creativi e gentili.",
+      "Si accettano a vicenda senza giudicarsi."
+    ],
+    "friction": [
+      "Entrambi possono evitare la realtà e le questioni pratiche.",
+      "Gli umori possono oscillare insieme.",
+      "A nessuno dei due piace prendere l'iniziativa nelle decisioni."
+    ],
+    "love": "In amore la tradizione vede un'intesa sognante, tenera e spirituale. Dura quando entrambi tengono un piede per terra e si dividono le responsabilità.",
+    "together": "Da colleghi sono adatti alle arti, alla musica e alle professioni di cura, meglio se con un supporto pratico."
   }
 }

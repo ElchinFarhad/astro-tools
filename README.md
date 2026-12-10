@@ -2,7 +2,7 @@
 
 *Discover Your Cosmic Story.* Multilingual (en / it / tr / az) astrology calculators and sign pages, named after Umay, the mother goddess of old Turkic belief. Static Astro site on Cloudflare Workers static assets, all calculations client-side, no backend.
 
-> Phase 2 of 4: Phase 1 tools, the redesign (zodiac-wheel home page, 12 sign pages per language, Azerbaijani), the daily sky page, the compatibility tool and the first 3 pair guides per language. Full launch checklist, ads and the city dataset are documented in Phase 4.
+> Phase 2 of 4: Phase 1 tools, the redesign (zodiac-wheel home page, 12 sign pages per language, Azerbaijani), the daily sky page, the compatibility tool and written guides for all 78 sign pairs in every language, plus the UMAY rebrand. Full launch checklist, ads and the city dataset are documented in Phase 4.
 
 ## Local development
 
@@ -55,13 +55,13 @@ Only `/` runs the Worker (`worker/index.ts`, Accept-Language → 302 to `/it/`, 
 
 The daily sky page is not a horoscope: it shows computed positions and the traditional meaning of solar houses and aspects, never predictions.
 
-## Adding a compatibility pair guide
+## Editing the compatibility pair guides
 
-Pair pages exist only where a guide is written (78 pairs possible; the tool covers all of them without a page).
+All 78 pairs (same-sign pairs included) have a written guide in every language, so `PAIRS` in `src/i18n/routes.ts` lists them all; each sign page and the compatibility page link to them through `PartnerGrid`.
 
-1. Add the pair to `PAIRS` in `src/i18n/routes.ts`, in zodiac order (e.g. `['gemini', 'sagittarius']`).
-2. Add a `"gemini-sagittarius"` entry to `src/content/<lang>/pairs.json` for every language (`intro`, 3 `works`, 3 `friction`, `love`, `together`). Write it from the pair's real relationship (aspect, elements, qualities, rulers) so each page is distinct.
-3. `npm run build`: the i18n check fails if a language is missing the entry.
+- Text lives in `src/content/<lang>/pairs.json`, keyed `"<a>-<b>"` in zodiac order (e.g. `"gemini-sagittarius"`, `"aries-aries"`): `intro`, 3 `works`, 3 `friction`, `love`, `together`.
+- Each guide is written from the pair's real relationship (aspect, elements, qualities, traditional and modern rulers), so no two pages say the same thing. Keep it that way when editing.
+- A test checks that every pair has a guide in every language, and `npm run check:i18n` fails if one is missing.
 
 ## Adding a language (e.g. Russian)
 

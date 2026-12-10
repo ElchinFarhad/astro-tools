@@ -1,6 +1,7 @@
 ---
 import Faq from '../components/Faq.astro';
 import Glyph from '../components/Glyph.astro';
+import PartnerGrid from '../components/PartnerGrid.astro';
 import { GLYPHS } from '../lib/glyphs';
 import { SIGNS, signFacts } from '../lib/zodiac';
 import { SIGN_SLUGS } from '../i18n/routes';
@@ -50,13 +51,14 @@ const clientData = {
 <div class="wrap">
 <h2>{c.pairsH}</h2>
 <p>{c.pairsNote}</p>
-<ul class="pair-list">
-  {PAIRS.map(([a, b]) => (
-    <li><a href={pathFor(pairRoute(a, b)!, locale)}>
-      <Glyph sign={a} class={`glyph-${signFacts(a).element}`} /><Glyph sign={b} class={`glyph-${signFacts(b).element}`} />
-      {fmt(c.resultHeading, { a: z.signs[a].name, b: z.signs[b].name })}</a></li>
+<div class="pair-index">
+  {SIGNS.map((s) => (
+    <details>
+      <summary><Glyph sign={s} class={`glyph-${signFacts(s).element}`} />{fmt(t.signPage.compatH, { sign: z.signs[s].name })}</summary>
+      <PartnerGrid locale={locale} sign={s} />
+    </details>
   ))}
-</ul>
+</div>
 
 <h2>{c.aspectsH}</h2>
 <div class="table-wrap">

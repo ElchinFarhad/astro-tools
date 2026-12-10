@@ -1,4 +1,94 @@
 {
+  "aries-aries": {
+    "intro": "İki Qoç eyni bürcü paylaşır, ona görə də astrologiya bu cütlüyü konyunksiya kimi oxuyur: ikiqat od, ikiqat Mars, ikiqat kardinal enerji. Qoç bürc çarxını yaz gecə-gündüz bərabərliyində açır və başlanğıcları, cəsarəti, impulsu təmsil edir. İki Qoç bir-birini dərhal anlayır və sürətlə hərəkət edir: çox vaxt eyni istiqamətdə, bəzən isə düz bir-birinin üstünə.",
+    "works": [
+      "Bir-birinin səmimiyyətini tanıyırlar: heç biri digərinin nə düşündüyünü təxmin etməli olmur.",
+      "Hər ikisi hərəkəti, idmanı və yeni planları sevir, ona görə də darıxdırıcı həftə az olur.",
+      "Mübahisələr tez alovlanır və tez də bitir; heç biri uzun müddət kin saxlamır."
+    ],
+    "friction": [
+      "Rəhbərlik etmək istəyən iki nəfər kiçik seçimləri belə yarışa çevirə bilər.",
+      "Hər iki tərəfdə səbir azdır, xüsusən də planlar ləngiyəndə.",
+      "Hər biri öz məqsədinə elə qapıla bilər ki, digəri özünü diqqətsiz qalmış hiss edər."
+    ],
+    "love": "Sevgidə ənənə ehtiraslı, oyunbaz və rəqabətli bir uyğunluq təsvir edir. Qığılcımı qorumaq asandır, çətin olan zərifliyi qorumaqdır. Hər ikisi yavaşımağı, növbə ilə qərar verməyi və arabir ilk üzr istəyən olmağı öyrənəndə münasibət uzun sürür.",
+    "together": "Dost və ya iş yoldaşı kimi iki Qoç qorxmaz bir başlanğıc komandasıdır: tez işə başlayır, çətin ruhdan düşür. Bir şərtlə ki, detalları başqası tamamlasın."
+  },
+  "aries-taurus": {
+    "intro": "Qoç və Buğa çarxda qonşudur, aralarında bir bürc var: yarımsekstil. Od torpaqla, kardinal sabitlə, Mars Venera ilə qarşılaşır. Qoç işə indi başlamaq istəyir; Buğa onun davamlı olacağını bilmək istəyir. Astrologiya burada az təbii ortaq nöqtə görür, amma qonşu bürclər çox vaxt bir-birindən ən çox şey öyrənənlərdir.",
+    "works": [
+      "Buğa Qoçun ideyalarına möhkəm zəmin və onları sona çatdırmaq üçün səbir verir.",
+      "Qoç Buğaya enerji və yeni bir şey sınamaq cəsarəti gətirir.",
+      "Klassik aşiqlər cütlüyü olan Mars və Venera bu iki bürcün hamisidir, ona görə də fiziki cazibə çox vaxt güclü olur."
+    ],
+    "friction": [
+      "Qoçun sürəti Buğaya ehtiyatsızlıq kimi, Buğanın tempi isə Qoça əyləc kimi görünə bilər.",
+      "Buğa rahatlıq və qayda, Qoç yenilik istəyir və hər ikisi bu məsələdə inadkar ola bilər.",
+      "Qoç tez xərcləyir, Buğa diqqətlə yığır, ona görə də pul tez-tez müzakirə mövzusu olur."
+    ],
+    "love": "Sevgidə cazibə həqiqidir, amma ritmlər fərqlidir. Buğa sabit məhəbbət, Qoç isə həyəcan gətirir. Qoç Buğanın təhlükəsizlik ehtiyacına hörmət edəndə, Buğa da Qoça hərəkət sərbəstliyi verəndə cütlük uğurlu olur.",
+    "together": "İşdə bu birləşmə effektiv ola bilər: Qoç qapıları açır, Buğa qazanılanı qoruyur. Dost kimi birlikdə yeməkdən, idmandan və təbiətdən zövq alırlar."
+  },
+  "aries-gemini": {
+    "intro": "Qoç və Əkizlər iki bürc aralıdır, yəni astrologiyanın asan və əməkdaşlığa açıq saydığı sekstil aspektindədir. Od və hava hər ikisi açıq təbiətlidir; Qoçun hamisi Mars, Əkizlərin hamisi Merkuridir. Qoç hərəkət edir, Əkizlər danışır və bir-birini daim hərəkətdə saxlayırlar. Ənənəvi olaraq bu, bürc çarxının ən canlı cütlüklərindən biridir.",
+    "works": [
+      "Əkizlərin ideyaları Qoça yeni məqsədlər verir, Qoçun iradəsi isə bu ideyaları əmələ çevirir.",
+      "Hər ikisi maraqlı, cəld və tez darıxan təbiətlidir, ona görə də həyat rəngarəng qalır.",
+      "Yumor hər ikisinə təbii gəlir və fikir ayrılıqlarının kəskinliyini azaldır."
+    ],
+    "friction": [
+      "Heç biri gündəlik rutini sevmir, ona görə də praktik işlər başlı-başına qala bilər.",
+      "Qoç Əkizləri dağınıq, Əkizlər isə Qoçu həddən artıq kəskin hesab edə bilər.",
+      "Əkizlər sırf əylənmək üçün mübahisə edir, Qoç isə hər dəfə bu yemi udur."
+    ],
+    "love": "Sevgidə ənənə əyləncəli, flirtli və gənc ruhlu, bol söhbətli və macəralı bir uyğunluq görür. Hər ikisi sakit anlara yer ayıranda və bir hissin içində qalıb dərhal növbəti şeyə keçməyəndə münasibət dərinləşir.",
+    "together": "Dost kimi səyahət və yeni təcrübələr üçün əla yoldaşdırlar; işdə isə səbirdən çox ideya və enerji tələb edən sürətli layihələrdə parlayırlar."
+  },
+  "aries-cancer": {
+    "intro": "Qoç və Xərçəng üç bürc aralıdır, yəni kvadrat aspektindədir; astrologiya bu aspekti gərginlik və hərəkətverici qüvvə kimi oxuyur. Hər ikisi kardinal bürcdür və təşəbbüsü ələ almağı sevir, amma od və su bunu çox fərqli şəkildə edir. Marsın himayəsindəki Qoç xaricə doğru hərəkət edir; Ayın himayəsindəki Xərçəng isə dəyər verdiklərini qoruyur.",
+    "works": [
+      "Hər ikisi qoruyucudur: Qoç sevdikləri üçün vuruşur, Xərçəng onların qayğısına qalır.",
+      "Xərçəngin qayğısı Qoçu yumşaldır; Qoçun cəsarəti Xərçəngin qabığından çıxmasına kömək edir.",
+      "Kardinal bürclər kimi hər ikisi gözləmək əvəzinə işləri hərəkətə gətirir."
+    ],
+    "friction": [
+      "Qoçun açıq danışığı Xərçəngi Qoçun düşündüyündən daha çox incidə bilər.",
+      "Xərçəngin əhval dəyişkənliyi problemləri birbaşa həll etməyi sevən Qoçu çaşdıra bilər.",
+      "Hər ikisi rəhbərlik etmək istəyir: Qoç kənar dünyada, Xərçəng evdə, bu iki sahə isə kəsişir."
+    ],
+    "love": "Sevgidə astrologiya güclü hisslər və real sürtünmə təsvir edir. Xərçəng emosional təhlükəsizlik, Qoç isə azadlıq və açıqlıq istəyir. Qoç incəliyi öyrənəndə, Xərçəng də geri çəkilmək əvəzinə nəyə ehtiyacı olduğunu açıq deyəndə bağ möhkəmlənir.",
+    "together": "Dost və ya iş yoldaşı kimi aydın rollarla daha yaxşı işləyirlər: Qoç kənar dünyanı və irəli itələməyi, Xərçəng isə insanlarla bağlı işləri və komandanın birliyini öz üzərinə götürür."
+  },
+  "aries-leo": {
+    "intro": "Qoç və Şir dörd bürc aralıdır, yəni astrologiyanın təbii harmoniya kimi oxuduğu trin aspektindədir. Hər ikisi od bürcüdür: Qoçun hamisi Mars, Şirin hamisi Günəşdir. Qoç kardinaldır və işləri başladır; Şir sabitdir və alovu yanar saxlayır. Ənənə bu cütlüyü bürc çarxının ən isti və ən coşqun birləşmələri sırasına aid edir.",
+    "works": [
+      "Enerjini, nikbinliyi və macəra həvəsini bölüşürlər.",
+      "Şir Qoçun cəsarətinə, Qoç isə Şirin səxavətinə və özünəinamına heyrandır.",
+      "Hər ikisi birbaşadır, ona görə də problemlər tez üzə çıxır."
+    ],
+    "friction": [
+      "Hər ikisi birinci olmağı və heyranlıq görməyi sevir, bu da rəqabətə çevrilə bilər.",
+      "Hər iki tərəfin qüruru üzrxahlığı gecikdirir.",
+      "Qoçun səbirsizliyi Şirin diqqət və sədaqət ehtiyacı ilə toqquşa bilər."
+    ],
+    "love": "Sevgidə ənənə ehtiraslı, oyunbaz və səxavətli bir uyğunluq görür. Şir pərəstiş görmək, Qoç isə özünü azad hiss etmək istəyir; hər biri bunu digərinə verəndə münasibət uzun müddət canlı qalır.",
+    "together": "Dost kimi sadiq və əyləncəlidirlər; iş yoldaşı kimi başqalarını ruhlandırırlar: Qoç yeni yollar açır, Şir layihəyə ürək və nüfuz qatır."
+  },
+  "aries-virgo": {
+    "intro": "Qoç və Qız beş bürc aralıdır, yəni kvinkunks aspektindədir; astrologiya bu aspekti narahat və düzəliş tələb edən kimi oxuyur. Od torpaqla, kardinal dəyişkənlə qarşılaşır: Marsın himayəsindəki Qoç dərhal hərəkət etmək, Merkurinin himayəsindəki Qız isə işi düzgün görmək istəyir. Dünyaya fərqli baxırlar, amma hər biri digərində olmayan bacarığa malikdir.",
+    "works": [
+      "Qız Qoçun tələsik keçdiyi detalları görür; Qoç Qıza başlamaq üçün təkan verir.",
+      "Hər ikisi faydalı olmağı sevir və vaxt itkisinə dözmür.",
+      "Qızın praktik köməyi və Qoçun cəsarəti problem həll etmək üçün güclü komanda yaradır."
+    ],
+    "friction": [
+      "Qızın düzəlişləri Qoça tənqid kimi görünə bilər.",
+      "Qoçun tələskənliyi Qıza diqqətsizlik kimi görünə bilər.",
+      "Qoç spontanlıq, Qız isə plan istəyir və heç biri asanlıqla dəyişmir."
+    ],
+    "love": "Sevgidə ənənə bunu asan uyğunluq saymır, amma inkişaf etdirən bir uyğunluq ola bilər. Qız sevgisini qayğı və kiçik xidmətlərlə, Qoç isə ehtiras və himayə ilə göstərir. Hər biri digərinin məhəbbət ifadə etmə tərzini oxumağı öyrənəndə münasibət uğurlu olur.",
+    "together": "İşdə bu cütlük gözlənilmədən yaxşı ola bilər: Qoç tempi müəyyən edir və risk götürür, Qız yoxlayır, nizamlayır və nəticəni etibarlı edir."
+  },
   "aries-libra": {
     "intro": "Qoç və Tərəzi bürc çarxında, yaz və payız gecə-gündüz bərabərliklərində tam üz-üzə dayanır. Qoç Marsın himayəsində olan od bürcü, Tərəzi isə Veneranın himayəsində olan hava bürcüdür. Astrologiya bu cütlüyü çoxdan əksliklərin klassik cazibəsi kimi oxuyur: təkbaşına yola çıxan ilə tərəfdaş axtaran, döyüşçü ilə diplomat. Hər ikisi kardinal bürcdür, yəni hər ikisi işləri başlatmağı sevir, amma tamamilə fərqli yollarla.",
     "works": [
@@ -13,6 +103,111 @@
     ],
     "love": "Sevgidə ənənə güclü cazibə görür: Tərəzi Qoçun birbaşalığına, Qoç isə Tərəzinin zərifliyinə valeh olur. Qoç ikisi adına qərar verməzdən əvvəl soruşmağı, Tərəzi isə sadəcə sülhü qorumaq əvəzinə nə istədiyini deməyi öyrənəndə münasibət uzunömürlü olur.",
     "together": "Dost və ya iş yoldaşı kimi Qoç başladır, Tərəzi danışıqlar aparır. Həm təşəbbüs, həm də insanlarla işləmək bacarığı tələb edən istənilən iş üçün effektiv komandadırlar, bir şərtlə ki, uğuru bölüşsünlər."
+  },
+  "aries-scorpio": {
+    "intro": "Qoç və Əqrəb beş bürc aralıdır, yəni astrologiyanın narahat saydığı kvinkunks aspektindədir. Buna baxmayaraq, onların hamisi ortaqdır: ənənəvi astrologiyada hər iki bürc Marsa məxsusdur (müasir astrologiya Əqrəbə Plutonu da əlavə edir). Qoç Marsı açıq şəkildə, od və hərəkət kimi göstərir; Əqrəb onu səthin altında, su və qətiyyət kimi saxlayır.",
+    "works": [
+      "Hər ikisi cəsur, ehtiraslı və təslim olmayan təbiətlidir.",
+      "Hər biri digərinin gücünə hörmət edir, bu da güclü cazibə yaradır.",
+      "Qoç Əqrəbə açıqlıq, Əqrəb isə Qoça dərinlik gətirir."
+    ],
+    "friction": [
+      "Qoç hər şeyi bir anda deyir; Əqrəb az şey açır və hər şeyi görür.",
+      "Meydan oxunduğunu hiss edəndə hər ikisi qısqanc və ya döyüşkən ola bilər.",
+      "Qoç mübahisəni tez unudur, Əqrəb isə xatırlayır."
+    ],
+    "love": "Sevgidə ənənə maqnit kimi çəkən, intensiv və bəzən fırtınalı bir uyğunluq təsvir edir. Problem nadir hallarda ehtirasdır; əsas məsələ etimaddır. Qoç təmkinli olmağı, Əqrəb isə hisslərini yığılmadan deməyi öyrənəndə cütlük uzunömürlü olur.",
+    "together": "İş yoldaşı kimi çox güclü ola bilərlər: Qoç problemə birbaşa hücum edir, Əqrəb araşdırır və zəif nöqtəni tapır. Dost kimi isə səmimiyyətə və bir-birinin şəxsi sərhədlərinə hörmətə ehtiyac duyurlar."
+  },
+  "aries-sagittarius": {
+    "intro": "Qoç və Oxatan dörd bürc aralıdır, yəni təbii harmoniya aspekti olan trindədir və hər ikisi od bürcüdür. Qoç kardinaldır, Marsın himayəsindədir və başlamağı sevir; Oxatan dəyişkəndir, Yupiterin himayəsindədir və kəşf etməyi sevir. Astrologiya onlarda bir-birinin cəsarətini alovlandıran iki azad ruh görür.",
+    "works": [
+      "Hər ikisi azadlığı, səyahəti, idmanı və yeni təcrübələri sevir.",
+      "Bir-birinə qarşı açıq danışırlar və səmimiyyətdən nadir hallarda inciyirlər.",
+      "Oxatanın nikbinliyi və Qoçun iradəsi cütlüyü daim irəli aparır."
+    ],
+    "friction": [
+      "Heç biri rutini sevmir, ona görə də gündəlik məsuliyyətlərdən yayınmaq olar.",
+      "Hər ikisi düşünmədən danışıb bir-birini istəmədən incidə bilər.",
+      "Bağlılıq hər ikisinə qəfəs kimi görünə bilər, ona görə də bu açıq müzakirə olunmalıdır."
+    ],
+    "love": "Sevgidə ənənə macəralı, şən və səmimi bir uyğunluq görür. Münasibət ortaq planlar və hər iki tərəfə verilən sərbəstliklə qidalanır. Hər ikisi coşqusunun bir hissəsini davamlı bağlılığa çevirəndə dərinləşir.",
+    "together": "Dost kimi ideal səyahət yoldaşlarıdır; iş yoldaşı kimi baxış və enerji gətirirlər, amma sənədləşmə üçün səbirli birinə ehtiyac duyurlar."
+  },
+  "aries-capricorn": {
+    "intro": "Qoç və Oğlaq üç bürc aralıdır, yəni gərginlik və hərəkətverici qüvvə aspekti olan kvadratdadır. Hər ikisi kardinal bürcdür, anadangəlmə liderdir. Qoç oddur, Marsın himayəsindədir və tez nəticə istəyir; Oğlaq torpaqdır, Saturnun himayəsindədir və uzunmüddətli quruculuq edir. Astrologiya çox fərqli saatla yaşayan iki iddialı insan görür.",
+    "works": [
+      "Hər ikisi iddialıdır, zəhmətə və nəticəyə hörmət edir.",
+      "Oğlaq Qoçun enerjisinə struktur və uzunmüddətli plan verir.",
+      "Qoç Oğlağa arabir risk etmək cəsarəti verir."
+    ],
+    "friction": [
+      "Qoç Oğlağı həddən artıq ehtiyatlı, Oğlaq isə Qoçu həddən artıq impulsiv hesab edir.",
+      "Hər ikisi idarə etmək istəyir və kiminsə ona nə edəcəyini deməsini sevmir.",
+      "Oğlağın təmkini Qoça soyuq görünə bilər, Qoçun partlayışları isə Oğlağı narahat edir."
+    ],
+    "love": "Sevgidə ənənə yavaş inkişaf edən, amma tələbkar bir uyğunluq təsvir edir. Adətən hörmət istilikdən əvvəl gəlir. Qoç Oğlağın etibarlılığını qiymətləndirəndə, Oğlaq da çox vaxt içində saxladığı məhəbbəti göstərəndə münasibət uğurlu olur.",
+    "together": "İşdə rollar aydın olarsa güclü cütlük ola bilərlər: Qoç irəli itələyir və yeni sahələr açır, Oğlaq planlaşdırır, resursları idarə edir və qazanılanları davamlı edir."
+  },
+  "aries-aquarius": {
+    "intro": "Qoç və Dolça iki bürc aralıdır, yəni astrologiyanın asan və əməkdaşlığa açıq saydığı sekstil aspektindədir. Od və hava bir-birini qidalandırır: Marsın himayəsindəki Qoç iradə gətirir; ənənədə Saturnun, müasir astrologiyada Uranın himayəsindəki Dolça ideyalar və müstəqillik gətirir. Hər ikisi azadlığa dəyər verir və necə yaşamalı olduqlarının deyilməsini sevmir.",
+    "works": [
+      "Bir-birinin müstəqilliyinə və şəxsi məkan ehtiyacına hörmət edirlər.",
+      "Dolçanın orijinal ideyaları və Qoçun cəsarəti dəyişikliyi reallaşdırır.",
+      "Hər ikisi birbaşadır və diplomatiyadan çox səmimiyyəti üstün tutur."
+    ],
+    "friction": [
+      "Qoç Dolçanı soyuq, Dolça isə Qoçu impulsiv hesab edə bilər.",
+      "Qoç qalib gəlmək, Dolça haqlı çıxmaq istəyir və hər ikisi inadkar ola bilər.",
+      "Hər ikisi azadlığa çox dəyər verdiyi üçün emosional yaxınlıq yavaş gələ bilər."
+    ],
+    "love": "Sevgidə ənənə həyəcanlı və qeyri-adi, romantika qədər də dostluğa bənzəyən bir uyğunluq görür. Hər ikisi yaxınlığa vaxt ayıranda və Dolça yalnız fikirlərini deyil, hisslərini də göstərəndə münasibət uzun sürür.",
+    "together": "Dost və ya iş yoldaşı kimi təbii islahatçıdırlar: yeni layihələr başlatmaqda, köhnə qaydalara meydan oxumaqda və başqalarını cəlb etməkdə bacarıqlıdırlar."
+  },
+  "aries-pisces": {
+    "intro": "Qoç və Balıqlar bürc çarxının dönüş nöqtəsində qonşudur, aralarında bir bürc var: yarımsekstil. Balıqlar bürc çarxını bağlayır, Qoç isə yenidən başladır. Od su ilə, Mars Yupiterlə (müasir astrologiyada Neptunla) qarşılaşır. Qoç istəklərində birbaşa və praktikdir; Balıqlar həssas və xəyalpərvərdir.",
+    "works": [
+      "Qoç Balıqları qoruyur, Balıqlar isə Qoça yumşaqlıq və anlayış verir.",
+      "Balıqların təxəyyülü və Qoçun enerjisi xəyalları əmələ çevirə bilər.",
+      "Hər ikisi sevdiklərinə qarşı səxavətli və idealist ola bilər."
+    ],
+    "friction": [
+      "Qoçun açıq danışığı bunu nadir hallarda birbaşa deyən Balıqları incidə bilər.",
+      "Balıqların dolayı danışığı aydın cavab istəyən Qoçu əsəbiləşdirə bilər.",
+      "Qoç artıq növbəti hədəfə baxanda Balıqların hiss etmək və düşünmək üçün vaxta ehtiyacı olur."
+    ],
+    "love": "Sevgidə ənənə zərif, amma qeyri-bərabər bir uyğunluq görür: Qoç himayəçi, Balıqlar romantikdir. Qoç dinləmək üçün yavaşıyanda və Balıqlar nə istədiyini aydın deməyi öyrənəndə münasibət uğurlu olur.",
+    "together": "Dost və ya iş yoldaşı kimi yaradıcı işlərdə bir-birini tamamlayırlar: Balıqlar intuisiya və baxış, Qoç isə onu həyata keçirmək üçün təkan gətirir."
+  },
+  "taurus-taurus": {
+    "intro": "İki Buğa eyni bürcü paylaşır: torpağın, Veneranın və sabit enerjinin konyunksiyası. Buğa yerini tutmuş baharın bürcüdür; rahatlıq, səbir, duyğular və davamlı şeylərlə bağlıdır. İki Buğa bir-birinin təhlükəsizlik ehtiyacını izah etmədən anlayır və birlikdə çox sabit bir şey qura bilər.",
+    "works": [
+      "Hər ikisi sədaqətə, etibarlılığa və sözünə əməl etməyə dəyər verir.",
+      "Eyni zövqlərdən həzz alırlar: yaxşı yemək, musiqi, təbiət və rahat ev.",
+      "Heç biri tələsmir, ona görə də qərarlar sakit verilir və adətən dəyişmir."
+    ],
+    "friction": [
+      "İki sabit bürc öz mövqeyində dirənə bilər və heç biri ilk güzəştə getməyi sevmir.",
+      "Heç biri dəyişiklik axtarmadığı üçün rutin durğunluğa çevrilə bilər.",
+      "Pul, vaxt və ya bir-birinə qarşı sahiblənmə hissi ikiqat ola bilər."
+    ],
+    "love": "Sevgidə ənənə həssas, sadiq və dərin rahatlıq verən bir uyğunluq görür. Münasibət yavaş böyüyür və uzun sürür. Əsas risk durğunluqdur, ona görə də birinin arabir yeni bir şey planlaşdırması və hər ikisinin mübahisədə güzəştə getməyi öyrənməsi kömək edir.",
+    "together": "Dost və ya iş yoldaşı kimi etibarlı və səbirlidirlər; uzun layihələr, maliyyə və cəld dönüşlərdən çox sabit əl tələb edən hər iş üçün idealdırlar."
+  },
+  "taurus-gemini": {
+    "intro": "Buğa və Əkizlər qonşudur, aralarında bir bürc var: yarımsekstil. Torpaq havayla, sabit dəyişkənlə, Venera Merkuri ilə qarşılaşır. Buğa möhkəm və sınanmış olanı, Əkizlər yeni və maraqlı olanı sevir. Astrologiya ilk baxışda az ortaqlıq görür, amma hər biri digərində çatışmayanı verə bilər.",
+    "works": [
+      "Əkizlər Buğanın həyatına söhbət, yumor və təzə ideyalar gətirir.",
+      "Buğa Əkizlərə sakitlik və sabitlik hissi verir.",
+      "Venera və Merkuri birlikdə cazibəni, zövqü və xoş ünsiyyəti dəstəkləyir."
+    ],
+    "friction": [
+      "Əkizlərin narahat təbiəti Buğada etibarsızlıq hissi yarada bilər.",
+      "Buğanın rutini Əkizlərə darıxdırıcı görünə bilər.",
+      "Buğa yavaş qərar verir və qərarında qalır; Əkizlər isə tez-tez fikrini dəyişir."
+    ],
+    "love": "Sevgidə ənənə ziddiyyətlərin uyğunluğunu təsvir edir: Buğa fiziki yaxınlıq və sabitlik, Əkizlər isə rəngarənglik və zehni bağ istəyir. Buğa bir az gözlənilməzliyə yol verəndə və Əkizlər etibar oluna biləcəyini göstərəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi bir-birini yaxşı tamamlaya bilərlər: Əkizlər ünsiyyət və ideyalarla, Buğa isə büdcə və işin sona çatdırılması ilə məşğul olur."
   },
   "taurus-cancer": {
     "intro": "Buğa ilə Xərçəng iki bürc aralıdır, yəni sekstil aspektindədir və hər ikisi qəbuledici elementlərə aiddir: Buğa Veneranın himayəsində olan torpaq bürcü, Xərçəng isə Ayın himayəsində olan su bürcüdür. Astrologiya onları bürc çarxının ən evcanlı cütlüklərindən biri kimi təsvir edir. Hər ikisi təhlükəsizliyi, rahatlığı və sədaqəti dəyərləndirir və hər ikisi qayıda biləcəyi möhkəm yuvası olanda ən xoşbəxtdir.",
@@ -29,6 +224,456 @@
     "love": "Sevgidə ənənə yavaş-yavaş güclənən, uzunömürlü bağ görür. Buğa sadəcə sabit olmaqla Xərçəngə güvən verir, Xərçəng də Buğaya onun nadir hallarda istədiyi zərifliyi göstərir. Əsas vəzifə nəsə ağrıdanda qapanmaq əvəzinə danışmaqdır: Xərçəng öz qabığına, Buğa isə susqunluğa çəkilmədən.",
     "together": "Dost və ya iş yoldaşı kimi etibarlı və dəstəkləyicidirlər; qayğı və səbir tələb edən istənilən iş üçün yaxşı cütlükdürlər, amma dəyişikliyə təkan verəcək başqa birinə ehtiyac duya bilərlər."
   },
+  "taurus-leo": {
+    "intro": "Buğa və Şir üç bürc aralıdır, yəni kvadrat aspektindədir və hər ikisi sabit bürcdür: sadiq, qətiyyətli və yerindən tərpənməsi çətin. Buğa torpaqdır, Veneranın himayəsindədir; Şir oddur, Günəşin himayəsindədir. Hər ikisi rahatlığı, gözəlliyi və bir az dəbdəbəni sevir, amma Buğa təhlükəsizlik, Şir isə tanınma istəyir və heç biri asanlıqla güzəştə getmir.",
+    "works": [
+      "Bağlandıqdan sonra hər ikisi sadiq və səxavətlidir.",
+      "Keyfiyyətə, həzzə və gözəl evə olan sevgini bölüşürlər.",
+      "Hər ikisi etibarlıdır: söz verdiklərini adətən yerinə yetirirlər."
+    ],
+    "friction": [
+      "İki sabit bürc fikir ayrılığını uzun bir qarşıdurmaya çevirə bilər.",
+      "Şir diqqət və təmtəraqlı jestlər istəyir; Buğa sakit rahatlığı üstün tutur.",
+      "Şir təəssürat yaratmaq üçün xərcləyir, Buğa özünü təhlükəsiz hiss etmək üçün yığır."
+    ],
+    "love": "Sevgidə ənənə güclü cazibə və güclü iradə görür. Şirin istiliyi ilə Buğanın həssaslığı yaxşı uyuşur. Buğa heyranlıq, Şir isə sabitlik bəxş edəndə və hər ikisi qürur işə qarışmadan güzəştə getməyi öyrənəndə cütlük uzun sürür.",
+    "together": "İşdə səbirlidirlər və möhkəm bir şey qura bilərlər, bir şərtlə ki, kimin nəyə qərar verəcəyini əvvəlcədən razılaşdırsınlar."
+  },
+  "taurus-virgo": {
+    "intro": "Buğa və Qız dörd bürc aralıdır, yəni trin aspektindədir və hər ikisi torpaq bürcüdür. Veneranın himayəsindəki Buğa sabit və dözümlüdür; Merkurinin himayəsindəki Qız dəyişkəndir və detallara diqqətlidir. Astrologiya bunu ən praktik və rahat cütlüklərdən sayır: hər ikisi böyük sözlərdən çox real nəticəni üstün tutur.",
+    "works": [
+      "Praktik, ayağı yerdə olan baxışı bölüşür və zəhmətə dəyər verirlər.",
+      "Qızın detallara diqqəti və Buğanın səbri etibarlı komanda yaradır.",
+      "Hər ikisi sevgisini əməllə göstərir: kömək, diqqət və vədə sadiqlik."
+    ],
+    "friction": [
+      "Qızın narahat olmaq və tənqid etmək meyli Buğanı yora bilər.",
+      "Buğanın yavaşlığı və ya inadkarlığı hər şeyi yaxşılaşdırmaq istəyən Qızı əsəbiləşdirə bilər.",
+      "Hər ikisi təmkinli ola bilər, ona görə də hisslər deyilməmiş qala bilər."
+    ],
+    "love": "Sevgidə ənənə sakit, sadiq və davamlı bir uyğunluq görür. Ehtiras etimaddan tədricən böyüyür. Hər ikisi spontanlığa yer ayıranda və məhəbbətini yalnız göstərmək əvəzinə həm də dilə gətirəndə münasibət dərinləşir.",
+    "together": "İş yoldaşı kimi idarəçilikdə əladırlar: nizamlı, pula diqqətli və etibarlı. Dost kimi isə ömürlük sadiqdirlər."
+  },
+  "taurus-libra": {
+    "intro": "Buğa və Tərəzi beş bürc aralıdır, yəni astrologiyanın narahat saydığı kvinkunks aspektindədir. Buna baxmayaraq, hamiləri ortaqdır: Venera. Buğa Veneranın torpaq tərəfini göstərir: rahatlıq, duyğular, mülk. Tərəzi onun hava tərəfini göstərir: harmoniya, gözəllik, münasibətlər. Hər ikisi gözəl şeyləri sevir, sadəcə bundan fərqli şeylər başa düşürlər.",
+    "works": [
+      "İncəsənətə, musiqiyə, yaxşı yeməyə və xoş mühitə sevgini bölüşürlər.",
+      "Hər ikisi münaqişəni sevmir və sakit həyatı üstün tutur.",
+      "Tərəzinin sosial zərifliyi və Buğanın sabitliyi zövqlü bir ev yarada bilər."
+    ],
+    "friction": [
+      "Tərəzinin qərarsızlığı qəti cavab sevən Buğanı əsəbiləşdirə bilər.",
+      "Buğanın inadkarlığı Tərəzinin qarşılıqlı güzəşt istəyi ilə toqquşa bilər.",
+      "Tərəziyə canlı ictimai həyat lazımdır; Buğa isə evi üstün tutur."
+    ],
+    "love": "Sevgidə ənənə romantik və zərif, amma zəhmətsiz olmayan bir uyğunluq təsvir edir. Hər ikisi qayğıdan və məhəbbətdən həzz alır. Buğa arabir Tərəzinin ictimai dünyasına qoşulanda, Tərəzi də Buğaya ehtiyac duyduğu sabitliyi verəndə cütlük uğurlu olur.",
+    "together": "Dost kimi yaxşı zövqü bölüşür və gözəl yerlərdən həzz alırlar; iş yoldaşı kimi dizayn, qonaqpərvərlik və ya həm keyfiyyətin, həm də insanların önəmli olduğu sahələrdə yaxşı işləyirlər."
+  },
+  "taurus-scorpio": {
+    "intro": "Buğa və Əqrəb çarxda qarşı-qarşıyadır: oppozisiya. Hər ikisi sabit bürcdür, elementləri olan torpaq və su isə bir-birini tamamlayır. Buğanın hamisi Venera, Əqrəbin hamisi Marsdır (müasir astrologiyada Pluton). Astrologiya burada rahatlıqla intensivlik, görünənlə gizli olan arasında güclü bir cazibə görür.",
+    "works": [
+      "Kimisə seçdikdən sonra hər ikisi sadiq, qətiyyətli və bağlıdır.",
+      "Fiziki və emosional cazibə ənənəvi olaraq çox güclüdür.",
+      "Buğa Əqrəbə sabitlik, Əqrəb isə Buğaya emosional dərinlik verir."
+    ],
+    "friction": [
+      "İki sabit bürc: razılaşmayanda heç biri yerindən tərpənmir.",
+      "Hər ikisi sahiblənən və qısqanc ola bilər.",
+      "Buğa sadəlik istəyir; Əqrəb isə altda nə olduğunu anlamaq istəyir."
+    ],
+    "love": "Sevgidə ənənə bunu ən maqnit kimi çəkən oppozisiyalardan biri sayır: həssas, intensiv və sadiq. Əsas çətinlik nəzarətdir. Hər ikisi bir-birinə son sözü demək ehtiyacından imtina edəcək qədər etibar edəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi Buğanın səbrini Əqrəbin strategiyası ilə birləşdirirlər, bu da maliyyəyə və uzun araşdırmalara yaxşı uyğun gəlir. Dost kimi dərin sadiqdirlər, amma çətin bağışlayırlar."
+  },
+  "taurus-sagittarius": {
+    "intro": "Buğa və Oxatan beş bürc aralıdır, yəni astrologiyanın narahat bucaq kimi oxuduğu kvinkunks aspektindədir. Torpaq odla, sabit dəyişkənlə qarşılaşır: Veneranın himayəsindəki Buğa kök salmaq, Yupiterin himayəsindəki Oxatan isə üfüqlərə getmək istəyir. Hər ikisi həyatın zövqlərindən həzz alır, amma biri bunu evdə, digəri yolda üstün tutur.",
+    "works": [
+      "Hər ikisi yaxşı yeməkdən, təbiətdən və həyatın sadə zövqlərindən həzz alır.",
+      "Oxatan nikbinlik və macəra, Buğa isə sabitlik gətirir.",
+      "Yupiterin səxavəti və Veneranın istiliyi rahat bir ab-hava yaradır."
+    ],
+    "friction": [
+      "Oxatanın azadlıq ehtiyacı Buğada etibarsızlıq hissi yarada bilər.",
+      "Buğanın rutini Oxatana məhdudlaşdırıcı görünə bilər.",
+      "Oxatan pulunu təcrübələrə, Buğa isə təhlükəsizliyə xərcləyir."
+    ],
+    "love": "Sevgidə ənənə temp və prioritetlərdə ziddiyyətlərin cazibəsini görür. Buğa Oxatana gəzib-dolaşmağa imkan verəndə, Oxatan da etibarlı şəkildə evə qayıdanda, həm azadlığın, həm də təhlükəsizliyin öz yeri olanda münasibət uğurlu olur.",
+    "together": "Dost kimi açıq havadan, Buğanın tempi ilə planlaşdırılmış səyahətlərdən və uzun şam yeməklərindən həzz alırlar. İşdə Oxatan imkanları görür, Buğa isə onları praktik edir."
+  },
+  "taurus-capricorn": {
+    "intro": "Buğa və Oğlaq dörd bürc aralıdır, yəni trin aspektindədir və hər ikisi torpaq bürcüdür. Veneranın himayəsindəki Buğa qurduğundan həzz alır; Saturnun himayəsindəki Oğlaq isə yüksəlməyə davam edir. Astrologiya burada bürc çarxının ən möhkəm cütlüklərindən birini görür: səbirli, iddialı və sadiq, iş və təhlükəsizlik barədə ortaq dəyərlərlə.",
+    "works": [
+      "Uzunmüddətli məqsədləri və pula ehtiyatlı yanaşmanı bölüşürlər.",
+      "Hər ikisi etibarlıdır və bağlılığa ciddi yanaşır.",
+      "Buğa Oğlağın ciddiliyini istilik və həzzlə yumşaldır."
+    ],
+    "friction": [
+      "Həyat çox iş və çox az istirahətdən ibarət ola bilər.",
+      "Hər ikisi inadkardır və emosional söhbətlərdən qaça bilər.",
+      "Oğlağın iddiası Buğada özünü işdən sonra ikinci yerdə hiss etmək duyğusu yarada bilər."
+    ],
+    "love": "Sevgidə ənənə etimad üzərində qurulmuş yavaş, sabit və davamlı bir uyğunluq təsvir edir. Buğa Oğlağı ofisindən çıxaranda, Oğlaq da təmkininin altında gizlətdiyi incəliyi göstərəndə münasibət çiçəklənir.",
+    "together": "İş yoldaşı kimi biznes, maliyyə və davamlı olmalı hər şeyi qurmaq üçün güclü komandadırlar. Dost kimi sözləri az, sədaqətləri böyükdür."
+  },
+  "taurus-aquarius": {
+    "intro": "Buğa və Dolça üç bürc aralıdır, yəni kvadrat aspektindədir və hər ikisi sabit bürcdür. Buğa torpaqdır, Veneranın himayəsindədir, ənənəyə və rahatlığa dəyər verir; Dolça havadır, Saturnun, müasir astrologiyada isə Uranın himayəsindədir, ideyalara və müstəqilliyə dəyər verir. Astrologiya həyatdan fərqli şeylər istəyən iki çox qətiyyətli insan görür.",
+    "works": [
+      "Hər ikisi seçdiyi insanlara və prinsiplərə sadiqdir.",
+      "Dolça yeni baxış bucaqları, Buğa isə praktik ağıl gətirir.",
+      "Hər ikisi ardıcıldır, ona görə də bir-birindən nə gözləyəcəklərini bilirlər."
+    ],
+    "friction": [
+      "İki sabit bürc heç biri güzəştə getmədən mübahisə edə bilər.",
+      "Buğa yaxınlıq və rutin, Dolça isə məkan və yenilik istəyir.",
+      "Dolça Buğaya soyuq, Buğa isə Dolçaya həddən artıq ənənəvi görünə bilər."
+    ],
+    "love": "Sevgidə bu, ənənəvi olaraq daha çətin birləşmələrdən biridir, amma qeyri-mümkün deyil. Buğa özünü təhdid altında hiss etmədən Dolçaya azadlıq verəndə, Dolça da Buğaya etibar və istilik verəndə münasibət uğurlu olur.",
+    "together": "İşdə rolları bölsələr çox şeyə nail ola bilərlər: Dolça yeni ideyanı layihələndirir, Buğa isə onu praktikada işlək edir."
+  },
+  "taurus-pisces": {
+    "intro": "Buğa və Balıqlar iki bürc aralıdır, yəni asan əməkdaşlıq aspekti olan sekstildədir. Torpaq və su bir-birini qidalandırır: Veneranın himayəsindəki Buğa sabit və həssasdır; Yupiterin (müasir astrologiyada Neptunun) himayəsindəki Balıqlar xəyalpərvər və zərifdir. Astrologiya burada zərif, romantik və dəstəkləyici bir cütlük görür.",
+    "works": [
+      "Buğa Balıqlara təhlükəsizlik, Balıqlar isə Buğaya təxəyyül və incəlik verir.",
+      "Hər ikisi mehriban və səbirlidir, incəsənətdən, musiqidən və təbiətdən zövq alır.",
+      "Nadir hallarda yarışırlar, ona görə də hər ikisinin özü olmağa yeri var."
+    ],
+    "friction": [
+      "Balıqların dəyişkən əhvalı Buğanı çaşdıra bilər.",
+      "Balıqlar anlayışa ehtiyac duyanda Buğa həddən artıq praktik ola bilər.",
+      "Hər ikisi problemlər böyüyənə qədər münaqişədən qaça bilər."
+    ],
+    "love": "Sevgidə ənənə bol məhəbbətli, yumşaq və fədakar bir uyğunluq görür. Balıqlar nəyə ehtiyacı olduğunu aydın deyəndə və Buğa hər şeyi dərhal düzəltməyə çalışmadan dinləyəndə münasibət uzun sürür.",
+    "together": "Dost kimi sakit və dəstəkləyicidirlər; iş yoldaşı kimi Balıqların baxış verdiyi, Buğanın isə onu sona çatdırdığı yaradıcı işlərə uyğundurlar."
+  },
+  "gemini-gemini": {
+    "intro": "İki Əkizlər eyni bürcü paylaşır: havanın, Merkurinin və dəyişkən enerjinin konyunksiyası. Əkizlər ünsiyyətin, marağın və dəyişikliyin bürcüdür. İkisi bir yerdə bitib-tükənməyən söhbət, ortaq zarafatlar və aramsız planlar deməkdir. Astrologiya bir-birindən nadir hallarda darıxan canlı, gənc ruhlu bir cütlük görür.",
+    "works": [
+      "Bir-birinin rəngarənglik və zehni stimul ehtiyacını anlayırlar.",
+      "Söhbət heç vaxt tükənmir, yumor isə ab-havanı yüngül saxlayır.",
+      "Hər ikisi asan uyğunlaşır, ona görə də planlar dramsız dəyişə bilər."
+    ],
+    "friction": [
+      "İki dağınıq zehin praktik işləri yarımçıq qoya bilər.",
+      "Hisslər yaşanmaqdan çox müzakirə oluna bilər.",
+      "Hər iki tərəfin narahatlığı bağlılığın möhkəmlənməsini çətinləşdirə bilər."
+    ],
+    "love": "Sevgidə ənənə oyunbaz, flirtli və dostcasına bir uyğunluq görür. Münasibət uzun bir söhbət kimidir. Hər ikisi yalnız nə düşündüyünü deyil, nə hiss etdiyini də bölüşəcək qədər yavaşıyanda münasibət dərinləşir.",
+    "together": "Dost kimi əla yoldaş və ideya mənbəyidirlər; iş yoldaşı kimi ünsiyyət, media və ya satışda parlayırlar, bir şərtlə ki, kimsə son tarixləri izləsin."
+  },
+  "gemini-cancer": {
+    "intro": "Əkizlər və Xərçəng qonşudur, aralarında bir bürc var: yarımsekstil. Hava su ilə qarşılaşır: Merkurinin himayəsindəki Əkizlər düşünür və danışır; Ayın himayəsindəki Xərçəng hiss edir və xatırlayır. Xərçəng yay gündönümündə, Əkizlərin baharı bitən kimi yayı açır. Astrologiya burada öyrənilə bilən iki fərqli dil görür.",
+    "works": [
+      "Əkizlər Xərçəngə hisslərini sözlə ifadə etməyə kömək edir.",
+      "Xərçəng Əkizlərə qayıtmaq üçün isti bir ev verir.",
+      "Hər ikisi insanlara maraq göstərir, ailə və dostlarla vaxt keçirməyi sevir."
+    ],
+    "friction": [
+      "Əkizlərin yüngül tonu həssas Xərçəngə etinasızlıq kimi görünə bilər.",
+      "Xərçəngin əhval dəyişkənliyi və təskinlik ehtiyacı Əkizləri yora bilər.",
+      "Əkizlər gəzib-dolaşmağı, Xərçəng isə yuva qurmağı sevir."
+    ],
+    "love": "Sevgidə ənənə zərif, amma qeyri-bərabər bir uyğunluq görür. Xərçəng emosional təhlükəsizlik, Əkizlər isə azadlıq və stimul istəyir. Əkizlər ardıcıllıq göstərəndə, Xərçəng də Əkizlərə nəfəs almağa yer verəndə münasibət uğurlu olur.",
+    "together": "Dost və ya iş yoldaşı kimi bir-birini tamamlayırlar: Əkizlər ideyalar və əlaqələrlə məşğul olur, Xərçəng isə insanların qayğısına qalır və onlar üçün önəmli olanı yadda saxlayır."
+  },
+  "gemini-leo": {
+    "intro": "Əkizlər və Şir iki bürc aralıdır, yəni asan əməkdaşlıq aspekti olan sekstildədir. Hava odu qidalandırır: Merkurinin himayəsindəki Əkizlər hazırcavablıq və ideyalar, Günəşin himayəsindəki Şir isə istilik və təsir gücü gətirir. Astrologiya tamaşaçı qarşısında olmağı sevən ünsiyyətcil, oyunbaz bir cütlük təsvir edir.",
+    "works": [
+      "Hər ikisi əyləncəni sevən, ünsiyyətcil və vaxtına səxavətli insanlardır.",
+      "Əkizlərin hazırcavablığı Şiri əyləndirir, Şirin istiliyi isə Əkizlərə arxayınlıq verir.",
+      "Birlikdə istənilən qrupa və ya məclisə enerji gətirirlər."
+    ],
+    "friction": [
+      "Şir sədaqət və heyranlıq istəyir; Əkizlərin diqqəti isə yayınır.",
+      "Əkizlər sataşır, Şirin qüruru isə bunu pis qəbul edə bilər.",
+      "Şir sabitdir və plan istəyir; Əkizlər dəyişkəndir və planı dəyişir."
+    ],
+    "love": "Sevgidə ənənə şən, romantik və canlı bir uyğunluq görür. Şir Əkizlərə istilik verir, Əkizlər isə Şiri əyləndirir. Əkizlər heyranlığını açıq göstərəndə və Şir Əkizlərə azadlığını tanıyanda münasibət uzun sürür.",
+    "together": "İş yoldaşı kimi yaradıcı və ictimaiyyətlə bağlı işlərdə əladırlar: Əkizlər yazır və danışır, Şir rəhbərlik edir və səhnəyə çıxır."
+  },
+  "gemini-virgo": {
+    "intro": "Əkizlər və Qız üç bürc aralıdır, yəni kvadrat aspektindədir, amma hamiləri eynidir: Merkuri. Hər ikisi dəyişkən bürcdür, uyğunlaşan və analitikdir. Əkizlər Merkurini ideyaları və insanları birləşdirmək üçün (hava), Qız isə təhlil etmək və təkmilləşdirmək üçün (torpaq) istifadə edir. Astrologiya çox fərqli düşünən iki cəld zehin görür.",
+    "works": [
+      "Hər ikisi ağıllı, maraqlıdır və ideyaları müzakirə etməyi sevir.",
+      "Qız Əkizlərə diqqətini cəmləməyə, Əkizlər isə Qıza rahatlamağa kömək edir.",
+      "Dəyişkən bürclər kimi hər ikisi lazım olanda uyğunlaşa bilir."
+    ],
+    "friction": [
+      "Qızın dəqiqliyi Əkizlərə xırdaçılıq kimi görünə bilər.",
+      "Əkizlərin dağınıq üslubu Qıza diqqətsizlik kimi görünə bilər.",
+      "Hər ikisi həddən artıq düşünüb narahat ola, bir-birinin əsəblərini qıcıqlandıra bilər."
+    ],
+    "love": "Sevgidə ənənə zehni cəhətdən stimullaşdırıcı, amma bəzən narahat bir uyğunluq görür. Bağ başda başlayır. Təhlili bir kənara qoyub məhəbbətə və rahatlığa yer ayıranda münasibət böyüyür.",
+    "together": "İşdə məlumatla bağlı hər şey üçün güclü komandadırlar: Əkizlər toplayır və çatdırır, Qız yoxlayır və nizamlayır."
+  },
+  "gemini-libra": {
+    "intro": "Əkizlər və Tərəzi dörd bürc aralıdır, yəni trin aspektindədir və hər ikisi hava bürcüdür. Merkurinin himayəsindəki Əkizlər dəyişkən və maraqlıdır; Veneranın himayəsindəki Tərəzi kardinaldır və harmoniya axtarır. Astrologiya söhbət, mədəniyyət və ünsiyyətlə yaşayan asan, ünsiyyətcil və zərif bir cütlük görür.",
+    "works": [
+      "İdeyalara, söhbətə və ictimai həyata sevgini bölüşürlər.",
+      "Hər ikisi nəzakətli, ürəyi yüngüldür və ağır səhnələri sevmir.",
+      "Tərəzi cazibə və tarazlıq, Əkizlər isə hazırcavablıq və rəngarənglik gətirir."
+    ],
+    "friction": [
+      "Hər ikisi çətin qərarlardan və ağır hisslərdən qaça bilər.",
+      "Əkizlərin narahatlığı və Tərəzinin qərarsızlığı planları ləngidə bilər.",
+      "Praktik məsələlər əyləncə naminə kənarda qala bilər."
+    ],
+    "love": "Sevgidə ənənə romantik, flirtli və ahəngdar bir uyğunluq görür. Bir-birini asanlıqla valeh edirlər. Real problemləri ört-basdır etmək əvəzinə onlarla birlikdə üzləşəndə münasibət dərinləşir.",
+    "together": "Dost kimi əla yoldaşdırlar; iş yoldaşı kimi ünsiyyət, dizayn, diplomatiya və tədbirlərdə parlayırlar."
+  },
+  "gemini-scorpio": {
+    "intro": "Əkizlər və Əqrəb beş bürc aralıdır, yəni astrologiyanın narahat saydığı kvinkunks aspektindədir. Hava su ilə, dəyişkən sabitlə qarşılaşır: Merkurinin himayəsindəki Əkizlər hər şey barədə bir az bilmək istəyir; Marsın, müasir astrologiyada isə Plutonun himayəsindəki Əqrəb bir şey barədə hər şeyi bilmək istəyir.",
+    "works": [
+      "Hər ikisi iti müşahidəçidir və insanları nəyin hərəkətə gətirdiyi ilə maraqlanır.",
+      "Əqrəb Əkizlərin marağına dərinlik qatır.",
+      "Əkizlər Əqrəbin intensivliyinə yüngüllük və yumor gətirir."
+    ],
+    "friction": [
+      "Əqrəb bağlılıq və dərinlik, Əkizlər isə azadlıq və rəngarənglik istəyir.",
+      "Əkizlərin flirti Əqrəbin qısqanclığını oyada bilər.",
+      "Əqrəb sirr saxlayır, Əkizlər xəbər yayır, bu da inamsızlıq yarada bilər."
+    ],
+    "love": "Sevgidə ənənə valehedici, amma çətin bir uyğunluq görür. Maraq qarşılıqlıdır və cazibə güclü ola bilər. Əkizlər sadiq olduğunu sübut edəndə, Əqrəb də nəzarət etmədən etibar etməyi öyrənəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi tədqiqat, jurnalistika və ya araşdırmada effektiv ola bilərlər: Əkizlər çoxlu sual verir, Əqrəb isə doğru suala dərindən varır."
+  },
+  "gemini-sagittarius": {
+    "intro": "Əkizlər və Oxatan çarxda qarşı-qarşıyadır, yəni oppozisiyadadır və hər ikisi dəyişkən bürcdür. Hava və od bir-birini tamamlayır. Merkurinin himayəsindəki Əkizlər faktları və detalları toplayır; Yupiterin himayəsindəki Oxatan məna və böyük mənzərə axtarır. Astrologiya üz-üzə dayanan iki maraqlı səyyah görür.",
+    "works": [
+      "Hər ikisi öyrənməyi, səyahəti, yumoru və azadlığı sevir.",
+      "Əkizlər detal, Oxatan isə baxış gətirir.",
+      "Heç biri sahiblənən deyil, ona görə də hər ikisi münasibətdə özünü azad hiss edir."
+    ],
+    "friction": [
+      "Hər ikisi narahat ola və bağlılıqdan qaça bilər.",
+      "Oxatan kəskin və nəsihətçi, Əkizlər isə səthi və qeyri-ardıcıl ola bilər.",
+      "Praktik işlər növbəti macəra naminə unudula bilər."
+    ],
+    "love": "Sevgidə ənənə canlı, macəralı və yumorlu bir uyğunluq təsvir edir: eyni şeyləri sevən əksliklərin cütlüyü. Hər ikisi bağlılığı sərbəst seçəndə və birlikdə kəşf etməyə davam edəndə münasibət uzun sürür.",
+    "together": "Dost kimi səyahət və müzakirə üçün ideal yoldaşdırlar; iş yoldaşı kimi müəllimliyə, nəşriyyata və beynəlxalq hər işə uyğundurlar."
+  },
+  "gemini-capricorn": {
+    "intro": "Əkizlər və Oğlaq beş bürc aralıdır, yəni astrologiyanın narahat saydığı kvinkunks aspektindədir. Hava torpaqla qarşılaşır: Merkurinin himayəsindəki Əkizlər dəyişkən, oyunbaz və cəlddir; Saturnun himayəsindəki Oğlaq kardinal, ciddi və səbirlidir. Sanki fərqli sürətlərdə yaşayırlar, amma hər biri digərinə faydalı bir şey öyrədə bilər.",
+    "works": [
+      "Oğlaq Əkizlərə struktur və istiqamət verir.",
+      "Əkizlər Oğlağa yüngüllük, yumor və yeni əlaqələr gətirir.",
+      "Hər ikisi ağıllıdır və bir-birinin bacarıqlarına hörmət edə bilər."
+    ],
+    "friction": [
+      "Oğlaq Əkizləri etibarsız, Əkizlər isə Oğlağı sərt hesab edə bilər.",
+      "Əkizlər rəngarəngliyi indi istəyir; Oğlaq gələcək üçün planlaşdırır.",
+      "Oğlağın təmkini və Əkizlərin danışqanlığı bir-birini səhv anlaya bilər."
+    ],
+    "love": "Sevgidə ənənə səy tələb edən yavaş, qeyri-adi bir uyğunluq görür. Əkizlər bağlılıq göstərəndə və Oğlaq anın dadını çıxarıb gülmək üçün kifayət qədər rahatlayanda münasibət uğurlu olur.",
+    "together": "İşdə bir-birini tamamlaya bilərlər: Əkizlər əlaqə qurur və ünsiyyət saxlayır, Oğlaq idarə edir və nəticəni çatdırır. Dost kimi bir-birinin tempinə səbir lazımdır."
+  },
+  "gemini-aquarius": {
+    "intro": "Əkizlər və Dolça dörd bürc aralıdır, yəni trin aspektindədir və hər ikisi hava bürcüdür. Merkurinin himayəsindəki Əkizlər dəyişkən və maraqlıdır; Saturnun, müasir astrologiyada isə Uranın himayəsindəki Dolça sabit və orijinaldır. Astrologiya burada zehinlərin görüşünü görür: ixtiraçı, müstəqil və ideyalarla dolu.",
+    "works": [
+      "İntellektual marağı bölüşür və qeyri-adi ideyaları sevirlər.",
+      "Hər ikisi azadlığa dəyər verir və bir-birinə məkan tanıyır.",
+      "Bağın mərkəzində dostluq dayanır."
+    ],
+    "friction": [
+      "Hər ikisi soyuq ola və emosional mövzulardan qaça bilər.",
+      "Dolçanın sabit fikirləri Əkizlərin dəyişkənliyi ilə toqquşa bilər.",
+      "Gündəlik praktik işlər diqqətdən kənarda qala bilər."
+    ],
+    "love": "Sevgidə ənənə stimullaşdırıcı, dostcasına və qeyri-adi bir uyğunluq görür. Romantika söhbətdən doğur. Hər ikisi özünə yalnız intellektual deyil, emosional cəhətdən də açıq olmağa icazə verəndə münasibət dərinləşir.",
+    "together": "Dost və ya iş yoldaşı kimi ixtiraçı və mütərəqqidirlər; texnologiya, elm, media və yeni olan hər şeydə əladırlar."
+  },
+  "gemini-pisces": {
+    "intro": "Əkizlər və Balıqlar üç bürc aralıdır, yəni kvadrat aspektindədir və hər ikisi dəyişkən bürcdür: uyğunlaşan və dəyişən. Əkizlər havadır, Merkurinin himayəsindədir, məntiq və sözlə işləyir; Balıqlar sudur, Yupiterin, müasir astrologiyada isə Neptunun himayəsindədir, hiss və intuisiya ilə işləyir. Astrologiya fərqli dillərdə danışan iki xəyalpərvər görür.",
+    "works": [
+      "Hər ikisi xəyalpərvər, çevikdir və yeni ideyalara açıqdır.",
+      "Əkizlər Balıqlara özünü ifadə etməyə kömək edir; Balıqlar Əkizlərə empatiya öyrədir.",
+      "Heç biri sərt deyil, ona görə də bir-birinə asanlıqla uyğunlaşırlar."
+    ],
+    "friction": [
+      "Əkizlərin məntiqi Balıqlara soyuq görünə bilər.",
+      "Balıqların əhval dəyişkənliyi Əkizləri çaşdıra bilər.",
+      "İki dəyişkən bürclə planlar və vədlər axıb gedə bilər."
+    ],
+    "love": "Sevgidə ənənə romantik, amma qeyri-sabit bir uyğunluq görür. Burada real cazibə və yaradıcılıq var. Hər ikisi aydınlığa söz verəndə münasibət uğurlu olur: Əkizlər hisslər barədə, Balıqlar isə praktik məsələlər barədə.",
+    "together": "İş yoldaşı kimi yazıçılıq, musiqi və ya kino kimi yaradıcı sahələrə uyğundurlar, bir şərtlə ki, cədvəllə başqası məşğul olsun."
+  },
+  "cancer-cancer": {
+    "intro": "İki Xərçəng eyni bürcü paylaşır: suyun, Ayın və kardinal enerjinin konyunksiyası. Xərçəng yay gündönümündə yayı açır və ev, ailə, yaddaş və qayğı bürcüdür. İkisi bir yerdə bir-birinin hisslərini demək olar ki, sözsüz anlayır və hər ikisi eyni şeyi istəyir: aid olduqları təhlükəsiz və isti bir yer.",
+    "works": [
+      "Dərin emosional anlaşma: hər biri digərinin nə hiss etdiyini duyur.",
+      "Hər ikisi ev, ailə və ənənəyə önəm verir.",
+      "Bir-birinin səxavətlə və sadiqliklə qayğısına qalırlar."
+    ],
+    "friction": [
+      "Əhval-ruhiyyələr, xüsusən də pis günlərdə, bir-birini gücləndirə bilər.",
+      "İnciyəndə hər ikisi nəyin səhv olduğunu demək əvəzinə içinə qapana bilər.",
+      "İki qoruyucu bürc bir-birini və ya uşaqlarını həddən artıq qoruya bilər."
+    ],
+    "love": "Sevgidə ənənə zərif, fədakar və qayğıkeş bir uyğunluq görür. Münasibət ev kimi hiss olunur. Hər ikisi inciklikləri açıq danışanda və bir-birini rahatlıq zonasından çıxmağa həvəsləndirəndə münasibət sağlam qalır.",
+    "together": "Dost kimi sadiq və qayğıkeşdirlər; iş yoldaşı kimi dəstəkləyici ab-hava yaradır, qayğı, qonaqpərvərlik və ailə biznesində yaxşı işləyirlər."
+  },
+  "cancer-leo": {
+    "intro": "Xərçəng və Şir qonşudur, aralarında bir bürc var: yarımsekstil. Onları astrologiyanın iki işığı, Ay və Günəş himayə edir. Su odla qarşılaşır: Xərçəng kardinal və qoruyucudur; Şir sabit və ifadəlidir. Astrologiya hər iki tərəfdə ürəyi isti, amma bunu fərqli şəkildə göstərən bir cütlük görür.",
+    "works": [
+      "Hər ikisi sadiq, mehriban və ailəyə bağlıdır.",
+      "Şirin özünəinamı Xərçəngə arxayınlıq verir; Xərçəngin qayğısı Şirə dəyərli olduğunu hiss etdirir.",
+      "Ay və Günəş bir-birini tamamlayır: şəxsi hiss və ictimai istilik."
+    ],
+    "friction": [
+      "Şir diqqət mərkəzində olmaq istəyir; Xərçəng isə gizliliyi üstün tutur.",
+      "Xərçəngin həssaslığı Şirin qüruruna tənqid kimi görünə bilər.",
+      "Qiymətləndirilmədiklərini hiss edəndə hər ikisi küsə bilər."
+    ],
+    "love": "Sevgidə ənənə hər birinin özünü xüsusi hiss etməyə ehtiyac duyduğu romantik, mehriban bir uyğunluq görür. Şir yalnız təmtəraqlı jestlər deyil, incəlik də göstərəndə, Xərçəng də Şirə heyranlığını açıq bildirəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi Şirin liderliyini Xərçəngin insanlara qayğısı ilə birləşdirirlər; dost kimi birlikdə səxavətli ev sahibləridir."
+  },
+  "cancer-virgo": {
+    "intro": "Xərçəng və Qız iki bürc aralıdır, yəni asan əməkdaşlıq aspekti olan sekstildədir. Su və torpaq bir-birini qidalandırır: Ayın himayəsindəki Xərçəng emosional qayğı, Merkurinin himayəsindəki Qız isə praktik kömək təklif edir. Astrologiya təvazökar, yardımsevər və qayğıkeş bir cütlük görür.",
+    "works": [
+      "Hər ikisi qayğıkeşdir: Xərçəng emosional, Qız isə praktik cəhətdən.",
+      "Təhlükəsizliyə, nizama və səliqəli evə dəyər verirlər.",
+      "Hər ikisi sadiq, diqqətli və etibarlıdır."
+    ],
+    "friction": [
+      "Qızın tənqidi Xərçəngin hisslərini incidə bilər.",
+      "Xərçəngin əhval dəyişkənliyi Qıza məntiqsiz görünə bilər.",
+      "Hər ikisi narahat olur və iki narahat insan bir-birinin həyəcanını artıra bilər."
+    ],
+    "love": "Sevgidə ənənə gündəlik kiçik qayğılarla böyüyən zərif, sadiq bir uyğunluq görür. Qız istiliyini açıq göstərəndə və Xərçəng Qızın sevginin praktik ifadəsini qiymətləndirəndə münasibət dərinləşir.",
+    "together": "İş yoldaşı kimi səhiyyə, qayğı və həm insanlara, həm də detallara diqqətin önəmli olduğu istənilən xidmət sahəsində əladırlar."
+  },
+  "cancer-libra": {
+    "intro": "Xərçəng və Tərəzi üç bürc aralıdır, yəni kvadrat aspektindədir və hər ikisi tonu təyin etməyi sevən kardinal bürcdür. Xərçəng sudur, Ayın himayəsindədir və emosional təhlükəsizlik axtarır; Tərəzi havadır, Veneranın himayəsindədir və harmoniya və tarazlıq axtarır. Astrologiya hər ikisi sülh istəyən, amma onu fərqli tərif edən iki insan görür.",
+    "works": [
+      "Hər ikisi münasibətlərə, rahatlığa və xoş evə dəyər verir.",
+      "Hər ikisi diqqətcildir və açıq münaqişəni sevmir.",
+      "Tərəzinin nəzakəti və Xərçəngin istiliyi qonaqpərvər bir ab-hava yarada bilər."
+    ],
+    "friction": [
+      "Xərçəng emosional dərinlik istəyir; Tərəzi isə hər şeyi yüngül və ədalətli saxlamağı üstün tutur.",
+      "Tərəzinin ünsiyyətcilliyi Xərçəngdə diqqətsiz qalmaq hissi yarada bilər.",
+      "Hər ikisi problemləri həll etmək əvəzinə onlardan qaça bilər."
+    ],
+    "love": "Sevgidə ənənə romantik, amma kövrək bir uyğunluq görür. Bir-birinə qarşı mehribandırlar, amma çətin söhbətlərdən qaça bilərlər. Xərçəng nə hiss etdiyini deyəndə, Tərəzi də yalnız ədalət ideyaları ilə deyil, hisslərlə də məşğul olanda münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi insanlarla işə uyğundurlar: Tərəzi danışıqlar aparır və təqdim edir, Xərçəng dinləyir və qayğı göstərir."
+  },
+  "cancer-scorpio": {
+    "intro": "Xərçəng və Əqrəb dörd bürc aralıdır, yəni trin aspektindədir və hər ikisi su bürcüdür. Ayın himayəsindəki Xərçəng kardinal və qayğıkeşdir; Marsın, müasir astrologiyada isə Plutonun himayəsindəki Əqrəb sabit və intensivdir. Astrologiya bunu ən dərin emosional cütlüklərdən sayır: hər ikisi güclü hiss edir və sədaqəti hər şeydən üstün tutur.",
+    "works": [
+      "Dərin emosional anlaşma və sədaqət.",
+      "Əqrəb Xərçəngi qoruyur; Xərçəng isə Əqrəbə açılmaq üçün təhlükəsiz yer verir.",
+      "Hər ikisi intuitivdir və deyilməyəni duyur."
+    ],
+    "friction": [
+      "Hər ikisi qısqanc və sahiblənən ola bilər.",
+      "İnciyəndə Xərçəng içinə qapanır, Əqrəb isə əvəz çıxır.",
+      "Kinlər və köhnə yaralar yenidən üzə çıxa bilər."
+    ],
+    "love": "Sevgidə ənənə intensiv, fədakar və qoruyucu bir uyğunluq görür. Bağ çox güclü ola bilər. Hər ikisi bir-birini sınamaq əvəzinə qorxuları barədə açıq danışanda münasibət uzun sürür.",
+    "together": "Dost kimi qeyd-şərtsiz sadiqdirlər; iş yoldaşı kimi intuitiv və səbirlidirlər, psixologiya, tədqiqat və ya qayğı sahəsində yaxşıdırlar."
+  },
+  "cancer-sagittarius": {
+    "intro": "Xərçəng və Oxatan beş bürc aralıdır, yəni astrologiyanın narahat saydığı kvinkunks aspektindədir. Su odla qarşılaşır: Ayın himayəsindəki Xərçəng evə və keçmişə, Yupiterin himayəsindəki Oxatan isə yola və gələcəyə çəkilir. Həyata çox fərqli bucaqlardan baxırlar.",
+    "works": [
+      "Oxatanın nikbinliyi Xərçəngin əhvalını qaldırır.",
+      "Xərçəngin istiliyi Oxatana qayıtmaq üçün qonaqpərvər bir yer verir.",
+      "Hər ikisi öz tərzində səxavətli və qayğıkeş ola bilər."
+    ],
+    "friction": [
+      "Oxatanın azadlıq ehtiyacı Xərçəngdə etibarsızlıq hissi yarada bilər.",
+      "Xərçəngin yaxınlıq ehtiyacı Oxatana məhdudlaşdırıcı görünə bilər.",
+      "Oxatanın kəskin açıqlığı Xərçəngi dərindən incidə bilər."
+    ],
+    "love": "Sevgidə ənənə uyğunlaşma tələb edən qeyri-adi bir uyğunluq görür. Oxatan etibarlılıq və nəzakət göstərəndə, Xərçəng də sevginin həmişə yanaşı olmaq demək olmadığını qəbul edəndə münasibət uğurlu olur.",
+    "together": "Dost kimi bir-birinin yanında ölçülü dozada xoş vaxt keçirirlər; iş yoldaşı kimi Oxatanın baxışını Xərçəngin insanlara diqqəti ilə birləşdirirlər."
+  },
+  "cancer-capricorn": {
+    "intro": "Xərçəng və Oğlaq qarşı-qarşıyadır, yəni oppozisiyadadır və hər ikisi kardinal bürcdür. Su və torpaq bir-birini tamamlayır. Ayın himayəsindəki Xərçəng evi və hissləri, Saturnun himayəsindəki Oğlaq isə karyeranı və məsuliyyəti təmsil edir. Astrologiya burada şəxsi və ictimai həyatın klassik oxunu görür.",
+    "works": [
+      "Hər ikisi ailəyə, ənənəyə və təhlükəsizliyə dəyər verir.",
+      "Oğlaq struktur, Xərçəng isə emosional qayğı təmin edir.",
+      "Hər ikisi sadiqdir və bağlılığa ciddi yanaşır."
+    ],
+    "friction": [
+      "Oğlağın təmkini Xərçəngə soyuq görünə bilər.",
+      "Xərçəngin əhval dəyişkənliyi Oğlağa gözlənilməz görünə bilər.",
+      "İş və ev vaxt və diqqət uğrunda yarışa bilər."
+    ],
+    "love": "Sevgidə ənənə ciddi, qoruyucu və davamlı bir uyğunluq görür: bir-birini tamamlayan əksliklər. Oğlaq hisslərini göstərəndə və Xərçəng Oğlağın nailiyyət ehtiyacına hörmət edəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi ailə biznesi və ya sabit komanda qura bilərlər: Oğlaq idarə edir, Xərçəng insanların qayğısına qalır."
+  },
+  "cancer-aquarius": {
+    "intro": "Xərçəng və Dolça beş bürc aralıdır, yəni astrologiyanın narahat saydığı kvinkunks aspektindədir. Su havayla qarşılaşır: Ayın himayəsindəki Xərçəng ailəyə və hisslərə, Saturnun, müasir astrologiyada isə Uranın himayəsindəki Dolça ideyalara, dostlara və geniş dünyaya fokuslanır. Prioritetləri əvvəlcə nadir hallarda üst-üstə düşür.",
+    "works": [
+      "Hər ikisi insanların qayğısına qalır: Xərçəng yaxınlarının, Dolça isə cəmiyyətin.",
+      "Dolça yeni baxış bucaqları, Xərçəng isə emosional istilik gətirir.",
+      "Hər biri digərinin həyata baxışından çox şey öyrənə bilər."
+    ],
+    "friction": [
+      "Dolça Xərçəngə emosional cəhətdən uzaq görünə bilər.",
+      "Xərçəngin yaxınlıq ehtiyacı Dolçaya boğucu görünə bilər.",
+      "Xərçəng ənənəyə, Dolça isə dəyişikliyə dəyər verir."
+    ],
+    "love": "Sevgidə ənənə səbir tələb edən gözlənilməz bir uyğunluq görür. Dolça qayğısını yanında olmaqla göstərəndə və Xərçəng Dolçanın müstəqil ruhunu qəbul edəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi icma və ya sosial layihələrdə yaxşı işləyə bilərlər: Dolça baxışı layihələndirir, Xərçəng isə iştirak edən insanların qayğısına qalır."
+  },
+  "cancer-pisces": {
+    "intro": "Xərçəng və Balıqlar dörd bürc aralıdır, yəni trin aspektindədir və hər ikisi su bürcüdür. Ayın himayəsindəki Xərçəng kardinal və qoruyucudur; Yupiterin, müasir astrologiyada isə Neptunun himayəsindəki Balıqlar dəyişkən və xəyalpərvərdir. Astrologiya burada bürc çarxının ən zərif və intuitiv cütlüklərindən birini görür.",
+    "works": [
+      "Çox vaxt sözsüz dərin emosional anlaşma.",
+      "Hər ikisi mehriban, romantik və qayğıkeşdir.",
+      "Xərçəng Balıqlara təhlükəsizlik, Balıqlar isə Xərçəngə qəbul olunmaq hissi verir."
+    ],
+    "friction": [
+      "Hər ikisi həddən artıq həssas ola və praktik problemlərdən qaça bilər.",
+      "İki emosional bürc birlikdə əhval-ruhiyyələrin içində itə bilər.",
+      "Heç biri qarşıdurmanı sevmir, ona görə də məsələlər həllsiz qala bilər."
+    ],
+    "love": "Sevgidə ənənə yumşaq, romantik və dərin qayğıkeş bir uyğunluq görür. Hər ikisi ayağı yerdə qalanda və hisslərə qaçmaq əvəzinə praktik məsələləri birlikdə həll edəndə münasibət uzun sürür.",
+    "together": "Dost kimi şəfqətli və sadiqdirlər; iş yoldaşı kimi yaradıcı, müalicəvi və qayğı ilə bağlı işlərə uyğundurlar."
+  },
+  "leo-leo": {
+    "intro": "İki Şir eyni bürcü paylaşır: odun, Günəşin və sabit enerjinin konyunksiyası. Şir yayın zirvəsinin bürcüdür; yaradıcılıq, qürur, səxavət və ürəklə bağlıdır. İkisi bir yerdə isti, dramatik və parlaq bir cütlük yaradır: hər biri digərinə heyran olmağa hazırdır, bir şərtlə ki, heyranlıq hər iki istiqamətdə axsın.",
+    "works": [
+      "Hər ikisi səxavətli, ürəyi isti və sadiqdir.",
+      "Əyləncədən, bayramlardan və həyatın gözəl şeylərindən birlikdə həzz alırlar.",
+      "Hər biri digərinin qiymətləndirilmək ehtiyacını anlayır."
+    ],
+    "friction": [
+      "Hər ikisi diqqət mərkəzində olmaq istəyən iki insan.",
+      "Qürur hər ikisinin ilk olaraq səhvini etiraf etməsini çətinləşdirir.",
+      "Sabit bürclər: fikir ayrılıqları uzana bilər."
+    ],
+    "love": "Sevgidə ənənə ehtiraslı, mehriban və teatral bir uyğunluq görür. Yarışmaq əvəzinə bir-birini alqışlayanda və hər ikisi üzr istəməyin uduzmaq olmadığını öyrənəndə münasibət gözəl alınır.",
+    "together": "Dost kimi sadiq və şən yoldaşdırlar; iş yoldaşı kimi başqalarını ruhlandırırlar, amma uğuru ədalətlə bölüşməlidirlər."
+  },
+  "leo-virgo": {
+    "intro": "Şir və Qız qonşudur, aralarında bir bürc var: yarımsekstil. Od torpaqla, sabit dəyişkənlə qarşılaşır: Günəşin himayəsindəki Şir parlamaq, Merkurinin himayəsindəki Qız isə faydalı olmaq istəyir. Astrologiya burada səhnə adamı ilə mükəmməliyyətçi arasında qəribə, amma bəhrəli ola biləcək bir cütlük görür.",
+    "works": [
+      "Qızın detallara diqqəti Şirin böyük ideyalarını dəstəkləyir.",
+      "Şir Qızı daha özünəinamlı və görünən olmağa həvəsləndirir.",
+      "Bağlandıqdan sonra hər ikisi zəhmətkeş və sadiqdir."
+    ],
+    "friction": [
+      "Qızın tənqidi Şirin qürurunu yaralaya bilər.",
+      "Şirin gözə girmək meyli təvazökar Qıza həddindən artıq görünə bilər.",
+      "Şir tərif istəyir; Qız isə sevgisini nəyin daha yaxşı ola biləcəyini göstərməklə ifadə edir."
+    ],
+    "love": "Sevgidə ənənə qayğı ilə işləyə bilən qeyri-bərabər bir uyğunluq görür. Şirə açıq heyranlıq, Qıza isə faydalı olduğunu hiss etmək lazımdır. Qız düzəliş etməzdən əvvəl tərifləyəndə, Şir də Qızın sakit fədakarlığını görəndə münasibət uğurlu olur.",
+    "together": "İşdə bir-birini yaxşı tamamlayırlar: Şir rəhbərlik edir və təmsil edir, Qız planlaşdırır və mükəmməlləşdirir."
+  },
+  "leo-libra": {
+    "intro": "Şir və Tərəzi iki bürc aralıdır, yəni asan əməkdaşlıq aspekti olan sekstildədir. Od və hava bir-birini qidalandırır: Günəşin himayəsindəki Şir istilik və özünəinam, Veneranın himayəsindəki Tərəzi isə zəriflik və cazibə gətirir. Astrologiya gözəllikdən və xoş ünsiyyətdən zövq alan zərif, ünsiyyətcil və romantik bir cütlük görür.",
+    "works": [
+      "Hər ikisi gözəlliyi, incəsənəti, üslubu və ictimai həyatı sevir.",
+      "Tərəzi Şirin özünəinamına heyrandır; Şir Tərəzinin cazibəsindən həzz alır.",
+      "Yanında olmaq xoş olan zərif, səxavətli bir cütlükdürlər."
+    ],
+    "friction": [
+      "Şir sədaqət və diqqət istəyir; Tərəzi isə hamını razı salmaq istəyir.",
+      "Tərəzinin qərarsızlığı qətiyyətli Şiri əsəbiləşdirə bilər.",
+      "Hər ikisi dəbdəbəyə bol pul xərcləyə bilər."
+    ],
+    "love": "Sevgidə ənənə romantik, mehriban və ahəngdar bir uyğunluq görür. Qayğıdan və bayramlardan həzz alırlar. Tərəzi ehtiyacları barədə birbaşa danışanda və Şir rəhbərlik etmək əvəzinə dinləyəndə münasibət dərinləşir.",
+    "together": "İş yoldaşı kimi yaradıcı və ictimai rollarda parlayırlar: tədbirlər, moda, dizayn və incəsənət."
+  },
   "leo-scorpio": {
     "intro": "Şir ilə Əqrəb üç bürc aralıdır, yəni kvadrat aspektindədir və hər ikisi sabit bürcdür: Şir Günəşin himayəsində olan od bürcü, Əqrəb isə ənənəvi olaraq Marsın, müasir astrologiyada həm də Plutonun himayəsində olan su bürcüdür. Astrologiya bu cütlüyü bürc çarxının ən ehtiraslı birləşmələrindən biri kimi təsvir edir. Hər ikisi qürurlu, sadiq və qətiyyətlidir və heç biri asanlıqla güzəştə getmir.",
     "works": [
@@ -43,5 +688,485 @@
     ],
     "love": "Sevgidə ənənə güclü cazibə və ciddi sınaqlar görür. Şir açıq-aşkar heyranlıq, Əqrəb isə tam etibar istəyir. Şir Əqrəbin məxfilik ehtiyacına hörmət edəndə, Əqrəb də Şirə onun hamıya asanlıqla göstərdiyi səmimiyyəti göstərəndə alınır.",
     "together": "Dost və ya iş yoldaşı kimi ortaq hədəfləri olanda güclü komanda, olmayanda isə inadkar rəqibdirlər. Aydın rollar kömək edir."
+  },
+  "leo-sagittarius": {
+    "intro": "Şir və Oxatan dörd bürc aralıdır, yəni trin aspektindədir və hər ikisi od bürcüdür. Günəşin himayəsindəki Şir sabit və sadiqdir; Yupiterin himayəsindəki Oxatan dəyişkən və macəraçıdır. Astrologiya gülüşlə dolu şən, səxavətli və nikbin bir cütlük təsvir edir.",
+    "works": [
+      "Hər ikisi isti, həvəsli və əyləncəni sevən insanlardır.",
+      "Həyata geniş ürəkli, səxavətli baxışı bölüşürlər.",
+      "Oxatanın yumoru və Şirin istiliyi əhvalı yüksək saxlayır."
+    ],
+    "friction": [
+      "Oxatanın kəskin açıqlığı Şirin qürurunu zədələyə bilər.",
+      "Şir sədaqət və diqqət, Oxatan isə azadlıq istəyir.",
+      "Hər ikisi dramatik və həddən artıq özünəinamlı ola bilər."
+    ],
+    "love": "Sevgidə ənənə bol macəralı, ehtiraslı və oyunbaz bir uyğunluq görür. Oxatan bağlılıq göstərəndə və Şir Oxatana kəşf etmək üçün yer verəndə münasibət uzun sürür.",
+    "together": "Dost kimi əla səyahət yoldaşlarıdır; iş yoldaşı kimi istənilən layihəyə nikbinlik və baxış gətirirlər."
+  },
+  "leo-capricorn": {
+    "intro": "Şir və Oğlaq beş bürc aralıdır, yəni astrologiyanın narahat saydığı kvinkunks aspektindədir. Od torpaqla qarşılaşır: Günəşin himayəsindəki Şir tanınmanı varlığı və istiliyi ilə, Saturnun himayəsindəki Oğlaq isə nailiyyət və statusla axtarır. Hər ikisi iddialıdır, amma üslubları çox fərqlidir.",
+    "works": [
+      "Hər ikisi iddialıdır və uğura hörmət edir.",
+      "Oğlaq intizam, Şir isə xarizma gətirir.",
+      "Hər biri öz tərzində sadiq və məsuliyyətlidir."
+    ],
+    "friction": [
+      "Şir Oğlağı həddən artıq ciddi, Oğlaq isə Şiri israfçı hesab edə bilər.",
+      "Şir açıq məhəbbət istəyir, Oğlaq isə təmkinlidir.",
+      "Hər ikisi idarə etmək istəyir."
+    ],
+    "love": "Sevgidə ənənə hörmət sayəsində işləyə bilən gözlənilməz bir uyğunluq görür. Oğlaq özünə həyatdan zövq almağa icazə verəndə və Şir Oğlağın sabit bağlılığını qiymətləndirəndə münasibət çiçəklənir.",
+    "together": "İşdə təsirli bir şey qura bilərlər: Şir layihənin üzü, Oğlaq isə onun strukturudur."
+  },
+  "leo-aquarius": {
+    "intro": "Şir və Dolça qarşı-qarşıyadır, yəni oppozisiyadadır və hər ikisi sabit bürcdür. Od və hava bir-birini tamamlayır. Günəşin himayəsindəki Şir fərdə və ürəyə, Saturnun, müasir astrologiyada isə Uranın himayəsindəki Dolça qrupa və ideyalara yönəlib. Astrologiya şəxsi istiliklə kollektiv baxış arasında güclü bir cazibə görür.",
+    "works": [
+      "Hər ikisi sadiq və prinsipialdır.",
+      "Dolça orijinallıq, Şir isə istilik və liderlik gətirir.",
+      "Hər biri digərini özündə olmayanla valeh edir."
+    ],
+    "friction": [
+      "İki sabit bürc: hər ikisi inadkardır.",
+      "Şir şəxsi diqqət istəyir; Dolça isə diqqətini hamıya paylayır.",
+      "Dolça Şirə soyuq, Şir isə Dolçaya özünə qapılmış görünə bilər."
+    ],
+    "love": "Sevgidə ənənə əksliklərin canlı və çətin cazibəsini görür. Dolça Şirə özünü xüsusi hiss etdirəndə və Şir Dolçanın müstəqilliyinə hörmət edəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi dəyişikliyə rəhbərlik edə bilərlər: Dolça ideyanı layihələndirir, Şir isə insanları onun ardınca getməyə ruhlandırır."
+  },
+  "leo-pisces": {
+    "intro": "Şir və Balıqlar beş bürc aralıdır, yəni astrologiyanın narahat saydığı kvinkunks aspektindədir. Od su ilə qarşılaşır: Günəşin himayəsindəki Şir cəsarətli və ifadəlidir; Yupiterin, müasir astrologiyada isə Neptunun himayəsindəki Balıqlar zərif və xəyalpərvərdir. Hər ikisi romantik və yaradıcıdır, amma bunu çox fərqli şəkildə ifadə edirlər.",
+    "works": [
+      "Hər ikisi romantik, səxavətli və yaradıcıdır.",
+      "Şir Balıqları qoruyur; Balıqlar Şirə pərəstiş edir.",
+      "Balıqların təxəyyülü və Şirin özünəinamı yaradıcı əsərlər doğura bilər."
+    ],
+    "friction": [
+      "Şirin açıqlığı həssas Balıqları sıxa bilər.",
+      "Balıqların qərarsızlığı Şiri əsəbiləşdirə bilər.",
+      "Şir diqqət istəyir; Balıqlara isə sakitlik lazımdır."
+    ],
+    "love": "Sevgidə ənənə tarazlıq tələb edən zərif, xəyalpərvər bir uyğunluq görür. Şir yumşaq və diqqətli olanda, Balıqlar da ehtiyaclarını aydın ifadə edəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi həm baxışın, həm də səhnə varlığının önəmli olduğu teatr, musiqi və ya kino kimi yaradıcı sahələrə uyğundurlar."
+  },
+  "virgo-virgo": {
+    "intro": "İki Qız eyni bürcü paylaşır: torpağın, Merkurinin və dəyişkən enerjinin konyunksiyası. Qız məhsul yığımının bürcüdür; təhlil, xidmət, sağlamlıq və işi düzgün görməklə bağlıdır. İkisi bir yerdə bir-birinin standartlarını və vərdişlərini anlayır, sakit, səmərəli və səliqəli bir həyat qura bilər.",
+    "works": [
+      "Eyni dəyərləri bölüşürlər: nizam, fayda və dürüstlük.",
+      "Hər ikisi düşüncəli, yardımsevər və etibarlıdır.",
+      "Hər biri digərinin detallara diqqətini qiymətləndirir."
+    ],
+    "friction": [
+      "İki tənqidçi kiçik detalları böyük mübahisələrə çevirə bilər.",
+      "Narahatlıq yarıya bölünmək əvəzinə ikiqat arta bilər.",
+      "Romantika və spontanlıq rutinin içində itə bilər."
+    ],
+    "love": "Sevgidə ənənə sakit, sadiq və qayğıkeş bir uyğunluq görür. Sevgi praktik köməklə göstərilir. Hər ikisi standartlarını bir az yumşaldanda, səhvlərə gülməyi bacaranda və məhəbbətə yer ayıranda münasibət dərinləşir.",
+    "together": "İş yoldaşı kimi dəqiq və səmərəlidirlər; səhiyyə, tədqiqat, redaktə və ya keyfiyyətin önəmli olduğu istənilən iş üçün idealdırlar."
+  },
+  "virgo-libra": {
+    "intro": "Qız və Tərəzi qonşudur, aralarında bir bürc var: yarımsekstil. Torpaq havayla qarşılaşır: Merkurinin himayəsindəki Qız dəqiqliyə və faydaya, Veneranın himayəsindəki Tərəzi isə gözəlliyə və tarazlığa dəyər verir. Astrologiya hər ikisi bir-birinin prioritetlərinə hörmət edəndə yaxşı işləyə bilən incə bir cütlük görür.",
+    "works": [
+      "Hər ikisi nəzakətli, düşüncəlidir və nizamı qiymətləndirir.",
+      "Tərəzi cazibə və ünsiyyət rahatlığı, Qız isə praktik kömək gətirir.",
+      "Hər ikisi şeyləri yaxşılaşdırmağı sevir: Qız funksiya, Tərəzi isə forma vasitəsilə."
+    ],
+    "friction": [
+      "Qızın açıq danışığı Tərəzinin harmoniya istəyini poza bilər.",
+      "Tərəzinin qərarsızlığı Qızı əsəbiləşdirə bilər.",
+      "Qız təvazökar rutini üstün tutur; Tərəzi isə ünsiyyətdən və dəbdəbədən həzz alır."
+    ],
+    "love": "Sevgidə ənənə zərif, diqqətcil bir uyğunluq görür. Qız tənqidini yumşaldanda və Tərəzi praktik məsələlərə ciddi yanaşanda münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi dizayn, redaktə və ya gözəlliklə dəqiqliyin birləşdiyi hər işdə yaxşı uyğunlaşırlar."
+  },
+  "virgo-scorpio": {
+    "intro": "Qız və Əqrəb iki bürc aralıdır, yəni asan əməkdaşlıq aspekti olan sekstildədir. Torpaq və su bir-birini dəstəkləyir: Merkurinin himayəsindəki Qız təhlil edir; Marsın, müasir astrologiyada isə Plutonun himayəsindəki Əqrəb araşdırır. Astrologiya diqqətli, sadiq və ciddi bir cütlük görür.",
+    "works": [
+      "Hər ikisi müşahidəçi, hərtərəfli və sədaqətə dəyər verəndir.",
+      "Əqrəbin intensivliyini Qızın sakitliyi tarazlaşdırır.",
+      "Bir-birinin səriştəsinə və təmkininə etibar edirlər."
+    ],
+    "friction": [
+      "Qızın tənqidi Əqrəbin qürurunu qıcıqlandıra bilər.",
+      "Əqrəbin sirli təbiəti aydınlıq sevən Qızı narahat edə bilər.",
+      "Hər ikisi şübhəli ola və gec açıla bilər."
+    ],
+    "love": "Sevgidə ənənə etimadla böyüyən dərin, sakit və sadiq bir uyğunluq görür. Hər ikisi hisslərini açıq bölüşəndə və nəzarətdən əl çəkəndə münasibət çiçəklənir.",
+    "together": "İş yoldaşı kimi tədqiqat, tibb, maliyyə və ya istənilən araşdırma işində əladırlar."
+  },
+  "virgo-sagittarius": {
+    "intro": "Qız və Oxatan üç bürc aralıdır, yəni kvadrat aspektindədir və hər ikisi dəyişkən bürcdür. Torpaq odla qarşılaşır: Merkurinin himayəsindəki Qız detallara və metoda, Yupiterin himayəsindəki Oxatan isə mənaya və böyük mənzərəyə önəm verir. Hər ikisi öyrənməyi sevir, amma tamamilə fərqli yollarla öyrənirlər.",
+    "works": [
+      "Hər ikisi maraqlıdır və öyrənməkdən zövq alır.",
+      "Qız Oxatana nizam yaratmağa, Oxatan isə Qıza böyük mənzərəni görməyə kömək edir.",
+      "Hər ikisi uyğunlaşa və istiqamətini dəyişə bilir."
+    ],
+    "friction": [
+      "Oxatanın səliqəsizliyi Qızı hövsələdən çıxara bilər.",
+      "Qızın ehtiyatlılığı Oxatana məhdudlaşdırıcı görünə bilər.",
+      "Oxatan şişirdir; Qız isə faktları yoxlayır."
+    ],
+    "love": "Sevgidə ənənə səy tələb edən qeyri-adi bir uyğunluq görür. Qız rahatlayanda və Oxatan Qız üçün önəmli olan xırda şeylərə diqqət yetirəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi təhsil, nəşriyyat və ya turizmdə güclü ola bilərlər: Oxatan baxış gətirir, Qız onu işlək edir."
+  },
+  "virgo-capricorn": {
+    "intro": "Qız və Oğlaq dörd bürc aralıdır, yəni trin aspektindədir və hər ikisi torpaq bürcüdür. Merkurinin himayəsindəki Qız dəyişkən və diqqətlidir; Saturnun himayəsindəki Oğlaq kardinal və iddialıdır. Astrologiya ortaq dəyərlərə malik məsuliyyətli, zəhmətkeş və etibarlı bir cütlük görür.",
+    "works": [
+      "Hər ikisi praktik, intizamlı və zəhmətkeşdir.",
+      "Məsuliyyət hissini və zəhmətə hörməti bölüşürlər.",
+      "Hər biri digərinə özünü təhlükəsiz və anlaşılmış hiss etdirir."
+    ],
+    "friction": [
+      "Həyat həddən artıq ciddi və işə yönəlik ola bilər.",
+      "Hər ikisi təmkinli ola və məhəbbətini gec ifadə edə bilər.",
+      "Qız narahat olur, Oğlaq planlaşdırır, amma heç biri rahatlamır."
+    ],
+    "love": "Sevgidə ənənə sabit, sadiq və sakitcə mehriban bir uyğunluq görür. Hər ikisi əyləncəyə vaxt ayıranda və sevgi dolu sözləri ucadan deyəndə münasibət dərinləşir.",
+    "together": "İş yoldaşı kimi ən effektiv cütlüklər sırasındadırlar: nizamlı, etibarlı və nəticəyə fokuslanmış."
+  },
+  "virgo-aquarius": {
+    "intro": "Qız və Dolça beş bürc aralıdır, yəni astrologiyanın narahat saydığı kvinkunks aspektindədir. Torpaq havayla qarşılaşır: Merkurinin himayəsindəki Qız praktik təkmilləşdirmələrə; Saturnun, müasir astrologiyada isə Uranın himayəsindəki Dolça böyük ideyalara və tərəqqiyə fokuslanır. Hər ikisi rasionaldır və kömək etməyi sevir, sadəcə fərqli yollarla.",
+    "works": [
+      "Hər ikisi ağıllıdır və məntiqə dəyər verir.",
+      "Hər biri dünyanı yaxşılaşdırmaq istəyir: Qız xidmətlə, Dolça islahatla.",
+      "Bir-birinin müstəqilliyinə hörmət edirlər."
+    ],
+    "friction": [
+      "Qız rutin, Dolça isə yenilik istəyir.",
+      "Dolça Qızı xırdaçı, Qız isə Dolçanı qeyri-praktik hesab edə bilər.",
+      "Hər ikisi emosional cəhətdən soyuq görünə bilər."
+    ],
+    "love": "Sevgidə ənənə istilik tələb edən intellektual, qeyri-adi bir uyğunluq görür. Hər ikisi emosional olaraq açılanda və bir-birinin qayğı göstərmə tərzini qiymətləndirəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi həm ideya, həm də dəqiqlik tələb edən elm, texnologiya və sosial layihələrə uyğundurlar."
+  },
+  "virgo-pisces": {
+    "intro": "Qız və Balıqlar qarşı-qarşıyadır, yəni oppozisiyadadır və hər ikisi dəyişkən bürcdür. Torpaq və su bir-birini tamamlayır. Merkurinin himayəsindəki Qız təhlil edir və nizamlayır; Yupiterin, müasir astrologiyada isə Neptunun himayəsindəki Balıqlar xəyal qurur və hiss edir. Astrologiya burada nizamla xəyalların, xidmətlə şəfqətin oxunu görür.",
+    "works": [
+      "Hər ikisi qayğıkeşdir və başqalarına kömək etməyi sevir.",
+      "Qız nizam, Balıqlar isə təxəyyül və şəfqət gətirir.",
+      "Hər biri digərinin yanaşmasındakı boşluqları doldurur."
+    ],
+    "friction": [
+      "Qızın tənqidi Balıqları dərindən incidə bilər.",
+      "Balıqların qeyri-müəyyənliyi Qızı əsəbiləşdirə bilər.",
+      "Qız aydın plan istəyir; Balıqlar isə axınla gedir."
+    ],
+    "love": "Sevgidə ənənə qayğıkeş və bir-birini tamamlayan əksliklərin uyğunluğunu görür. Qız Balıqların xəyalpərvər təbiətini qəbul edəndə və Balıqlar Qızın praktik fədakarlığını qiymətləndirəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi həm baxış, həm də təşkilatçılıq tələb edən səhiyyə, sosial iş və yaradıcı layihələrə çox uyğundurlar."
+  },
+  "libra-libra": {
+    "intro": "İki Tərəzi eyni bürcü paylaşır: havanın, Veneranın və kardinal enerjinin konyunksiyası. Tərəzi payızı gecə-gündüz bərabərliyində, gecə ilə gündüzün bərabər olduğu vaxt açır və tarazlıq, tərəfdaşlıq, gözəllik və ədalət bürcüdür. İkisi bir yerdə nəzakəti hər şeydən üstün tutan zərif, ahəngdar və ünsiyyətcil bir cütlük yaradır.",
+    "works": [
+      "Hər ikisi harmoniyaya, ədalətə və ədəb-ərkana dəyər verir.",
+      "İncəsənətə, gözəlliyə və ictimai həyata sevgini bölüşürlər.",
+      "Hər biri digərinin tərəfdaşlıq ehtiyacını anlayır."
+    ],
+    "friction": [
+      "İki qərarsız insan hər seçimi təxirə sala bilər.",
+      "Hər ikisi münaqişədən qaçır, ona görə də problemlər deyilmədən yığıla bilər.",
+      "Başqalarının nə düşündüyünə həddən artıq önəm verə bilərlər."
+    ],
+    "love": "Sevgidə ənənə romantik, zərif və nəfis bir uyğunluq görür. Bir-birinə diqqətlə yanaşırlar. Hər ikisi açıq şəkildə razılaşmamağa cəsarət edəndə və qərarları birlikdə verəndə münasibət dərinləşir.",
+    "together": "Dost kimi cazibəli yoldaşdırlar; iş yoldaşı kimi diplomatiya, hüquq, dizayn və tədbirlərdə parlayırlar."
+  },
+  "libra-scorpio": {
+    "intro": "Tərəzi və Əqrəb qonşudur, aralarında bir bürc var: yarımsekstil. Hava su ilə, kardinal sabitlə qarşılaşır: Veneranın himayəsindəki Tərəzi harmoniya və yüngüllük; Marsın, müasir astrologiyada isə Plutonun himayəsindəki Əqrəb dərinlik və həqiqət axtarır. Astrologiya burada Venera ilə Marsın yenidən görüşdüyü maraqlı bir cütlük görür.",
+    "works": [
+      "Venera–Mars bağı çox vaxt güclü cazibə gətirir.",
+      "Tərəzi zəriflik və diplomatiya, Əqrəb isə dərinlik və sədaqət gətirir.",
+      "Hər ikisi gözəlliyə və intensiv təcrübələrə meyillidir."
+    ],
+    "friction": [
+      "Tərəzinin ünsiyyətcilliyi Əqrəbin qısqanclığını oyada bilər.",
+      "Əqrəbin intensivliyi Tərəzini sıxa bilər.",
+      "Tərəzi münaqişədən qaçır; Əqrəb isə onunla üz-üzə gəlir."
+    ],
+    "love": "Sevgidə ənənə etimad tələb edən cazibədar, romantik bir uyğunluq görür. Tərəzi hissləri barədə dürüst olanda və Əqrəb Tərəziyə ictimai azadlığını tanıyanda münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi cazibəni strategiya ilə birləşdirirlər, bu da hüquqa, danışıqlara və incəsənətə uyğun gəlir."
+  },
+  "libra-sagittarius": {
+    "intro": "Tərəzi və Oxatan iki bürc aralıdır, yəni asan əməkdaşlıq aspekti olan sekstildədir. Hava odu qidalandırır: Veneranın himayəsindəki Tərəzi cazibə və tarazlıq, Yupiterin himayəsindəki Oxatan isə həvəs və macəra sevgisi gətirir. Astrologiya şən, ünsiyyətcil və idealist bir cütlük görür.",
+    "works": [
+      "Hər ikisi ünsiyyətcil, nikbindir, mədəniyyəti və səyahəti sevir.",
+      "Oxatan həyəcan, Tərəzi isə incəlik gətirir.",
+      "Hər ikisi ədalətə və ideallara dəyər verir."
+    ],
+    "friction": [
+      "Oxatanın kəskin açıqlığı nəzakətli Tərəzini incidə bilər.",
+      "Tərəzinin qərarsızlığı Oxatanı darıxdıra bilər.",
+      "Heç biri praktik gündəlik işlərlə məşğul olmağı sevmir."
+    ],
+    "love": "Sevgidə ənənə ürəyi yüngül, romantik və macəralı bir uyğunluq görür. Hər ikisi planlara sadiq qalanda və yalnız ideyalar deyil, hisslər barədə də danışanda münasibət dərinləşir.",
+    "together": "Dost kimi əla səyahət yoldaşlarıdır; iş yoldaşı kimi təhsil, hüquq, nəşriyyat və beynəlxalq işə uyğundurlar."
+  },
+  "libra-capricorn": {
+    "intro": "Tərəzi və Oğlaq üç bürc aralıdır, yəni kvadrat aspektindədir və hər ikisi təşəbbüsü ələ almağı sevən kardinal bürcdür. Tərəzi havadır, Veneranın himayəsindədir və münasibətlər vasitəsilə qurur; Oğlaq torpaqdır, Saturnun himayəsindədir və struktur və zəhmətlə qurur. Astrologiya fərqli prioritetlərə malik iki lider görür.",
+    "works": [
+      "Hər ikisi nizama, yaxşı davranışa və zahiri görünüşə dəyər verir.",
+      "Oğlaq Tərəziyə sabitlik, Tərəzi isə Oğlağa ictimai zəriflik verir.",
+      "Hər ikisi iddialıdır və güclü komanda ola bilər."
+    ],
+    "friction": [
+      "Oğlağın ciddiliyi Tərəziyə ağır gələ bilər.",
+      "Tərəzinin qərarsızlığı praktik Oğlağı əsəbiləşdirə bilər.",
+      "Hər ikisi işlərə fərqli yollarla istiqamət vermək istəyir."
+    ],
+    "love": "Sevgidə ənənə yavaş yetişən ehtiyatlı, zərif bir uyğunluq görür. Oğlaq istilik göstərəndə və Tərəzi Oğlağın etibarlılığını qiymətləndirəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi diplomatiya ilə intizamı birləşdirirlər, bu da biznesə, hüquqa və idarəetməyə uyğun gəlir."
+  },
+  "libra-aquarius": {
+    "intro": "Tərəzi və Dolça dörd bürc aralıdır, yəni trin aspektindədir və hər ikisi hava bürcüdür. Veneranın himayəsindəki Tərəzi kardinaldır və harmoniya axtarır; Saturnun, müasir astrologiyada isə Uranın himayəsindəki Dolça sabitdir və tərəqqi axtarır. Astrologiya idealist, dostcasına və intellektual bir cütlük görür.",
+    "works": [
+      "Hər ikisi ədalətə, ideyalara və dostluğa dəyər verir.",
+      "Söhbətdən, mədəniyyətdən və ictimai məqsədlərdən zövq alırlar.",
+      "Hər biri digərinin müstəqilliyinə hörmət edir."
+    ],
+    "friction": [
+      "Hər ikisi emosional cəhətdən soyuq ola bilər.",
+      "Dolçanın inadkarlığı Tərəzinin güzəşt istəyi ilə toqquşa bilər.",
+      "Tərəzi romantika, Dolça isə əvvəlcə dostluq istəyir."
+    ],
+    "love": "Sevgidə ənənə ahəngdar, dostcasına və müasir bir uyğunluq görür. Hər ikisi özünə emosional baxımdan kövrək olmağa icazə verəndə münasibət dərinləşir.",
+    "together": "İş yoldaşı kimi sosial layihələrə, dizayna və insanların birgə yaşayışını yaxşılaşdıran hər işə uyğundurlar."
+  },
+  "libra-pisces": {
+    "intro": "Tərəzi və Balıqlar beş bürc aralıdır, yəni astrologiyanın narahat saydığı kvinkunks aspektindədir. Hava su ilə qarşılaşır: Veneranın himayəsindəki Tərəzi gözəllik və tarazlıq; Yupiterin, müasir astrologiyada isə Neptunun himayəsindəki Balıqlar emosional və mənəvi bağ axtarır. Hər ikisi romantik, zərif və sənətkar ruhludur.",
+    "works": [
+      "Hər ikisi romantik, mehribandır, incəsənəti və musiqini sevir.",
+      "Münaqişəni sevmir və bir-birinə zərif yanaşırlar.",
+      "Balıqların təxəyyülü Tərəzinin gözəllik duyğusu ilə qovuşur."
+    ],
+    "friction": [
+      "Hər ikisi qərarsız ola və praktik seçimlərdən qaça bilər.",
+      "Tərəzinin məntiqi Balıqlara soyuq görünə bilər.",
+      "Balıqların əhval dəyişkənliyi Tərəzinin tarazlığını poza bilər."
+    ],
+    "love": "Sevgidə ənənə ayağı yerə basmağa ehtiyacı olan xəyalpərvər, romantik bir uyğunluq görür. Hər ikisi qərarlar və praktik məsələlər üçün məsuliyyət götürəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi incəsənətə, dizayna və musiqiyə çox uyğundurlar, ideal halda komandada praktik biri də olarsa."
+  },
+  "scorpio-scorpio": {
+    "intro": "İki Əqrəb eyni bürcü paylaşır: suyun, sabit enerjinin və Marsın (müasir astrologiyada Plutonun) konyunksiyası. Əqrəb dərin payızın bürcüdür; intensivlik, dəyişim, sirlər və sədaqətlə bağlıdır. İkisi bir yerdə bir-birinin dərinliklərini anlayır, amma bir-birinin silahlarını da tanıyır.",
+    "works": [
+      "Dərin anlaşma və qeyd-şərtsiz sədaqət.",
+      "Hər ikisi dürüstlüyə, şəxsi həyata və bağlılığa dəyər verir.",
+      "Emosional və fiziki bağ çox güclü ola bilər."
+    ],
+    "friction": [
+      "İki qısqanc və sahiblənən təbiət.",
+      "Güc mübarizəsi kəskinləşə bilər.",
+      "Heç biri asanlıqla bağışlamır."
+    ],
+    "love": "Sevgidə ənənə ehtiraslı, intensiv və ya hamısı, ya heç nə prinsipli bir uyğunluq görür. Hər ikisi nəzarət əvəzinə etimadı seçəndə və qorxuları barədə açıq danışanda münasibət çiçəklənir.",
+    "together": "İş yoldaşı kimi tədqiqat, strategiya və böhran işlərində güclüdürlər; dost kimi ömürlük sadiqdirlər."
+  },
+  "scorpio-sagittarius": {
+    "intro": "Əqrəb və Oxatan qonşudur, aralarında bir bürc var: yarımsekstil. Su odla, sabit dəyişkənlə qarşılaşır: Marsın, müasir astrologiyada isə Plutonun himayəsindəki Əqrəb içəriyə və dərinə; Yupiterin himayəsindəki Oxatan isə çölə və uzağa baxır. Astrologiya burada dərinliklə azadlığın cütlüyünü görür.",
+    "works": [
+      "Hər ikisi həqiqət axtarır: Əqrəb insanlarda, Oxatan ideyalarda.",
+      "Oxatan Əqrəbə yumor və nikbinlik gətirir.",
+      "Əqrəb Oxatana dərinlik və bağlılıq gətirir."
+    ],
+    "friction": [
+      "Oxatanın azadlıq ehtiyacı Əqrəbin qısqanclığını oyada bilər.",
+      "Əqrəbin intensivliyi Oxatana ağır gələ bilər.",
+      "Oxatanın kəskin açıqlığı Əqrəbi yaralaya bilər."
+    ],
+    "love": "Sevgidə ənənə həyəcanlı, amma çətin bir uyğunluq görür. Oxatan etibarlı olanda və Əqrəb Oxatana məkan verəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi tədqiqat və ya kəşfiyyatda yaxşı ola bilərlər: Əqrəb araşdırır, Oxatan üfüqü genişləndirir."
+  },
+  "scorpio-capricorn": {
+    "intro": "Əqrəb və Oğlaq iki bürc aralıdır, yəni asan əməkdaşlıq aspekti olan sekstildədir. Su və torpaq bir-birini dəstəkləyir: Marsın, müasir astrologiyada isə Plutonun himayəsindəki Əqrəb strateji və intensivdir; Saturnun himayəsindəki Oğlaq intizamlı və iddialıdır. Astrologiya ciddi, güclü və sadiq bir cütlük görür.",
+    "works": [
+      "Hər ikisi iddialı, qətiyyətli və qapalıdır.",
+      "Bir-birinin bağlılığına və etibarlılığına güvənirlər.",
+      "Əqrəbin dərinliyi Oğlağın sabitliyi ilə qovuşur."
+    ],
+    "friction": [
+      "Hər ikisi nəzarətçi ola bilər.",
+      "Oğlağın soyuqqanlılığı Əqrəbin emosional intensivliyini əsəbiləşdirə bilər.",
+      "Hər ikisi səhvləri gec bağışlayır."
+    ],
+    "love": "Sevgidə ənənə dərin, sadiq və davamlı bir uyğunluq görür. Hər ikisi müdafiəsini endirəndə və kövrəkliyini bölüşəndə münasibət çiçəklənir.",
+    "together": "İş yoldaşı kimi biznes, maliyyə və strategiyada zəhmli bir komandadırlar."
+  },
+  "scorpio-aquarius": {
+    "intro": "Əqrəb və Dolça üç bürc aralıdır, yəni kvadrat aspektindədir və hər ikisi sabit bürcdür. Su havayla qarşılaşır: Marsın, müasir astrologiyada isə Plutonun himayəsindəki Əqrəb emosional dərinliyə və yaxınlığa; Saturnun, müasir astrologiyada isə Uranın himayəsindəki Dolça ideyalara və müstəqilliyə yönəlib. Astrologiya fərqli prioritetlərə malik iki güclü iradə görür.",
+    "works": [
+      "Hər ikisi qətiyyətli, sadiq və prinsipialdır.",
+      "Hər biri digərinin orijinallığına valeh olur.",
+      "Birlikdə dəyişikliyin güclü daşıyıcıları ola bilərlər."
+    ],
+    "friction": [
+      "İki sabit bürc sonsuzadək öz mövqeyində dirənə bilər.",
+      "Əqrəb yaxınlıq, Dolça isə məkan istəyir.",
+      "Dolçanın soyuqluğu Əqrəbin şübhəsini oyada bilər."
+    ],
+    "love": "Sevgidə ənənə maraqlı, amma çətin bir uyğunluq görür. Əqrəb Dolçanın azadlığına hörmət edəndə və Dolça hisslərini göstərəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi məqsədlər üzərində razılaşsalar, tədqiqat və texnologiyada yenilikçi ola bilərlər."
+  },
+  "scorpio-pisces": {
+    "intro": "Əqrəb və Balıqlar dörd bürc aralıdır, yəni trin aspektindədir və hər ikisi su bürcüdür. Marsın, müasir astrologiyada isə Plutonun himayəsindəki Əqrəb sabit və intensivdir; Yupiterin, müasir astrologiyada isə Neptunun himayəsindəki Balıqlar dəyişkən və şəfqətlidir. Astrologiya burada ən intuitiv və ruhani cütlüklərdən birini görür.",
+    "works": [
+      "Dərin emosional və intuitiv anlaşma.",
+      "Əqrəb Balıqları qoruyur; Balıqlar Əqrəbi yumşaldır.",
+      "Hər ikisi romantik və sadiqdir."
+    ],
+    "friction": [
+      "Əqrəbin nəzarəti Balıqları sıxa bilər.",
+      "Balıqların yayınması Əqrəbin şübhəsini oyada bilər.",
+      "Hər ikisi hisslərin içində itə bilər."
+    ],
+    "love": "Sevgidə ənənə ehtiraslı, ruhani və fədakar bir uyğunluq görür. Hər ikisi dürüst qalanda və ayağı yerə basanda münasibət çiçəklənir.",
+    "together": "İş yoldaşı kimi psixologiyaya, müalicəyə, incəsənətə və intuisiya tələb edən hər işə uyğundurlar."
+  },
+  "sagittarius-sagittarius": {
+    "intro": "İki Oxatan eyni bürcü paylaşır: odun, Yupiterin və dəyişkən enerjinin konyunksiyası. Oxatan kəşfin, fəlsəfənin, yumorun və azadlığın bürcüdür. İkisi bir yerdə getməli yerləri və müzakirə ediləsi ideyaları heç vaxt tükənməyən macəraçı, nikbin və açıqsözlü bir cütlük yaradır.",
+    "works": [
+      "Səyahətə, öyrənməyə və azadlığa sevgini bölüşürlər.",
+      "Yumor və nikbinlik ab-havanı yüngül saxlayır.",
+      "Hər ikisi dürüstdür və kin saxlamır."
+    ],
+    "friction": [
+      "Heç biri rutin və məsuliyyətlərlə məşğul olmaq istəmir.",
+      "Hər ikisi kəskin və sözlərində ehtiyatsız ola bilər.",
+      "Bağlılıq sonsuzadək təxirə salına bilər."
+    ],
+    "love": "Sevgidə ənənə əyləncəli, azad ruhlu və dürüst bir uyğunluq görür. Hər ikisi birlikdə davamlı bir şey qurmağı seçəndə münasibət dərinləşir.",
+    "together": "Dost kimi ideal səyahət tərəfdaşlarıdır; iş yoldaşı kimi baxış və həvəs gətirirlər, amma detallarla məşğul olacaq birinə ehtiyac duyurlar."
+  },
+  "sagittarius-capricorn": {
+    "intro": "Oxatan və Oğlaq qonşudur, aralarında bir bürc var: yarımsekstil. Od torpaqla, dəyişkən kardinalla qarşılaşır: Yupiterin himayəsindəki Oxatan geniş və nikbindir; Saturnun himayəsindəki Oğlaq ehtiyatlı və realistdir. Astrologiya burada böyümə və hədd planetlərinin görüşünü görür.",
+    "works": [
+      "Oxatan nikbinlik, Oğlaq isə realizm gətirir.",
+      "Hər ikisi müdrikliyə və təcrübəyə dəyər verir.",
+      "Birlikdə baxışı nəticəyə çevirə bilərlər."
+    ],
+    "friction": [
+      "Oxatan Oğlağı həddən artıq ciddi hesab edir.",
+      "Oğlaq Oxatanı məsuliyyətsiz hesab edir.",
+      "Pula və riskə fərqli münasibət."
+    ],
+    "love": "Sevgidə ənənə qeyri-adi, amma bir-birini tamamlayan bir uyğunluq görür. Oxatan bağlılıq göstərəndə və Oğlaq bir az rahatlayanda münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi biznes və təhsildə güclü ola bilərlər: biri imkanları görür, digəri onları idarə edir."
+  },
+  "sagittarius-aquarius": {
+    "intro": "Oxatan və Dolça iki bürc aralıdır, yəni asan əməkdaşlıq aspekti olan sekstildədir. Od və hava bir-birini qidalandırır: Yupiterin himayəsindəki Oxatan idealist və macəraçıdır; Saturnun, müasir astrologiyada isə Uranın himayəsindəki Dolça orijinal və mütərəqqidir. Astrologiya azad ruhlu, uzaqgörən bir cütlük görür.",
+    "works": [
+      "Hər ikisi azadlığa, ideyalara və dürüstlüyə dəyər verir.",
+      "Gələcəyə və böyük suallara marağı bölüşürlər.",
+      "Bağlarının mərkəzində dostluq dayanır."
+    ],
+    "friction": [
+      "Hər ikisi emosional dərinlikdən qaça bilər.",
+      "Dolçanın sabit fikirləri Oxatanın nəsihətçiliyi ilə toqquşa bilər.",
+      "Praktik həyat diqqətdən kənarda qala bilər."
+    ],
+    "love": "Sevgidə ənənə həyəcanlı, müstəqil bir uyğunluq görür. Hər ikisi yaxınlığa və bağlılığa yer ayıranda münasibət dərinləşir.",
+    "together": "İş yoldaşı kimi yeniliklərə, ictimai məqsədlərə, səyahətə və təhsilə uyğundurlar."
+  },
+  "sagittarius-pisces": {
+    "intro": "Oxatan və Balıqlar üç bürc aralıdır, yəni kvadrat aspektindədir və hər ikisi dəyişkən bürcdür. Onların ənənəvi hamisi ortaqdır: Yupiter (müasir astrologiya Balıqlara Neptunu verir). Oxatan oddur və mənanı macəra vasitəsilə, Balıqlar isə sudur və onu hiss və təxəyyül vasitəsilə axtarır. Astrologiya fərqli xəyallar quran iki idealist görür.",
+    "works": [
+      "Hər ikisi səxavətli, idealist və ruhanidir.",
+      "Gözəlliyə, səyahətə və böyük ideyalara sevgini bölüşürlər.",
+      "Heç biri sərt deyil, ona görə də uyğunlaşa bilirlər."
+    ],
+    "friction": [
+      "Oxatanın kəskin açıqlığı Balıqları incidə bilər.",
+      "Balıqların həssaslığı Oxatanı çaşdıra bilər.",
+      "Hər ikisi praktik məsələlərdə etibarsız ola bilər."
+    ],
+    "love": "Sevgidə ənənə romantik, amma narahat bir uyğunluq görür. Hər ikisi praktik məsuliyyətlərə və dürüst ünsiyyətə söz verəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi yaradıcı, mənəvi və humanitar işlərə uyğundurlar, bir şərtlə ki, təşkilatçılıq kənardan yaxşı qurulsun."
+  },
+  "capricorn-capricorn": {
+    "intro": "İki Oğlaq eyni bürcü paylaşır: torpağın, Saturnun və kardinal enerjinin konyunksiyası. Oğlaq qış gündönümündə qışı açır və iddia, intizam, məsuliyyət və dözüm bürcüdür. İkisi bir yerdə bir-birinin məqsədlərini və iş etikasını anlayır və çox möhkəm bir şey qura bilər.",
+    "works": [
+      "Ortaq iddia və zəhmətə hörmət.",
+      "Hər ikisi sadiq, etibarlı və məsuliyyətlidir.",
+      "Uzunmüddətli perspektivi yaxşı planlaşdırırlar."
+    ],
+    "friction": [
+      "Həyat həddən artıq ciddi ola bilər.",
+      "Hər ikisi hisslərini ifadə etməkdə çətinlik çəkir.",
+      "İş münasibətdən önə keçə bilər."
+    ],
+    "love": "Sevgidə ənənə sabit, sadiq və dözümlü bir uyğunluq görür. Hər ikisi incəliyə və əyləncəyə vaxt ayıranda münasibət dərinləşir.",
+    "together": "İş yoldaşı kimi biznesdə, idarəetmədə və uzunmüddətli hər işdə güclü bir mühərrikdirlər."
+  },
+  "capricorn-aquarius": {
+    "intro": "Oğlaq və Dolça qonşudur, aralarında bir bürc var: yarımsekstil. Onların ənənəvi hamisi ortaqdır: Saturn (müasir astrologiya Dolçaya Uranı verir). Oğlaq torpaq və kardinaldır, strukturların içində qurur; Dolça hava və sabitdir, onları yenidən düşünür. Astrologiya qaydalara fərqli baxan iki ciddi zehin görür.",
+    "works": [
+      "Hər ikisi rasional, məsuliyyətli və müstəqildir.",
+      "Oğlaq struktur, Dolça isə yenilik gətirir.",
+      "Bir-birinin zəkasına hörmət edirlər."
+    ],
+    "friction": [
+      "Oğlaq ənənəyə, Dolça isə dəyişikliyə dəyər verir.",
+      "Hər ikisi emosional cəhətdən uzaq ola bilər.",
+      "Hər iki tərəfdə inadkarlıq."
+    ],
+    "love": "Sevgidə ənənə soyuq, amma sadiq bir uyğunluq görür. Hər ikisi istilik göstərəndə və bir-birinin fərqlərini qiymətləndirəndə münasibət böyüyür.",
+    "together": "İş yoldaşı kimi praktikliyi baxışla birləşdirirlər, bu da texnologiyaya, elmə və islahatlara uyğun gəlir."
+  },
+  "capricorn-pisces": {
+    "intro": "Oğlaq və Balıqlar iki bürc aralıdır, yəni asan əməkdaşlıq aspekti olan sekstildədir. Torpaq və su bir-birini dəstəkləyir: Saturnun himayəsindəki Oğlaq strukturlu və realistdir; Yupiterin, müasir astrologiyada isə Neptunun himayəsindəki Balıqlar intuitiv və şəfqətlidir. Astrologiya dəstəkləyici, bir-birini tamamlayan bir cütlük görür.",
+    "works": [
+      "Oğlaq Balıqlara təhlükəsizlik, Balıqlar isə Oğlağa incəlik verir.",
+      "Hər ikisi öz tərzində fədakar və qayğıkeşdir.",
+      "Praktikliklə təxəyyülü tarazlaşdırırlar."
+    ],
+    "friction": [
+      "Oğlağın realizmi Balıqların xəyallarını söndürə bilər.",
+      "Balıqların qeyri-müəyyənliyi Oğlağı əsəbiləşdirə bilər.",
+      "Oğlağın təmkini Balıqlarda sevilmədiyi hissi yarada bilər."
+    ],
+    "love": "Sevgidə ənənə zərif, sabit və qayğıkeş bir uyğunluq görür. Oğlaq hisslərini göstərəndə və Balıqlar ayağı yerə basanda münasibət çiçəklənir.",
+    "together": "İş yoldaşı kimi praktik rəhbərə ehtiyacı olan yaradıcı layihələrə və ya qayğı peşələrinə uyğundurlar."
+  },
+  "aquarius-aquarius": {
+    "intro": "İki Dolça eyni bürcü paylaşır: havanın, sabit enerjinin və Saturnun (müasir astrologiyada Uranın) konyunksiyası. Dolça dostluğun, ideyaların, müstəqilliyin və gələcəyin bürcüdür. İkisi bir yerdə dostluğu adət-ənənədən üstün tutan orijinal, idealist və azadlıqsevər bir cütlük yaradır.",
+    "works": [
+      "Ortaq ideallar, maraqlar və azadlıq sevgisi.",
+      "Hər ikisi bir-birinin müstəqilliyinə hörmət edir.",
+      "Münasibətin təməli dostluqdur."
+    ],
+    "friction": [
+      "Hər ikisi emosional cəhətdən soyuq ola bilər.",
+      "İki sabit bürc fikirləri barədə inadkar ola bilər.",
+      "Romantika arxa plana keçə bilər."
+    ],
+    "love": "Sevgidə ənənə qeyri-adi, dostcasına və sadiq bir uyğunluq görür. Hər ikisi emosional yaxınlığa yer ayıranda münasibət dərinləşir.",
+    "together": "İş yoldaşı kimi yenilikçidirlər; texnologiya, elm və ictimai dəyişiklik üçün idealdırlar."
+  },
+  "aquarius-pisces": {
+    "intro": "Dolça və Balıqlar qonşudur, aralarında bir bürc var: yarımsekstil. Hava su ilə, sabit dəyişkənlə qarşılaşır: Saturnun, müasir astrologiyada isə Uranın himayəsindəki Dolça rasional və müstəqildir; Yupiterin, müasir astrologiyada isə Neptunun himayəsindəki Balıqlar intuitiv və şəfqətlidir. Hər ikisi idealistdir və bəşəriyyətin qayğısına qalır.",
+    "works": [
+      "Hər ikisi idealist və şəfqətlidir.",
+      "Dolça aydınlıq, Balıqlar isə empatiya gətirir.",
+      "Qeyri-adi və ruhani olana marağı bölüşürlər."
+    ],
+    "friction": [
+      "Dolçanın soyuqluğu Balıqları incidə bilər.",
+      "Balıqların hissləri Dolçanı sıxa bilər.",
+      "Yaxınlığa fərqli ehtiyaclar."
+    ],
+    "love": "Sevgidə ənənə anlayış tələb edən zərif, idealist bir uyğunluq görür. Dolça istilik göstərəndə və Balıqlar Dolçanın müstəqilliyinə hörmət edəndə münasibət uğurlu olur.",
+    "together": "İş yoldaşı kimi humanitar, yaradıcı və mənəvi işlərə uyğundurlar."
+  },
+  "pisces-pisces": {
+    "intro": "İki Balıqlar eyni bürcü paylaşır: suyun, dəyişkən enerjinin və Yupiterin (müasir astrologiyada Neptunun) konyunksiyası. Balıqlar bürc çarxını bağlayır və təxəyyülün, şəfqətin, xəyalların və ruhaniliyin bürcüdür. İkisi bir yerdə bir-birinin daxili dünyasını dərindən anlayır.",
+    "works": [
+      "Dərin empatiya və emosional anlaşma.",
+      "Hər ikisi romantik, yaradıcı və mehribandır.",
+      "Bir-birini mühakimə etmədən qəbul edirlər."
+    ],
+    "friction": [
+      "Hər ikisi reallıqdan və praktik məsələlərdən qaça bilər.",
+      "Əhval-ruhiyyələr birlikdə dalğalana bilər.",
+      "Heç biri qərarlarda təşəbbüsü ələ almağı sevmir."
+    ],
+    "love": "Sevgidə ənənə xəyalpərvər, zərif və ruhani bir uyğunluq görür. Hər ikisi bir ayağını yerdə saxlayanda və məsuliyyətləri bölüşəndə münasibət uzun sürür.",
+    "together": "İş yoldaşı kimi incəsənətə, musiqiyə, müalicəyə və qayğı peşələrinə uyğundurlar, ideal halda praktik dəstəklə."
   }
 }
