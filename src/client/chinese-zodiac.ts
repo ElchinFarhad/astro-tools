@@ -3,7 +3,7 @@ import { chineseZodiac, yearProperties, type Animal, type CnElement, type CnyTab
 import { $, dateFormatter, esc, fmtHtml, readData, showError } from './dom';
 
 interface Data {
-  intl: string;
+  months: string[];
   s: Record<string, string>;
   animals: Record<Animal, { name: string; traits: string }>;
   elements: Record<CnElement, string>;
@@ -19,7 +19,7 @@ export function initChineseZodiac() {
   const dateEl = $<HTMLInputElement>('cz-date');
   const errEl = $('cz-error');
   const out = $('cz-result');
-  const fmtDate = dateFormatter(data.intl);
+  const fmtDate = dateFormatter(data.months);
   dateEl.addEventListener('focus', () => void loadTable(), { once: true });
 
   form.addEventListener('submit', async (e) => {

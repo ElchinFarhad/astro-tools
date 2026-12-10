@@ -1,0 +1,74 @@
+{
+  "aries": {
+    "intro": "Koç burcu zodyakı açar: Güneş bu burca mart ekinoksunda, yani kuzey yarımkürede ilkbaharın başında girer. İlk ateş burcu ve öncü bir burç olarak astrolojide başlangıçlarla, dürtüyle ve ilk adımı atma cesaretiyle ilişkilendirilir. Geleneksel tanımlarda Koçlar doğrudan ve rekabetçi, işlere hızla başlayıp hızla başka şeylere geçen, zaman zaman sertliğe kaçan bir dürüstlüğe sahip kişiler olarak anlatılır.",
+    "strengths": ["Cesaret ve girişimcilik", "Enerji ve coşku", "Dobralık ve dürüstlük", "Yenilgiden sonra hızla toparlanma"],
+    "challenges": ["Sabırsızlık", "Düşünmeden harekete geçme", "Mücadele bitince ilgiyi kaybetme"],
+    "myth": "Koç, Yunan mitolojisinde Phriksos'u sırtında Kolkhis'e kadar taşıyarak kurtaran altın postlu koçtur. Bu altın post, daha sonra İason ve Argonotların peşine düştüğü hazinedir."
+  },
+  "taurus": {
+    "intro": "Boğa ilk toprak burcu ve sabit bir burçtur; ilkbaharın ortasına denk gelir. Venüs tarafından yönetilir ve duyularla, konforla, güzellikle ve kalıcı olan şeylerle ilişkilendirilir. Astrologlar Boğa'yı sabırlı ve güvenilir olarak tanımlar: yavaş ama sağlam ilerleyen, iyi yemekten ve güzel ortamlardan hoşlanan, acele ettirilmeyi sevmeyen biri.",
+    "strengths": ["Güvenilirlik", "Sabır", "Pratik sağduyu", "Güzelliğe ve konfora düşkünlük"],
+    "challenges": ["İnatçılık", "Değişime direnç", "Sahiplenicilik"],
+    "myth": "Yunan mitolojisinde Zeus, prenses Europa'yı denizden Girit'e kaçırmak için beyaz bir boğa kılığına girer. Takımyıldız, boğanın dalgaların arasından yükselen ön kısmını gösterir."
+  },
+  "gemini": {
+    "intro": "İkizler ilk hava burcu ve değişken bir burçtur; ilkbaharı kapatır. Mesajların ve ticaretin gezegeni Merkür tarafından yönetilir; merakı, dili ve hareketi temsil eder. Geleneksel olarak İkizler zeki, konuşkan ve uyumlu, aynı anda birçok şeyle ilgilenen ve sohbette rahat, ama biraz da huzursuz biri olarak tanımlanır.",
+    "strengths": ["Merak", "Hazırcevaplık ve iletişim", "Uyum yeteneği", "Sosyallik"],
+    "challenges": ["Huzursuzluk", "Enerjiyi çok fazla şeye dağıtma", "Tutarsızlık"],
+    "myth": "İkizler, Truvalı Helene'nin kardeşleri Kastor ile Polluks'tur. Ölümlü Kastor ölünce Polluks, ölümsüzlüğünü kardeşiyle paylaşmak için Zeus'a yalvarır ve ikisi gökyüzüne yan yana yerleştirilir."
+  },
+  "cancer": {
+    "intro": "Yengeç, kuzey yarımkürede yılın en uzun günü olan haziran gündönümünde başlar. İlk su burcu ve öncü bir burçtur; Ay tarafından yönetilir. Astrolojide ev, aile, anılar ve duygusal güvenle ilişkilendirilir; şefkatli ve koruyucu, ortamın havasına duyarlı, geç güvenen ama derinden sadık biri olarak tanımlanır.",
+    "strengths": ["Başkalarına şefkat", "Duygusal zekâ", "Sadakat", "Önemli olanı unutmayan bir hafıza"],
+    "challenges": ["Ani ruh hâli değişimleri", "Geçmişe takılı kalma", "Savunmacılık"],
+    "myth": "Yengeç Karkinos'u, Herakles'in Hydra ile savaşı sırasında dikkatini dağıtması için tanrıça Hera gönderir. Herakles yengeci ezer, Hera da onu yıldızların arasına yerleştirir."
+  },
+  "leo": {
+    "intro": "Aslan, yazın tam ortasındaki sabit ateş burcudur ve doğrudan Güneş tarafından yönetilen tek burçtur. Yaratıcılık, gurur, oyun ve cömertlikle ilişkilendirilir. Geleneksel tanımlarda Aslan sıcak ve dışa dönük, doğal bir karizması, büyük bir kalbi olan ve olduğu gibi takdir edilmeyi çok isteyen biri olarak anlatılır.",
+    "strengths": ["Cömertlik", "Yaratıcılık", "Özgüven", "Sadakat ve sıcaklık"],
+    "challenges": ["Gurur", "İlgi ihtiyacı", "Eleştiriyi kabullenmekte zorlanma"],
+    "myth": "Aslan, derisini hiçbir silahın delemediği Nemea aslanıdır. Onu öldürmek Herakles'in on iki görevinin ilkiydi; Herakles daha sonra aslanın postunu zırh olarak giydi."
+  },
+  "virgo": {
+    "intro": "Başak, hasat zamanında yazı kapatan değişken toprak burcudur. Merkür tarafından yönetilir; analiz, ustalık, sağlık ve faydalı işle ilişkilendirilir. Astrologlar Başak'ı gözlemci ve düzenli, alçakgönüllü ve yardımsever, yüksek standartlarını önce kendine uygulayan biri olarak tanımlar.",
+    "strengths": ["Detaylara dikkat", "Pratik zekâ", "Yardımseverlik", "Güvenilirlik"],
+    "challenges": ["Mükemmeliyetçilik", "Kaygı", "Aşırı eleştirellik"],
+    "myth": "Başak genellikle, adalet tanrıçası ve dünyayı terk eden son ölümsüz olan Astraea ile ya da hasat tanrıçası Demeter ile özdeşleştirilir. Çoğu zaman elinde, parlak Spika yıldızıyla işaretlenmiş bir buğday başağıyla tasvir edilir."
+  },
+  "libra": {
+    "intro": "Terazi, gece ile gündüzün eşit olduğu eylül ekinoksunda başlar. Venüs tarafından yönetilen öncü hava burcudur ve canlı bir varlık yerine bir nesneyle, teraziyle temsil edilen tek burçtur. Astrolojide denge, adalet, ortaklık ve uyumu simgeler; diplomatik, sosyal ve başkalarına özen gösteren biri olarak tanımlanır.",
+    "strengths": ["Adalet duygusu", "Diplomasi", "Çekicilik ve incelik", "Güzellik ve uyum anlayışı"],
+    "challenges": ["Kararsızlık", "Çatışmadan kaçınma", "Başkalarının onayına bağımlılık"],
+    "myth": "Antik Yunanlılar bu yıldızları Akrep'in kıskaçları olarak görürdü; en parlak iki yıldızının Arapça adları bugün hâlâ “güney kıskacı” ve “kuzey kıskacı” anlamına gelir. Romalılar onları, komşu Başak'taki Astraea ile ilişkilendirilen adalet terazisine dönüştürdü."
+  },
+  "scorpio": {
+    "intro": "Akrep, sonbaharın ortasındaki sabit su burcudur. Geleneksel yöneticisi Mars'tır; modern astroloji buna Plüton'u ekler. Derinlik, yoğunluk, dönüşüm ve gizli olanla ilişkilendirilir. Akrep ketum, kararlı ve sezgileri güçlü, kolay açılmayan ama güveni kazanıldığında son derece sadık biri olarak tanımlanır.",
+    "strengths": ["Kararlılık", "Keskin sezgiler", "Sadakat", "Duygusal derinlik"],
+    "challenges": ["Aşırı gizlilik", "Kıskançlık", "Kin tutma"],
+    "myth": "Akrep, yeryüzündeki her hayvanı öldürebileceğiyle övünen avcı Orion'u öldürmek için gönderilir. İkisi gökyüzünün karşı taraflarına yerleştirilmiştir; bu yüzden Akrep doğarken Orion batar."
+  },
+  "sagittarius": {
+    "intro": "Yay, sonbaharı kapatan değişken ateş burcudur ve Jüpiter tarafından yönetilir. Seyahat, öğrenme, felsefe ve anlam arayışıyla ilişkilendirilir. Astrologlar Yay'ı iyimser, bağımsız ve açık sözlü, yeni yerler ya da yeni fikirler keşfederken en mutlu olan ve rutini pek sevmeyen biri olarak tanımlar.",
+    "strengths": ["İyimserlik", "Özgürlük ve öğrenme sevgisi", "Dürüstlük", "Mizah duygusu"],
+    "challenges": ["Patavatsızlık", "Ayrıntılara sabırsızlık", "Yapabileceğinden fazlasını vaat etme"],
+    "myth": "Okçu, çoğu zaman Akhilleus ve Asklepios gibi kahramanların bilge öğretmeni Kheiron ile özdeşleştirilen bir kentaurdur. Oku, Akrep'in kırmızı kalbi Antares'e doğrultulmuştur."
+  },
+  "capricorn": {
+    "intro": "Oğlak, kuzey yarımkürede yılın en kısa günü olan aralık gündönümünde başlar. Satürn tarafından yönetilen öncü toprak burcudur; yapı, sorumluluk, zaman ve başarıyla ilişkilendirilir. Oğlak disiplinli ve sabırlı, hedefleri konusunda ciddi, ince bir mizah anlayışına sahip biri olarak tanımlanır.",
+    "strengths": ["Disiplin", "Sabır", "Sorumluluk duygusu", "Uzun vadeli planlama"],
+    "challenges": ["Katılık", "Karamsarlık", "İşi her şeyin önüne koyma"],
+    "myth": "Oğlak bir deniz keçisidir: balık kuyruklu bir keçi. Canavar Typhon'dan kaçmak için Nil'e atlayan ve vücudunun alt yarısını balığa dönüştüren tanrı Pan ile ilişkilendirilir."
+  },
+  "aquarius": {
+    "intro": "Kova, kışın ortasındaki sabit hava burcudur. Geleneksel yöneticisi Satürn'dür; modern astroloji buna Uranüs'ü ekler. Fikirler, bağımsızlık, dostluk ve gelecekle ilişkilendirilir. Kova özgün ve ilkeli, insanlarla ve ortak davalarla ilgilenen, özgürlüğüne düşkün biri olarak tanımlanır.",
+    "strengths": ["Özgünlük", "Bağımsızlık", "Açık fikirlilik", "Dostlarına ve davalarına bağlılık"],
+    "challenges": ["Duygusal mesafe", "Fikirlerinde inat", "Öngörülemezlik"],
+    "myth": "Su taşıyıcı genellikle, Zeus'un tanrılara sâkilik etmesi için Olimpos'a götürdüğü Truvalı genç Ganymedes ile özdeşleştirilir. Çok daha önce Babilliler burada bir testiden su döken bir tanrı görürdü."
+  },
+  "pisces": {
+    "intro": "Balık, kışı ve bütün zodyakı kapatan değişken su burcudur. Geleneksel yöneticisi Jüpiter'dir; modern astroloji buna Neptün'ü ekler. Hayal gücü, merhamet, rüyalar ve maneviyatla ilişkilendirilir. Balık nazik ve empatik, yaratıcı ve sezgili, başkalarının duygularından kolayca etkilenen biri olarak tanımlanır.",
+    "strengths": ["Merhamet", "Hayal gücü", "Sezgi", "Uyum yeteneği"],
+    "challenges": ["Gerçeklerden kaçma", "Sınır koymakta zorlanma", "Kararsızlık"],
+    "myth": "İki balık, canavar Typhon'dan kaçarken birbirlerini kaybetmemek için balığa dönüşüp kendilerini bir iple birbirine bağlayan Afrodit ve oğlu Eros'tur."
+  }
+}

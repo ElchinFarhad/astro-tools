@@ -29,6 +29,8 @@ const cases = [
   { path: '/en/chinese-zodiac-calculator/', date: '1990-01-20', expect: ['Earth Snake', 'before Chinese New Year'] },
   { path: '/it/oroscopo-cinese/', date: '1990-01-30', expect: ['Cavallo di Metallo'] },
   { path: '/tr/cin-burcu-hesaplama/', date: '2024-02-06', expect: ['Su Tavşan', 'Lichun'] },
+  { path: '/az/burc-hesablama/', date: '1990-03-21', expect: ['Qoç', 'Od'] },
+  { path: '/az/serq-teqvimi/', date: '2023-02-01', expect: ['Dovşan (Su)'] },
 ];
 for (const c of cases) {
   await page.goto(base + c.path);
@@ -49,11 +51,32 @@ await page.locator('#sf-time').fill('05:00');
 await page.locator('#sf-form button').click();
 check('cusp + time 05:00 Rome → Ariete', ((await page.locator('#sf-result').textContent()) ?? '').includes('il tuo segno è Ariete'));
 
-// Every page in every language returns 200 and has hreflang + canonical
-for (const p of ['/en/', '/it/', '/tr/', '/en/about/', '/it/informativa-privacy/', '/tr/cerez-politikasi/', '/it/note-legali/', '/tr/iletisim/']) {
+// Azerbaijani browser → /az/
+{
+  const azCtx = await browser.newContext({ locale: 'az-AZ' });
+  const azPage = await azCtx.newPage();
+  await azPage.goto(base + '/');
+  check('/ redirects to /az/ for an Azerbaijani browser', azPage.url().endsWith('/az/'));
+  await azCtx.close();
+}
+
+// Home: the dial animates to today's sign and the sky panel is filled
+await page.goto(base + '/en/');
+await page.locator('.dial.is-live').waitFor({ timeout: 5000 }).catch(() => {});
+check('home dial is live', (await page.locator('.dial.is-live').count()) === 1);
+check('home dial highlights one sector', (await page.locator('.sector.is-now').count()) === 1);
+check('home sky panel filled', ((await page.locator('#sky-sun').textContent()) ?? '').includes('°'));
+check('home next ingress filled', ((await page.locator('#sky-next').textContent()) ?? '').trim().length > 0);
+
+// Every page in every language returns 200 and has hreflang (4 languages + x-default)
+for (const p of [
+  '/en/', '/it/', '/tr/', '/az/', '/en/about/', '/it/informativa-privacy/', '/tr/cerez-politikasi/', '/it/note-legali/',
+  '/tr/iletisim/', '/az/mexfilik-siyaseti/', '/en/signs/', '/it/segni/', '/tr/burclar/', '/az/burclar/',
+  '/en/signs/aries/', '/it/segni/scorpione/', '/tr/burclar/oglak/', '/az/burclar/qoc/',
+]) {
   const r = await page.goto(base + p);
   const hreflangs = await page.locator('link[rel=alternate][hreflang]').count();
-  check(`${p} 200, ${hreflangs} hreflang links`, r.status() === 200 && hreflangs === 4);
+  check(`${p} 200, ${hreflangs} hreflang links`, r?.status() === 200 && hreflangs === 5);
 }
 check('no JS errors', errors.length === 0);
 if (errors.length) console.log(errors);

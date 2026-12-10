@@ -1,0 +1,10 @@
+---
+import { GLYPHS } from '../lib/glyphs';
+import type { Sign } from '../lib/zodiac';
+interface Props { sign: Sign; size?: number | string; class?: string; stroke?: number }
+const { sign, size = 24, class: cls, stroke = 1.8 } = Astro.props;
+---
+<svg class={cls} width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor"
+  stroke-width={stroke} stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+  <path d={GLYPHS[sign]} />
+</svg>

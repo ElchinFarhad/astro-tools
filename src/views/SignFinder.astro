@@ -3,8 +3,10 @@ import Faq from '../components/Faq.astro';
 import ingressJson from '../data/sun-ingress.json';
 import { decodeIngress, typicalRanges } from '../lib/sun-sign';
 import { signFacts } from '../lib/zodiac';
-import { dayMonth } from '../lib/format';
-import { dict, LOCALE_META, type Locale } from '../i18n';
+import { GLYPHS } from '../lib/glyphs';
+import Glyph from '../components/Glyph.astro';
+import { dayMonth, monthNames } from '../lib/format';
+import { dict, pathFor, signRoute, type Locale } from '../i18n';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
@@ -29,23 +31,24 @@ const rows = ranges.map((r) => {
 
 // Everything the client script needs, in this page's language only.
 const clientData = {
-  intl: LOCALE_META[locale].intl,
+  months: monthNames(locale),
   s: {
     element: s.element, modality: s.modality, ruler: s.ruler, rulerBoth: s.rulerBoth, dates: s.dates,
     cuspTitle: s.cuspTitle, cuspText: s.cuspText, cuspAddTime: s.cuspAddTime, cuspResolved: s.cuspResolved,
     resultHeading: s.resultHeading, invalidDate: t.common.invalidDate, error: t.common.error,
   },
   signs: Object.fromEntries(rows.map((r) => [r.sign, {
-    name: r.name, symbol: r.symbol, traits: z.signs[r.sign].traits, dates: r.dates,
+    name: r.name, glyph: GLYPHS[r.sign], el: signFacts(r.sign).element, traits: z.signs[r.sign].traits, dates: r.dates,
     element: r.element, modality: r.modality, ruler: z.planets[r.ruler],
     modernRuler: r.modernRuler ? z.planets[r.modernRuler] : null,
   }])),
 };
 ---
+<section class="band"><div class="wrap band-body">
 <h1>{s.h1}</h1>
-<p class="lead">{s.intro}</p>
+<p class="lede">{s.intro}</p>
 
-<section class="tool card">
+<section class="tool">
   <form id="sf-form" novalidate>
     <div class="row">
       <div class="field">
@@ -68,14 +71,16 @@ const clientData = {
   <noscript><p class="small">{t.common.noscript}</p></noscript>
   <div id="sf-result" class="result" aria-live="polite" hidden></div>
 </section>
+</div></section>
 
+<div class="wrap">
 <h2>{s.tableHeading}</h2>
 <div class="table-wrap">
-  <table>
+  <table class="data">
     <thead><tr><th>{s.colSign}</th><th>{s.colDates}</th><th>{s.colElement}</th><th>{s.colRuler}</th></tr></thead>
     <tbody>
       {rows.map((r) => (
-        <tr><td><span aria-hidden="true">{r.symbol}&#xFE0E;</span> {r.name}</td><td>{r.dates}</td><td>{r.element}</td><td>{r.rulerLabel}</td></tr>
+        <tr><td><a href={pathFor(signRoute(r.sign), locale)}><Glyph sign={r.sign} class={`glyph-${signFacts(r.sign).element}`} />{r.name}</a></td><td>{r.dates}</td><td>{r.element}</td><td>{r.rulerLabel}</td></tr>
       ))}
     </tbody>
   </table>
@@ -91,6 +96,7 @@ const clientData = {
 <p>{s.explain3}</p>
 
 <Faq heading={t.common.faq} items={s.faq} />
+</div>
 
 <script type="application/json" id="sf-data" set:html={JSON.stringify(clientData).replace(/</g, "\\u003c")} />
 <script>

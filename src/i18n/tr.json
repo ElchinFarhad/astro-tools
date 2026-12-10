@@ -5,10 +5,11 @@
   "nav": {
     "skip": "İçeriğe geç",
     "home": "Ana sayfa",
-    "tools": "Araçlar",
+    "tools": "Ana menü",
     "language": "Dil",
     "signFinder": "Burç hesaplama",
-    "chineseZodiac": "Çin burcu"
+    "chineseZodiac": "Çin burcu",
+    "signs": "Burçlar"
   },
   "footer": {
     "about": "Hakkımızda",
@@ -31,61 +32,193 @@
     "howItWorks": "Nasıl çalışır?",
     "updated": "Son güncelleme: {date}",
     "toTool": "Hesaplayıcıyı aç",
-    "and": "ve"
+    "and": "ve",
+    "allSigns": "Tüm burçlar"
   },
   "zodiac": {
     "signs": {
-      "aries": { "name": "Koç", "traits": "Geleneksel olarak girişimcilik, cesaret ve dobralıkla ilişkilendirilir. Koç burcu hızlı harekete geçen, yeni bir işe başlarken en mutlu olan biri olarak tanımlanır." },
-      "taurus": { "name": "Boğa", "traits": "Sabır, güvenilirlik ve konfora, güzelliğe düşkünlükle ilişkilendirilir. Boğa burcu istikrarlı ve sadık, zaman zaman da inatçı olarak tanımlanır." },
-      "gemini": { "name": "İkizler", "traits": "Merak, zekâ ve iletişimle ilişkilendirilir. İkizler burcu aynı anda pek çok şeyle ilgilenen, çok yönlü ve sosyal biri olarak tanımlanır." },
-      "cancer": { "name": "Yengeç", "traits": "Ev, şefkat ve duygusal hafızayla ilişkilendirilir. Yengeç burcu koruyucu ve sezgili olarak tanımlanır: dışı sert, içi yumuşak." },
-      "leo": { "name": "Aslan", "traits": "Sıcaklık, yaratıcılık ve kendini ifade etmeyle ilişkilendirilir. Aslan burcu cömert, özgüvenli ve ilgi odağı olmayı seven biri olarak tanımlanır." },
-      "virgo": { "name": "Başak", "traits": "Titizlik, yardımseverlik ve pratik zekâyla ilişkilendirilir. Başak burcu detaylara dikkat eden, yardımsever ve kendine karşı eleştirel biri olarak tanımlanır." },
-      "libra": { "name": "Terazi", "traits": "Denge, adalet ve ilişkilerle ilişkilendirilir. Terazi burcu diplomatik ve çekici, bazen de kararsız olarak tanımlanır." },
-      "scorpio": { "name": "Akrep", "traits": "Yoğunluk, derinlik ve sadakatle ilişkilendirilir. Akrep burcu ketum, kararlı ve sezgileri güçlü biri olarak tanımlanır." },
-      "sagittarius": { "name": "Yay", "traits": "Özgürlük, seyahat ve büyük fikirlerle ilişkilendirilir. Yay burcu iyimser, açık sözlü ve hep bir anlam arayan biri olarak tanımlanır." },
-      "capricorn": { "name": "Oğlak", "traits": "Hırs, disiplin ve sorumlulukla ilişkilendirilir. Oğlak burcu sabırlı, stratejik ve uzun vadeli düşünen biri olarak tanımlanır." },
-      "aquarius": { "name": "Kova", "traits": "Bağımsızlık, özgünlük ve toplulukla ilişkilendirilir. Kova burcu yenilikçi ve idealist, bazen de mesafeli olarak tanımlanır." },
-      "pisces": { "name": "Balık", "traits": "Hayal gücü, empati ve duyarlılıkla ilişkilendirilir. Balık burcu merhametli, hayalperest ve başkalarının duygularına açık biri olarak tanımlanır." }
+      "aries": {
+        "name": "Koç",
+        "traits": "Geleneksel olarak girişimcilik, cesaret ve dobralıkla ilişkilendirilir. Koç burcu hızlı harekete geçen, yeni bir işe başlarken en mutlu olan biri olarak tanımlanır."
+      },
+      "taurus": {
+        "name": "Boğa",
+        "traits": "Sabır, güvenilirlik ve konfora, güzelliğe düşkünlükle ilişkilendirilir. Boğa burcu istikrarlı ve sadık, zaman zaman da inatçı olarak tanımlanır."
+      },
+      "gemini": {
+        "name": "İkizler",
+        "traits": "Merak, zekâ ve iletişimle ilişkilendirilir. İkizler burcu aynı anda pek çok şeyle ilgilenen, çok yönlü ve sosyal biri olarak tanımlanır."
+      },
+      "cancer": {
+        "name": "Yengeç",
+        "traits": "Ev, şefkat ve duygusal hafızayla ilişkilendirilir. Yengeç burcu koruyucu ve sezgili olarak tanımlanır: dışı sert, içi yumuşak."
+      },
+      "leo": {
+        "name": "Aslan",
+        "traits": "Sıcaklık, yaratıcılık ve kendini ifade etmeyle ilişkilendirilir. Aslan burcu cömert, özgüvenli ve ilgi odağı olmayı seven biri olarak tanımlanır."
+      },
+      "virgo": {
+        "name": "Başak",
+        "traits": "Titizlik, yardımseverlik ve pratik zekâyla ilişkilendirilir. Başak burcu detaylara dikkat eden, yardımsever ve kendine karşı eleştirel biri olarak tanımlanır."
+      },
+      "libra": {
+        "name": "Terazi",
+        "traits": "Denge, adalet ve ilişkilerle ilişkilendirilir. Terazi burcu diplomatik ve çekici, bazen de kararsız olarak tanımlanır."
+      },
+      "scorpio": {
+        "name": "Akrep",
+        "traits": "Yoğunluk, derinlik ve sadakatle ilişkilendirilir. Akrep burcu ketum, kararlı ve sezgileri güçlü biri olarak tanımlanır."
+      },
+      "sagittarius": {
+        "name": "Yay",
+        "traits": "Özgürlük, seyahat ve büyük fikirlerle ilişkilendirilir. Yay burcu iyimser, açık sözlü ve hep bir anlam arayan biri olarak tanımlanır."
+      },
+      "capricorn": {
+        "name": "Oğlak",
+        "traits": "Hırs, disiplin ve sorumlulukla ilişkilendirilir. Oğlak burcu sabırlı, stratejik ve uzun vadeli düşünen biri olarak tanımlanır."
+      },
+      "aquarius": {
+        "name": "Kova",
+        "traits": "Bağımsızlık, özgünlük ve toplulukla ilişkilendirilir. Kova burcu yenilikçi ve idealist, bazen de mesafeli olarak tanımlanır."
+      },
+      "pisces": {
+        "name": "Balık",
+        "traits": "Hayal gücü, empati ve duyarlılıkla ilişkilendirilir. Balık burcu merhametli, hayalperest ve başkalarının duygularına açık biri olarak tanımlanır."
+      }
     },
-    "elements": { "fire": "Ateş", "earth": "Toprak", "air": "Hava", "water": "Su" },
-    "modalities": { "cardinal": "Öncü", "fixed": "Sabit", "mutable": "Değişken" },
+    "elements": {
+      "fire": "Ateş",
+      "earth": "Toprak",
+      "air": "Hava",
+      "water": "Su"
+    },
+    "modalities": {
+      "cardinal": "Öncü",
+      "fixed": "Sabit",
+      "mutable": "Değişken"
+    },
     "planets": {
-      "sun": "Güneş", "moon": "Ay", "mercury": "Merkür", "venus": "Venüs", "mars": "Mars",
-      "jupiter": "Jüpiter", "saturn": "Satürn", "uranus": "Uranüs", "neptune": "Neptün", "pluto": "Plüton"
+      "sun": "Güneş",
+      "moon": "Ay",
+      "mercury": "Merkür",
+      "venus": "Venüs",
+      "mars": "Mars",
+      "jupiter": "Jüpiter",
+      "saturn": "Satürn",
+      "uranus": "Uranüs",
+      "neptune": "Neptün",
+      "pluto": "Plüton"
+    },
+    "polarity": {
+      "positive": "Pozitif (yang)",
+      "negative": "Negatif (yin)"
+    },
+    "elementInfo": {
+      "fire": "Enerji, girişimcilik ve coşku",
+      "earth": "Gerçekçilik, sabır ve maddi dünya",
+      "air": "Fikirler, iletişim ve bağlantılar",
+      "water": "Duygular, sezgi ve empati"
+    },
+    "modalityInfo": {
+      "cardinal": "Her mevsimi başlatır: girişim",
+      "fixed": "Her mevsimin ortasındadır: kararlılık",
+      "mutable": "Her mevsimi kapatır: uyum"
+    },
+    "constellations": {
+      "Ari": "Koç",
+      "Tau": "Boğa",
+      "Gem": "İkizler",
+      "Cnc": "Yengeç",
+      "Leo": "Aslan",
+      "Vir": "Başak",
+      "Lib": "Terazi",
+      "Sco": "Akrep",
+      "Oph": "Yılancı",
+      "Sgr": "Yay",
+      "Cap": "Oğlak",
+      "Aqr": "Kova",
+      "Psc": "Balık"
     }
   },
   "chinese": {
     "animals": {
-      "rat": { "name": "Fare", "traits": "Zeki, becerikli ve uyum sağlayan." },
-      "ox": { "name": "Öküz", "traits": "Çalışkan, güvenilir ve sabırlı." },
-      "tiger": { "name": "Kaplan", "traits": "Cesur, rekabetçi ve kendinden emin." },
-      "rabbit": { "name": "Tavşan", "traits": "Nazik, zarif ve diplomatik." },
-      "dragon": { "name": "Ejderha", "traits": "Hırslı, enerjik ve karizmatik." },
-      "snake": { "name": "Yılan", "traits": "Bilge, sezgili ve sakin." },
-      "horse": { "name": "At", "traits": "Özgür ruhlu, hareketli ve sosyal." },
-      "goat": { "name": "Keçi", "traits": "Sakin, yaratıcı ve iyi kalpli." },
-      "monkey": { "name": "Maymun", "traits": "Zeki, meraklı ve oyunbaz." },
-      "rooster": { "name": "Horoz", "traits": "Gözlemci, çalışkan ve açık sözlü." },
-      "dog": { "name": "Köpek", "traits": "Sadık, dürüst ve koruyucu." },
-      "pig": { "name": "Domuz", "traits": "Cömert, içten ve rahat." }
+      "rat": {
+        "name": "Fare",
+        "traits": "Zeki, becerikli ve uyum sağlayan."
+      },
+      "ox": {
+        "name": "Öküz",
+        "traits": "Çalışkan, güvenilir ve sabırlı."
+      },
+      "tiger": {
+        "name": "Kaplan",
+        "traits": "Cesur, rekabetçi ve kendinden emin."
+      },
+      "rabbit": {
+        "name": "Tavşan",
+        "traits": "Nazik, zarif ve diplomatik."
+      },
+      "dragon": {
+        "name": "Ejderha",
+        "traits": "Hırslı, enerjik ve karizmatik."
+      },
+      "snake": {
+        "name": "Yılan",
+        "traits": "Bilge, sezgili ve sakin."
+      },
+      "horse": {
+        "name": "At",
+        "traits": "Özgür ruhlu, hareketli ve sosyal."
+      },
+      "goat": {
+        "name": "Keçi",
+        "traits": "Sakin, yaratıcı ve iyi kalpli."
+      },
+      "monkey": {
+        "name": "Maymun",
+        "traits": "Zeki, meraklı ve oyunbaz."
+      },
+      "rooster": {
+        "name": "Horoz",
+        "traits": "Gözlemci, çalışkan ve açık sözlü."
+      },
+      "dog": {
+        "name": "Köpek",
+        "traits": "Sadık, dürüst ve koruyucu."
+      },
+      "pig": {
+        "name": "Domuz",
+        "traits": "Cömert, içten ve rahat."
+      }
     },
-    "elements": { "wood": "Ağaç", "fire": "Ateş", "earth": "Toprak", "metal": "Metal", "water": "Su" },
+    "elements": {
+      "wood": "Ağaç",
+      "fire": "Ateş",
+      "earth": "Toprak",
+      "metal": "Metal",
+      "water": "Su"
+    },
     "yin": "Yin",
     "yang": "Yang"
   },
   "home": {
-    "title": "Ücretsiz Burç Hesaplama ve Çin Burcu Hesaplama",
-    "description": "Burcunu ve Çin burcunu gerçek astronomik verilerle öğren. Ücretsiz, hızlı, her telefonda çalışır ve girdiğin hiçbir bilgi saklanmaz.",
-    "h1": "Ayrıntıları doğru hesaplayan astroloji araçları",
-    "intro": "Doğum tarihinden burcunu öğren: Güneş'in burç değiştirdiği gerçek astronomik anı ve doğduğun yılın gerçek Çin Yeni Yılı tarihini kullanıyoruz.",
-    "toolsHeading": "Hesaplayıcılar",
-    "signFinderCard": "Güneş burcun, elementin, niteliğin ve yönetici gezegenin. Burç geçiş günlerini (kuspları) tam olarak hesaplar.",
-    "chineseCard": "Çin burcundaki hayvanın, elementin ve yin/yang'ın; gerçek Çin Yeni Yılı tarihine göre.",
-    "whyHeading": "Neden bu hesaplayıcılar?",
-    "why1": "Kesin veri: burç geçişleri ve Çin Yeni Yılı tarihleri 1900–2100 yılları için astronomik olarak hesaplanır, yuvarlanmış tablolardan alınmaz.",
-    "why2": "Gizlilik: her şey kendi cihazında hesaplanır. Adını veya e-postanı sormuyoruz, hiçbir şey saklanmaz.",
-    "why3": "Şeffaflık: her sonuç nasıl hesaplandığını açıklar, böylece kendin de kontrol edebilirsin."
+    "title": "Burcum Ne? Burçlar, Tarihleri ve Ücretsiz Burç Hesaplama",
+    "description": "Zodyak çarkında burcunu seç; özelliklerini, mitolojisini ve tarihlerini oku. Güneş ile Ay'ın şu an nerede olduğunu gör, doğum tarihinden burcunu veya Çin burcunu hesapla.",
+    "h1": "Burcun ne?",
+    "lede": "Çarkta burcuna dokun, hakkında her şeyi oku.",
+    "wheelLabel": "Zodyak çarkı: burcunu seç",
+    "dontKnow": "Burcundan emin değil misin? Doğum tarihinden hesapla",
+    "sunLabel": "Bugün Güneş",
+    "skyHeading": "Şu an gökyüzü",
+    "sunNow": "Güneş {sign} burcunun {deg}. derecesinde.",
+    "nextIngress": "{sign} burcuna geçişi: {date}, saat {time}.",
+    "moonNow": "Ay: {phase}, %{pct} aydınlık.",
+    "skyNote": "Bu an ve senin saat dilimin için tarayıcında hesaplandı.",
+    "exploreHeading": "Keşfet",
+    "signsCard": "On iki burcun tamamı, element ve niteliğe göre.",
+    "signFinderCard": "Doğum tarihinden Güneş burcun; burç geçiş günlerinde bile kesin.",
+    "chineseCard": "Hayvanın, elementin ve yin/yang'ın; gerçek Çin Yeni Yılı tarihine göre.",
+    "elementsHeading": "Dört element"
   },
   "signFinder": {
     "title": "Burç Hesaplama: Burcum Ne? Doğum Tarihine Göre Burç",
@@ -117,11 +250,26 @@
     "explain3h": "Burç geçişleri (kusp)",
     "explain3": "Güneş her an yalnızca tek bir burçtadır; kimse iki burcun “yarısı” değildir. Ama burç değişiminin olduğu gün doğduysan, burcun doğum saatine ve doğduğun yerin saat dilimine bağlıdır. Hesaplayıcı değişimin tam saatini gösterir, böylece kendin kontrol edebilirsin.",
     "faq": [
-      { "q": "Burç geçiş gününde doğduysam burcum ne?", "a": "Tek bir Güneş burcun vardır. O gün Güneş'in burç değiştirdiği andan önce mi sonra mı doğduğuna bağlıdır. Doğum saatini ve doğum yerinin saat dilimini girersen hesaplayıcı kesin sonucu verir." },
-      { "q": "Burç sitelerinde tarihler neden farklı?", "a": "Çoğu site sabit, yuvarlanmış tarihler kullanır (örneğin Koç 21 Mart'ta başlar). Gerçek geçiş her yıl farklı bir saatte, çoğu zaman 20 Mart'ta olur. Bu hesaplayıcı senin doğum yılının astronomik zamanını kullanır." },
-      { "q": "Güneş burcu ile yükselen burç aynı şey mi?", "a": "Hayır. “Burcun ne?” sorusunun cevabı Güneş burcudur ve doğum tarihinden bulunur. Yükselen burç için doğum saati ve doğum yeri de gerekir." },
-      { "q": "Bu hesaplayıcı hangi zodyakı kullanıyor?", "a": "Batı astrolojisinin tropikal zodyakını. Vedik (Hint) astrolojisi sidereal zodyakı kullanır; orada burçlar bugün yaklaşık 24 gün sonra başlar, bu yüzden sonuçlar farklı olabilir." },
-      { "q": "Doğum tarihimi kaydediyor musunuz?", "a": "Hayır. Hesaplama tarayıcında yapılır ve girdiğin hiçbir bilgi sunucumuza gönderilmez." }
+      {
+        "q": "Burç geçiş gününde doğduysam burcum ne?",
+        "a": "Tek bir Güneş burcun vardır. O gün Güneş'in burç değiştirdiği andan önce mi sonra mı doğduğuna bağlıdır. Doğum saatini ve doğum yerinin saat dilimini girersen hesaplayıcı kesin sonucu verir."
+      },
+      {
+        "q": "Burç sitelerinde tarihler neden farklı?",
+        "a": "Çoğu site sabit, yuvarlanmış tarihler kullanır (örneğin Koç 21 Mart'ta başlar). Gerçek geçiş her yıl farklı bir saatte, çoğu zaman 20 Mart'ta olur. Bu hesaplayıcı senin doğum yılının astronomik zamanını kullanır."
+      },
+      {
+        "q": "Güneş burcu ile yükselen burç aynı şey mi?",
+        "a": "Hayır. “Burcun ne?” sorusunun cevabı Güneş burcudur ve doğum tarihinden bulunur. Yükselen burç için doğum saati ve doğum yeri de gerekir."
+      },
+      {
+        "q": "Bu hesaplayıcı hangi zodyakı kullanıyor?",
+        "a": "Batı astrolojisinin tropikal zodyakını. Vedik (Hint) astrolojisi sidereal zodyakı kullanır; orada burçlar bugün yaklaşık 24 gün sonra başlar, bu yüzden sonuçlar farklı olabilir."
+      },
+      {
+        "q": "Doğum tarihimi kaydediyor musunuz?",
+        "a": "Hayır. Hesaplama tarayıcında yapılır ve girdiğin hiçbir bilgi sunucumuza gönderilmez."
+      }
     ]
   },
   "chineseZodiac": {
@@ -149,23 +297,101 @@
     "explain3h": "Nasıl hesaplıyoruz?",
     "explain3": "1899–2101 arasındaki Yeni Yıl tarihleri, Çin takviminin resmî kurallarına göre yeni ay ve güneş dönemlerinin (solar terim) zamanlarından astronomy-engine kütüphanesiyle hesaplanır ve yayımlanmış dönüşüm tablolarıyla karşılaştırılır.",
     "faq": [
-      { "q": "Çin yılı ne zaman başlar?", "a": "Çin Yeni Yılı'nda (Bahar Bayramı); bu tarih yıla göre 21 Ocak ile 20 Şubat arasında değişir. Örneğin 1990'da 27 Ocak, 2024'te 10 Şubat'tı." },
-      { "q": "Ocakta doğdum, Çin burcum ne?", "a": "O yılın Çin Yeni Yılı'ndan önce doğduysan bir önceki yılın burcuna aitsin. 20 Ocak 1990'da doğan biri At değil Yılan'dır, çünkü At yılı 27 Ocak 1990'da başladı." },
-      { "q": "Elementimi nasıl bulurum?", "a": "Elementin doğduğun Çin yılına göre belirlenir; hesaplayıcı bunu gösterir. O yılın son rakamı yeterli: 0–1 Metal, 2–3 Su, 4–5 Ağaç, 6–7 Ateş, 8–9 Toprak." },
-      { "q": "Bazı siteler neden burcun 4 Şubat'ta değiştiğini söylüyor?", "a": "Dört Sütun (BaZi) sistemi yılı, baharın başlangıcı olan Lichun ile, yani 4 Şubat civarında başlatır. Yaygın Çin astrolojisi ise Yeni Yıl'ı esas alır. İkisi farklı olduğunda hesaplayıcı her ikisini de gösterir." },
-      { "q": "Keçi, Koyun ve Koç aynı burç mu?", "a": "Evet. Çince 羊 karakteri keçi, koyun veya koç anlamına gelebilir; bu yüzden aynı burç için üç isim de kullanılır." }
+      {
+        "q": "Çin yılı ne zaman başlar?",
+        "a": "Çin Yeni Yılı'nda (Bahar Bayramı); bu tarih yıla göre 21 Ocak ile 20 Şubat arasında değişir. Örneğin 1990'da 27 Ocak, 2024'te 10 Şubat'tı."
+      },
+      {
+        "q": "Ocakta doğdum, Çin burcum ne?",
+        "a": "O yılın Çin Yeni Yılı'ndan önce doğduysan bir önceki yılın burcuna aitsin. 20 Ocak 1990'da doğan biri At değil Yılan'dır, çünkü At yılı 27 Ocak 1990'da başladı."
+      },
+      {
+        "q": "Elementimi nasıl bulurum?",
+        "a": "Elementin doğduğun Çin yılına göre belirlenir; hesaplayıcı bunu gösterir. O yılın son rakamı yeterli: 0–1 Metal, 2–3 Su, 4–5 Ağaç, 6–7 Ateş, 8–9 Toprak."
+      },
+      {
+        "q": "Bazı siteler neden burcun 4 Şubat'ta değiştiğini söylüyor?",
+        "a": "Dört Sütun (BaZi) sistemi yılı, baharın başlangıcı olan Lichun ile, yani 4 Şubat civarında başlatır. Yaygın Çin astrolojisi ise Yeni Yıl'ı esas alır. İkisi farklı olduğunda hesaplayıcı her ikisini de gösterir."
+      },
+      {
+        "q": "Keçi, Koyun ve Koç aynı burç mu?",
+        "a": "Evet. Çince 羊 karakteri keçi, koyun veya koç anlamına gelebilir; bu yüzden aynı burç için üç isim de kullanılır."
+      }
     ]
   },
   "pages": {
-    "about": { "title": "Hakkımızda", "description": "Bu astroloji hesaplayıcılarını kimin hazırladığı, sonuçların nasıl hesaplandığı ve hangi veri kaynaklarını kullandığımız." },
-    "contact": { "title": "İletişim", "description": "Düzeltme, çeviri önerisi ve gizlilik talepleri için bize nasıl ulaşabileceğin." },
-    "privacy": { "title": "Gizlilik Politikası", "description": "Bu sitenin hangi kişisel verileri, neden ve ne kadar süreyle işlediği; KVKK ve GDPR kapsamındaki hakların." },
-    "cookies": { "title": "Çerez Politikası", "description": "Bu sitenin kullandığı çerezler ve benzeri teknolojiler ile onayını nasıl yönetebileceğin." },
-    "disclaimer": { "title": "Sorumluluk Reddi", "description": "Bu sitedeki astroloji yalnızca eğlence amaçlıdır. Sonuçların ve sorumluluğumuzun sınırları." }
+    "about": {
+      "title": "Hakkımızda",
+      "description": "Bu astroloji hesaplayıcılarını kimin hazırladığı, sonuçların nasıl hesaplandığı ve hangi veri kaynaklarını kullandığımız."
+    },
+    "contact": {
+      "title": "İletişim",
+      "description": "Düzeltme, çeviri önerisi ve gizlilik talepleri için bize nasıl ulaşabileceğin."
+    },
+    "privacy": {
+      "title": "Gizlilik Politikası",
+      "description": "Bu sitenin hangi kişisel verileri, neden ve ne kadar süreyle işlediği; KVKK ve GDPR kapsamındaki hakların."
+    },
+    "cookies": {
+      "title": "Çerez Politikası",
+      "description": "Bu sitenin kullandığı çerezler ve benzeri teknolojiler ile onayını nasıl yönetebileceğin."
+    },
+    "disclaimer": {
+      "title": "Sorumluluk Reddi",
+      "description": "Bu sitedeki astroloji yalnızca eğlence amaçlıdır. Sonuçların ve sorumluluğumuzun sınırları."
+    }
   },
   "notFound": {
     "title": "Sayfa bulunamadı",
     "text": "Bu sayfa mevcut değil ya da taşındı.",
     "back": "Ana sayfaya dön"
+  },
+  "moon": {
+    "newMoon": "yeni ay",
+    "waxingCrescent": "büyüyen hilal",
+    "firstQuarter": "ilk dördün",
+    "waxingGibbous": "büyüyen şişkin ay",
+    "fullMoon": "dolunay",
+    "waningGibbous": "küçülen şişkin ay",
+    "lastQuarter": "son dördün",
+    "waningCrescent": "küçülen hilal"
+  },
+  "signsIndex": {
+    "title": "12 Burç: Tarihleri, Elementleri ve Nitelikleri",
+    "description": "On iki burcun tarihleri, elementi, niteliği ve yönetici gezegeni; klasik element ve nitelik tablosunda. Ayrıca Yılancı (Ophiuchus) hakkındaki gerçek.",
+    "h1": "On iki burç",
+    "intro": "Her burç dört elementten birini üç nitelikten biriyle birleştirir. Hiçbir iki burç aynı ikiliyi paylaşmaz; bu yüzden on iki burç bu tabloya tam olarak sığar.",
+    "gridCaption": "Element ve niteliğe göre burçlar",
+    "elementsHeading": "Elementler",
+    "modalitiesHeading": "Nitelikler",
+    "ophiuchusH": "Peki ya Yılancı, “13. burç”?",
+    "ophiuchus": "Yılancı (Ophiuchus), Güneş'in kasım sonu ile aralık ayında yaklaşık 18 gün boyunca içinden geçtiği bir takımyıldızdır. Bir burç değildir: astrolojik burçlar, ilkbahar ekinoksundan itibaren sayılan 30 derecelik on iki eşit bölümdür; yıldız kümelerinin kendisi değil. Aynı fark, doğum gününde Güneş'in neden genellikle burcuna adını veren takımyıldızdan farklı bir takımyıldızda olduğunu da açıklar."
+  },
+  "signPage": {
+    "title": "{sign} Burcu ({dates}): Özellikleri, Elementi ve Mitolojisi",
+    "description": "{sign} burcu ({dates}), yönetici gezegeni {ruler} olan bir {element} burcudur. Özellikleri, güçlü ve zayıf yönleri, mitolojisi ve o tarihlerde Güneş'in gerçekte nerede olduğu.",
+    "dates": "Tarihler",
+    "element": "Element",
+    "modality": "Nitelik",
+    "ruler": "Yönetici gezegen",
+    "polarity": "Kutup",
+    "longitude": "Ekliptikte",
+    "longitudeValue": "{from}° – {to}°",
+    "aboutH": "{sign} burcu hakkında",
+    "strengthsH": "Güçlü yönleri",
+    "challengesH": "Zayıf yönleri",
+    "mythH": "Mitolojisi",
+    "skyH": "Gerçek gökyüzünde",
+    "skyText": "{year} yılında Güneş, {start} – {end} tarihleri arasında {constellation} takımyıldızındadır.",
+    "ophiuchusText": "Akrep ile Yay arasında, {start} – {end} tarihlerinde Yılancı takımyıldızından da geçer.",
+    "skyExplain": "Burçlar, Güneş'in yolunun ilkbahar ekinoksundan itibaren sayılan 30 derecelik eşit bölümleridir. Adlarını aldıkları takımyıldızların büyüklükleri farklıdır ve Dünya ekseninin yavaş yalpalaması (presesyon) yüzünden, zodyak yaklaşık 2000 yıl önce belirlendiğinden bu yana yaklaşık bir ay kaymışlardır.",
+    "relationsH": "{sign} burcu ve diğer burçlar",
+    "opposite": "Karşıt burç",
+    "sameElement": "Aynı element",
+    "complementary": "Tamamlayıcı element",
+    "relationsNote": "Karşıt burçlar çarkta birbirinin tam karşısındadır. Geleneksel olarak ateş ve hava burçları birbirini tamamlar; toprak ve su burçları da öyle.",
+    "prev": "Önceki burç",
+    "next": "Sonraki burç",
+    "checkCta": "Bu tarihlerin başına ya da sonuna yakın mı doğdun? Burcunu kesin olarak kontrol et"
   }
 }

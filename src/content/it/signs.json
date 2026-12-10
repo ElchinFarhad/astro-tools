@@ -1,0 +1,74 @@
+{
+  "aries": {
+    "intro": "L'Ariete apre lo zodiaco: il Sole vi entra all'equinozio di marzo, l'inizio della primavera nell'emisfero nord. Primo segno di fuoco e segno cardinale, in astrologia è legato agli inizi, all'impulso e al coraggio di fare il primo passo. Le descrizioni tradizionali dipingono l'Ariete come diretto e competitivo, rapido nell'avviare progetti e altrettanto rapido nel passare oltre, con una sincerità che a volte suona brusca.",
+    "strengths": ["Coraggio e spirito d'iniziativa", "Energia ed entusiasmo", "Schiettezza e sincerità", "Capacità di rialzarsi dopo una sconfitta"],
+    "challenges": ["Impazienza", "Agire prima di riflettere", "Perdere interesse quando la sfida è finita"],
+    "myth": "L'Ariete è il montone dal vello d'oro che, nel mito greco, portò in salvo Frisso fino alla Colchide. Il suo vello fu poi il tesoro cercato da Giasone e dagli Argonauti."
+  },
+  "taurus": {
+    "intro": "Il Toro è il primo segno di terra e un segno fisso, nel pieno della primavera. Governato da Venere, è associato ai sensi, al comfort, alla bellezza e alle cose che durano. Gli astrologi descrivono il Toro come paziente e affidabile: qualcuno che costruisce con calma e costanza, ama la buona tavola e gli ambienti piacevoli e non sopporta la fretta.",
+    "strengths": ["Affidabilità", "Pazienza", "Buon senso pratico", "Amore per la bellezza e il comfort"],
+    "challenges": ["Testardaggine", "Resistenza al cambiamento", "Possessività"],
+    "myth": "Nel mito greco Zeus prese l'aspetto di un toro bianco per portare la principessa Europa attraverso il mare fino a Creta. La costellazione mostra la parte anteriore del toro che emerge dalle onde."
+  },
+  "gemini": {
+    "intro": "I Gemelli sono il primo segno d'aria e un segno mobile, che chiude la primavera. Governati da Mercurio, pianeta dei messaggi e dei commerci, rappresentano la curiosità, il linguaggio e il movimento. Tradizionalmente sono descritti come svegli, loquaci e adattabili, interessati a molte cose insieme e a proprio agio nella conversazione, con una vena di irrequietezza.",
+    "strengths": ["Curiosità", "Spirito e capacità di comunicare", "Adattabilità", "Socievolezza"],
+    "challenges": ["Irrequietezza", "Disperdere le energie in troppe cose", "Incostanza"],
+    "myth": "I gemelli sono Castore e Polluce, fratelli di Elena di Troia. Quando il mortale Castore morì, Polluce chiese a Zeus di poter dividere con lui la propria immortalità, e i due furono posti insieme nel cielo."
+  },
+  "cancer": {
+    "intro": "Il Cancro inizia al solstizio di giugno, il giorno più lungo dell'anno nell'emisfero nord. È il primo segno d'acqua e un segno cardinale, governato dalla Luna. In astrologia è legato alla casa, alla famiglia, alla memoria e alla sicurezza emotiva, ed è descritto come premuroso e protettivo, sensibile all'atmosfera, lento a fidarsi ma profondamente leale.",
+    "strengths": ["Cura degli altri", "Intelligenza emotiva", "Lealtà", "Memoria per ciò che conta"],
+    "challenges": ["Lunaticità", "Restare legati al passato", "Atteggiamento difensivo"],
+    "myth": "Il granchio Karkinos fu mandato dalla dea Era per distrarre Eracle durante la lotta contro l'Idra. Eracle lo schiacciò ed Era lo pose tra le stelle."
+  },
+  "leo": {
+    "intro": "Il Leone è il segno di fuoco fisso nel cuore dell'estate, e l'unico governato dal Sole stesso. È associato alla creatività, all'orgoglio, al gioco e alla generosità. Le descrizioni tradizionali lo dipingono caloroso ed espressivo, con una presenza naturale, un grande cuore e un forte desiderio di essere apprezzato per ciò che è.",
+    "strengths": ["Generosità", "Creatività", "Sicurezza di sé", "Lealtà e calore"],
+    "challenges": ["Orgoglio", "Bisogno di attenzione", "Difficoltà ad accettare le critiche"],
+    "myth": "Il Leone è il leone di Nemea, la cui pelle nessuna arma poteva trafiggere. Ucciderlo fu la prima delle dodici fatiche di Eracle, che poi ne indossò la pelle come armatura."
+  },
+  "virgo": {
+    "intro": "La Vergine è il segno di terra mobile che chiude l'estate, al tempo del raccolto. Governata da Mercurio, è legata all'analisi, alla competenza, alla salute e al lavoro utile. Gli astrologi la descrivono come osservatrice e metodica, modesta e disponibile, con standard elevati che applica prima di tutto a se stessa.",
+    "strengths": ["Attenzione ai dettagli", "Intelligenza pratica", "Disponibilità", "Affidabilità"],
+    "challenges": ["Perfezionismo", "Tendenza a preoccuparsi", "Eccesso di senso critico"],
+    "myth": "La Vergine è di solito identificata con Astrea, dea della giustizia e ultima degli immortali a lasciare la Terra, oppure con Demetra, dea del raccolto. Spesso è raffigurata con una spiga di grano in mano, segnata dalla brillante stella Spica."
+  },
+  "libra": {
+    "intro": "La Bilancia inizia all'equinozio di settembre, quando il giorno e la notte hanno la stessa durata. È il segno d'aria cardinale, governato da Venere, e l'unico rappresentato da un oggetto anziché da un essere vivente. In astrologia rappresenta l'equilibrio, la giustizia, la relazione con l'altro e l'armonia, ed è descritta come diplomatica, socievole e attenta agli altri.",
+    "strengths": ["Senso di giustizia", "Diplomazia", "Fascino e tatto", "Senso estetico e dell'armonia"],
+    "challenges": ["Indecisione", "Evitare i conflitti", "Dipendere dall'approvazione altrui"],
+    "myth": "Gli antichi Greci vedevano in queste stelle le chele dello Scorpione, e i nomi arabi delle sue due stelle più brillanti significano ancora “chela meridionale” e “chela settentrionale”. I Romani ne fecero la bilancia della giustizia, legata ad Astrea nella vicina Vergine."
+  },
+  "scorpio": {
+    "intro": "Lo Scorpione è il segno d'acqua fisso nel cuore dell'autunno. Il suo governatore tradizionale è Marte; l'astrologia moderna aggiunge Plutone. È associato alla profondità, all'intensità, alla trasformazione e a ciò che è nascosto. Viene descritto come riservato, determinato e perspicace, lento ad aprirsi ma lealissimo una volta conquistata la sua fiducia.",
+    "strengths": ["Determinazione", "Perspicacia", "Lealtà", "Profondità emotiva"],
+    "challenges": ["Riservatezza eccessiva", "Gelosia", "Tendenza a serbare rancore"],
+    "myth": "Lo scorpione fu mandato a uccidere il cacciatore Orione, che si era vantato di poter abbattere qualsiasi animale sulla Terra. I due furono posti ai lati opposti del cielo: per questo Orione tramonta quando sorge lo Scorpione."
+  },
+  "sagittarius": {
+    "intro": "Il Sagittario è il segno di fuoco mobile che chiude l'autunno, governato da Giove. È legato ai viaggi, allo studio, alla filosofia e alla ricerca di un senso. Gli astrologi lo descrivono come ottimista, indipendente e franco, felice quando esplora nuovi luoghi o nuove idee e poco amante della routine.",
+    "strengths": ["Ottimismo", "Amore per la libertà e per il sapere", "Sincerità", "Senso dell'umorismo"],
+    "challenges": ["Mancanza di tatto", "Insofferenza per i dettagli", "Promettere più di quanto si possa mantenere"],
+    "myth": "L'arciere è un centauro, spesso identificato con Chirone, saggio maestro di eroi come Achille e Asclepio. La sua freccia punta verso Antares, il cuore rosso dello Scorpione."
+  },
+  "capricorn": {
+    "intro": "Il Capricorno inizia al solstizio di dicembre, il giorno più corto nell'emisfero nord. È il segno di terra cardinale, governato da Saturno, ed è associato alla struttura, alla responsabilità, al tempo e ai traguardi. Viene descritto come disciplinato e paziente, serio riguardo ai propri obiettivi, con un umorismo asciutto.",
+    "strengths": ["Disciplina", "Pazienza", "Senso di responsabilità", "Pianificazione a lungo termine"],
+    "challenges": ["Rigidità", "Pessimismo", "Mettere il lavoro prima di tutto"],
+    "myth": "Il Capricorno è una capra marina: una capra con la coda di pesce. È legato al dio Pan, che trasformò la metà inferiore del proprio corpo in pesce per sfuggire al mostro Tifone tuffandosi nel Nilo."
+  },
+  "aquarius": {
+    "intro": "L'Acquario è il segno d'aria fisso nel cuore dell'inverno. Il suo governatore tradizionale è Saturno; l'astrologia moderna aggiunge Urano. È associato alle idee, all'indipendenza, all'amicizia e al futuro. Viene descritto come originale e coerente con i propri principi, interessato alle persone e alle cause comuni, geloso della propria libertà.",
+    "strengths": ["Originalità", "Indipendenza", "Apertura mentale", "Lealtà verso amici e ideali"],
+    "challenges": ["Distacco emotivo", "Ostinazione nelle proprie idee", "Imprevedibilità"],
+    "myth": "Il portatore d'acqua è di solito identificato con Ganimede, il giovane troiano che Zeus portò sull'Olimpo come coppiere degli dèi. Molto prima, i Babilonesi vedevano qui un dio che versava acqua da un vaso."
+  },
+  "pisces": {
+    "intro": "I Pesci sono il segno d'acqua mobile che chiude l'inverno e l'intero zodiaco. Il loro governatore tradizionale è Giove; l'astrologia moderna aggiunge Nettuno. Sono legati all'immaginazione, alla compassione, ai sogni e alla spiritualità, e vengono descritti come gentili ed empatici, creativi e intuitivi, facilmente toccati dalle emozioni degli altri.",
+    "strengths": ["Compassione", "Immaginazione", "Intuito", "Adattabilità"],
+    "challenges": ["Tendenza a fuggire dalla realtà", "Difficoltà a porre limiti", "Indecisione"],
+    "myth": "I due pesci sono Afrodite e suo figlio Eros, che si trasformarono in pesci e si legarono con una corda per non perdersi mentre fuggivano dal mostro Tifone."
+  }
+}

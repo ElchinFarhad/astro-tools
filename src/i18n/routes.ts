@@ -1,22 +1,55 @@
 import { LOCALES, type Locale } from './locales';
+import { SIGNS, type Sign } from '../lib/zodiac';
 
 /**
  * Every page of the site, with its slug per language (without the /<lang>/ prefix).
  * Slugs use the terms people actually search for in each language.
  */
-export const ROUTES = {
-  home: { en: '', it: '', tr: '' },
-  signFinder: { en: 'zodiac-sign-calculator', it: 'calcolo-segno-zodiacale', tr: 'burc-hesaplama' },
-  chineseZodiac: { en: 'chinese-zodiac-calculator', it: 'oroscopo-cinese', tr: 'cin-burcu-hesaplama' },
-  about: { en: 'about', it: 'chi-siamo', tr: 'hakkimizda' },
-  contact: { en: 'contact', it: 'contatti', tr: 'iletisim' },
-  privacy: { en: 'privacy-policy', it: 'informativa-privacy', tr: 'gizlilik-politikasi' },
-  cookies: { en: 'cookie-policy', it: 'cookie-policy', tr: 'cerez-politikasi' },
-  disclaimer: { en: 'disclaimer', it: 'note-legali', tr: 'sorumluluk-reddi' },
+const STATIC_ROUTES = {
+  home: { en: '', it: '', tr: '', az: '' },
+  signs: { en: 'signs', it: 'segni', tr: 'burclar', az: 'burclar' },
+  signFinder: { en: 'zodiac-sign-calculator', it: 'calcolo-segno-zodiacale', tr: 'burc-hesaplama', az: 'burc-hesablama' },
+  chineseZodiac: { en: 'chinese-zodiac-calculator', it: 'oroscopo-cinese', tr: 'cin-burcu-hesaplama', az: 'serq-teqvimi' },
+  about: { en: 'about', it: 'chi-siamo', tr: 'hakkimizda', az: 'haqqimizda' },
+  contact: { en: 'contact', it: 'contatti', tr: 'iletisim', az: 'elaqe' },
+  privacy: { en: 'privacy-policy', it: 'informativa-privacy', tr: 'gizlilik-politikasi', az: 'mexfilik-siyaseti' },
+  cookies: { en: 'cookie-policy', it: 'cookie-policy', tr: 'cerez-politikasi', az: 'kuki-siyaseti' },
+  disclaimer: { en: 'disclaimer', it: 'note-legali', tr: 'sorumluluk-reddi', az: 'mesuliyyetden-imtina' },
 } as const satisfies Record<string, Record<Locale, string>>;
 
-export type RouteId = keyof typeof ROUTES;
+/** Sign page slugs, nested under the "signs" slug: /it/segni/ariete/ */
+export const SIGN_SLUGS: Record<Sign, Record<Locale, string>> = {
+  aries: { en: 'aries', it: 'ariete', tr: 'koc', az: 'qoc' },
+  taurus: { en: 'taurus', it: 'toro', tr: 'boga', az: 'buga' },
+  gemini: { en: 'gemini', it: 'gemelli', tr: 'ikizler', az: 'ekizler' },
+  cancer: { en: 'cancer', it: 'cancro', tr: 'yengec', az: 'xerceng' },
+  leo: { en: 'leo', it: 'leone', tr: 'aslan', az: 'sir' },
+  virgo: { en: 'virgo', it: 'vergine', tr: 'basak', az: 'qiz' },
+  libra: { en: 'libra', it: 'bilancia', tr: 'terazi', az: 'terezi' },
+  scorpio: { en: 'scorpio', it: 'scorpione', tr: 'akrep', az: 'eqreb' },
+  sagittarius: { en: 'sagittarius', it: 'sagittario', tr: 'yay', az: 'oxatan' },
+  capricorn: { en: 'capricorn', it: 'capricorno', tr: 'oglak', az: 'oglaq' },
+  aquarius: { en: 'aquarius', it: 'acquario', tr: 'kova', az: 'dolca' },
+  pisces: { en: 'pisces', it: 'pesci', tr: 'balik', az: 'baliqlar' },
+};
+
+export type StaticRouteId = keyof typeof STATIC_ROUTES;
+export type SignRouteId = `sign-${Sign}`;
+export type RouteId = StaticRouteId | SignRouteId;
+
+export const ROUTES: Record<RouteId, Record<Locale, string>> = {
+  ...STATIC_ROUTES,
+  ...(Object.fromEntries(
+    SIGNS.map((s) => [
+      `sign-${s}`,
+      Object.fromEntries(LOCALES.map((l) => [l, `${STATIC_ROUTES.signs[l]}/${SIGN_SLUGS[s][l]}`])),
+    ]),
+  ) as Record<SignRouteId, Record<Locale, string>>),
+};
+
 export const ROUTE_IDS = Object.keys(ROUTES) as RouteId[];
+export const signRoute = (s: Sign): SignRouteId => `sign-${s}`;
+export const isSignRoute = (r: RouteId): r is SignRouteId => r.startsWith('sign-');
 
 /** Absolute path, always with a trailing slash: /it/oroscopo-cinese/ */
 export function pathFor(route: RouteId, locale: Locale): string {

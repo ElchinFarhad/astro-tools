@@ -13,14 +13,9 @@ export function fmtHtml(template: string, vars: Record<string, string>): string 
   return esc(template).replace(/\{(\w+)\}/g, (m, k) => (k in vars ? `<strong>${esc(vars[k])}</strong>` : m));
 }
 
-export function dateFormatter(intl: string) {
-  const f = new Intl.DateTimeFormat(intl, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
-  return (y: number, m: number, d: number) => {
-    const dt = new Date(Date.UTC(2000, m - 1, d));
-    dt.setUTCFullYear(y);
-    return f.format(dt);
-  };
-}
+/** "21 marzo 1990": `months` comes from monthNames() at build time (see lib/format.ts). */
+export const dateFormatter = (months: string[]) => (y: number, m: number, d: number) => `${d} ${months[m - 1]} ${y}`;
+export const dayMonthFormatter = (months: string[]) => (m: number, d: number) => `${d} ${months[m - 1]}`;
 
 export function showError(el: HTMLElement, msg: string | null) {
   el.textContent = msg ?? '';

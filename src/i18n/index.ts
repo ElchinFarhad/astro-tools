@@ -1,11 +1,12 @@
 import en from './en.json';
+import az from './az.json';
 import it from './it.json';
 import tr from './tr.json';
 import type { Locale } from './locales';
 
 export type Dict = typeof en;
 // The build-time check (scripts/check-i18n.ts) guarantees it/tr have exactly the shape of en.
-const DICTS: Record<Locale, Dict> = { en, it: it as Dict, tr: tr as Dict };
+const DICTS: Record<Locale, Dict> = { en, it: it as Dict, tr: tr as Dict, az: az as Dict };
 
 export function dict(locale: Locale): Dict {
   return DICTS[locale];

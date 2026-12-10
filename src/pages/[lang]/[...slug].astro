@@ -3,8 +3,12 @@ import Base from '../../layouts/Base.astro';
 import Home from '../../views/Home.astro';
 import SignFinder from '../../views/SignFinder.astro';
 import ChineseZodiac from '../../views/ChineseZodiac.astro';
+import SignsIndex from '../../views/SignsIndex.astro';
+import SignPage from '../../views/SignPage.astro';
 import Legal from '../../views/Legal.astro';
-import { dict, LOCALES, ROUTES, ROUTE_IDS, type Locale, type RouteId } from '../../i18n';
+import { signDates } from '../../lib/sign-data';
+import { signFacts, type Sign } from '../../lib/zodiac';
+import { dict, fmt, isSignRoute, LOCALES, ROUTES, ROUTE_IDS, type Locale, type RouteId } from '../../i18n';
 
 export function getStaticPaths() {
   return LOCALES.flatMap((locale) =>
@@ -17,19 +21,32 @@ export function getStaticPaths() {
 
 const { locale, route } = Astro.props as { locale: Locale; route: RouteId };
 const t = dict(locale);
-const meta = (() => {
-  switch (route) {
-    case 'home': return t.home;
-    case 'signFinder': return t.signFinder;
-    case 'chineseZodiac': return t.chineseZodiac;
-    default: return t.pages[route];
-  }
-})();
+const sign = isSignRoute(route) ? (route.slice(5) as Sign) : null;
+const LEGAL = ['about', 'contact', 'privacy', 'cookies', 'disclaimer'] as const;
+type Legal = (typeof LEGAL)[number];
+const isLegal = (r: RouteId): r is Legal => (LEGAL as readonly string[]).includes(r);
+
+let meta: { title: string; description: string };
+if (sign) {
+  const f = signFacts(sign);
+  const vars = {
+    sign: t.zodiac.signs[sign].name,
+    dates: signDates(locale)[sign],
+    element: t.zodiac.elements[f.element],
+    ruler: t.zodiac.planets[f.ruler],
+  };
+  meta = { title: fmt(t.signPage.title, vars), description: fmt(t.signPage.description, vars) };
+} else if (route === 'home') meta = t.home;
+else if (route === 'signs') meta = t.signsIndex;
+else if (route === 'signFinder') meta = t.signFinder;
+else if (route === 'chineseZodiac') meta = t.chineseZodiac;
+else meta = t.pages[route as Legal];
 ---
 <Base locale={locale} route={route} title={meta.title} description={meta.description}>
   {route === 'home' && <Home locale={locale} />}
+  {route === 'signs' && <SignsIndex locale={locale} />}
+  {sign && <SignPage locale={locale} sign={sign} />}
   {route === 'signFinder' && <SignFinder locale={locale} />}
   {route === 'chineseZodiac' && <ChineseZodiac locale={locale} />}
-  {(route === 'about' || route === 'contact' || route === 'privacy' || route === 'cookies' || route === 'disclaimer') &&
-    <Legal locale={locale} page={route} />}
+  {isLegal(route) && <Legal locale={locale} page={route} />}
 </Base>

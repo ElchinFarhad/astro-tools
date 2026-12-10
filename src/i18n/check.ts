@@ -43,6 +43,10 @@ export function checkI18n(root: URL, locales: readonly string[], ref = 'en'): st
   for (const l of locales) {
     if (!existsSync(new URL(`src/i18n/${l}.json`, root))) { errors.push(`${l}.json: missing file`); continue; }
     if (l !== ref) compare(base, load(l), l, errors);
+    const signsRef = JSON.parse(readFileSync(new URL(`src/content/${ref}/signs.json`, root), 'utf8')) as Json;
+    const signsPath = new URL(`src/content/${l}/signs.json`, root);
+    if (!existsSync(signsPath)) errors.push(`src/content/${l}/signs.json: missing`);
+    else if (l !== ref) compare(signsRef, JSON.parse(readFileSync(signsPath, 'utf8')) as Json, `${l}/signs.json`, errors);
     for (const f of CONTENT_FILES) {
       const p = new URL(`src/content/${l}/${f}.md`, root);
       if (!existsSync(p)) errors.push(`src/content/${l}/${f}.md: missing`);

@@ -12,6 +12,15 @@ function f(locale: Locale, opts: Intl.DateTimeFormatOptions) {
 export const dayMonth = (locale: Locale, m: number, d: number) =>
   f(locale, { day: 'numeric', month: 'long' }).format(Date.UTC(2001, m - 1, d));
 
+/**
+ * Month names as they appear after a day number ("21 marzo"), computed at build
+ * time with Node's full ICU. Browsers get these instead of using Intl: Chromium
+ * reports Azerbaijani as supported but has no month data and prints "M03".
+ * All site locales write dates as "day month year".
+ */
+export const monthNames = (locale: Locale) =>
+  Array.from({ length: 12 }, (_, i) => dayMonth(locale, i + 1, 15).replace(/^15\s*/, ''));
+
 /** "27 January 1990" / "27 gennaio 1990" / "27 Ocak 1990" */
 export const fullDate = (locale: Locale, y: number, m: number, d: number) => {
   const dt = new Date(Date.UTC(2000, m - 1, d));

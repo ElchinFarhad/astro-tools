@@ -1,0 +1,74 @@
+{
+  "aries": {
+    "intro": "Aries opens the zodiac: the Sun enters it at the March equinox, the start of spring in the northern hemisphere. As the first fire sign and a cardinal sign, Aries is linked in astrology with beginnings, impulse and the courage to go first. Traditional descriptions picture Aries people as direct and competitive, quick to start projects and quick to move on, with an honesty that can come across as bluntness.",
+    "strengths": ["Courage and initiative", "Energy and enthusiasm", "Directness and honesty", "Bouncing back after setbacks"],
+    "challenges": ["Impatience", "Acting before thinking", "Losing interest once the challenge is over"],
+    "myth": "Aries is the ram with the golden fleece that, in Greek myth, carried Phrixus to safety in Colchis. Its fleece was the treasure later sought by Jason and the Argonauts."
+  },
+  "taurus": {
+    "intro": "Taurus is the first earth sign and a fixed sign, falling in the middle of spring. Ruled by Venus, it is associated with the senses, comfort, beauty and things that last. Astrologers describe Taurus as patient and dependable: someone who builds slowly and steadily, enjoys good food and pleasant surroundings, and does not like being rushed.",
+    "strengths": ["Reliability", "Patience", "Practical common sense", "Appreciation of beauty and comfort"],
+    "challenges": ["Stubbornness", "Resistance to change", "Possessiveness"],
+    "myth": "In Greek myth, Zeus took the form of a white bull to carry the princess Europa across the sea to Crete. The constellation shows the bull's forequarters rising from the waves."
+  },
+  "gemini": {
+    "intro": "Gemini is the first air sign and a mutable sign, closing the spring season. Ruled by Mercury, the planet of messages and trade, it stands for curiosity, language and movement. Gemini is traditionally described as quick, talkative and adaptable, interested in many things at once and at ease in conversation, with a restless streak.",
+    "strengths": ["Curiosity", "Wit and communication", "Adaptability", "Sociability"],
+    "challenges": ["Restlessness", "Spreading energy over too many things", "Inconsistency"],
+    "myth": "The twins are Castor and Pollux, brothers of Helen of Troy. When the mortal Castor died, Pollux asked Zeus to let him share his immortality with his brother, and the pair were placed together in the sky."
+  },
+  "cancer": {
+    "intro": "Cancer begins at the June solstice, the longest day of the year in the northern hemisphere. It is the first water sign and a cardinal sign, ruled by the Moon. In astrology Cancer is linked with home, family, memory and emotional security, and is described as caring and protective, sensitive to atmosphere, slow to trust but deeply loyal.",
+    "strengths": ["Care for others", "Emotional intelligence", "Loyalty", "A long memory for what matters"],
+    "challenges": ["Moodiness", "Holding on to the past", "Defensiveness"],
+    "myth": "The crab Karkinos was sent by the goddess Hera to distract Heracles during his fight with the Hydra. Heracles crushed it, and Hera placed it among the stars."
+  },
+  "leo": {
+    "intro": "Leo is the fixed fire sign at the height of summer, and the only sign ruled by the Sun itself. It is associated with creativity, pride, play and generosity. Traditional descriptions picture Leo as warm and expressive, with a natural presence, a big heart and a strong wish to be appreciated for who they are.",
+    "strengths": ["Generosity", "Creativity", "Confidence", "Loyalty and warmth"],
+    "challenges": ["Pride", "Need for attention", "Difficulty accepting criticism"],
+    "myth": "Leo is the Nemean lion, whose skin no weapon could pierce. Killing it was the first of the twelve labours of Heracles, who afterwards wore its pelt as armour."
+  },
+  "virgo": {
+    "intro": "Virgo is the mutable earth sign that closes summer, at harvest time. Ruled by Mercury, it is linked with analysis, skill, health and useful work. Astrologers describe Virgo as observant and methodical, modest and helpful, with high standards that it applies to itself first.",
+    "strengths": ["Attention to detail", "Practical intelligence", "Helpfulness", "Reliability"],
+    "challenges": ["Perfectionism", "Worry", "Being overly critical"],
+    "myth": "Virgo is usually identified with Astraea, goddess of justice and the last of the immortals to leave the earth, or with the harvest goddess Demeter. She is often shown holding an ear of wheat, marked by the bright star Spica."
+  },
+  "libra": {
+    "intro": "Libra begins at the September equinox, when day and night are equal in length. It is the cardinal air sign, ruled by Venus, and the only sign represented by an object rather than a living being: the scales. In astrology Libra stands for balance, fairness, partnership and harmony, and is described as diplomatic, sociable and attentive to others.",
+    "strengths": ["Fairness", "Diplomacy", "Charm and tact", "A sense of beauty and harmony"],
+    "challenges": ["Indecision", "Avoiding conflict", "Depending on others' approval"],
+    "myth": "The ancient Greeks saw these stars as the claws of the Scorpion, and the Arabic names of its two brightest stars still mean “southern claw” and “northern claw”. The Romans made them the scales of justice, linked to Astraea in neighbouring Virgo."
+  },
+  "scorpio": {
+    "intro": "Scorpio is the fixed water sign in the middle of autumn. Its traditional ruler is Mars; modern astrology adds Pluto. It is associated with depth, intensity, transformation and what is hidden. Scorpio is described as private, determined and perceptive, slow to open up but fiercely loyal once trust is earned.",
+    "strengths": ["Determination", "Perceptiveness", "Loyalty", "Emotional depth"],
+    "challenges": ["Secrecy", "Jealousy", "Holding grudges"],
+    "myth": "The scorpion was sent to kill the hunter Orion, who had boasted that he could slay any animal on earth. The two were placed on opposite sides of the sky, so Orion sets as the Scorpion rises."
+  },
+  "sagittarius": {
+    "intro": "Sagittarius is the mutable fire sign that ends autumn, ruled by Jupiter. It is linked with travel, learning, philosophy and the search for meaning. Astrologers describe Sagittarius as optimistic, independent and frank, happiest when exploring new places or ideas and not fond of routine.",
+    "strengths": ["Optimism", "Love of freedom and learning", "Honesty", "A sense of humour"],
+    "challenges": ["Tactlessness", "Impatience with details", "Promising more than is possible"],
+    "myth": "The archer is a centaur, often identified with Chiron, the wise teacher of heroes such as Achilles and Asclepius. His arrow points towards Antares, the red heart of the Scorpion."
+  },
+  "capricorn": {
+    "intro": "Capricorn begins at the December solstice, the shortest day in the northern hemisphere. It is the cardinal earth sign, ruled by Saturn, and is associated with structure, responsibility, time and achievement. Capricorn is described as disciplined and patient, serious about its goals, with a dry sense of humour.",
+    "strengths": ["Discipline", "Patience", "A sense of responsibility", "Long-term planning"],
+    "challenges": ["Rigidity", "Pessimism", "Putting work before everything"],
+    "myth": "Capricorn is a sea-goat: a goat with the tail of a fish. It is linked with the god Pan, who turned his lower half into a fish to escape the monster Typhon by leaping into the Nile."
+  },
+  "aquarius": {
+    "intro": "Aquarius is the fixed air sign in the middle of winter. Its traditional ruler is Saturn; modern astrology adds Uranus. It is associated with ideas, independence, friendship and the future. Aquarius is described as original and principled, interested in people and causes, and protective of its freedom.",
+    "strengths": ["Originality", "Independence", "Open-mindedness", "Loyalty to friends and causes"],
+    "challenges": ["Emotional distance", "Stubbornness about ideas", "Unpredictability"],
+    "myth": "The water-bearer is usually identified with Ganymede, the Trojan youth whom Zeus carried to Olympus to serve as cup-bearer to the gods. Long before, the Babylonians saw here a god pouring water from a jar."
+  },
+  "pisces": {
+    "intro": "Pisces is the mutable water sign that closes winter and the whole zodiac. Its traditional ruler is Jupiter; modern astrology adds Neptune. It is linked with imagination, compassion, dreams and spirituality. Pisces is described as gentle and empathetic, creative and intuitive, and easily moved by the feelings of others.",
+    "strengths": ["Compassion", "Imagination", "Intuition", "Adaptability"],
+    "challenges": ["Escapism", "Difficulty setting boundaries", "Indecision"],
+    "myth": "The two fish are Aphrodite and her son Eros, who turned into fish and tied themselves together with a cord so as not to lose each other while escaping the monster Typhon."
+  }
+}

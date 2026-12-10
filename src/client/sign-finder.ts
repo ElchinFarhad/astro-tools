@@ -4,11 +4,11 @@ import type { Sign } from '../lib/zodiac';
 import { $, dateFormatter, esc, fmtHtml, readData, showError } from './dom';
 
 interface SignInfo {
-  name: string; symbol: string; traits: string; dates: string;
+  name: string; glyph: string; el: string; traits: string; dates: string;
   element: string; modality: string; ruler: string; modernRuler: string | null;
 }
 interface Data {
-  intl: string;
+  months: string[];
   s: Record<string, string>;
   signs: Record<Sign, SignInfo>;
 }
@@ -38,7 +38,7 @@ export function initSignFinder() {
   const tzEl = $<HTMLSelectElement>('sf-tz');
   const errEl = $('sf-error');
   const out = $('sf-result');
-  const fmtDate = dateFormatter(data.intl);
+  const fmtDate = dateFormatter(data.months);
 
   populateTimeZones(tzEl);
   dateEl.addEventListener('focus', () => void loadTable(), { once: true });
@@ -47,7 +47,7 @@ export function initSignFinder() {
     const i = data.signs[sign];
     const ruler = i.modernRuler ? s.rulerBoth.replace('{modern}', i.modernRuler).replace('{traditional}', i.ruler) : i.ruler;
     return `
-      <p class="big"><span class="symbol" aria-hidden="true">${i.symbol}&#xFE0E;</span>${esc(i.name)}</p>
+      <p class="big"><svg class="glyph-${i.el}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${i.glyph}"/></svg>${esc(i.name)}</p>
       <dl class="facts">
         <div><dt>${esc(s.dates)}</dt><dd>${esc(i.dates)}</dd></div>
         <div><dt>${esc(s.element)}</dt><dd>${esc(i.element)}</dd></div>

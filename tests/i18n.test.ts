@@ -11,6 +11,6 @@ it('every route has a unique slug per locale', () => {
   for (const l of LOCALES) {
     const slugs = Object.values(ROUTES).map((r) => r[l]);
     expect(new Set(slugs).size).toBe(slugs.length);
-    for (const s of slugs) expect(s).toMatch(/^[a-z0-9-]*$/);
+    for (const s of slugs) expect(s).toMatch(/^[a-z0-9-]*(\/[a-z0-9-]+)?$/);
   }
 });

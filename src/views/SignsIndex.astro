@@ -1,0 +1,58 @@
+---
+import Glyph from '../components/Glyph.astro';
+import { signDates } from '../lib/sign-data';
+import { SIGNS, signFacts, type Element, type Modality } from '../lib/zodiac';
+import { dict, pathFor, signRoute, type Locale } from '../i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = dict(locale);
+const x = t.signsIndex;
+const z = t.zodiac;
+const dates = signDates(locale);
+const elements: Element[] = ['fire', 'earth', 'air', 'water'];
+const modalities: Modality[] = ['cardinal', 'fixed', 'mutable'];
+const cell = (el: Element, mo: Modality) => SIGNS.find((s) => signFacts(s).element === el && signFacts(s).modality === mo)!;
+---
+<section class="band">
+  <div class="wrap wide band-body">
+    <h1>{x.h1}</h1>
+    <p class="lede">{x.intro}</p>
+  </div>
+</section>
+<div class="wrap wide">
+  <div class="table-wrap" style="margin-top:2rem">
+    <table class="matrix">
+      <caption class="small" style="text-align:left;caption-side:bottom;padding:.5rem .5rem 0">{x.gridCaption}</caption>
+      <colgroup><col class="matrix-rowhead" /><col /><col /><col /><col /></colgroup>
+      <thead><tr><td></td>{elements.map((el) => <th scope="col" class={`el-${el}`}>{z.elements[el]}</th>)}</tr></thead>
+      <tbody>
+        {modalities.map((mo) => (
+          <tr>
+            <th scope="row">{z.modalities[mo]}</th>
+            {elements.map((el) => {
+              const s = cell(el, mo);
+              return <td><a href={pathFor(signRoute(s), locale)}>
+                <Glyph sign={s} class={`glyph-${el}`} />
+                <strong>{z.signs[s].name}</strong>
+                <span>{dates[s]}</span>
+              </a></td>;
+            })}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <div class="wrap" style="padding:0;margin-left:0">
+    <h2>{x.elementsHeading}</h2>
+    <dl>
+      {elements.map((el) => <><dt><strong>{z.elements[el]}</strong></dt><dd style="margin:0 0 .8rem">{z.elementInfo[el]}</dd></>)}
+    </dl>
+    <h2>{x.modalitiesHeading}</h2>
+    <dl>
+      {modalities.map((mo) => <><dt><strong>{z.modalities[mo]}</strong></dt><dd style="margin:0 0 .8rem">{z.modalityInfo[mo]}</dd></>)}
+    </dl>
+    <h2>{x.ophiuchusH}</h2>
+    <p>{x.ophiuchus}</p>
+  </div>
+</div>

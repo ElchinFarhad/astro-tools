@@ -1,0 +1,361 @@
+{
+  "site": {
+    "tagline": "Pulsuz astrologiya kalkulyatorları: dəqiq, sürətli və məxfi"
+  },
+  "nav": {
+    "skip": "Məzmuna keçin",
+    "home": "Ana səhifə",
+    "tools": "Əsas menyu",
+    "language": "Dil",
+    "signs": "Bürclər",
+    "signFinder": "Bürc kalkulyatoru",
+    "chineseZodiac": "Şərq təqvimi"
+  },
+  "footer": {
+    "about": "Haqqımızda",
+    "contact": "Əlaqə",
+    "privacy": "Məxfilik siyasəti",
+    "cookies": "Kuki siyasəti",
+    "disclaimer": "Məsuliyyətdən imtina",
+    "note": "Astrologiya əyləncə məqsədi ilə təqdim olunur. Bütün hesablamalar brauzerinizdə aparılır: daxil etdiklərinizi saxlamırıq.",
+    "credits": "Astronomik hesablamalar: astronomy-engine (MIT lisenziyası)."
+  },
+  "common": {
+    "birthDate": "Doğum tarixi",
+    "birthTime": "Doğum vaxtı",
+    "optional": "istəyə bağlı",
+    "timeZone": "Doğulduğunuz yerin saat qurşağı",
+    "invalidDate": "1900–2100-cü illər arasında düzgün tarix daxil edin.",
+    "noscript": "Kalkulyator üçün JavaScript lazımdır. Aşağıdakı cədvəl onsuz da işləyir.",
+    "error": "Xəta baş verdi. Səhifəni yeniləyib yenidən cəhd edin.",
+    "faq": "Tez-tez verilən suallar",
+    "howItWorks": "Necə işləyir",
+    "updated": "Son yenilənmə: {date}",
+    "toTool": "Kalkulyatoru açın",
+    "and": "və",
+    "allSigns": "Bütün bürclər"
+  },
+  "zodiac": {
+    "signs": {
+      "aries": {
+        "name": "Qoç",
+        "traits": "Ənənəvi olaraq təşəbbüskarlıq, cəsarət və açıqsözlülüklə əlaqələndirilir. Qoç tez hərəkətə keçən və yeni bir işə başlayanda ən xoşbəxt olan biri kimi təsvir edilir."
+      },
+      "taurus": {
+        "name": "Buğa",
+        "traits": "Səbir, etibarlılıq, rahatlığa və gözəlliyə sevgi ilə əlaqələndirilir. Buğa təmkinli və sadiq, bəzən isə inadkar kimi təsvir edilir."
+      },
+      "gemini": {
+        "name": "Əkizlər",
+        "traits": "Maraq, hazırcavablıq və ünsiyyətlə əlaqələndirilir. Əkizlər çoxşaxəli və ünsiyyətcil, eyni anda bir çox şeylə maraqlanan kimi təsvir edilir."
+      },
+      "cancer": {
+        "name": "Xərçəng",
+        "traits": "Ev, qayğı və emosional yaddaşla əlaqələndirilir. Xərçəng qoruyucu və intuitiv kimi təsvir edilir: çöldən ehtiyatlı, içdən incə."
+      },
+      "leo": {
+        "name": "Şir",
+        "traits": "Səmimiyyət, yaradıcılıq və özünüifadə ilə əlaqələndirilir. Şir səxavətli və özünə inamlı, diqqət mərkəzində olmağı sevən kimi təsvir edilir."
+      },
+      "virgo": {
+        "name": "Qız",
+        "traits": "Dəqiqlik, xidmət və praktik zəka ilə əlaqələndirilir. Qız detallara diqqətli, köməksevər və özünə qarşı tənqidi kimi təsvir edilir."
+      },
+      "libra": {
+        "name": "Tərəzi",
+        "traits": "Tarazlıq, ədalət və münasibətlərlə əlaqələndirilir. Tərəzi diplomatik və cazibədar, bəzən isə qərar verməkdə ləng kimi təsvir edilir."
+      },
+      "scorpio": {
+        "name": "Əqrəb",
+        "traits": "Ehtiras, dərinlik və sədaqətlə əlaqələndirilir. Əqrəb qapalı, qətiyyətli və müşahidəçi kimi təsvir edilir."
+      },
+      "sagittarius": {
+        "name": "Oxatan",
+        "traits": "Azadlıq, səyahət və böyük ideyalarla əlaqələndirilir. Oxatan nikbin və açıqürəkli, həmişə məna axtaran kimi təsvir edilir."
+      },
+      "capricorn": {
+        "name": "Oğlaq",
+        "traits": "İddia, intizam və məsuliyyətlə əlaqələndirilir. Oğlaq səbirli və strateji düşünən, uzunmüddətli hədəflər quran kimi təsvir edilir."
+      },
+      "aquarius": {
+        "name": "Dolça",
+        "traits": "Müstəqillik, orijinallıq və cəmiyyətlə əlaqələndirilir. Dolça ixtiraçı və idealist, bəzən isə soyuq görünən kimi təsvir edilir."
+      },
+      "pisces": {
+        "name": "Balıqlar",
+        "traits": "Təxəyyül, empatiya və həssaslıqla əlaqələndirilir. Balıqlar mərhəmətli və xəyalpərəst, başqalarının hisslərinə açıq kimi təsvir edilir."
+      }
+    },
+    "elements": {
+      "fire": "Od",
+      "earth": "Torpaq",
+      "air": "Hava",
+      "water": "Su"
+    },
+    "modalities": {
+      "cardinal": "Kardinal",
+      "fixed": "Sabit",
+      "mutable": "Dəyişkən"
+    },
+    "planets": {
+      "sun": "Günəş",
+      "moon": "Ay",
+      "mercury": "Merkuri",
+      "venus": "Venera",
+      "mars": "Mars",
+      "jupiter": "Yupiter",
+      "saturn": "Saturn",
+      "uranus": "Uran",
+      "neptune": "Neptun",
+      "pluto": "Pluton"
+    },
+    "polarity": {
+      "positive": "Müsbət (yan)",
+      "negative": "Mənfi (yin)"
+    },
+    "elementInfo": {
+      "fire": "Enerji, təşəbbüs və həvəs",
+      "earth": "Praktiklik, səbir və maddi dünya",
+      "air": "İdeyalar, ünsiyyət və əlaqə",
+      "water": "Hisslər, intuisiya və empatiya"
+    },
+    "modalityInfo": {
+      "cardinal": "Hər fəsli başladır: təşəbbüs",
+      "fixed": "Hər fəslin ortasıdır: dözüm",
+      "mutable": "Hər fəsli bağlayır: uyğunlaşma"
+    },
+    "constellations": {
+      "Ari": "Qoç",
+      "Tau": "Buğa",
+      "Gem": "Əkizlər",
+      "Cnc": "Xərçəng",
+      "Leo": "Şir",
+      "Vir": "Qız",
+      "Lib": "Tərəzi",
+      "Sco": "Əqrəb",
+      "Oph": "İlandaşıyan",
+      "Sgr": "Oxatan",
+      "Cap": "Oğlaq",
+      "Aqr": "Dolça",
+      "Psc": "Balıqlar"
+    }
+  },
+  "chinese": {
+    "animals": {
+      "rat": { "name": "Siçan", "traits": "Hazırcavab, bacarıqlı və çevik." },
+      "ox": { "name": "Öküz", "traits": "Çalışqan, etibarlı və səbirli." },
+      "tiger": { "name": "Pələng", "traits": "Cəsur, rəqabətcil və özünə inamlı." },
+      "rabbit": { "name": "Dovşan", "traits": "Mülayim, zərif və diplomatik." },
+      "dragon": { "name": "Əjdaha", "traits": "İddialı, enerjili və xarizmatik." },
+      "snake": { "name": "İlan", "traits": "Müdrik, intuitiv və təmkinli." },
+      "horse": { "name": "At", "traits": "Azadsevər, şən və ünsiyyətcil." },
+      "goat": { "name": "Keçi", "traits": "Sakit, yaradıcı və xeyirxah." },
+      "monkey": { "name": "Meymun", "traits": "Ağıllı, maraqlı və oynaq." },
+      "rooster": { "name": "Xoruz", "traits": "Müşahidəçi, çalışqan və açıqsözlü." },
+      "dog": { "name": "İt", "traits": "Sadiq, dürüst və qoruyucu." },
+      "pig": { "name": "Donuz", "traits": "Səxavətli, səmimi və rahat təbiətli." }
+    },
+    "elements": {
+      "wood": "Ağac",
+      "fire": "Od",
+      "earth": "Torpaq",
+      "metal": "Metal",
+      "water": "Su"
+    },
+    "yin": "Yin",
+    "yang": "Yan"
+  },
+  "home": {
+    "title": "Mənim bürcüm hansıdır? Bürclər, tarixlər və pulsuz kalkulyatorlar",
+    "description": "Bürc çarxında bürcünüzü seçin: xüsusiyyətləri, mifi və tarixləri ilə tanış olun. Günəşin və Ayın indi harada olduğunu görün, doğum tarixinizə görə bürcünüzü və Şərq təqvimindəki heyvanınızı tapın.",
+    "h1": "Bürcünüz hansıdır?",
+    "lede": "Oxumaq üçün çarxda ona toxunun.",
+    "wheelLabel": "Bürc çarxı: bürcünüzü seçin",
+    "dontKnow": "Bürcünüzü bilmirsiniz? Doğum tarixinizə görə tapın",
+    "sunLabel": "Bu gün Günəş",
+    "skyHeading": "Hazırda səma",
+    "sunNow": "Günəş {sign} bürcünün {deg}° nöqtəsindədir.",
+    "nextIngress": "{sign} bürcünə keçid: {date}, saat {time}.",
+    "moonNow": "Ay: {phase}, {pct}% işıqlı.",
+    "skyNote": "Bu an və saat qurşağınız üçün brauzerinizdə hesablanıb.",
+    "exploreHeading": "Kəşf edin",
+    "signsCard": "On iki bürcün hamısı, element və keyfiyyətə görə düzülüb.",
+    "signFinderCard": "Doğum tarixinizə görə Günəş bürcünüz, bürc keçidi günlərində belə dəqiq.",
+    "chineseCard": "Heyvanınız, elementiniz və yin/yan, əsl Çin Yeni ili tarixinə əsasən.",
+    "elementsHeading": "Dörd element"
+  },
+  "signFinder": {
+    "title": "Bürc kalkulyatoru: mənim bürcüm hansıdır?",
+    "description": "Bürcünüzü, elementinizi və hamisi planetinizi tapmaq üçün doğum tarixinizi daxil edin. Bürc keçidi günündə doğulmusunuz? Günəşin bürc dəyişdiyi dəqiq vaxtı göstəririk.",
+    "h1": "Bürc kalkulyatoru",
+    "intro": "Günəş bürcünüzü tapmaq üçün doğum tarixinizi daxil edin. Günəşin bürc dəyişdiyi gün doğulmusunuzsa, doğum vaxtınızı da əlavə edin.",
+    "timeHint": "Yalnız Günəşin bürc dəyişdiyi gün doğulmusunuzsa lazımdır.",
+    "submit": "Bürcümü tap",
+    "resultHeading": "Sizin bürcünüz",
+    "element": "Element",
+    "modality": "Keyfiyyət",
+    "ruler": "Hamisi planet",
+    "rulerBoth": "{modern} (müasir), {traditional} (ənənəvi)",
+    "dates": "Adi tarixlər",
+    "cuspTitle": "Siz bürc keçidi günündə doğulmusunuz",
+    "cuspText": "Günəş {date} tarixində, saat {time} ({tz}) olanda {from} bürcündən {to} bürcünə keçdi. Bu vaxtdan əvvəl doğulmusunuzsa: {from}. Saat {time} və ya daha gec doğulmusunuzsa: {to}.",
+    "cuspAddTime": "Dəqiq cavab üçün yuxarıda doğum vaxtınızı əlavə edin.",
+    "cuspResolved": "Doğum vaxtı {time} ({tz}) olduqda bürcünüz: {sign}.",
+    "tableHeading": "Bürclər və onların tarixləri",
+    "tableNote": "Başlanğıc və bitmə tarixləri ildən-ilə bir gün sürüşə bilər. Dəqiq doğum tarixiniz üçün kalkulyatordan istifadə edin.",
+    "colSign": "Bürc",
+    "colDates": "Tarixlər",
+    "colElement": "Element",
+    "colRuler": "Hamisi",
+    "explain1h": "Günəş bürcü nədir",
+    "explain1": "Günəş bürcünüz doğulduğunuz anda Günəşin olduğu bürcdür. Qərb astrologiyası Günəşin səmadakı illik yolunu yaz gecə-gündüz bərabərliyindən başlayaraq on iki bərabər 30°-lik hissəyə bölür. Bu, tropik bürc sistemidir.",
+    "explain2h": "Bürc tarixləri saytlarda niyə fərqlənir",
+    "explain2": "Təqvim ilində 365 və ya 366 gün var, Günəşin isə eyni nöqtəyə qayıtması təxminən 365,24 gün çəkir. Buna görə də onun hər bürcə daxil olduğu an hər il bir neçə saat sürüşür, bəzən hətta başqa tarixə keçir. Saytların çoxu sabit tarixlər yazır. Bu kalkulyator isə 1900–2100-cü illər arasında hər bürc dəyişikliyinin real vaxtından istifadə edir; bu vaxtlar astronomy-engine kitabxanası ilə hesablanıb.",
+    "explain3h": "Bürc keçidləri",
+    "explain3": "İstənilən anda Günəş yalnız bir bürcdə olur, ona görə də heç kim iki bürcün “yarısı” deyil. Lakin bürc dəyişən gün doğulmusunuzsa, bürcünüz doğum vaxtınızdan və doğulduğunuz yerin saat qurşağından asılıdır. Özünüz yoxlaya biləsiniz deyə kalkulyator dəyişikliyin dəqiq vaxtını göstərir.",
+    "faq": [
+      {
+        "q": "Bürc keçidi günündə doğulmuşamsa, bürcüm hansıdır?",
+        "a": "Sizin yalnız bir Günəş bürcünüz var. O, həmin gün Günəşin bürc dəyişdiyi andan əvvəl, yoxsa sonra doğulmağınızdan asılıdır. Doğum vaxtınızı və doğulduğunuz yerin saat qurşağını daxil edin, kalkulyator dəqiq cavab verəcək."
+      },
+      {
+        "q": "Niyə müxtəlif saytlar fərqli tarixlər göstərir?",
+        "a": "Saytların çoxu sabit, yuvarlaqlaşdırılmış tarixlərdən istifadə edir (məsələn, Qoç 21 martdan). Əslində dəyişiklik hər il başqa vaxtda, çox vaxt 20 martda baş verir. Bu kalkulyator doğum iliniz üçün astronomik vaxtdan istifadə edir."
+      },
+      {
+        "q": "“Ulduz bürcü” ilə “Günəş bürcü” eyni şeydir?",
+        "a": "Bəli. Ulduz bürcü, Günəş bürcü və sadəcə bürc eyni şeydir: doğulduğunuz anda Günəşin olduğu bürc."
+      },
+      {
+        "q": "Bu kalkulyator hansı bürc sistemindən istifadə edir?",
+        "a": "Qərb astrologiyasının tropik sistemindən. Vedik (Hind) astrologiyası siderik sistemdən istifadə edir; orada bürclər hazırda təxminən 24 gün gec düşür, buna görə nəticələr fərqli ola bilər."
+      },
+      {
+        "q": "Doğum tariximi saxlayırsınız?",
+        "a": "Xeyr. Hesablama brauzerinizdə aparılır və daxil etdiyiniz heç nə serverimizə göndərilmir."
+      }
+    ]
+  },
+  "chineseZodiac": {
+    "title": "Şərq təqvimi kalkulyatoru: heyvanınız və elementiniz",
+    "description": "Əsl Çin Yeni ili tarixinə əsasən Şərq təqvimindəki heyvanınızı, elementinizi və yin/yan-ı tapın. Yanvar və ya fevralda doğulmusunuzsa, bu xüsusilə vacibdir.",
+    "h1": "Şərq təqvimi kalkulyatoru",
+    "intro": "Şərq (Çin) təqvimindəki heyvanınızı və elementinizi tapmaq üçün doğum tarixinizi daxil edin. Çin ili 1 yanvarda deyil, Çin Yeni ilində (21 yanvar – 20 fevral arası) başlayır və kalkulyator bunu nəzərə alır.",
+    "submit": "Heyvanımı tap",
+    "resultHeading": "Şərq təqviminə görə siz",
+    "resultLine": "{animal} ({element})",
+    "yinYang": "Yin/Yan",
+    "element": "Element",
+    "yearRange": "Sizin Çin iliniz",
+    "yearRangeValue": "{start} – {end}",
+    "beforeNewYear": "Siz Çin Yeni ilindən ({date}) əvvəl doğulmusunuz, ona görə də bürcünüz əvvəlki ilin heyvanıdır: {animal}.",
+    "lichunNote": "Dörd Sütun (BaZi) sistemində il Yeni ildə deyil, Lichun günündə ({date}) başlayır. Bu sistemə görə ilinizin heyvanı: {animal}.",
+    "tableHeading": "12 heyvan və onların illəri",
+    "tableNote": "Göstərilən hər il Çin Yeni ilində başlayır. Yanvar və ya fevralda doğulmusunuzsa, kalkulyatordan istifadə edin.",
+    "colAnimal": "Heyvan",
+    "colYears": "İllər",
+    "explain1h": "Çin ili nə vaxt başlayır",
+    "explain1": "Çin təqvimi ay-günəş təqvimidir: hər ay yeni ay günündə başlayır, Yeni il isə adətən qış gündönümündən sonrakı ikinci yeni ayda gəlir. Bu, 21 yanvar ilə 20 fevral arasına düşür. Yanvarda və ya fevralın əvvəlində doğulan hər kəs əvvəlki ilin heyvanına aid ola bilər.",
+    "explain2h": "Elementlər və yin/yan",
+    "explain2": "Hər il həm də beş elementdən birinə (Ağac, Od, Torpaq, Metal, Su) aiddir və ya yin, ya da yan olur; nəticədə 60 illik dövr yaranır. Çin ili üçün sürətli yoxlama: il 0 və ya 1 ilə bitirsə Metal, 2–3 Su, 4–5 Ağac, 6–7 Od, 8–9 Torpaq. Cüt illər yan, tək illər yindir.",
+    "explain3h": "Necə hesablayırıq",
+    "explain3": "1899–2101-ci illər üçün Yeni il tarixləri Çin təqviminin rəsmi qaydalarına uyğun olaraq, astronomy-engine kitabxanası ilə yeni ayların və günəş dövrlərinin vaxtlarından hesablanır. Sonra onları dərc olunmuş çevirmə cədvəlləri ilə tutuşdururuq.",
+    "faq": [
+      {
+        "q": "Çin ili nə vaxt başlayır?",
+        "a": "Çin Yeni ilində (Bahar bayramı), ildən asılı olaraq 21 yanvar ilə 20 fevral arasında. Məsələn, 1990-cı ildə bu, 27 yanvara, 2024-cü ildə isə 10 fevrala düşüb."
+      },
+      {
+        "q": "Yanvarda doğulmuşam. Hansı heyvanam?",
+        "a": "Həmin ilin Çin Yeni ilindən əvvəl doğulmusunuzsa, əvvəlki ilin heyvanına aidsiniz. 20 yanvar 1990-cı ildə doğulan şəxs At deyil, İlandır, çünki At ili 27 yanvar 1990-cı ildə başlayıb."
+      },
+      {
+        "q": "Elementimi necə tapım?",
+        "a": "Element doğulduğunuz Çin ilindən asılıdır və kalkulyator onu göstərir. Həmin ilin son rəqəmi elementi bildirir: 0–1 Metal, 2–3 Su, 4–5 Ağac, 6–7 Od, 8–9 Torpaq."
+      },
+      {
+        "q": "Niyə bəzi saytlar bürcün 4 fevralda dəyişdiyini yazır?",
+        "a": "Dörd Sütun (BaZi) sistemi ili baharın başlanğıcı sayılan Lichun günündə, təxminən 4 fevralda başladır. Populyar Çin astrologiyası isə Çin Yeni ilindən istifadə edir. Bu iki tarix fərqli olduqda kalkulyator hər ikisini göstərir."
+      },
+      {
+        "q": "Keçi ilə Qoyun eyni bürcdür?",
+        "a": "Bəli. Çin dilində 羊 heroqlifi həm keçi, həm də qoyun mənasını verə bilər, ona görə də kitablarda eyni bürc üçün hər iki ad işlədilir."
+      }
+    ]
+  },
+  "pages": {
+    "about": {
+      "title": "Haqqımızda",
+      "description": "Bu astrologiya kalkulyatorlarını kim hazırlayır, nəticələr necə hesablanır və hansı məlumat mənbələrindən istifadə edirik."
+    },
+    "contact": {
+      "title": "Əlaqə",
+      "description": "Astrologiya kalkulyatorları ilə bağlı bizimlə necə əlaqə saxlamaq olar: düzəlişlər, tərcümələr və məxfilik sorğuları."
+    },
+    "privacy": {
+      "title": "Məxfilik siyasəti",
+      "description": "Bu sayt hansı şəxsi məlumatları, nə üçün və nə qədər müddətə emal edir, GDPR və Azərbaycan qanunvericiliyinə görə hüquqlarınız."
+    },
+    "cookies": {
+      "title": "Kuki siyasəti",
+      "description": "Bu sayt hansı kukilərdən və oxşar texnologiyalardan istifadə edir və razılığınızı necə idarə edə bilərsiniz."
+    },
+    "disclaimer": {
+      "title": "Məsuliyyətdən imtina",
+      "description": "Bu saytdakı astrologiya yalnız əyləncə məqsədi daşıyır. Nəticələrin hüdudları və məsuliyyətimiz barədə oxuyun."
+    }
+  },
+  "notFound": {
+    "title": "Səhifə tapılmadı",
+    "text": "Bu səhifə mövcud deyil və ya başqa ünvana köçürülüb.",
+    "back": "Ana səhifəyə keçin"
+  },
+  "moon": {
+    "newMoon": "yeni ay",
+    "waxingCrescent": "böyüyən hilal",
+    "firstQuarter": "ilk rüb",
+    "waxingGibbous": "böyüyən ay",
+    "fullMoon": "bədirlənmiş ay",
+    "waningGibbous": "azalan ay",
+    "lastQuarter": "son rüb",
+    "waningCrescent": "azalan hilal"
+  },
+  "signsIndex": {
+    "title": "12 bürc: tarixlər, elementlər və keyfiyyətlər",
+    "description": "On iki bürcün hamısı tarixləri, elementi, keyfiyyəti və hamisi planeti ilə, klassik element-keyfiyyət cədvəlində. Üstəlik, İlandaşıyan haqqında həqiqət.",
+    "h1": "On iki bürc",
+    "intro": "Hər bürc dörd elementdən birini üç keyfiyyətdən biri ilə birləşdirir. Heç bir iki bürc eyni cütə malik deyil, ona görə də on iki bürc bu cədvələ tam yerləşir.",
+    "gridCaption": "Element və keyfiyyətə görə bürclər",
+    "elementsHeading": "Elementlər",
+    "modalitiesHeading": "Keyfiyyətlər",
+    "ophiuchusH": "Bəs İlandaşıyan, “13-cü bürc”?",
+    "ophiuchus": "İlandaşıyan Günəşin noyabrın sonu və dekabrda təxminən 18 gün ərzində keçdiyi ulduz toplusudur. O, astroloji bürc deyil: bürclər ulduz qruplarının özü deyil, yaz gecə-gündüz bərabərliyindən hesablanan on iki bərabər 30°-lik hissədir. Elə bu fərq onu da izah edir ki, ad gününüzdə Günəş adətən bürcünüzə adını verən ulduz toplusunda deyil, başqasında olur."
+  },
+  "signPage": {
+    "title": "{sign} bürcü ({dates}): xüsusiyyətləri, elementi və mifi",
+    "description": "{sign} ({dates}) {element} elementinə aid bürcdür, hamisi {ruler}. Xüsusiyyətləri, güclü və zəif tərəfləri, arxasındakı mif və bu tarixlərdə Günəşin əslində harada olduğu.",
+    "dates": "Tarixlər",
+    "element": "Element",
+    "modality": "Keyfiyyət",
+    "ruler": "Hamisi planet",
+    "polarity": "Qütblük",
+    "longitude": "Ekliptikada",
+    "longitudeValue": "{from}° – {to}°",
+    "aboutH": "{sign} bürcü haqqında",
+    "strengthsH": "Güclü tərəfləri",
+    "challengesH": "Zəif tərəfləri",
+    "mythH": "Mif",
+    "skyH": "Real səmada",
+    "skyText": "Günəş {start} – {end} tarixlərində {constellation} ulduz toplusunda olur ({year}).",
+    "ophiuchusText": "Əqrəb ilə Oxatan arasında o, həm də {start} – {end} tarixlərində İlandaşıyan ulduz toplusundan keçir.",
+    "skyExplain": "Bürclər Günəşin yolunun yaz gecə-gündüz bərabərliyindən hesablanan bərabər 30°-lik hissələridir. Onlara adını verən ulduz topluları isə müxtəlif ölçüdədir və Yer oxunun yavaş yırğalanması bürc sistemi təxminən 2000 il əvvəl qurulandan bəri onları təxminən bir ay sürüşdürüb.",
+    "relationsH": "{sign} və digər bürclər",
+    "opposite": "Qarşı bürc",
+    "sameElement": "Eyni element",
+    "complementary": "Tamamlayıcı element",
+    "relationsNote": "Qarşı bürclər çarxda bir-birinin tam qarşısında dayanır. Ənənəvi olaraq od və hava bürcləri, eləcə də torpaq və su bürcləri bir-birini tamamlayır.",
+    "prev": "Əvvəlki bürc",
+    "next": "Növbəti bürc",
+    "checkCta": "Bu tarixlərin əvvəlində və ya sonunda doğulmusunuz? Dəqiq bürcünüzü yoxlayın"
+  }
+}

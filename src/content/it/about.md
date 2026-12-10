@@ -1,4 +1,4 @@
-{{siteName}} è un piccolo sito indipendente con calcolatori astrologici gratuiti in italiano, inglese e turco, gestito da {{controllerName}}.
+{{siteName}} è un piccolo sito indipendente con calcolatori astrologici gratuiti in italiano, inglese, turco e azero, gestito da {{controllerName}}.
 
 ## Cosa facciamo di diverso
 

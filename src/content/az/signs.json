@@ -1,0 +1,74 @@
+{
+  "aries": {
+    "intro": "Qoç bürc çarxını açır: Günəş bu bürcə mart gecə-gündüz bərabərliyində, yəni şimal yarımkürəsində baharın başlanğıcında daxil olur. İlk od bürcü və kardinal bürc kimi astrologiyada başlanğıclar, təşəbbüs və ilk addımı atmaq cəsarəti ilə əlaqələndirilir. Ənənəvi təsvirlərdə Qoç açıqsözlü və rəqabətcil, işə tez başlayıb tez də başqa şeyə keçən, bəzən sərtliyə qədər dürüst biri kimi təqdim olunur.",
+    "strengths": ["Cəsarət və təşəbbüskarlıq", "Enerji və həvəs", "Açıqsözlülük və dürüstlük", "Uğursuzluqdan sonra tez özünə gəlmək"],
+    "challenges": ["Səbirsizlik", "Düşünmədən hərəkət etmək", "Mübarizə bitəndə marağı itirmək"],
+    "myth": "Yunan mifologiyasında Qoç Friksi belində Kolxidaya qədər aparıb xilas edən qızıl yunlu qoçdur. Onun qızıl yunu sonradan Yasonun və arqonavtların axtardığı xəzinə olur."
+  },
+  "taurus": {
+    "intro": "Buğa ilk torpaq bürcü və sabit bürcdür; baharın ortasına düşür. Hamisi Veneradır və o, hisslər, rahatlıq, gözəllik və davamlı olan şeylərlə əlaqələndirilir. Astroloqlar Buğanı səbirli və etibarlı kimi təsvir edir: yavaş, amma möhkəm addımlarla irəliləyən, ləzzətli yeməkdən və gözəl mühitdən zövq alan, tələsdirilməyi sevməyən biri.",
+    "strengths": ["Etibarlılıq", "Səbir", "Praktik sağlam düşüncə", "Gözəlliyə və rahatlığa sevgi"],
+    "challenges": ["İnadkarlıq", "Dəyişikliyə müqavimət", "Sahiblənmə hissi"],
+    "myth": "Yunan mifologiyasında Zevs şahzadə Avropanı dənizdən Kritə qaçırmaq üçün ağ buğa cildinə girir. Ulduz toplusu buğanın dalğalardan qalxan ön hissəsini təsvir edir."
+  },
+  "gemini": {
+    "intro": "Əkizlər ilk hava bürcü və dəyişkən bürcdür; baharı bağlayır. Hamisi xəbərlərin və ticarətin planeti Merkuridir; maraq, dil və hərəkəti təmsil edir. Ənənəvi olaraq Əkizlər ağıllı, danışqan və çevik, eyni anda bir çox şeylə maraqlanan, söhbətdə rahat, amma bir az da narahat biri kimi təsvir edilir.",
+    "strengths": ["Maraq", "Hazırcavablıq və ünsiyyət", "Uyğunlaşma bacarığı", "Ünsiyyətcillik"],
+    "challenges": ["Narahatlıq", "Enerjini çox şeyə səpələmək", "Ardıcıl olmamaq"],
+    "myth": "Əkizlər Troyalı Yelenanın qardaşları Kastor və Polluksdur. Fani Kastor öləndə Polluks ölümsüzlüyünü qardaşı ilə bölüşmək üçün Zevsə yalvarır və ikisi səmada yan-yana yerləşdirilir."
+  },
+  "cancer": {
+    "intro": "Xərçəng şimal yarımkürəsində ilin ən uzun günü olan iyun gündönümündə başlayır. İlk su bürcü və kardinal bürcdür, hamisi Aydır. Astrologiyada ev, ailə, xatirələr və emosional təhlükəsizliklə əlaqələndirilir; qayğıkeş və qoruyucu, ətrafdakı əhval-ruhiyyəyə həssas, gec güvənən, amma dərindən sadiq biri kimi təsvir edilir.",
+    "strengths": ["Başqalarına qayğı", "Emosional zəka", "Sədaqət", "Vacib olanı unutmayan yaddaş"],
+    "challenges": ["Əhvalın tez dəyişməsi", "Keçmişdə ilişib qalmaq", "Özünümüdafiəyə meyl"],
+    "myth": "Xərçəng Karkinosu ilahə Hera Heraklın Lernaya hidrası ilə döyüşü zamanı diqqətini yayındırmaq üçün göndərir. Herakl xərçəngi əzir, Hera isə onu ulduzların arasına yerləşdirir."
+  },
+  "leo": {
+    "intro": "Şir yayın tam ortasındakı sabit od bürcüdür və birbaşa Günəşin himayəsində olan yeganə bürcdür. Yaradıcılıq, qürur, oyun və səxavətlə əlaqələndirilir. Ənənəvi təsvirlərdə Şir səmimi və açıq, təbii xarizması və böyük ürəyi olan, olduğu kimi qiymətləndirilmək istəyən biri kimi təqdim olunur.",
+    "strengths": ["Səxavət", "Yaradıcılıq", "Özünəinam", "Sədaqət və səmimiyyət"],
+    "challenges": ["Qürur", "Diqqətə ehtiyac", "Tənqidi qəbul etməkdə çətinlik"],
+    "myth": "Şir dərisini heç bir silahın deşə bilmədiyi Nemey aslanıdır. Onu öldürmək Heraklın on iki şücaətindən birincisi idi; Herakl sonra onun dərisini zireh kimi geyinir."
+  },
+  "virgo": {
+    "intro": "Qız məhsul yığımı vaxtında yayı bağlayan dəyişkən torpaq bürcüdür. Hamisi Merkuridir; təhlil, ustalıq, sağlamlıq və faydalı işlə əlaqələndirilir. Astroloqlar Qızı müşahidəçi və səliqəli, təvazökar və köməksevər, yüksək tələblərini ilk növbədə özünə tətbiq edən biri kimi təsvir edir.",
+    "strengths": ["Detallara diqqət", "Praktik zəka", "Köməksevərlik", "Etibarlılıq"],
+    "challenges": ["Mükəmməlliyətçilik", "Narahatlıq", "Həddindən artıq tənqidçilik"],
+    "myth": "Qız adətən ədalət ilahəsi və dünyanı tərk edən sonuncu ölümsüz olan Astreya, ya da məhsul ilahəsi Demetra ilə eyniləşdirilir. Çox vaxt əlində parlaq Spika ulduzu ilə işarələnmiş buğda sünbülü ilə təsvir olunur."
+  },
+  "libra": {
+    "intro": "Tərəzi gecə ilə gündüzün bərabərləşdiyi sentyabr gecə-gündüz bərabərliyində başlayır. Hamisi Venera olan kardinal hava bürcüdür və canlı varlıqla deyil, əşya ilə, yəni tərəzi ilə təmsil olunan yeganə bürcdür. Astrologiyada tarazlığı, ədaləti, tərəfdaşlığı və ahəngi simvolizə edir; diplomatik, ünsiyyətcil və başqalarına diqqətli biri kimi təsvir edilir.",
+    "strengths": ["Ədalət hissi", "Diplomatiya", "Cazibə və nəzakət", "Gözəllik və ahəng duyğusu"],
+    "challenges": ["Qərarsızlıq", "Münaqişədən qaçmaq", "Başqalarının razılığından asılılıq"],
+    "myth": "Qədim yunanlar bu ulduzları Əqrəbin qısqacları kimi görürdü; ən parlaq iki ulduzunun ərəbcə adları bu gün də “cənub qısqacı” və “şimal qısqacı” deməkdir. Romalılar onları qonşu Qız ulduz toplusundakı Astreya ilə əlaqələndirilən ədalət tərəzisinə çevirdilər."
+  },
+  "scorpio": {
+    "intro": "Əqrəb payızın ortasındakı sabit su bürcüdür. Ənənəvi hamisi Marsdır, müasir astrologiya buna Plutonu əlavə edir. Dərinlik, ehtiras, dəyişim və gizli olanla əlaqələndirilir. Əqrəb qapalı, qətiyyətli və güclü intuisiyaya malik, asanlıqla açılmayan, amma etibar qazanıldıqda son dərəcə sadiq biri kimi təsvir edilir.",
+    "strengths": ["Qətiyyət", "Güclü intuisiya", "Sədaqət", "Emosional dərinlik"],
+    "challenges": ["Həddindən artıq qapalılıq", "Qısqanclıq", "Kin saxlamaq"],
+    "myth": "Əqrəb yer üzündəki hər heyvanı öldürə biləcəyi ilə öyünən ovçu Orionu öldürmək üçün göndərilir. İkisi səmanın əks tərəflərinə yerləşdirilib; buna görə Əqrəb doğanda Orion batır."
+  },
+  "sagittarius": {
+    "intro": "Oxatan payızı bağlayan dəyişkən od bürcüdür, hamisi Yupiterdir. Səyahət, öyrənmə, fəlsəfə və məna axtarışı ilə əlaqələndirilir. Astroloqlar Oxatanı nikbin, müstəqil və açıqsözlü, yeni yerlər və ya yeni ideyalar kəşf edərkən ən xoşbəxt olan və gündəlik rutini pək sevməyən biri kimi təsvir edir.",
+    "strengths": ["Nikbinlik", "Azadlıq və öyrənmə sevgisi", "Dürüstlük", "Yumor hissi"],
+    "challenges": ["Ehtiyatsız açıqsözlülük", "Detallara səbirsizlik", "Edə biləcəyindən çoxunu vəd etmək"],
+    "myth": "Oxatan çox vaxt Axilles və Asklepi kimi qəhrəmanların müdrik müəllimi Xiron ilə eyniləşdirilən kentavrdır. Onun oxu Əqrəbin qırmızı ürəyi olan Antaresə tuşlanıb."
+  },
+  "capricorn": {
+    "intro": "Oğlaq şimal yarımkürəsində ilin ən qısa günü olan dekabr gündönümündə başlayır. Hamisi Saturn olan kardinal torpaq bürcüdür; quruluş, məsuliyyət, zaman və uğurla əlaqələndirilir. Oğlaq intizamlı və səbirli, məqsədlərinə ciddi yanaşan, incə yumor hissinə malik biri kimi təsvir edilir.",
+    "strengths": ["İntizam", "Səbir", "Məsuliyyət hissi", "Uzunmüddətli planlaşdırma"],
+    "challenges": ["Sərtlik", "Bədbinlik", "İşi hər şeydən üstün tutmaq"],
+    "myth": "Oğlaq dəniz keçisidir: balıq quyruqlu keçi. O, Tifon adlı əjdahadan qaçmaq üçün Nil çayına atılan və bədəninin aşağı hissəsini balığa çevirən tanrı Pan ilə əlaqələndirilir."
+  },
+  "aquarius": {
+    "intro": "Dolça qışın ortasındakı sabit hava bürcüdür. Ənənəvi hamisi Saturndur, müasir astrologiya buna Uranı əlavə edir. İdeyalar, müstəqillik, dostluq və gələcəklə əlaqələndirilir. Dolça orijinal və prinsipial, insanlarla və ümumi işlərlə maraqlanan, azadlığını çox dəyərləndirən biri kimi təsvir edilir.",
+    "strengths": ["Orijinallıq", "Müstəqillik", "Açıq fikirlilik", "Dostlarına və ideallarına sədaqət"],
+    "challenges": ["Emosional məsafə", "Fikirlərində inadkarlıq", "Gözlənilməzlik"],
+    "myth": "Su daşıyan adətən Zevsin tanrılara saqilik etmək üçün Olimpə apardığı troyalı gənc Qanimedlə eyniləşdirilir. Ondan çox əvvəl babillilər burada küpdən su tökən bir tanrı görürdülər."
+  },
+  "pisces": {
+    "intro": "Balıqlar qışı və bütün bürc çarxını bağlayan dəyişkən su bürcüdür. Ənənəvi hamisi Yupiterdir, müasir astrologiya buna Neptunu əlavə edir. Təxəyyül, mərhəmət, yuxular və mənəviyyatla əlaqələndirilir. Balıqlar mülayim və empatik, yaradıcı və intuitiv, başqalarının hisslərindən asanlıqla təsirlənən biri kimi təsvir edilir.",
+    "strengths": ["Mərhəmət", "Təxəyyül", "İntuisiya", "Uyğunlaşma bacarığı"],
+    "challenges": ["Reallıqdan qaçmaq", "Sərhəd qoymaqda çətinlik", "Qərarsızlıq"],
+    "myth": "İki balıq Tifondan qaçarkən bir-birini itirməmək üçün balığa çevrilib özlərini iplə bir-birinə bağlayan Afrodita və oğlu Erosdur."
+  }
+}

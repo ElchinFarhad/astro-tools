@@ -1,0 +1,100 @@
+---
+import Glyph from '../components/Glyph.astro';
+import constellations from '../data/sun-constellations.json';
+import { signDates, signAt } from '../lib/sign-data';
+import { dayMonth } from '../lib/format';
+import { SIGNS, signFacts, type Element, type Sign } from '../lib/zodiac';
+import { wedge } from '../lib/wheel';
+import { dict, fmt, pathFor, signRoute, type Locale } from '../i18n';
+import en from '../content/en/signs.json';
+import it from '../content/it/signs.json';
+import tr from '../content/tr/signs.json';
+import az from '../content/az/signs.json';
+
+interface Props { locale: Locale; sign: Sign }
+const { locale, sign } = Astro.props;
+const t = dict(locale);
+const p = t.signPage;
+const z = t.zodiac;
+const content = ({ en, it, tr, az } as Record<Locale, typeof en>)[locale][sign];
+const f = signFacts(sign);
+const name = z.signs[sign].name;
+const dates = signDates(locale);
+const ruler = f.modernRuler ? t.signFinder.rulerBoth.replace('{modern}', z.planets[f.modernRuler]).replace('{traditional}', z.planets[f.ruler]) : z.planets[f.ruler];
+
+// Real sky: the constellation span(s) in the build year.
+const year = new Date().getFullYear();
+const spans = (constellations as Record<string, { c: string; start: string; end: string }[]>)[String(year)] ?? [];
+const CONST: Record<Sign, string> = { aries: 'Ari', taurus: 'Tau', gemini: 'Gem', cancer: 'Cnc', leo: 'Leo', virgo: 'Vir', libra: 'Lib', scorpio: 'Sco', sagittarius: 'Sgr', capricorn: 'Cap', aquarius: 'Aqr', pisces: 'Psc' };
+const d = (iso: string) => { const [, m, dd] = iso.split('-').map(Number); return dayMonth(locale, m, dd); };
+// Pick the span that starts in the build year (Sagittarius spans New Year: take the December one).
+const matching = spans.filter((s) => s.c === CONST[sign]);
+const span = matching.find((s) => s.start.startsWith(String(year))) ?? matching[0];
+const oph = spans.find((s) => s.c === 'Oph');
+
+const opposite = signAt(f.index + 6);
+const same = SIGNS.filter((s) => s !== sign && signFacts(s).element === f.element);
+const COMPLEMENT: Record<Element, Element> = { fire: 'air', air: 'fire', earth: 'water', water: 'earth' };
+const complementary = SIGNS.filter((s) => signFacts(s).element === COMPLEMENT[f.element]);
+const prev = signAt(f.index - 1), next = signAt(f.index + 1);
+const wheelSegments = SIGNS.map((s, i) => ({ s, d: wedge(30, 48, i * 30, i * 30 + 30) }));
+---
+<section class={`band sign-hero el-${f.element}`}>
+  <div class="wrap wide sign-hero-grid">
+    <div>
+      <p class="crumb"><a href={pathFor('signs', locale)}>{t.common.allSigns}</a></p>
+      <h1 class="sign-title"><Glyph sign={sign} stroke={1.6} />{name}</h1>
+      <p class="sign-dates">{dates[sign]}</p>
+      <dl class="facts">
+        <div><dt>{p.element}</dt><dd>{z.elements[f.element]}</dd></div>
+        <div><dt>{p.modality}</dt><dd>{z.modalities[f.modality]}</dd></div>
+        <div><dt>{p.ruler}</dt><dd>{ruler}</dd></div>
+        <div><dt>{p.polarity}</dt><dd>{z.polarity[f.polarity]}</dd></div>
+        <div><dt>{p.longitude}</dt><dd>{fmt(p.longitudeValue, { from: f.index * 30, to: f.index * 30 + 30 })}</dd></div>
+      </dl>
+    </div>
+    <svg class="mini-wheel" viewBox="-50 -50 100 100" aria-hidden="true">
+      {wheelSegments.map((w) => <path d={w.d} class={w.s === sign ? 'on' : undefined} />)}
+    </svg>
+  </div>
+</section>
+
+<div class="wrap">
+  <h2>{fmt(p.aboutH, { sign: name })}</h2>
+  <p>{content.intro}</p>
+  <div class="two-col">
+    <section><h3>{p.strengthsH}</h3><ul>{content.strengths.map((s) => <li>{s}</li>)}</ul></section>
+    <section><h3>{p.challengesH}</h3><ul>{content.challenges.map((s) => <li>{s}</li>)}</ul></section>
+  </div>
+  <p><a class="cta-check" href={pathFor('signFinder', locale)}>{p.checkCta}</a></p>
+
+  <h2>{p.mythH}</h2>
+  <p>{content.myth}</p>
+
+  {span && (
+    <>
+      <h2>{p.skyH}</h2>
+      <p>
+        {fmt(p.skyText, { year, constellation: z.constellations[CONST[sign] as keyof typeof z.constellations], start: d(span.start), end: d(span.end) })}
+        {(sign === 'scorpio' || sign === 'sagittarius') && oph && <> {fmt(p.ophiuchusText, { start: d(oph.start), end: d(oph.end) })}</>}
+      </p>
+      <p class="small">{p.skyExplain}</p>
+    </>
+  )}
+
+  <h2>{fmt(p.relationsH, { sign: name })}</h2>
+  <ul class="relations">
+    <li><span class="label">{p.opposite}</span><span class="links">
+      <a href={pathFor(signRoute(opposite), locale)}><Glyph sign={opposite} class={`glyph-${signFacts(opposite).element}`} />{z.signs[opposite].name}</a></span></li>
+    <li><span class="label">{p.sameElement} ({z.elements[f.element]})</span><span class="links">
+      {same.map((s) => <a href={pathFor(signRoute(s), locale)}><Glyph sign={s} class={`glyph-${f.element}`} />{z.signs[s].name}</a>)}</span></li>
+    <li><span class="label">{p.complementary} ({z.elements[COMPLEMENT[f.element]]})</span><span class="links">
+      {complementary.map((s) => <a href={pathFor(signRoute(s), locale)}><Glyph sign={s} class={`glyph-${COMPLEMENT[f.element]}`} />{z.signs[s].name}</a>)}</span></li>
+  </ul>
+  <p class="small">{p.relationsNote}</p>
+
+  <nav class="pager" aria-label={t.common.allSigns}>
+    <a href={pathFor(signRoute(prev), locale)} rel="prev"><span>{p.prev}</span><strong>{z.signs[prev].name}</strong></a>
+    <a href={pathFor(signRoute(next), locale)} rel="next"><span>{p.next}</span><strong>{z.signs[next].name}</strong></a>
+  </nav>
+</div>

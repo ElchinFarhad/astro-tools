@@ -1,7 +1,8 @@
 ---
 import Faq from '../components/Faq.astro';
 import { ANIMALS, yearProperties } from '../lib/chinese-zodiac';
-import { dict, LOCALE_META, type Locale } from '../i18n';
+import { dict, type Locale } from '../i18n';
+import { monthNames } from '../lib/format';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
@@ -17,7 +18,7 @@ const rows = ANIMALS.map((animal, i) => {
 });
 
 const clientData = {
-  intl: LOCALE_META[locale].intl,
+  months: monthNames(locale),
   s: {
     resultHeading: c.resultHeading, resultLine: c.resultLine, yinYang: c.yinYang, element: c.element,
     yearRange: c.yearRange, yearRangeValue: c.yearRangeValue, beforeNewYear: c.beforeNewYear,
@@ -28,10 +29,11 @@ const clientData = {
   elements: ch.elements,
 };
 ---
+<section class="band"><div class="wrap band-body">
 <h1>{c.h1}</h1>
-<p class="lead">{c.intro}</p>
+<p class="lede">{c.intro}</p>
 
-<section class="tool card">
+<section class="tool">
   <form id="cz-form" novalidate>
     <div class="field">
       <label for="cz-date">{t.common.birthDate}</label>
@@ -43,10 +45,12 @@ const clientData = {
   <noscript><p class="small">{t.common.noscript}</p></noscript>
   <div id="cz-result" class="result" aria-live="polite" hidden></div>
 </section>
+</div></section>
 
+<div class="wrap">
 <h2>{c.tableHeading}</h2>
 <div class="table-wrap">
-  <table>
+  <table class="data">
     <thead><tr><th>{c.colAnimal}</th><th>{c.colYears}</th></tr></thead>
     <tbody>
       {rows.map((r) => (
@@ -69,6 +73,7 @@ const clientData = {
 <p>{c.explain3}</p>
 
 <Faq heading={t.common.faq} items={c.faq} />
+</div>
 
 <script type="application/json" id="cz-data" set:html={JSON.stringify(clientData).replace(/</g, "\\u003c")} />
 <script>
