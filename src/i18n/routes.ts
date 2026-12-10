@@ -11,6 +11,7 @@ const STATIC_ROUTES = {
   today: { en: 'sky-today', it: 'cielo-di-oggi', tr: 'gunluk-gokyuzu', az: 'gunun-semasi' },
   compatibility: { en: 'compatibility', it: 'compatibilita', tr: 'burc-uyumu', az: 'burc-uygunlugu' },
   signFinder: { en: 'zodiac-sign-calculator', it: 'calcolo-segno-zodiacale', tr: 'burc-hesaplama', az: 'burc-hesablama' },
+  rising: { en: 'rising-sign-calculator', it: 'calcolo-ascendente', tr: 'yukselen-burc-hesaplama', az: 'yukselen-burc-hesablama' },
   chineseZodiac: { en: 'chinese-zodiac-calculator', it: 'oroscopo-cinese', tr: 'cin-burcu-hesaplama', az: 'serq-teqvimi' },
   about: { en: 'about', it: 'chi-siamo', tr: 'hakkimizda', az: 'haqqimizda' },
   contact: { en: 'contact', it: 'contatti', tr: 'iletisim', az: 'elaqe' },

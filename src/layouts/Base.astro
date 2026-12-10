@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
+import MoonPhases from '../components/MoonPhases.astro';
 import { site, isIndexable, origin } from '../config/site';
 import { dict, LOCALES, LOCALE_META, alternates, pathFor, isSignRoute, isPairRoute, type Locale, type RouteId } from '../i18n';
 
@@ -21,6 +22,7 @@ const navItems: { route: RouteId; label: string; current: boolean }[] = [
   { route: 'today', label: t.nav.today, current: route === 'today' },
   { route: 'compatibility', label: t.nav.compatibility, current: route === 'compatibility' || isPairRoute(route) },
   { route: 'signFinder', label: t.nav.signFinder, current: route === 'signFinder' },
+  { route: 'rising', label: t.nav.rising, current: route === 'rising' },
   { route: 'chineseZodiac', label: t.nav.chineseZodiac, current: route === 'chineseZodiac' },
 ];
 const footerItems: { route: RouteId; label: string }[] = [
@@ -81,13 +83,16 @@ const needsExtGlyphs = locale === 'tr' || locale === 'az';
     </main>
     <footer class="site-footer">
       <div class="wrap wide">
-        <div class="footer-brand">
-          <Logo class="footer-mark" />
-          <div>
-            <p class="footer-name">{site.name}</p>
-            <p class="footer-tagline">{t.brand.tagline}</p>
-            <p class="footer-story">{t.brand.story}</p>
+        <div class="footer-top">
+          <div class="footer-brand">
+            <Logo class="footer-mark" />
+            <div>
+              <p class="footer-name">{site.name}</p>
+              <p class="footer-tagline">{t.brand.tagline}</p>
+            </div>
           </div>
+          <p class="footer-story">{t.brand.story}</p>
+          <MoonPhases class="footer-moons" />
         </div>
         <ul>
           {footerItems.map((f) => <li><a href={pathFor(f.route, locale)}>{f.label}</a></li>)}

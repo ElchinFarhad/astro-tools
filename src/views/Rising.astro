@@ -1,0 +1,100 @@
+---
+import Faq from '../components/Faq.astro';
+import { GLYPHS } from '../lib/glyphs';
+import { SIGNS, signFacts } from '../lib/zodiac';
+import { monthNames } from '../lib/format';
+import countryCodes from '../data/countries.json';
+import { dict, pathFor, signRoute, type Locale } from '../i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = dict(locale);
+const r = t.rising;
+
+// Everything the client script needs, in this page's language only.
+const { faq, title, description, h1, intro, noscript, explain1h, explain1, explain2h, explain2, explain3h, explain3, ...s } = r;
+const clientData = {
+  months: monthNames(locale),
+  s: { ...s, invalidDate: t.common.invalidDate, error: t.common.error },
+  // Country names in this language, from the build machine's full ICU data (not every browser has them for az).
+  countries: Object.fromEntries(countryCodes.map((cc) => [cc, new Intl.DisplayNames([locale], { type: 'region' }).of(cc) ?? cc])),
+  signs: Object.fromEntries(SIGNS.map((sign) => [sign, {
+    name: t.zodiac.signs[sign].name, glyph: GLYPHS[sign], el: signFacts(sign).element, url: pathFor(signRoute(sign), locale),
+  }])),
+};
+---
+<section class="band"><div class="wrap band-body">
+<h1>{h1}</h1>
+<p class="lede">{intro}</p>
+
+<section class="tool">
+  <form id="rs-form" novalidate>
+    <div class="row">
+      <div class="field">
+        <label for="rs-date">{t.common.birthDate}</label>
+        <input id="rs-date" name="date" type="date" min="1900-01-01" max="2100-12-31" required />
+      </div>
+      <div class="field">
+        <label for="rs-time">{t.common.birthTime}</label>
+        <input id="rs-time" name="time" type="time" />
+        <label class="check"><input id="rs-notime" type="checkbox" /> {r.timeUnknown}</label>
+      </div>
+    </div>
+
+    <div class="field combo">
+      <label for="rs-place">{r.place}</label>
+      <div class="combo-box">
+        <input id="rs-place" type="text" role="combobox" autocomplete="off" spellcheck="false"
+          aria-autocomplete="list" aria-expanded="false" aria-controls="rs-list" aria-describedby="rs-place-hint" />
+        <ul id="rs-list" role="listbox" aria-label={r.place} hidden></ul>
+      </div>
+      <span id="rs-place-hint" class="hint">{r.placeHint}</span>
+      <p id="rs-status" class="hint" role="status"></p>
+    </div>
+
+    <details id="rs-coords" class="coords">
+      <summary>{r.coords}</summary>
+      <div class="row">
+        <div class="field">
+          <label for="rs-lat">{r.lat}</label>
+          <input id="rs-lat" type="text" inputmode="decimal" aria-describedby="rs-lat-hint" />
+          <span id="rs-lat-hint" class="hint">{r.latHint}</span>
+        </div>
+        <div class="field">
+          <label for="rs-lon">{r.lon}</label>
+          <input id="rs-lon" type="text" inputmode="decimal" aria-describedby="rs-lon-hint" />
+          <span id="rs-lon-hint" class="hint">{r.lonHint}</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="rs-tz">{t.common.timeZone}</label>
+        <select id="rs-tz"><option value="UTC">UTC</option></select>
+      </div>
+    </details>
+
+    <button class="btn" type="submit">{r.submit}</button>
+    <p id="rs-error" class="error" role="alert" hidden></p>
+  </form>
+  <noscript><p class="small">{r.noscript}</p></noscript>
+  <div id="rs-result" class="result" aria-live="polite" hidden></div>
+</section>
+</div></section>
+
+<div class="wrap">
+<h2>{t.common.howItWorks}</h2>
+<h3>{explain1h}</h3>
+<p>{explain1}</p>
+<h3>{explain2h}</h3>
+<p>{explain2}</p>
+<h3>{explain3h}</h3>
+<p>{explain3}</p>
+
+<Faq heading={t.common.faq} items={faq} />
+<p class="small"><a href="https://www.geonames.org/" rel="noopener">{r.placeSource}</a></p>
+</div>
+
+<script type="application/json" id="rs-data" set:html={JSON.stringify(clientData).replace(/</g, '\\u003c')} />
+<script>
+  import { initRising } from '../client/rising';
+  initRising();
+</script>

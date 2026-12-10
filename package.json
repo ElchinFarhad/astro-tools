@@ -16,6 +16,7 @@
     "preview": "wrangler dev --port 8788 --ip 127.0.0.1",
     "smoke": "node scripts/smoke.mjs",
     "gen:data": "node --experimental-strip-types scripts/gen-sun-ingress.ts && node --experimental-strip-types scripts/gen-cny.ts && node --experimental-strip-types scripts/gen-constellations.ts && node --experimental-strip-types scripts/gen-sky-events.ts",
+    "gen:cities": "node --experimental-strip-types scripts/gen-cities.ts",
     "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {

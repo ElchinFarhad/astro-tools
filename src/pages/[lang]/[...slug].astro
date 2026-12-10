@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Home from '../../views/Home.astro';
 import SignFinder from '../../views/SignFinder.astro';
+import Rising from '../../views/Rising.astro';
 import ChineseZodiac from '../../views/ChineseZodiac.astro';
 import SignsIndex from '../../views/SignsIndex.astro';
 import SignPage from '../../views/SignPage.astro';
@@ -53,6 +54,7 @@ if (sign) {
 } else if (route === 'home') meta = t.home;
 else if (route === 'signs') meta = t.signsIndex;
 else if (route === 'signFinder') meta = t.signFinder;
+else if (route === 'rising') meta = t.rising;
 else if (route === 'chineseZodiac') meta = t.chineseZodiac;
 else if (route === 'today') meta = t.today;
 else if (route === 'compatibility') meta = t.compat;
@@ -63,6 +65,7 @@ else meta = t.pages[route as Legal];
   {route === 'signs' && <SignsIndex locale={locale} />}
   {sign && <SignPage locale={locale} sign={sign} />}
   {route === 'signFinder' && <SignFinder locale={locale} />}
+  {route === 'rising' && <Rising locale={locale} />}
   {route === 'chineseZodiac' && <ChineseZodiac locale={locale} />}
   {route === 'today' && <Today locale={locale} />}
   {route === 'compatibility' && <Compatibility locale={locale} />}

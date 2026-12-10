@@ -13,6 +13,7 @@
     "tools": "Menu principale",
     "language": "Lingua",
     "signFinder": "Calcola il segno",
+    "rising": "Ascendente",
     "chineseZodiac": "Oroscopo cinese",
     "signs": "Segni",
     "today": "Oggi",
@@ -25,7 +26,7 @@
     "cookies": "Cookie policy",
     "disclaimer": "Note legali",
     "note": "L'astrologia è proposta a scopo di intrattenimento. Tutti i calcoli avvengono nel tuo browser: non conserviamo i dati che inserisci.",
-    "credits": "Calcoli astronomici: astronomy-engine (licenza MIT)."
+    "credits": "Calcoli astronomici: astronomy-engine (licenza MIT). Luoghi: GeoNames (CC BY 4.0)."
   },
   "common": {
     "birthDate": "Data di nascita",
@@ -215,6 +216,8 @@
     "lede": "Toccalo sulla ruota per scoprirlo.",
     "wheelLabel": "Ruota dello zodiaco: scegli il tuo segno",
     "dontKnow": "Non sei sicuro del tuo segno? Calcolalo dalla data di nascita",
+    "ctaFind": "Trova il tuo segno",
+    "ctaToday": "Il cielo di oggi",
     "sunLabel": "Il Sole oggi",
     "skyHeading": "Il cielo in questo momento",
     "sunNow": "Il Sole è a {deg}° {sign}.",
@@ -224,6 +227,7 @@
     "exploreHeading": "Esplora",
     "signsCard": "Tutti e dodici i segni, ordinati per elemento e qualità.",
     "signFinderCard": "Il tuo segno solare dalla data di nascita, preciso anche nei giorni di cuspide.",
+    "risingCard": "Ascendente e segno lunare da data, ora e luogo di nascita.",
     "chineseCard": "Il tuo animale, elemento e yin/yang, in base alla data reale del Capodanno cinese.",
     "elementsHeading": "I quattro elementi",
     "todayCard": "Dove sono oggi la Luna e i pianeti, e in quale casa cadono per il tuo segno.",
@@ -279,6 +283,74 @@
       {
         "q": "Salvate la mia data di nascita?",
         "a": "No. Il calcolo avviene nel tuo browser e nulla di ciò che inserisci viene inviato al nostro server."
+      }
+    ]
+  },
+  "rising": {
+    "title": "Calcolo ascendente: scopri ascendente, segno solare e lunare",
+    "description": "Inserisci data, ora e luogo di nascita per calcolare il tuo ascendente e il segno della Luna. Tiene conto dei fusi orari storici e dell'ora legale.",
+    "h1": "Calcolo dell'ascendente",
+    "intro": "L'ascendente è il segno zodiacale che sorgeva all'orizzonte orientale nel momento della tua nascita. Inserisci data, ora e luogo di nascita per conoscerlo, insieme al tuo segno solare e al segno della Luna.",
+    "place": "Luogo di nascita",
+    "placeHint": "Scrivi almeno due lettere. L'elenco comprende tutti i centri con almeno 15.000 abitanti: se il tuo manca, scegli il centro più grande più vicino.",
+    "placeLoading": "Ricerca in corso…",
+    "placeNone": "Nessun luogo trovato. Prova un'altra grafia o il centro più grande più vicino.",
+    "placeError": "Impossibile caricare l'elenco dei luoghi. Controlla la connessione oppure inserisci le coordinate qui sotto.",
+    "placeSource": "Dati dei luoghi: GeoNames (CC BY 4.0).",
+    "coords": "Inserisci le coordinate",
+    "lat": "Latitudine",
+    "latHint": "In gradi, positiva a nord (Roma: 41.90)",
+    "lon": "Longitudine",
+    "lonHint": "In gradi, positiva a est e negativa a ovest (Roma: 12.50)",
+    "timeUnknown": "Non conosco l'ora di nascita",
+    "submit": "Calcola",
+    "noscript": "Il calcolatore richiede JavaScript. Le spiegazioni qui sotto sono leggibili anche senza.",
+    "needTime": "Inserisci l'ora di nascita oppure seleziona “Non conosco l'ora di nascita”.",
+    "needPlace": "Scegli il luogo di nascita dall'elenco oppure inserisci le coordinate.",
+    "badCoords": "Inserisci una latitudine tra −90 e 90 e una longitudine tra −180 e 180.",
+    "resultHeading": "Il tuo ascendente",
+    "sunLabel": "Segno solare",
+    "moonLabel": "Segno lunare",
+    "or": "o",
+    "calcFor": "Calcolato per il {date} alle {time}, {place} ({offset}).",
+    "window": "In questo giorno e in questo luogo l'ascendente è stato {sign} dalle {from} alle {to}. Prima: {before}; dopo: {after}.",
+    "edgeTitle": "Vicino a un cambio di ascendente",
+    "edgeText": "La tua ora di nascita dista meno di {minutes} min da un cambio di ascendente. Se l'ora registrata è leggermente imprecisa, il tuo ascendente potrebbe essere {other}.",
+    "noTimeTitle": "Senza ora di nascita",
+    "noTimeText": "L'ascendente cambia all'incirca ogni due ore, quindi senza l'ora di nascita non si può calcolare. Qui sotto trovi il segno solare e quello lunare. L'ora di nascita è spesso riportata nell'atto di nascita integrale o nella documentazione dell'ospedale.",
+    "moonChange": "Quel giorno la Luna è passata da {from} a {to}, alle {time}. Nascita prima di quell'ora: Luna in {from}; nascita successiva: Luna in {to}.",
+    "sunChange": "Quel giorno anche il Sole ha cambiato segno, da {from} a {to}: aggiungi l'ora di nascita per una risposta certa.",
+    "lmtNote": "In quella data il luogo di nascita non seguiva ancora un fuso orario standard. Abbiamo usato il suo tempo medio locale (solare): {offset}.",
+    "gapNote": "Quel giorno quest'ora non è esistita, perché gli orologi sono stati portati avanti. Abbiamo calcolato per un'ora dopo.",
+    "ambNote": "Quel giorno quest'ora si è ripetuta due volte, perché gli orologi sono stati portati indietro. Abbiamo usato la prima (ora legale).",
+    "polarNote": "A queste latitudini i segni sorgono in modo molto irregolare e l'ascendente può cambiare rapidamente. Considera il risultato con particolare cautela.",
+    "moreAbout": "Scopri {sign}",
+    "explain1h": "Che cos'è l'ascendente",
+    "explain1": "Mentre la Terra ruota, i dodici segni sorgono a est uno dopo l'altro, circa uno ogni due ore. Il segno che si trovava all'orizzonte orientale al momento della nascita è l'ascendente. In astrologia segna l'inizio della prima casa del tema natale ed è tradizionalmente legato al modo di presentarsi e alla prima impressione che si dà agli altri, mentre il segno solare descrive la natura di fondo e quello lunare la sfera emotiva.",
+    "explain2h": "Perché contano l'ora e il luogo",
+    "explain2": "L'ascendente si sposta di circa un grado ogni quattro minuti: un errore di un quarto d'ora cambia il grado e, vicino al confine tra due segni, anche il segno. Lo stesso vale per la longitudine: 1° più a est o più a ovest equivale a quattro minuti. La latitudine invece cambia la durata della levata: a Roma o a Istanbul alcuni segni sorgono in meno di un'ora, altri in più di tre.",
+    "explain3h": "Come lo calcola UMAY",
+    "explain3": "L'ora locale di nascita viene convertita in tempo universale con il database storico dei fusi orari integrato nel tuo browser, comprese l'ora legale e le variazioni del periodo bellico; prima dell'introduzione dei fusi orari usiamo il tempo medio locale del luogo di nascita. Da qui calcoliamo il tempo siderale e l'inclinazione dell'eclittica (formule di Jean Meeus, Astronomical Algorithms) e il grado dell'eclittica che sorge alla tua latitudine. Per la Luna usiamo la serie di Meeus a 59 termini, precisa a circa 0,01°. I risultati coincidono con temi di riferimento pubblicati entro pochi primi d'arco. I luoghi provengono da GeoNames (CC BY 4.0).",
+    "faq": [
+      {
+        "q": "E se non conosco l'ora di nascita?",
+        "a": "Senza l'ora non si può determinare l'ascendente, perché cambia circa ogni due ore. Il segno solare e, nella maggior parte dei giorni, anche quello lunare si possono comunque trovare: il calcolatore ti avvisa se la Luna ha cambiato segno nel giorno della tua nascita. L'ora si trova di solito nell'atto di nascita integrale, che si richiede al Comune, o nella documentazione dell'ospedale."
+      },
+      {
+        "q": "Che differenza c'è tra ascendente e segno solare?",
+        "a": "Il segno solare dipende solo dal giorno di nascita: è il segno in cui si trovava il Sole. L'ascendente dipende anche dall'ora e dal luogo: è il segno che sorgeva a est in quel momento. Due persone nate lo stesso giorno hanno lo stesso segno solare, ma possono avere ascendenti diversi."
+      },
+      {
+        "q": "Perché altri siti mi danno un ascendente diverso?",
+        "a": "Di solito per il fuso orario. Molti calcolatori applicano le regole di oggi alle date passate e sbagliano l'ora legale: in Italia, per esempio, negli anni '60 e '70 le date dell'ora legale cambiavano quasi ogni anno, e tra il 1940 e il 1948 valevano regole di guerra. Un'ora di errore sposta l'ascendente di circa 15°. Controlla che l'ora e il luogo indicati sotto il risultato corrispondano alla tua nascita."
+      },
+      {
+        "q": "Quale sistema di case usate?",
+        "a": "Per l'ascendente non serve: è l'inizio della prima casa in Placido, Koch, segni interi e in tutti gli altri sistemi, quindi il risultato è lo stesso."
+      },
+      {
+        "q": "Salvate i miei dati di nascita?",
+        "a": "No. Tutto viene calcolato nel tuo browser. Viene scaricato solo l'elenco dei luoghi che iniziano con le lettere che digiti; data, ora e luogo non vengono mai inviati al nostro server."
       }
     ]
   },

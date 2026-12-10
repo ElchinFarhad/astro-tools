@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+<defs>
+<radialGradient id="g" cx=".5" cy=".85" r=".75"><stop offset="0" stop-color="#f6e7bf"/><stop offset=".55" stop-color="#d9c08e"/><stop offset="1" stop-color="#8f7442"/></radialGradient>
+<radialGradient id="h" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#d9c08e" stop-opacity=".16"/><stop offset="1" stop-color="#d9c08e" stop-opacity="0"/></radialGradient>
+<mask id="m"><rect width="240" height="240" fill="#fff"/><circle cx="120" cy="84" r="74" fill="#000"/></mask>
+</defs>
+<circle cx="120" cy="120" r="118" fill="url(#h)"/>
+<circle cx="120" cy="120" r="82" fill="url(#g)" mask="url(#m)" opacity=".92"/>
+<path d="M200.0 45.0 L201.7 56.3 L213.0 58.0 L201.7 59.7 L200.0 71.0 L198.3 59.7 L187.0 58.0 L198.3 56.3Z" fill="#f6e7bf"/>
+<path d="M58.0 189.0 L58.9 195.1 L65.0 196.0 L58.9 196.9 L58.0 203.0 L57.1 196.9 L51.0 196.0 L57.1 195.1Z" fill="#f6e7bf" opacity=".8"/>
+<path d="M214.0 165.0 L214.6 169.4 L219.0 170.0 L214.6 170.6 L214.0 175.0 L213.4 170.6 L209.0 170.0 L213.4 169.4Z" fill="#f6e7bf" opacity=".7"/>
+</svg>

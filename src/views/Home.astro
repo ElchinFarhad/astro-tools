@@ -1,6 +1,7 @@
 ---
 import Dial from '../components/Dial.astro';
 import Glyph from '../components/Glyph.astro';
+import MoonPhases from '../components/MoonPhases.astro';
 import { signDates } from '../lib/sign-data';
 import { SIGNS, signFacts, type Element } from '../lib/zodiac';
 import { dict, pathFor, signRoute, type Locale } from '../i18n';
@@ -12,6 +13,13 @@ const t = dict(locale);
 const h = t.home;
 const dates = signDates(locale);
 const elements: Element[] = ['fire', 'earth', 'air', 'water'];
+// Line icons: flame, leaf, wind, drop.
+const ELEMENT_ICONS: Record<Element, string> = {
+  fire: 'M12 22c-4 0-7-2.8-7-6.6 0-4.2 3.2-6 4.3-10.4 2.2 1.6 3 3.6 3.2 5.6 1.1-.9 1.8-2.2 2-3.8 2.6 2.4 4.5 5.4 4.5 8.6C19 19.2 16 22 12 22z M12 22c-1.9 0-3.2-1.3-3.2-3.1 0-2 1.6-2.9 2.6-4.9 2 1.5 3.8 2.8 3.8 4.9 0 1.8-1.3 3.1-3.2 3.1z',
+  earth: 'M5 19C5 10.5 10.5 5 20 4.5c.3 9.4-5.4 14.8-13.5 14.5M5 19c3-4.2 6.2-7.2 10-9.5',
+  air: 'M3 8.5h11a3 3 0 1 0-3-3 M3 12.5h16a3 3 0 1 1-3 3 M3 16.5h7a2.5 2.5 0 1 1-2.5 2.5',
+  water: 'M12 3c3.2 4.4 6 7.7 6 11.2a6 6 0 0 1-12 0C6 10.7 8.8 7.4 12 3z M9.2 14.6a3 3 0 0 0 2.6 2.9',
+};
 const byElement = (el: Element) => SIGNS.filter((s) => signFacts(s).element === el);
 const skyData = {
   months: monthNames(locale),
@@ -20,51 +28,62 @@ const skyData = {
   s: { sunNow: h.sunNow, nextIngress: h.nextIngress, moonNow: h.moonNow },
 };
 ---
-<section class="band">
+<section class="band home-band">
   <div class="wrap wide home-grid">
     <div class="home-head">
       <h1>{t.brand.tagline}</h1>
       <p class="lede"><strong class="lede-ask">{h.h1}</strong> {h.lede}</p>
+      <MoonPhases class="home-moons" />
     </div>
     <Dial locale={locale} dates={dates} />
-    <div class="home-foot">
-      <a class="find-link" href={pathFor('signFinder', locale)}>{h.dontKnow}</a>
-      <section class="sky-panel" aria-labelledby="sky-h">
-        <h2 id="sky-h">{h.skyHeading}</h2>
+    <div class="home-cta">
+      <a class="btn" href={pathFor('signFinder', locale)}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z" /></svg>
+        {h.ctaFind}</a>
+      <a class="btn btn-outline" href={pathFor('today', locale)}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2" /><path d="M3.5 10h17M8 3v4M16 3v4" /><circle cx="15.5" cy="15" r="1.6" /></svg>
+        {h.ctaToday}</a>
+    </div>
+    <section class="sky-panel" aria-labelledby="sky-h">
+      <h2 id="sky-h">{h.skyHeading}</h2>
+      <div class="sky-facts">
         <p id="sky-sun"></p>
         <p id="sky-next"></p>
         <p id="sky-moon"></p>
-        <p class="small">{h.skyNote}</p>
-        <p class="sky-more"><a href={pathFor('today', locale)}>{h.todayLink}</a></p>
-      </section>
-    </div>
+      </div>
+      <p class="small">{h.skyNote} <a href={pathFor('today', locale)}>{h.todayLink}</a></p>
+    </section>
   </div>
 </section>
 
-<div class="wrap wide">
-  <h2>{h.exploreHeading}</h2>
+<div class="wrap wide home-body">
+  <h2 class="h-rule">{h.exploreHeading}</h2>
   <ul class="explore">
     <li><a href={pathFor('signs', locale)}>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="5.5"/><path d="M12 2v4.5M12 17.5V22M2 12h4.5M17.5 12H22M4.9 4.9l3.2 3.2M15.9 15.9l3.2 3.2M4.9 19.1l3.2-3.2M15.9 8.1l3.2-3.2"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="5.5"/><path d="M12 2v4.5M12 17.5V22M2 12h4.5M17.5 12H22M4.9 4.9l3.2 3.2M15.9 15.9l3.2 3.2M4.9 19.1l3.2-3.2M15.9 8.1l3.2-3.2"/></svg>
       <strong>{t.signsIndex.h1}</strong><span>{h.signsCard}</span></a></li>
     <li><a href={pathFor('today', locale)}>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/><path d="M17 3.5v3M15.5 5h3M20.5 8.5v2M19.5 9.5h2"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/><path d="M17 3.5v3M15.5 5h3M20.5 8.5v2M19.5 9.5h2"/></svg>
       <strong>{t.today.h1}</strong><span>{h.todayCard}</span></a></li>
     <li><a href={pathFor('compatibility', locale)}>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8.5" cy="12" r="6"/><circle cx="15.5" cy="12" r="6"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="8.5" cy="12" r="6"/><circle cx="15.5" cy="12" r="6"/></svg>
       <strong>{t.compat.h1}</strong><span>{h.compatCard}</span></a></li>
     <li><a href={pathFor('signFinder', locale)}>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><circle cx="15.5" cy="15" r="2" fill="currentColor"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><circle cx="15.5" cy="15" r="2" fill="currentColor"/></svg>
       <strong>{t.signFinder.h1}</strong><span>{h.signFinderCard}</span></a></li>
+    <li><a href={pathFor('rising', locale)}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M2 17h20M6 17a6 6 0 0 1 12 0M12 4.5v3M5.3 7.8l2.1 2.1M18.7 7.8l-2.1 2.1M6 20.5h12"/></svg>
+      <strong>{t.rising.h1}</strong><span>{h.risingCard}</span></a></li>
     <li><a href={pathFor('chineseZodiac', locale)}>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a5 5 0 0 1 0 10 5 5 0 0 0 0 10"/><circle cx="12" cy="7" r="1.2" fill="currentColor"/><circle cx="12" cy="17" r="1.2"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a5 5 0 0 1 0 10 5 5 0 0 0 0 10"/><circle cx="12" cy="7" r="1.2" fill="currentColor"/><circle cx="12" cy="17" r="1.2"/></svg>
       <strong>{t.chineseZodiac.h1}</strong><span>{h.chineseCard}</span></a></li>
   </ul>
 
-  <h2>{h.elementsHeading}</h2>
+  <h2 class="h-rule">{h.elementsHeading}</h2>
   <div class="elements">
     {elements.map((el) => (
       <section class={`element el-${el}`}>
+        <svg class="el-icon" viewBox="0 0 24 24" aria-hidden="true"><path d={ELEMENT_ICONS[el]} /></svg>
         <h3>{t.zodiac.elements[el]}</h3>
         <p>{t.zodiac.elementInfo[el]}</p>
         <ul class="sign-links">

@@ -101,6 +101,47 @@ check('pair: current pair is marked', (await page.locator('.partner-grid a[aria-
 await page.goto(base + '/en/signs/pisces/');
 check('sign page: partner grid links all 12 pairs', (await page.locator('.partner-grid a').count()) === 12);
 
+// Rising sign: coordinates path, Diana's AA-rated chart (Sandringham, 1 Jul 1961 19:45 BST) → Sagittarius 18°
+await page.goto(base + '/en/rising-sign-calculator/');
+await page.locator('#rs-date').fill('1961-07-01');
+await page.locator('#rs-form button').click();
+check('rising: asks for a time first', ((await page.locator('#rs-error').textContent()) ?? '').includes('birth time'));
+await page.locator('#rs-time').fill('19:45');
+await page.locator('#rs-coords summary').click();
+await page.locator('#rs-lat').fill('52.833');
+await page.locator('#rs-lon').fill('0.5');
+await page.locator('#rs-tz').selectOption('Europe/London');
+await page.locator('#rs-form button').click();
+let rs = (await page.locator('#rs-result').textContent()) ?? '';
+check('rising: Diana → Sagittarius 18° (UTC+1, summer time)', rs.includes('Sagittarius') && rs.includes('18°2') && rs.includes('UTC+1'));
+check('rising: Sun in Cancer, Moon in Aquarius', /Cancer[\s\S]*Aquarius/.test(rs));
+
+// Place search in Azerbaijani: "Bakı" → Baku, keyboard selection, Baku in 1985 = UTC+4
+await page.goto(base + '/az/yukselen-burc-hesablama/');
+await page.locator('#rs-place').pressSequentially('Bakı');
+await page.locator('#rs-list [role=option]').first().waitFor();
+await page.locator('#rs-place').press('ArrowDown');
+check('rising: arrow key marks an option', (await page.locator('#rs-list [aria-selected=true]').count()) === 1);
+await page.locator('#rs-place').press('Enter');
+check('rising: Bakı → Baku, Azerbaijan', ((await page.locator('#rs-place').inputValue()) ?? '').startsWith('Baku'));
+await page.locator('#rs-date').fill('1985-01-15');
+await page.locator('#rs-time').fill('12:00');
+await page.locator('#rs-form button').click();
+rs = (await page.locator('#rs-result').textContent()) ?? '';
+check('rising: Baku 1985 uses UTC+4', rs.includes('UTC+4') && (await page.locator('#rs-result .point-rising').count()) === 1);
+
+// Italian: Roma, summer 1975 (ora legale, UTC+2); then without a time
+await page.goto(base + '/it/calcolo-ascendente/');
+await page.locator('#rs-place').pressSequentially('Roma');
+await page.locator('#rs-list [role=option]').first().click();
+await page.locator('#rs-date').fill('1975-07-15');
+await page.locator('#rs-time').fill('08:30');
+await page.locator('#rs-form button').click();
+check('rising: Roma 1975 uses UTC+2', ((await page.locator('#rs-result').textContent()) ?? '').includes('UTC+2'));
+await page.locator('#rs-notime').check();
+await page.locator('#rs-form button').click();
+check('rising: no time → Sun and Moon only', (await page.locator('#rs-result .point-rising').count()) === 0 && (await page.locator('#rs-result .points .point').count()) === 2);
+
 // Every page in every language returns 200 and has hreflang (4 languages + x-default)
 for (const p of [
   '/en/', '/it/', '/tr/', '/az/', '/en/about/', '/it/informativa-privacy/', '/tr/cerez-politikasi/', '/it/note-legali/',
@@ -109,6 +150,7 @@ for (const p of [
   '/en/sky-today/', '/it/cielo-di-oggi/', '/tr/gunluk-gokyuzu/', '/az/gunun-semasi/',
   '/en/compatibility/', '/it/compatibilita/', '/tr/burc-uyumu/', '/az/burc-uygunlugu/',
   '/en/compatibility/aries-libra/', '/it/compatibilita/toro-cancro/', '/tr/burc-uyumu/aslan-akrep/', '/az/burc-uygunlugu/qoc-terezi/',
+  '/en/rising-sign-calculator/', '/it/calcolo-ascendente/', '/tr/yukselen-burc-hesaplama/', '/az/yukselen-burc-hesablama/',
   '/en/compatibility/aries-aries/', '/it/compatibilita/capricorno-pesci/', '/tr/burc-uyumu/basak-yay/', '/az/burc-uygunlugu/baliqlar-baliqlar/',
 ]) {
   const r = await page.goto(base + p);

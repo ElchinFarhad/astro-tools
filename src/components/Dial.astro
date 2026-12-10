@@ -65,6 +65,8 @@ const [sunX, sunY] = pt(R_TRACK, 0);
         <text class="sector-name"><textPath href={`#arc-${s.sign}`} startOffset="50%" text-anchor="middle">{s.name}</textPath></text>
       </a>
     ))}
+    <circle r={R_OUT} class="dial-rim" aria-hidden="true" />
+    <circle r={R_IN} class="dial-rim" aria-hidden="true" />
     <circle r={R_TRACK} class="dial-track" aria-hidden="true" />
     <path id="dial-trail" class="dial-trail" d="" aria-hidden="true" />
     <g id="dial-sun" class="dial-sun" aria-hidden="true">

@@ -14,6 +14,7 @@
     "language": "Dil",
     "signs": "Bürclər",
     "signFinder": "Bürc kalkulyatoru",
+    "rising": "Yüksələn bürc",
     "chineseZodiac": "Şərq təqvimi",
     "today": "Bu gün",
     "compatibility": "Uyğunluq"
@@ -25,7 +26,7 @@
     "cookies": "Kuki siyasəti",
     "disclaimer": "Məsuliyyətdən imtina",
     "note": "Astrologiya əyləncə məqsədi ilə təqdim olunur. Bütün hesablamalar brauzerinizdə aparılır: daxil etdiklərinizi saxlamırıq.",
-    "credits": "Astronomik hesablamalar: astronomy-engine (MIT lisenziyası)."
+    "credits": "Astronomik hesablamalar: astronomy-engine (MIT lisenziyası). Yerlər: GeoNames (CC BY 4.0)."
   },
   "common": {
     "birthDate": "Doğum tarixi",
@@ -215,6 +216,8 @@
     "lede": "Oxumaq üçün çarxda ona toxunun.",
     "wheelLabel": "Bürc çarxı: bürcünüzü seçin",
     "dontKnow": "Bürcünüzü bilmirsiniz? Doğum tarixinizə görə tapın",
+    "ctaFind": "Bürcünüzü tapın",
+    "ctaToday": "Bu günün səması",
     "sunLabel": "Bu gün Günəş",
     "skyHeading": "Hazırda səma",
     "sunNow": "Günəş {sign} bürcünün {deg}° nöqtəsindədir.",
@@ -224,6 +227,7 @@
     "exploreHeading": "Kəşf edin",
     "signsCard": "On iki bürcün hamısı, element və keyfiyyətə görə düzülüb.",
     "signFinderCard": "Doğum tarixinizə görə Günəş bürcünüz, bürc keçidi günlərində belə dəqiq.",
+    "risingCard": "Doğum tarixi, saatı və yerinə görə yüksələn və Ay bürcünüz.",
     "chineseCard": "Heyvanınız, elementiniz və yin/yan, əsl Çin Yeni ili tarixinə əsasən.",
     "elementsHeading": "Dörd element",
     "todayCard": "Ay və planetlər bu gün haradadır və bürcünüz üçün hansı evə düşür.",
@@ -279,6 +283,74 @@
       {
         "q": "Doğum tariximi saxlayırsınız?",
         "a": "Xeyr. Hesablama brauzerinizdə aparılır və daxil etdiyiniz heç nə serverimizə göndərilmir."
+      }
+    ]
+  },
+  "rising": {
+    "title": "Yüksələn bürc hesablama: yüksələn, Ay və Günəş bürcünüz",
+    "description": "Doğum tarixinizi, saatınızı və yerinizi daxil edin: yüksələn bürcünüzü və Ay bürcünüzü hesablayın. Keçmiş illərin saat qurşaqları və yay vaxtı nəzərə alınır.",
+    "h1": "Yüksələn bürc hesablama",
+    "intro": "Yüksələn bürc doğulduğunuz anda şərq üfüqündə yüksələn bürcdür. Doğum tarixinizi, saatınızı və yerinizi daxil edin: yüksələn bürcünüzü Günəş və Ay bürcünüzlə birlikdə öyrənin.",
+    "place": "Doğum yeri",
+    "placeHint": "Ən azı iki hərf yazın. Siyahıda əhalisi 15 000 və daha çox olan bütün yaşayış məntəqələri var; sizinki yoxdursa, ən yaxın böyük məntəqəni seçin.",
+    "placeLoading": "Axtarılır…",
+    "placeNone": "Yer tapılmadı. Başqa yazılışı və ya ən yaxın böyük məntəqəni yoxlayın.",
+    "placeError": "Yerlər siyahısını yükləmək mümkün olmadı. İnternet bağlantınızı yoxlayın və ya aşağıda koordinatları daxil edin.",
+    "placeSource": "Yerlər haqqında məlumat: GeoNames (CC BY 4.0).",
+    "coords": "Koordinatları daxil edin",
+    "lat": "En dairəsi",
+    "latHint": "Dərəcə ilə, şimal müsbət (Bakı: 40.38)",
+    "lon": "Uzunluq dairəsi",
+    "lonHint": "Dərəcə ilə, şərq müsbət, qərb mənfi (Bakı: 49.89)",
+    "timeUnknown": "Doğum saatımı bilmirəm",
+    "submit": "Hesablayın",
+    "noscript": "Kalkulyator JavaScript tələb edir. Aşağıdakı izahları JavaScript olmadan da oxumaq olar.",
+    "needTime": "Doğum saatınızı daxil edin və ya “Doğum saatımı bilmirəm” qutusunu işarələyin.",
+    "needPlace": "Doğum yerinizi siyahıdan seçin və ya koordinatları daxil edin.",
+    "badCoords": "−90 ilə 90 arasında en dairəsi və −180 ilə 180 arasında uzunluq dairəsi daxil edin.",
+    "resultHeading": "Yüksələn bürcünüz",
+    "sunLabel": "Günəş bürcü",
+    "moonLabel": "Ay bürcü",
+    "or": "və ya",
+    "calcFor": "{date}, saat {time}, {place} üçün hesablanıb ({offset}).",
+    "window": "Bu gün və bu yerdə yüksələn bürc {from}–{to} aralığında {sign} olub. Ondan əvvəl: {before}; sonra: {after}.",
+    "edgeTitle": "Yüksələn bürcün dəyişməsinə yaxın",
+    "edgeText": "Doğum saatınız yüksələn bürcün dəyişməsinə {minutes} dəqiqədən daha yaxındır. Qeydə alınmış saat bir az fərqlidirsə, yüksələn bürcünüz {other} ola bilər.",
+    "noTimeTitle": "Doğum saatı olmadan",
+    "noTimeText": "Yüksələn bürc təxminən iki saatdan bir dəyişir, ona görə də doğum saatı olmadan onu hesablamaq mümkün deyil. Günəş və Ay bürcünüz aşağıdadır. Doğum saatı çox vaxt xəstəxana sənədlərində qeyd olunur.",
+    "moonChange": "Həmin gün Ay {from} bürcündən {to} bürcünə keçib; keçid vaxtı: {time}. Bu vaxtdan əvvəl doğulmusunuzsa, Ay bürcünüz {from}, sonra doğulmusunuzsa {to}.",
+    "sunChange": "Həmin gün Günəş də {from} bürcündən {to} bürcünə keçib: dəqiq nəticə üçün doğum saatınızı əlavə edin.",
+    "lmtNote": "Bu tarixdə doğum yerində hələ standart saat qurşağı istifadə olunmurdu. Yerin yerli orta (günəş) vaxtından istifadə etdik: {offset}.",
+    "gapNote": "Həmin gün bu saat ümumiyyətlə olmayıb, çünki saatlar irəli çəkilib. Bir saat sonrası üçün hesabladıq.",
+    "ambNote": "Həmin gün bu saat iki dəfə olub, çünki saatlar geri çəkilib. Birincisini (yay vaxtını) götürdük.",
+    "polarNote": "Bu en dairələrində bürclər çox qeyri-bərabər yüksəlir və yüksələn bürc sürətlə dəyişə bilər. Nəticəyə xüsusi ehtiyatla yanaşın.",
+    "moreAbout": "{sign} bürcü haqqında",
+    "explain1h": "Yüksələn bürc nədir?",
+    "explain1": "Yer fırlandıqca on iki bürc növbə ilə şərqdən yüksəlir: təxminən hər iki saatdan bir yenisi gəlir. Doğulduğunuz anda şərq üfüqündə olan bürc sizin yüksələn bürcünüzdür. Astrologiyada o, doğum xəritəsinin birinci evinin başlanğıcıdır və ənənəvi olaraq zahiri davranışla, insanlarda yaratdığınız ilk təəssüratla əlaqələndirilir. Günəş bürcü əsas xarakteri, Ay bürcü isə emosional tərəfi təsvir edir.",
+    "explain2h": "Saat və yer niyə önəmlidir?",
+    "explain2": "Yüksələn dərəcə təxminən hər dörd dəqiqədə bir dərəcə irəliləyir: on beş dəqiqəlik xəta dərəcəni, iki bürcün sərhədinə yaxın olduqda isə bürcün özünü də dəyişir. Uzunluq dairəsi də eyni təsiri göstərir: şərqə və ya qərbə 1° fərq dörd dəqiqəyə bərabərdir. En dairəsi isə bürclərin nə qədər müddətə yüksəldiyini dəyişir: Bakıda bəzi bürclər bir saatdan az, bəziləri isə üç saatdan çox müddətə yüksəlir.",
+    "explain3h": "UMAY bunu necə hesablayır?",
+    "explain3": "Yerli doğum vaxtınız brauzerinizə daxil olan tarixi saat qurşaqları bazası ilə ümumdünya vaxtına çevrilir; yay vaxtı və müharibə dövrünün dəyişiklikləri də nəzərə alınır. Standart vaxtdan əvvəlki tarixlər üçün doğum yerinin yerli orta vaxtından istifadə olunur. Sonra ulduz vaxtı və ekliptikanın meyli (Jean Meeus, Astronomical Algorithms düsturları), eləcə də sizin en dairənizdə yüksələn ekliptika dərəcəsi hesablanır. Ay üçün Meeusun 59 həddli sırası istifadə olunur, dəqiqliyi təxminən 0,01 dərəcədir. Nəticələr dərc olunmuş nümunə xəritələrlə bir neçə qövs dəqiqəsi daxilində üst-üstə düşür. Yerlər haqqında məlumat GeoNames-dən (CC BY 4.0) götürülüb.",
+    "faq": [
+      {
+        "q": "Doğum saatımı bilmirəmsə, nə etməliyəm?",
+        "a": "Saat olmadan yüksələn bürcü müəyyən etmək mümkün deyil, çünki o, təxminən iki saatdan bir dəyişir. Günəş bürcünüzü və əksər günlərdə Ay bürcünüzü yenə də tapmaq olar: kalkulyator doğulduğunuz gün Ayın bürc dəyişib-dəyişmədiyini bildirir. Doğum saatı adətən xəstəxana sənədlərində və ya ailə üzvlərinin yaddaşında olur."
+      },
+      {
+        "q": "Yüksələn bürclə Günəş bürcü arasında fərq nədir?",
+        "a": "Günəş bürcü yalnız doğum gününüzdən asılıdır: həmin gün Günəşin olduğu bürcdür. Yüksələn bürc isə saatdan və yerdən də asılıdır: həmin anda şərqdə yüksələn bürcdür. Eyni gün doğulan iki nəfərin Günəş bürcü eyni olur, amma yüksələn bürcləri fərqli ola bilər."
+      },
+      {
+        "q": "Başqa saytlar niyə fərqli yüksələn bürc göstərir?",
+        "a": "Çox vaxt saat qurşağına görə. Bir çox kalkulyator bugünkü qaydaları keçmiş tarixlərə tətbiq edir və yay vaxtını səhv hesablayır. Məsələn, Azərbaycan sovet dövründə müxtəlif illərdə fərqli saat qurşaqlarında olub və 2016-cı ilə qədər yay vaxtına keçirdi. Bir saatlıq xəta yüksələni təxminən 15 dərəcə sürüşdürür. Nəticənin altında göstərilən saat və yerin doğumunuza uyğun olduğunu yoxlayın."
+      },
+      {
+        "q": "Hansı ev sistemindən istifadə edirsiniz?",
+        "a": "Yüksələn bürc üçün bu lazım deyil: o, Placidus, Koch, Tam Bürc və digər bütün ev sistemlərində birinci evin başlanğıcıdır, ona görə də nəticə hamısında eynidir."
+      },
+      {
+        "q": "Doğum məlumatlarımı saxlayırsınız?",
+        "a": "Xeyr. Hər şey brauzerinizdə hesablanır. Yalnız yazdığınız hərflərlə başlayan yerlərin siyahısı yüklənir; tarix, saat və yer məlumatlarınız heç vaxt serverimizə göndərilmir."
       }
     ]
   },

@@ -14,6 +14,7 @@
     "language": "Language",
     "signs": "Signs",
     "signFinder": "Sign finder",
+    "rising": "Rising sign",
     "chineseZodiac": "Chinese zodiac",
     "today": "Today",
     "compatibility": "Compatibility"
@@ -25,7 +26,7 @@
     "cookies": "Cookie policy",
     "disclaimer": "Disclaimer",
     "note": "Astrology is offered for entertainment. All calculations run in your browser: we don't store what you enter.",
-    "credits": "Astronomical calculations: astronomy-engine (MIT licence)."
+    "credits": "Astronomical calculations: astronomy-engine (MIT licence). Places: GeoNames (CC BY 4.0)."
   },
   "common": {
     "birthDate": "Date of birth",
@@ -215,6 +216,8 @@
     "lede": "Tap it on the wheel to read about it.",
     "wheelLabel": "Zodiac wheel: choose your sign",
     "dontKnow": "Not sure of your sign? Find it from your birth date",
+    "ctaFind": "Find your sign",
+    "ctaToday": "Today's sky",
     "sunLabel": "Sun today",
     "skyHeading": "The sky right now",
     "sunNow": "The Sun is at {deg}° {sign}.",
@@ -224,6 +227,7 @@
     "exploreHeading": "Explore",
     "signsCard": "All twelve signs, arranged by element and quality.",
     "signFinderCard": "Your sun sign from your birth date, exact even on cusp days.",
+    "risingCard": "Your ascendant and Moon sign from your birth date, time and place.",
     "chineseCard": "Your animal, element and yin/yang, based on the real Chinese New Year date.",
     "elementsHeading": "The four elements",
     "todayCard": "Where the Moon and planets are today, and where they fall for your sign.",
@@ -279,6 +283,74 @@
       {
         "q": "Do you save my date of birth?",
         "a": "No. The calculation happens in your browser and nothing you enter is sent to our server."
+      }
+    ]
+  },
+  "rising": {
+    "title": "Rising Sign Calculator: Find Your Ascendant, Sun and Moon Sign",
+    "description": "Enter your birth date, time and city to find your rising sign (ascendant) and Moon sign. Uses historical time zones and summer time for an accurate result.",
+    "h1": "Rising sign calculator",
+    "intro": "Your rising sign, or ascendant, is the zodiac sign that was rising on the eastern horizon when you were born. Enter your birth date, time and place to find it, together with your Sun and Moon signs.",
+    "place": "Place of birth",
+    "placeHint": "Type at least two letters. The list has every town of 15,000 inhabitants or more; if yours is missing, choose the nearest larger one.",
+    "placeLoading": "Searching…",
+    "placeNone": "No place found. Try another spelling, or the nearest larger town.",
+    "placeError": "The list of places could not be loaded. Check your connection, or enter coordinates below.",
+    "placeSource": "Place data: GeoNames (CC BY 4.0).",
+    "coords": "Enter coordinates instead",
+    "lat": "Latitude",
+    "latHint": "Degrees, north positive (Istanbul: 41.01)",
+    "lon": "Longitude",
+    "lonHint": "Degrees, east positive and west negative (Istanbul: 28.98)",
+    "timeUnknown": "I don't know my birth time",
+    "submit": "Calculate",
+    "noscript": "The calculator needs JavaScript. The explanations below work without it.",
+    "needTime": "Enter your birth time, or tick “I don't know my birth time”.",
+    "needPlace": "Choose your place of birth from the list, or enter coordinates.",
+    "badCoords": "Enter a latitude between −90 and 90 and a longitude between −180 and 180.",
+    "resultHeading": "Your rising sign",
+    "sunLabel": "Sun sign",
+    "moonLabel": "Moon sign",
+    "or": "or",
+    "calcFor": "Calculated for {date} at {time}, {place} ({offset}).",
+    "window": "On this day and in this place, {sign} was rising from {from} to {to}. Before that: {before}; after: {after}.",
+    "edgeTitle": "Close to a change of rising sign",
+    "edgeText": "Your birth time is less than {minutes} min from a change of rising sign. If the recorded time is a little off, your rising sign could be {other}.",
+    "noTimeTitle": "Without a birth time",
+    "noTimeText": "The rising sign changes roughly every two hours, so it can't be worked out without the time of birth. Your Sun and Moon signs are below. Birth certificates and hospital records often note the time.",
+    "moonChange": "That day the Moon moved from {from} into {to}, at {time}. Born before then: Moon in {from}; born later: Moon in {to}.",
+    "sunChange": "The Sun also changed sign that day, from {from} to {to}: add your birth time for a definite answer.",
+    "lmtNote": "On this date the birthplace did not yet use a standard time zone. We used its local mean (solar) time: {offset}.",
+    "gapNote": "This clock time did not exist that day, because clocks were put forward. We calculated for one hour later.",
+    "ambNote": "This clock time happened twice that day, because clocks were put back. We used the first one (summer time).",
+    "polarNote": "This far north or south, signs rise very unevenly and the ascendant can change quickly. Treat the result with extra caution.",
+    "moreAbout": "About {sign}",
+    "explain1h": "What the rising sign is",
+    "explain1": "As the Earth turns, the twelve signs rise in the east one after another, roughly one every two hours. The sign on the eastern horizon at the moment of your birth is your rising sign, or ascendant. In astrology it marks the start of the first house of the birth chart and is traditionally linked with your outward manner and the first impression you make, while the Sun sign describes your core nature and the Moon sign your emotional side.",
+    "explain2h": "Why the time and place matter",
+    "explain2": "The ascendant moves about one degree every four minutes, so a birth time that is a quarter of an hour off changes the degree, and near the edge of a sign it changes the sign. Longitude works the same way: 1° further east or west equals four minutes. Latitude changes how long each sign takes to rise: in Rome or Istanbul some signs rise in under an hour, others take more than three.",
+    "explain3h": "How UMAY calculates it",
+    "explain3": "Your local birth time is converted to universal time with the historical time-zone database built into your browser, including summer time and wartime clock changes; before standard time existed, we use the birthplace's local mean time. From that we compute sidereal time and the tilt of the ecliptic (formulas from Jean Meeus, Astronomical Algorithms) and the degree of the ecliptic rising at your latitude. The Moon uses Meeus's 59-term series, accurate to about 0.01°. Results agree with published reference charts to within a few arcminutes. Places come from GeoNames (CC BY 4.0).",
+    "faq": [
+      {
+        "q": "What if I don't know my birth time?",
+        "a": "Without it the rising sign can't be determined, because it changes about every two hours. Your Sun sign and, on most days, your Moon sign can still be found: the calculator tells you if the Moon changed sign during your birth day. Birth certificates, hospital records or a relative's memory are the usual sources of the time."
+      },
+      {
+        "q": "What is the difference between the rising sign and the Sun sign?",
+        "a": "The Sun sign depends only on your birthday: it is the sign the Sun was in. The rising sign also depends on the time and place: it is the sign rising in the east at that moment. Two people born on the same day share a Sun sign but can have different rising signs."
+      },
+      {
+        "q": "Why do other websites give me a different rising sign?",
+        "a": "Usually because of the time zone. Many calculators apply today's rules to past dates and get summer time wrong. Turkey, for example, has used UTC+3 all year only since 2016, and Azerbaijan dropped summer time the same year. An hour's error moves the ascendant by about 15°. Check that the time and place shown under the result match your birth."
+      },
+      {
+        "q": "Which house system do you use?",
+        "a": "None is needed for the ascendant: it is the start of the first house in Placidus, Koch, Whole Sign and every other house system, so the result is the same in all of them."
+      },
+      {
+        "q": "Do you save my birth data?",
+        "a": "No. Everything is calculated in your browser. Only the list of places beginning with the letters you type is downloaded; your date, time and place are never sent to our server."
       }
     ]
   },

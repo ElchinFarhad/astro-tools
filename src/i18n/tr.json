@@ -13,6 +13,7 @@
     "tools": "Ana menü",
     "language": "Dil",
     "signFinder": "Burç hesaplama",
+    "rising": "Yükselen burç",
     "chineseZodiac": "Çin burcu",
     "signs": "Burçlar",
     "today": "Bugün",
@@ -25,7 +26,7 @@
     "cookies": "Çerez politikası",
     "disclaimer": "Sorumluluk reddi",
     "note": "Astroloji eğlence amaçlı sunulmaktadır. Tüm hesaplamalar tarayıcında yapılır: girdiğin bilgileri saklamıyoruz.",
-    "credits": "Astronomik hesaplamalar: astronomy-engine (MIT lisansı)."
+    "credits": "Astronomik hesaplamalar: astronomy-engine (MIT lisansı). Yer verileri: GeoNames (CC BY 4.0)."
   },
   "common": {
     "birthDate": "Doğum tarihi",
@@ -215,6 +216,8 @@
     "lede": "Çarkta burcuna dokun, hakkında her şeyi oku.",
     "wheelLabel": "Zodyak çarkı: burcunu seç",
     "dontKnow": "Burcundan emin değil misin? Doğum tarihinden hesapla",
+    "ctaFind": "Burcunu bul",
+    "ctaToday": "Bugünkü gökyüzü",
     "sunLabel": "Bugün Güneş",
     "skyHeading": "Şu an gökyüzü",
     "sunNow": "Güneş {sign} burcunun {deg}. derecesinde.",
@@ -224,6 +227,7 @@
     "exploreHeading": "Keşfet",
     "signsCard": "On iki burcun tamamı, element ve niteliğe göre.",
     "signFinderCard": "Doğum tarihinden Güneş burcun; burç geçiş günlerinde bile kesin.",
+    "risingCard": "Doğum tarihin, saatin ve yerinden yükselen burcun ve Ay burcun.",
     "chineseCard": "Hayvanın, elementin ve yin/yang'ın; gerçek Çin Yeni Yılı tarihine göre.",
     "elementsHeading": "Dört element",
     "todayCard": "Ay ve gezegenler bugün nerede, burcun için hangi eve düşüyor.",
@@ -279,6 +283,74 @@
       {
         "q": "Doğum tarihimi kaydediyor musunuz?",
         "a": "Hayır. Hesaplama tarayıcında yapılır ve girdiğin hiçbir bilgi sunucumuza gönderilmez."
+      }
+    ]
+  },
+  "rising": {
+    "title": "Yükselen Burç Hesaplama: Yükselen, Ay ve Güneş Burcun",
+    "description": "Doğum tarihini, saatini ve yerini gir; yükselen burcunu ve Ay burcunu hesapla. Geçmiş yılların saat dilimleri ve yaz saati uygulamaları dikkate alınır.",
+    "h1": "Yükselen burç hesaplama",
+    "intro": "Yükselen burç, doğduğun anda doğu ufkunda yükselmekte olan burçtur. Doğum tarihini, saatini ve yerini gir; yükselen burcunu Güneş ve Ay burcunla birlikte öğren.",
+    "place": "Doğum yeri",
+    "placeHint": "En az iki harf yaz. Listede nüfusu 15.000 ve üzeri olan tüm yerleşim yerleri var; seninki yoksa en yakın büyük yeri seç.",
+    "placeLoading": "Aranıyor…",
+    "placeNone": "Yer bulunamadı. Başka bir yazım dene ya da en yakın büyük yeri seç.",
+    "placeError": "Yer listesi yüklenemedi. Bağlantını kontrol et ya da aşağıya koordinat gir.",
+    "placeSource": "Yer verileri: GeoNames (CC BY 4.0).",
+    "coords": "Koordinat gir",
+    "lat": "Enlem",
+    "latHint": "Derece olarak, kuzey pozitif (İstanbul: 41.01)",
+    "lon": "Boylam",
+    "lonHint": "Derece olarak, doğu pozitif, batı negatif (İstanbul: 28.98)",
+    "timeUnknown": "Doğum saatimi bilmiyorum",
+    "submit": "Hesapla",
+    "noscript": "Hesaplayıcı JavaScript gerektirir. Aşağıdaki açıklamalar JavaScript olmadan da okunabilir.",
+    "needTime": "Doğum saatini gir ya da “Doğum saatimi bilmiyorum” kutusunu işaretle.",
+    "needPlace": "Doğum yerini listeden seç ya da koordinat gir.",
+    "badCoords": "−90 ile 90 arasında bir enlem ve −180 ile 180 arasında bir boylam gir.",
+    "resultHeading": "Yükselen burcun",
+    "sunLabel": "Güneş burcu",
+    "moonLabel": "Ay burcu",
+    "or": "ya da",
+    "calcFor": "{date}, saat {time}, {place} için hesaplandı ({offset}).",
+    "window": "Bu gün ve bu yerde yükselen burç {from}–{to} arasında {sign} idi. Öncesinde: {before}; sonrasında: {after}.",
+    "edgeTitle": "Yükselen burç değişimine yakın",
+    "edgeText": "Doğum saatin bir yükselen burç değişimine {minutes} dakikadan daha yakın. Kayıtlı saat biraz hatalıysa yükselen burcun {other} olabilir.",
+    "noTimeTitle": "Doğum saati olmadan",
+    "noTimeText": "Yükselen burç yaklaşık iki saatte bir değişir, bu yüzden doğum saati bilinmeden hesaplanamaz. Güneş ve Ay burcun aşağıda. Doğum saati çoğu zaman hastane kayıtlarında yazar.",
+    "moonChange": "O gün Ay {from} burcundan {to} burcuna geçti; geçiş saati: {time}. Bu saatten önce doğduysan Ay burcun {from}, sonra doğduysan {to}.",
+    "sunChange": "O gün Güneş de {from} burcundan {to} burcuna geçti: kesin sonuç için doğum saatini ekle.",
+    "lmtNote": "Bu tarihte doğum yerinde henüz standart bir saat dilimi kullanılmıyordu. Yerin yerel ortalama (güneş) saatini kullandık: {offset}.",
+    "gapNote": "Bu saat o gün hiç yaşanmadı, çünkü saatler ileri alındı. Bir saat sonrası için hesapladık.",
+    "ambNote": "Bu saat o gün iki kez yaşandı, çünkü saatler geri alındı. İlkini (yaz saatini) kullandık.",
+    "polarNote": "Bu enlemlerde burçlar çok düzensiz yükselir ve yükselen burç hızla değişebilir. Sonucu ekstra dikkatle değerlendir.",
+    "moreAbout": "{sign} burcu hakkında",
+    "explain1h": "Yükselen burç nedir?",
+    "explain1": "Dünya döndükçe on iki burç sırayla doğudan yükselir; yaklaşık her iki saatte bir yenisi gelir. Doğduğun anda doğu ufkunda olan burç, yükselen burcundur. Astrolojide doğum haritasının birinci evinin başlangıcıdır ve geleneksel olarak dışa yansıyan tavırla, insanlarda bıraktığın ilk izlenimle ilişkilendirilir. Güneş burcu temel karakteri, Ay burcu ise duygusal yanı anlatır.",
+    "explain2h": "Saat ve yer neden önemli?",
+    "explain2": "Yükselen derece yaklaşık her dört dakikada bir derece ilerler: çeyrek saatlik bir hata dereceyi, iki burcun sınırına yakınsa burcu bile değiştirir. Boylam da aynı şekilde etkiler: doğuya ya da batıya 1° fark dört dakikaya eşittir. Enlem ise burçların ne kadar sürede yükseldiğini değiştirir: İstanbul'da bazı burçlar bir saatten kısa sürede yükselirken bazıları üç saatten uzun sürer.",
+    "explain3h": "UMAY nasıl hesaplıyor?",
+    "explain3": "Yerel doğum saatin, tarayıcındaki geçmişe dönük saat dilimi veritabanıyla evrensel saate çevrilir; yaz saati ve savaş dönemi değişiklikleri de buna dahildir. Standart saatten önceki tarihlerde doğum yerinin yerel ortalama saati kullanılır. Ardından yıldız zamanı ve ekliptiğin eğikliği (Jean Meeus, Astronomical Algorithms formülleri) ile senin enleminde yükselen ekliptik derecesi hesaplanır. Ay için Meeus'un 59 terimli serisi kullanılır; doğruluğu yaklaşık 0,01 derecedir. Sonuçlar yayımlanmış örnek haritalarla birkaç yay dakikası farkla örtüşür. Yer bilgileri GeoNames'ten (CC BY 4.0) alınmıştır.",
+    "faq": [
+      {
+        "q": "Doğum saatimi bilmiyorsam ne olur?",
+        "a": "Saat olmadan yükselen burç belirlenemez, çünkü yaklaşık iki saatte bir değişir. Güneş burcun ve çoğu gün Ay burcun yine de bulunabilir: hesaplayıcı, doğduğun gün Ay'ın burç değiştirip değiştirmediğini söyler. Doğum saati genellikle hastane kayıtlarında ya da aile büyüklerinin hafızasında bulunur."
+      },
+      {
+        "q": "Yükselen burç ile Güneş burcu arasındaki fark nedir?",
+        "a": "Güneş burcu yalnızca doğum gününe bağlıdır: Güneş'in o gün bulunduğu burçtur. Yükselen burç ise saate ve yere de bağlıdır: o anda doğuda yükselen burçtur. Aynı gün doğan iki kişinin Güneş burcu aynıdır ama yükselen burçları farklı olabilir."
+      },
+      {
+        "q": "Başka siteler neden farklı bir yükselen burç veriyor?",
+        "a": "Çoğu zaman saat dilimi yüzünden. Birçok hesaplayıcı bugünün kurallarını geçmiş tarihlere uygular ve yaz saatini yanlış hesaplar. Türkiye 2016'dan beri yıl boyu UTC+3 kullanıyor; öncesinde kışın UTC+2'ydi ve 1970'lerle 80'lerde kurallar birkaç kez değişti. Bir saatlik hata yükseleni yaklaşık 15 derece kaydırır. Sonucun altında yazan saat ve yerin doğumunla uyuştuğunu kontrol et."
+      },
+      {
+        "q": "Hangi ev sistemini kullanıyorsunuz?",
+        "a": "Yükselen için gerekmez: Placidus, Koch, Tam Burç ve diğer tüm ev sistemlerinde birinci evin başlangıcıdır, bu yüzden sonuç hepsinde aynıdır."
+      },
+      {
+        "q": "Doğum bilgilerimi kaydediyor musunuz?",
+        "a": "Hayır. Her şey tarayıcında hesaplanır. Yalnızca yazdığın harflerle başlayan yerlerin listesi indirilir; tarih, saat ve yer bilgilerin sunucumuza asla gönderilmez."
       }
     ]
   },

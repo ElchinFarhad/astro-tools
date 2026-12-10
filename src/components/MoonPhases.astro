@@ -1,0 +1,23 @@
+---
+/** Decorative ornament: the Moon's waxing crescent, first quarter, full, last quarter and waning crescent, in order. */
+interface Props { class?: string }
+const { class: cls } = Astro.props;
+const R = 6;
+const lit = [
+  `M0 ${-R}A${R} ${R} 0 0 1 0 ${R}A${R * 0.55} ${R} 0 0 0 0 ${-R}Z`,
+  `M0 ${-R}A${R} ${R} 0 0 1 0 ${R}Z`,
+  null,
+  `M0 ${-R}A${R} ${R} 0 0 0 0 ${R}Z`,
+  `M0 ${-R}A${R} ${R} 0 0 0 0 ${R}A${R * 0.55} ${R} 0 0 1 0 ${-R}Z`,
+];
+---
+<span class={`moon-phases ${cls ?? ''}`} aria-hidden="true">
+  <svg viewBox="-53 -7 106 14" focusable="false">
+    {lit.map((d, i) => (
+      <g transform={`translate(${(i - 2) * 22} 0)`}>
+        <circle r={R} fill="currentColor" fill-opacity=".14" />
+        {d ? <path d={d} fill="currentColor" /> : <circle r={R} fill="currentColor" />}
+      </g>
+    ))}
+  </svg>
+</span>
