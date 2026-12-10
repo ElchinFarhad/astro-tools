@@ -68,11 +68,39 @@ check('home dial highlights one sector', (await page.locator('.sector.is-now').c
 check('home sky panel filled', ((await page.locator('#sky-sun').textContent()) ?? '').includes('°'));
 check('home next ingress filled', ((await page.locator('#sky-next').textContent()) ?? '').trim().length > 0);
 
+// Today's sky: picking a sign by hash fills the per-sign box, the planets table and the event lists
+await page.goto(base + '/it/cielo-di-oggi/#ariete');
+await page.locator('#td-for :is(p, li)').first().waitFor({ timeout: 5000 }).catch(() => {});
+check('today: Aries preselected from #ariete', (await page.locator('.sign-pick [aria-pressed=true]').count()) === 1);
+check('today: per-sign box filled', ((await page.locator('#td-for').textContent()) ?? '').includes('Ariete'));
+check('today: planets table filled', !((await page.locator('#td-planets').textContent()) ?? '').includes('–\n') && (await page.locator('#td-planets a').count()) === 10);
+check('today: upcoming events listed', (await page.locator('#td-upcoming li').count()) > 0);
+check('today: moon card filled', ((await page.locator('#td-moon').textContent()) ?? '').trim().length > 0);
+await page.locator('#td-date').fill('2024-04-08');
+await page.locator('#td-date').dispatchEvent('change');
+await page.waitForTimeout(300);
+check('today: 8 Apr 2024 shows the total solar eclipse', ((await page.locator('#td-events').textContent()) ?? '').toLowerCase().includes('eclissi'));
+if (shots) await page.screenshot({ path: `${shots}/today_it.png`, fullPage: true });
+
+// Compatibility tool: a hash preselects both signs and the result links to the written pair page
+await page.goto(base + '/en/compatibility/#leo-scorpio');
+await page.locator('#cp-result:not([hidden])').waitFor({ timeout: 5000 }).catch(() => {});
+const cp = (await page.locator('#cp-result').textContent()) ?? '';
+check('compat: Leo + Scorpio is a square, fire and water', cp.toLowerCase().includes('square') && cp.toLowerCase().includes('fire') && cp.toLowerCase().includes('water'));
+check('compat: links to the written Leo–Scorpio page', (await page.locator('#cp-result a[href="/en/compatibility/leo-scorpio/"]').count()) === 1);
+await page.locator('#cp-a').selectOption('gemini');
+await page.locator('#cp-b').selectOption('sagittarius');
+await page.locator('#cp-form button').click();
+check('compat: Gemini + Sagittarius is an opposition', ((await page.locator('#cp-result').textContent()) ?? '').toLowerCase().includes('opposition'));
+
 // Every page in every language returns 200 and has hreflang (4 languages + x-default)
 for (const p of [
   '/en/', '/it/', '/tr/', '/az/', '/en/about/', '/it/informativa-privacy/', '/tr/cerez-politikasi/', '/it/note-legali/',
   '/tr/iletisim/', '/az/mexfilik-siyaseti/', '/en/signs/', '/it/segni/', '/tr/burclar/', '/az/burclar/',
   '/en/signs/aries/', '/it/segni/scorpione/', '/tr/burclar/oglak/', '/az/burclar/qoc/',
+  '/en/sky-today/', '/it/cielo-di-oggi/', '/tr/gunluk-gokyuzu/', '/az/gunun-semasi/',
+  '/en/compatibility/', '/it/compatibilita/', '/tr/burc-uyumu/', '/az/burc-uygunlugu/',
+  '/en/compatibility/aries-libra/', '/it/compatibilita/toro-cancro/', '/tr/burc-uyumu/aslan-akrep/', '/az/burc-uygunlugu/qoc-terezi/',
 ]) {
   const r = await page.goto(base + p);
   const hreflangs = await page.locator('link[rel=alternate][hreflang]').count();

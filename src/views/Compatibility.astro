@@ -1,0 +1,81 @@
+---
+import Faq from '../components/Faq.astro';
+import Glyph from '../components/Glyph.astro';
+import { GLYPHS } from '../lib/glyphs';
+import { SIGNS, signFacts } from '../lib/zodiac';
+import { SIGN_SLUGS } from '../i18n/routes';
+import { dict, fmt, pathFor, PAIRS, pairRoute, signRoute, type Locale } from '../i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = dict(locale);
+const c = t.compat;
+const z = t.zodiac;
+const ASPECTS = ['conjunction', 'semisextile', 'sextile', 'square', 'trine', 'quincunx', 'opposition'] as const;
+
+const clientData = {
+  s: { resultHeading: c.resultHeading, aspectLabel: c.aspectLabel, elementsLabel: c.elementsLabel,
+    modalitiesLabel: c.modalitiesLabel, polarityLabel: c.polarityLabel, pairValue: c.pairValue,
+    fullPage: c.fullPage, noScore: c.noScore },
+  distances: c.distances, polarity: c.polarity, aspects: t.today.aspects,
+  aspectText: c.aspectText, elementText: c.elementText, modalityText: c.modalityText,
+  elements: z.elements, modalities: z.modalities,
+  signs: Object.fromEntries(SIGNS.map((s) => [s, { name: z.signs[s].name, glyph: GLYPHS[s], el: signFacts(s).element, slug: SIGN_SLUGS[s][locale] }])),
+  pairs: Object.fromEntries(PAIRS.map(([a, b]) => [`${a}-${b}`, pathFor(pairRoute(a, b)!, locale)])),
+};
+---
+<section class="band"><div class="wrap band-body">
+<h1>{c.h1}</h1>
+<p class="lede">{c.intro}</p>
+
+<section class="tool">
+  <form id="cp-form" novalidate>
+    <div class="row">
+      <div class="field">
+        <label for="cp-a">{c.signA}</label>
+        <select id="cp-a" name="a">{SIGNS.map((s) => <option value={s}>{z.signs[s].name}</option>)}</select>
+      </div>
+      <div class="field">
+        <label for="cp-b">{c.signB}</label>
+        <select id="cp-b" name="b">{SIGNS.map((s, i) => <option value={s} selected={i === 6}>{z.signs[s].name}</option>)}</select>
+      </div>
+    </div>
+    <button class="btn" type="submit">{c.submit}</button>
+  </form>
+  <noscript><p class="small">{t.common.noscript}</p></noscript>
+  <div id="cp-result" class="result" aria-live="polite" hidden></div>
+</section>
+</div></section>
+
+<div class="wrap">
+<h2>{c.pairsH}</h2>
+<p>{c.pairsNote}</p>
+<ul class="pair-list">
+  {PAIRS.map(([a, b]) => (
+    <li><a href={pathFor(pairRoute(a, b)!, locale)}>
+      <Glyph sign={a} class={`glyph-${signFacts(a).element}`} /><Glyph sign={b} class={`glyph-${signFacts(b).element}`} />
+      {fmt(c.resultHeading, { a: z.signs[a].name, b: z.signs[b].name })}</a></li>
+  ))}
+</ul>
+
+<h2>{c.aspectsH}</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>{c.colAspect}</th><th>{c.colApart}</th><th>{c.colReading}</th><th>{c.colExample}</th></tr></thead>
+    <tbody>
+      {ASPECTS.map((a, d) => (
+        <tr><th scope="row">{t.today.aspects[a]}</th><td>{c.distances[d]}</td><td>{t.today.aspectNotes[a]}</td>
+          <td><a href={pathFor(signRoute('aries'), locale)}>{z.signs.aries.name}</a> + <a href={pathFor(signRoute(SIGNS[d]), locale)}>{z.signs[SIGNS[d]].name}</a></td></tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<Faq heading={t.common.faq} items={c.faq} />
+</div>
+
+<script type="application/json" id="cp-data" set:html={JSON.stringify(clientData).replace(/</g, "\\u003c")} />
+<script>
+  import { initCompat } from '../client/compat';
+  initCompat();
+</script>

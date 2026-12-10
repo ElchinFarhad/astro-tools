@@ -8,6 +8,8 @@ import { SIGNS, type Sign } from '../lib/zodiac';
 const STATIC_ROUTES = {
   home: { en: '', it: '', tr: '', az: '' },
   signs: { en: 'signs', it: 'segni', tr: 'burclar', az: 'burclar' },
+  today: { en: 'sky-today', it: 'cielo-di-oggi', tr: 'gunluk-gokyuzu', az: 'gunun-semasi' },
+  compatibility: { en: 'compatibility', it: 'compatibilita', tr: 'burc-uyumu', az: 'burc-uygunlugu' },
   signFinder: { en: 'zodiac-sign-calculator', it: 'calcolo-segno-zodiacale', tr: 'burc-hesaplama', az: 'burc-hesablama' },
   chineseZodiac: { en: 'chinese-zodiac-calculator', it: 'oroscopo-cinese', tr: 'cin-burcu-hesaplama', az: 'serq-teqvimi' },
   about: { en: 'about', it: 'chi-siamo', tr: 'hakkimizda', az: 'haqqimizda' },
@@ -33,9 +35,20 @@ export const SIGN_SLUGS: Record<Sign, Record<Locale, string>> = {
   pisces: { en: 'pisces', it: 'pesci', tr: 'balik', az: 'baliqlar' },
 };
 
+/**
+ * Compatibility pair pages that have been written, each pair in zodiac order.
+ * Phase 2 ships three samples; the other 75 are added here once reviewed.
+ */
+export const PAIRS = [
+  ['aries', 'libra'],
+  ['taurus', 'cancer'],
+  ['leo', 'scorpio'],
+] as const satisfies readonly (readonly [Sign, Sign])[];
+
 export type StaticRouteId = keyof typeof STATIC_ROUTES;
 export type SignRouteId = `sign-${Sign}`;
-export type RouteId = StaticRouteId | SignRouteId;
+export type PairRouteId = `pair-${Sign}-${Sign}`;
+export type RouteId = StaticRouteId | SignRouteId | PairRouteId;
 
 export const ROUTES: Record<RouteId, Record<Locale, string>> = {
   ...STATIC_ROUTES,
@@ -45,11 +58,26 @@ export const ROUTES: Record<RouteId, Record<Locale, string>> = {
       Object.fromEntries(LOCALES.map((l) => [l, `${STATIC_ROUTES.signs[l]}/${SIGN_SLUGS[s][l]}`])),
     ]),
   ) as Record<SignRouteId, Record<Locale, string>>),
+  ...(Object.fromEntries(
+    PAIRS.map(([a, b]) => [
+      `pair-${a}-${b}`,
+      Object.fromEntries(LOCALES.map((l) => [l, `${STATIC_ROUTES.compatibility[l]}/${SIGN_SLUGS[a][l]}-${SIGN_SLUGS[b][l]}`])),
+    ]),
+  ) as Record<PairRouteId, Record<Locale, string>>),
 };
 
 export const ROUTE_IDS = Object.keys(ROUTES) as RouteId[];
 export const signRoute = (s: Sign): SignRouteId => `sign-${s}`;
 export const isSignRoute = (r: RouteId): r is SignRouteId => r.startsWith('sign-');
+export const isPairRoute = (r: RouteId): r is PairRouteId => r.startsWith('pair-');
+/** Signs of a pair route, in zodiac order. */
+export const pairOf = (r: PairRouteId) => r.slice(5).split('-') as [Sign, Sign];
+/** The pair page for two signs (either order), if it has been written. */
+export function pairRoute(a: Sign, b: Sign): PairRouteId | null {
+  const [x, y] = SIGNS.indexOf(a) <= SIGNS.indexOf(b) ? [a, b] : [b, a];
+  const id = `pair-${x}-${y}` as PairRouteId;
+  return id in ROUTES ? id : null;
+}
 
 /** Absolute path, always with a trailing slash: /it/oroscopo-cinese/ */
 export function pathFor(route: RouteId, locale: Locale): string {

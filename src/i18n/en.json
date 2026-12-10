@@ -9,7 +9,9 @@
     "language": "Language",
     "signs": "Signs",
     "signFinder": "Sign finder",
-    "chineseZodiac": "Chinese zodiac"
+    "chineseZodiac": "Chinese zodiac",
+    "today": "Today",
+    "compatibility": "Compatibility"
   },
   "footer": {
     "about": "About",
@@ -218,7 +220,10 @@
     "signsCard": "All twelve signs, arranged by element and quality.",
     "signFinderCard": "Your sun sign from your birth date, exact even on cusp days.",
     "chineseCard": "Your animal, element and yin/yang, based on the real Chinese New Year date.",
-    "elementsHeading": "The four elements"
+    "elementsHeading": "The four elements",
+    "todayCard": "Where the Moon and planets are today, and where they fall for your sign.",
+    "compatCard": "How any two signs relate: aspect, elements and qualities.",
+    "todayLink": "Today's sky for your sign"
   },
   "signFinder": {
     "title": "Zodiac Sign Calculator: What Is My Star Sign?",
@@ -392,6 +397,242 @@
     "relationsNote": "Opposite signs face each other across the wheel. Fire and air signs are traditionally seen as complementary, as are earth and water.",
     "prev": "Previous sign",
     "next": "Next sign",
-    "checkCta": "Born near the start or end of these dates? Check your exact sign"
+    "checkCta": "Born near the start or end of these dates? Check your exact sign",
+    "todayLink": "Today's sky for {sign}",
+    "compatH": "{sign} with other signs"
+  },
+  "today": {
+    "title": "Today's Sky for Your Sign: Moon, Planets and Retrogrades",
+    "description": "Where the Moon and planets are today, which are retrograde, and where they fall for your zodiac sign. Calculated for your time zone, with upcoming moon phases and eclipses.",
+    "h1": "Today's sky",
+    "intro": "Where the Moon and planets are today, and where they fall for your sign. Pick another day to look ahead or back.",
+    "dateLabel": "Day",
+    "prev": "Previous day",
+    "next": "Next day",
+    "now": "Today",
+    "rangeError": "Choose a day between 2020 and 2040.",
+    "timesNote": "Times are in your time zone ({tz}).",
+    "yourSign": "Your sign",
+    "chooseSign": "Choose your sign to see where today's Moon and planets fall for you.",
+    "forSign": "{sign} on this day",
+    "houses": [
+      "1st solar house",
+      "2nd solar house",
+      "3rd solar house",
+      "4th solar house",
+      "5th solar house",
+      "6th solar house",
+      "7th solar house",
+      "8th solar house",
+      "9th solar house",
+      "10th solar house",
+      "11th solar house",
+      "12th solar house"
+    ],
+    "houseThemes": [
+      "yourself, your body and new beginnings",
+      "money, possessions and what you value",
+      "conversations, siblings, neighbours and short trips",
+      "home, family and roots",
+      "creativity, romance, play and children",
+      "daily work, routines and health",
+      "partners and close one-to-one relationships",
+      "shared money, intimacy and change",
+      "travel, study and beliefs",
+      "career, reputation and goals",
+      "friends, groups and hopes",
+      "rest, solitude and what is hidden"
+    ],
+    "moonHouse": "The Moon is in {moonSign}, your {house}: {theme}.",
+    "moonInYourSign": "The Moon is in your sign until {when}.",
+    "moonNextYourSign": "It next enters your sign on {when}.",
+    "aspectLine": "{moonSign} and {sign}: {aspect}, {note}.",
+    "planetsHere": "Also in your sign: {list}.",
+    "planetsOpposite": "In your opposite sign, {sign}: {list}.",
+    "rulerLine": "Your ruler, {ruler}, is in {rulerSign}, your {house}.",
+    "rulerRetro": "{ruler} is retrograde until {when}.",
+    "moonH": "The Moon",
+    "lit": "{phase}, {pct}% lit",
+    "nextFull": "Full moon in {sign}: {when}",
+    "nextNew": "New moon in {sign}: {when}",
+    "planetsH": "Planets on this day",
+    "colPlanet": "Planet",
+    "colSign": "Sign",
+    "colMotion": "Motion",
+    "colNext": "Next change",
+    "direct": "Direct",
+    "retrograde": "Retrograde",
+    "entersOn": "Enters {sign} on {when}",
+    "turnsRetro": "Turns retrograde on {when}",
+    "turnsDirect": "Turns direct on {when}",
+    "eventsH": "On this day",
+    "noEvents": "No sign changes, stations or lunar phases on this day.",
+    "upcomingH": "Coming up",
+    "ev": {
+      "ingress": "{body} enters {sign}",
+      "retro": "{body} turns retrograde in {sign}",
+      "direct": "{body} turns direct in {sign}",
+      "phase0": "New moon in {sign}",
+      "phase1": "First quarter moon in {sign}",
+      "phase2": "Full moon in {sign}",
+      "phase3": "Last quarter moon in {sign}",
+      "eclipse": "{kind} in {sign}"
+    },
+    "eclipseKinds": {
+      "lunarPenumbral": "Penumbral lunar eclipse",
+      "lunarPartial": "Partial lunar eclipse",
+      "lunarTotal": "Total lunar eclipse",
+      "solarPartial": "Partial solar eclipse",
+      "solarAnnular": "Annular solar eclipse",
+      "solarTotal": "Total solar eclipse",
+      "solarHybrid": "Hybrid solar eclipse"
+    },
+    "dateTime": "{date} at {time}",
+    "aspects": {
+      "semisextile": "semi-sextile",
+      "sextile": "sextile",
+      "square": "square",
+      "trine": "trine",
+      "quincunx": "quincunx",
+      "opposition": "opposition",
+      "conjunction": "same sign"
+    },
+    "aspectNotes": {
+      "conjunction": "traditionally an emphasis on the sign's themes",
+      "semisextile": "neighbouring signs with little in common",
+      "sextile": "traditionally easy and cooperative",
+      "square": "traditionally tense, asking for effort",
+      "trine": "traditionally harmonious and flowing",
+      "quincunx": "traditionally awkward, asking for adjustment",
+      "opposition": "traditionally a pull between two sides, asking for balance"
+    },
+    "explain1h": "How to read this page",
+    "explain1": "This page doesn't write predictions. It shows the sky: which sign each planet is in, which planets appear to move backwards, and when that changes. Sun-sign astrology then reads the sky through solar houses: your sign counts as the 1st house, the next sign as the 2nd, and so on around the wheel. A planet passing through one of these houses is traditionally linked with that house's themes. Popular daily horoscopes are built the same way.",
+    "explain2h": "What retrograde means",
+    "explain2": "Seen from Earth, every planet except the Sun and Moon sometimes seems to stop and move backwards against the stars for a while. It's an illusion caused by Earth overtaking a slower planet, or a faster inner planet overtaking Earth. Mercury does this three or four times a year for about three weeks. Astrology traditionally reads a retrograde planet's themes as delayed or turned inward.",
+    "explain3h": "Why the Moon changes so fast",
+    "explain3": "The Moon goes round the zodiac in about 27⅓ days, so it changes sign every two to two and a half days. That's why astrology uses it for day-to-day mood, while the slow outer planets describe longer periods.",
+    "explain4h": "How we calculate",
+    "explain4": "Every sign change, station, lunar phase and eclipse from 2020 to 2040 is computed in advance with the astronomy-engine library, using the tropical zodiac. Times for the Sun, Moon, Mercury, Venus and Mars are accurate to a few minutes; for the slow outer planets we give the date only, because a tiny difference in position shifts their sign changes by an hour or more.",
+    "faq": [
+      {
+        "q": "Is this a daily horoscope?",
+        "a": "It's what a daily horoscope is based on: the real positions of the Moon and planets on that day, and the houses they fall in for your sign. We show the positions and the traditional meaning of each house, without inventing predictions."
+      },
+      {
+        "q": "Is Mercury retrograde right now?",
+        "a": "Check the planets table: the Motion column says Retrograde when it is, along with the date it turns direct again. Mercury is retrograde for about three weeks, three or four times a year."
+      },
+      {
+        "q": "Which time zone are the times in?",
+        "a": "Your device's time zone. The day you pick runs from midnight to midnight in that time zone."
+      },
+      {
+        "q": "Should I read my sun sign or my rising sign?",
+        "a": "Both are used. Sun-sign astrology counts the houses from your sun sign. If you know your rising sign (ascendant), astrologers usually count from that instead: just choose your rising sign above."
+      }
+    ],
+    "dayHeading": "{weekday} {date}"
+  },
+  "compat": {
+    "title": "Zodiac Compatibility: How Any Two Signs Relate",
+    "description": "Compare any two zodiac signs: the aspect between them, their elements and qualities, and what traditional astrology says about the pair. No made-up percentage scores.",
+    "h1": "Zodiac compatibility",
+    "intro": "Pick two signs to see how traditional astrology describes the pair: the angle between them on the wheel, their elements and their qualities.",
+    "signA": "First sign",
+    "signB": "Second sign",
+    "submit": "Compare",
+    "resultHeading": "{a} and {b}",
+    "aspectLabel": "Aspect",
+    "elementsLabel": "Elements",
+    "modalitiesLabel": "Qualities",
+    "polarityLabel": "Polarity",
+    "distances": [
+      "same sign",
+      "1 sign apart",
+      "2 signs apart",
+      "3 signs apart",
+      "4 signs apart",
+      "5 signs apart",
+      "6 signs apart"
+    ],
+    "pairValue": "{a} + {b}",
+    "polarity": {
+      "positive": "both positive (yang)",
+      "negative": "both negative (yin)",
+      "mixed": "one positive, one negative"
+    },
+    "aspectText": {
+      "conjunction": "Two people of the same sign share an element, a quality and a ruling planet, so they recognise each other quickly. Tradition sees this as easy understanding but little balance: the pair doubles the sign's strengths and its blind spots alike.",
+      "semisextile": "Neighbouring signs are one step apart on the wheel. They never share an element or a quality, so tradition treats the pair as unconnected rather than difficult: each has what the other lacks, but it takes curiosity to see it.",
+      "sextile": "Signs two steps apart share a polarity: both outgoing (fire and air) or both receptive (earth and water). Their elements complement each other, so tradition reads the sextile as friendly and cooperative, an easy pairing that grows with effort.",
+      "square": "Signs three steps apart share a quality (both cardinal, fixed or mutable) but have elements that don't mix easily. Tradition sees the square as the most tense and dynamic aspect: two people pushing just as hard in different directions, which brings friction and also drive.",
+      "trine": "Signs four steps apart share an element. Tradition sees the trine as the most harmonious aspect: the two understand each other's motives without explanation. The risk is comfort: an easy pair can become a lazy one.",
+      "quincunx": "Signs five steps apart share neither element, quality nor polarity. Tradition calls the pairing awkward: the two work on different wavelengths, and making it work takes constant small adjustments from both sides.",
+      "opposition": "Opposite signs face each other across the wheel. They share a quality and a polarity, and their elements complement each other (fire with air, earth with water). Tradition sees attraction and tension at once: each has what the other lacks, and the task is balance rather than competition."
+    },
+    "elementText": {
+      "fire-fire": "Two fire signs bring energy, enthusiasm and a shared love of action. Life together is lively; the risk is that nobody slows down, and arguments flare as fast as they cool.",
+      "fire-earth": "Fire wants to move now, earth wants to be sure first. Earth can give fire's ideas a solid form and fire can shake earth out of its routine, but the difference in pace takes patience on both sides.",
+      "fire-air": "Air feeds fire: tradition sees these as the most complementary outgoing elements. Ideas and enthusiasm bounce between them and they rarely bore each other, though neither is naturally the one who finishes things.",
+      "fire-water": "Fire is direct and outward, water sensitive and inward. The pull can be strong, but fire can hurt water without noticing and water can dampen fire's spirit. It works when both take feelings and freedom seriously.",
+      "earth-earth": "Two earth signs share practical values, loyalty and a taste for stability. The pair builds things that last; the risk is settling into routine and forgetting to surprise each other.",
+      "earth-air": "Earth deals in facts and things, air in ideas and words. Air can widen earth's horizons and earth can turn air's plans into results, but each can find the other too stubborn or too detached.",
+      "earth-water": "Water nourishes earth: tradition sees these as the most complementary receptive elements. Water brings feeling and intuition, earth brings safety and practical care, and both value loyalty.",
+      "air-air": "Two air signs connect through conversation, ideas and social life. They give each other space and rarely run out of things to say, though they may avoid the heavier emotional subjects.",
+      "air-water": "Air thinks about feelings, water feels them. Air can help water put emotions into words and water can give air depth, but water may find air cool and air may find water's moods hard to follow.",
+      "water-water": "Two water signs understand each other's moods almost without words. The bond is intense and caring; the risk is that both absorb each other's worries, with nobody keeping a cool head."
+    },
+    "modalityText": {
+      "cardinal-cardinal": "Both are cardinal signs, starters who like to take the lead. Their energy is high, but they need to agree on who decides what.",
+      "cardinal-fixed": "A cardinal sign starts things and a fixed sign keeps them going. Together they build well, as long as the cardinal partner doesn't push too hard and the fixed one doesn't refuse to move.",
+      "cardinal-mutable": "A cardinal sign sets the direction and a mutable sign adapts. Usually an easy division of roles, as long as the mutable partner still gets a say.",
+      "fixed-fixed": "Both are fixed signs: loyal, persistent and hard to move. The relationship is stable, but disagreements can turn into long standoffs.",
+      "fixed-mutable": "A fixed sign brings constancy and a mutable sign flexibility. The fixed partner offers security, and the mutable one keeps things from going stale.",
+      "mutable-mutable": "Both are mutable signs: flexible, curious and changeable. They adapt easily to each other, though plans can stay plans without someone to pin them down."
+    },
+    "fullPage": "Read the full guide to {a} and {b}",
+    "noScore": "There's no percentage score here. Astrology describes how two signs relate, not a number: scores on other sites are invented by those sites.",
+    "aspectsH": "The seven ways two signs relate",
+    "colAspect": "Aspect",
+    "colApart": "Distance",
+    "colReading": "Traditional reading",
+    "colExample": "Example",
+    "pairsH": "Pair guides",
+    "pairsNote": "We're writing a detailed guide for every pair of signs. Ready so far:",
+    "faq": [
+      {
+        "q": "Which zodiac signs are most compatible?",
+        "a": "Traditionally, signs of the same element (trine) and signs of complementary elements (sextile and opposition: fire with air, earth with water) are seen as the easiest matches, and squares and quincunxes as harder. Tradition also says difficult aspects bring growth, and the sun sign is only one part of a birth chart."
+      },
+      {
+        "q": "Are opposite signs compatible?",
+        "a": "Opposite signs share a quality and have complementary elements, so astrology sees strong attraction with built-in tension. They often work well because each partner supplies what the other lacks."
+      },
+      {
+        "q": "Does compatibility depend only on the sun sign?",
+        "a": "No. Astrologers who compare two birth charts (synastry) also look at the Moon, Venus, Mars and the rising sign. Sun-sign compatibility is the simplest, broadest layer."
+      },
+      {
+        "q": "Why is there no compatibility percentage?",
+        "a": "Because astrology doesn't define one. The traditional description is qualitative: which aspect the two signs form and how their elements and qualities combine. Percentages elsewhere are made up by the sites that show them."
+      },
+      {
+        "q": "Is it good to be with someone of the same sign?",
+        "a": "Astrology describes it as easy recognition with little balance: you share both strengths and blind spots. Whether that's good depends on the two people, not on the sign."
+      }
+    ]
+  },
+  "pairPage": {
+    "title": "{a} and {b} Compatibility: Love, Friendship and Work",
+    "description": "{a} and {b}: {aspect}, {elements}. What draws them together, where they clash, and how the pair works in love, friendship and work.",
+    "worksH": "What works",
+    "frictionH": "Where it gets difficult",
+    "loveH": "In love",
+    "togetherH": "As friends and colleagues",
+    "astroH": "The astrology behind it",
+    "rulersLabel": "Ruling planets",
+    "otherPairs": "Other pair guides",
+    "toolCta": "Compare two other signs"
   }
 }

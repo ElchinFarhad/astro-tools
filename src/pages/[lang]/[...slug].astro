@@ -6,9 +6,13 @@ import ChineseZodiac from '../../views/ChineseZodiac.astro';
 import SignsIndex from '../../views/SignsIndex.astro';
 import SignPage from '../../views/SignPage.astro';
 import Legal from '../../views/Legal.astro';
+import Today from '../../views/Today.astro';
+import Compatibility from '../../views/Compatibility.astro';
+import PairPage from '../../views/PairPage.astro';
+import { compare } from '../../lib/compat';
 import { signDates } from '../../lib/sign-data';
 import { signFacts, type Sign } from '../../lib/zodiac';
-import { dict, fmt, isSignRoute, LOCALES, ROUTES, ROUTE_IDS, type Locale, type RouteId } from '../../i18n';
+import { dict, fmt, isSignRoute, isPairRoute, pairOf, LOCALES, ROUTES, ROUTE_IDS, type Locale, type RouteId } from '../../i18n';
 
 export function getStaticPaths() {
   return LOCALES.flatMap((locale) =>
@@ -22,6 +26,7 @@ export function getStaticPaths() {
 const { locale, route } = Astro.props as { locale: Locale; route: RouteId };
 const t = dict(locale);
 const sign = isSignRoute(route) ? (route.slice(5) as Sign) : null;
+const pair = isPairRoute(route) ? pairOf(route) : null;
 const LEGAL = ['about', 'contact', 'privacy', 'cookies', 'disclaimer'] as const;
 type Legal = (typeof LEGAL)[number];
 const isLegal = (r: RouteId): r is Legal => (LEGAL as readonly string[]).includes(r);
@@ -36,10 +41,21 @@ if (sign) {
     ruler: t.zodiac.planets[f.ruler],
   };
   meta = { title: fmt(t.signPage.title, vars), description: fmt(t.signPage.description, vars) };
+} else if (pair) {
+  const [a, b] = pair;
+  const c = compare(a, b);
+  const [x, y] = c.elements.split('-') as ['fire', 'fire'];
+  const vars = {
+    a: t.zodiac.signs[a].name, b: t.zodiac.signs[b].name, aspect: t.today.aspects[c.aspect],
+    elements: fmt(t.compat.pairValue, { a: t.zodiac.elements[x], b: t.zodiac.elements[y] }),
+  };
+  meta = { title: fmt(t.pairPage.title, vars), description: fmt(t.pairPage.description, vars) };
 } else if (route === 'home') meta = t.home;
 else if (route === 'signs') meta = t.signsIndex;
 else if (route === 'signFinder') meta = t.signFinder;
 else if (route === 'chineseZodiac') meta = t.chineseZodiac;
+else if (route === 'today') meta = t.today;
+else if (route === 'compatibility') meta = t.compat;
 else meta = t.pages[route as Legal];
 ---
 <Base locale={locale} route={route} title={meta.title} description={meta.description}>
@@ -48,5 +64,8 @@ else meta = t.pages[route as Legal];
   {sign && <SignPage locale={locale} sign={sign} />}
   {route === 'signFinder' && <SignFinder locale={locale} />}
   {route === 'chineseZodiac' && <ChineseZodiac locale={locale} />}
+  {route === 'today' && <Today locale={locale} />}
+  {route === 'compatibility' && <Compatibility locale={locale} />}
+  {pair && <PairPage locale={locale} a={pair[0]} b={pair[1]} />}
   {isLegal(route) && <Legal locale={locale} page={route} />}
 </Base>

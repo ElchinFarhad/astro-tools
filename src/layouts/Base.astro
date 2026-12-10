@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import { site, isIndexable, origin } from '../config/site';
-import { dict, LOCALES, LOCALE_META, alternates, pathFor, isSignRoute, type Locale, type RouteId } from '../i18n';
+import { dict, LOCALES, LOCALE_META, alternates, pathFor, isSignRoute, isPairRoute, type Locale, type RouteId } from '../i18n';
 
 interface Props {
   locale: Locale;
@@ -17,6 +17,8 @@ const alts = alternates(route);
 const fullTitle = `${title} | ${site.name}`;
 const navItems: { route: RouteId; label: string; current: boolean }[] = [
   { route: 'signs', label: t.nav.signs, current: route === 'signs' || isSignRoute(route) },
+  { route: 'today', label: t.nav.today, current: route === 'today' },
+  { route: 'compatibility', label: t.nav.compatibility, current: route === 'compatibility' || isPairRoute(route) },
   { route: 'signFinder', label: t.nav.signFinder, current: route === 'signFinder' },
   { route: 'chineseZodiac', label: t.nav.chineseZodiac, current: route === 'chineseZodiac' },
 ];

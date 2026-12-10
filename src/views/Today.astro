@@ -1,0 +1,118 @@
+---
+import Faq from '../components/Faq.astro';
+import Glyph from '../components/Glyph.astro';
+import { GLYPHS } from '../lib/glyphs';
+import { monthNames, weekdayNames } from '../lib/format';
+import { BODIES } from '../lib/sky-events';
+import { SIGNS, signFacts } from '../lib/zodiac';
+import { SIGN_SLUGS } from '../i18n/routes';
+import { dict, pathFor, signRoute, type Locale } from '../i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = dict(locale);
+const s = t.today;
+const z = t.zodiac;
+
+// Everything the client script needs, in this page's language only.
+const clientData = {
+  months: monthNames(locale),
+  weekdays: weekdayNames(locale),
+  s: {
+    rangeError: s.rangeError, timesNote: s.timesNote, chooseSign: s.chooseSign, forSign: s.forSign,
+    moonHouse: s.moonHouse, moonInYourSign: s.moonInYourSign, moonNextYourSign: s.moonNextYourSign,
+    aspectLine: s.aspectLine, planetsHere: s.planetsHere, planetsOpposite: s.planetsOpposite,
+    rulerLine: s.rulerLine, rulerRetro: s.rulerRetro, lit: s.lit, nextFull: s.nextFull, nextNew: s.nextNew,
+    direct: s.direct, retrograde: s.retrograde, entersOn: s.entersOn, turnsRetro: s.turnsRetro,
+    turnsDirect: s.turnsDirect, noEvents: s.noEvents, dateTime: s.dateTime, dayHeading: s.dayHeading,
+    and: t.common.and, error: t.common.error,
+  },
+  houses: s.houses,
+  themes: s.houseThemes,
+  ev: s.ev,
+  eclipseKinds: s.eclipseKinds,
+  aspects: s.aspects,
+  aspectNotes: s.aspectNotes,
+  moon: t.moon,
+  planets: z.planets,
+  signs: Object.fromEntries(SIGNS.map((sign) => [sign, {
+    name: z.signs[sign].name, glyph: GLYPHS[sign], el: signFacts(sign).element,
+    path: pathFor(signRoute(sign), locale), slug: SIGN_SLUGS[sign][locale], ruler: signFacts(sign).ruler,
+  }])),
+};
+---
+<section class="band"><div class="wrap mid band-body">
+<h1>{s.h1}</h1>
+<p class="lede">{s.intro}</p>
+
+<section class="tool today-tool">
+  <div class="day-nav">
+    <button type="button" id="td-prev" class="btn-icon" aria-label={s.prev}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
+    <label class="visually-hidden" for="td-date">{s.dateLabel}</label>
+    <input id="td-date" type="date" min="2020-01-01" max="2040-12-31" />
+    <button type="button" id="td-next" class="btn-icon" aria-label={s.next}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
+    <button type="button" id="td-now" class="btn-ghost">{s.now}</button>
+  </div>
+  <p id="td-error" class="error" role="alert" hidden></p>
+
+  <fieldset class="sign-pick">
+    <legend>{s.yourSign}</legend>
+    <div class="sign-pick-list">
+      {SIGNS.map((sign) => (
+        <button type="button" data-sign={sign} aria-pressed="false">
+          <Glyph sign={sign} class={`glyph-${signFacts(sign).element}`} /><span>{z.signs[sign].name}</span>
+        </button>
+      ))}
+    </div>
+  </fieldset>
+
+  <p id="td-day" class="day-heading">&nbsp;</p>
+  <div class="today-grid">
+    <section id="td-for" class="for-sign" aria-live="polite"><p class="muted">{s.chooseSign}</p></section>
+    <section class="moon-card" aria-labelledby="td-moon-h">
+      <h2 id="td-moon-h">{s.moonH}</h2>
+      <div id="td-moon" class="moon-body"></div>
+    </section>
+  </div>
+  <noscript><p class="small">{t.common.noscript}</p></noscript>
+  <p id="td-tz" class="small">&nbsp;</p>
+</section>
+</div></section>
+
+<div class="wrap mid">
+<h2>{s.planetsH}</h2>
+<div class="table-wrap">
+  <table class="data planets">
+    <thead><tr><th>{s.colPlanet}</th><th>{s.colSign}</th><th>{s.colMotion}</th><th>{s.colNext}</th></tr></thead>
+    <tbody id="td-planets">
+      {BODIES.map((b) => <tr data-body={b}><th scope="row">{z.planets[b]}</th><td>–</td><td>–</td><td>–</td></tr>)}
+    </tbody>
+  </table>
+</div>
+
+<div class="two-col events-cols">
+  <section><h2>{s.eventsH}</h2><ul id="td-events" class="events"></ul></section>
+  <section><h2>{s.upcomingH}</h2><ul id="td-upcoming" class="events"></ul></section>
+</div>
+</div>
+
+<div class="wrap">
+
+<h2>{t.common.howItWorks}</h2>
+<h3>{s.explain1h}</h3>
+<p>{s.explain1}</p>
+<h3>{s.explain2h}</h3>
+<p>{s.explain2}</p>
+<h3>{s.explain3h}</h3>
+<p>{s.explain3}</p>
+<h3>{s.explain4h}</h3>
+<p>{s.explain4}</p>
+
+<Faq heading={t.common.faq} items={s.faq} />
+</div>
+
+<script type="application/json" id="td-data" set:html={JSON.stringify(clientData).replace(/</g, "\\u003c")} />
+<script>
+  import { initToday } from '../client/today';
+  initToday();
+</script>

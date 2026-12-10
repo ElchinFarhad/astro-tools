@@ -1,0 +1,47 @@
+{
+  "aries-libra": {
+    "intro": "Aries and Libra sit exactly opposite each other on the zodiac wheel, at the spring and autumn equinoxes. Aries is fire, ruled by Mars; Libra is air, ruled by Venus. Astrology has long read this pairing as the classic attraction of opposites: the self-starter and the partner, the warrior and the diplomat. Both are cardinal signs, so both like to set things in motion, in very different ways.",
+    "works": [
+      "Aries brings decisiveness where Libra hesitates, and Libra brings tact where Aries charges in.",
+      "Fire and air feed each other: conversations are lively and plans get made.",
+      "Mars and Venus, lovers in Greek and Roman myth, rule the two signs, a symbol astrologers often point to."
+    ],
+    "friction": [
+      "Aries can find Libra's need to weigh every option slow; Libra can find Aries blunt or self-centred.",
+      "Aries wants to win an argument and Libra wants to avoid one, so problems can go unspoken.",
+      "Both are cardinal: each expects to lead, just in different areas."
+    ],
+    "love": "In love, tradition sees strong chemistry: Libra is charmed by Aries' directness, Aries by Libra's grace. The pair lasts when Aries learns to ask before deciding for both, and Libra learns to say what it wants instead of just keeping the peace.",
+    "together": "As friends or colleagues, Aries starts and Libra negotiates. It's an effective team for anything that needs both initiative and people skills, provided they share the credit."
+  },
+  "taurus-cancer": {
+    "intro": "Taurus and Cancer are two signs apart, a sextile, and both belong to the receptive elements: Taurus is earth, ruled by Venus, and Cancer is water, ruled by the Moon. Astrology describes them as one of the most home-loving pairings in the zodiac. Both value security, comfort and loyalty, and both are happiest with a settled base to come back to.",
+    "works": [
+      "Earth and water complement each other: Taurus offers steadiness, Cancer emotional warmth.",
+      "Both enjoy home life, good food and familiar rituals, so daily life fits together easily.",
+      "Both are loyal and slow to give up on the people they love."
+    ],
+    "friction": [
+      "Taurus can seem unmoved when Cancer's moods change, and Cancer can seem oversensitive to Taurus.",
+      "Neither likes change, so the pair can get stuck instead of adapting.",
+      "Both can be possessive: Taurus of things and routines, Cancer of people."
+    ],
+    "love": "In love, tradition sees a slow-building, lasting bond. Taurus reassures Cancer simply by being constant, and Cancer gives Taurus the tenderness it rarely asks for. The main task is to talk when something hurts instead of withdrawing: Cancer into its shell, Taurus into silence.",
+    "together": "As friends or colleagues they are dependable and supportive, a good pair for anything that needs care and patience, though they may need someone else to push for change."
+  },
+  "leo-scorpio": {
+    "intro": "Leo and Scorpio are three signs apart, a square, and both are fixed signs: Leo is fire, ruled by the Sun; Scorpio is water, traditionally ruled by Mars and in modern astrology also by Pluto. Astrology describes this as one of the most intense pairings in the zodiac. Both are proud, loyal and determined, and neither gives way easily.",
+    "works": [
+      "Both are fiercely loyal: once committed, neither leaves easily.",
+      "Leo's warmth and openness can draw Scorpio out, and Scorpio's depth can fascinate Leo.",
+      "As fixed signs, both are persistent, so shared goals get finished."
+    ],
+    "friction": [
+      "Leo lives in the open and wants appreciation; Scorpio is private and wants trust before it shows anything.",
+      "Two fixed signs means two people who hate to back down, so arguments can become power struggles.",
+      "Pride and jealousy are each sign's traditional weak points, and this pair can set off both."
+    ],
+    "love": "In love, tradition sees strong attraction and strong tests. Leo needs to be admired openly, Scorpio needs to trust completely. It works when Leo respects Scorpio's need for privacy and Scorpio shows Leo the warmth Leo shows so easily to everyone else.",
+    "together": "As friends or colleagues they make a formidable team when they share a goal, and stubborn rivals when they don't. Clear roles help."
+  }
+}

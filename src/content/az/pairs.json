@@ -1,0 +1,47 @@
+{
+  "aries-libra": {
+    "intro": "Qoç və Tərəzi bürc çarxında, yaz və payız gecə-gündüz bərabərliklərində tam üz-üzə dayanır. Qoç Marsın himayəsində olan od bürcü, Tərəzi isə Veneranın himayəsində olan hava bürcüdür. Astrologiya bu cütlüyü çoxdan əksliklərin klassik cazibəsi kimi oxuyur: təkbaşına yola çıxan ilə tərəfdaş axtaran, döyüşçü ilə diplomat. Hər ikisi kardinal bürcdür, yəni hər ikisi işləri başlatmağı sevir, amma tamamilə fərqli yollarla.",
+    "works": [
+      "Tərəzinin tərəddüd etdiyi yerdə Qoç qətiyyət, Qoçun düşünmədən atıldığı yerdə Tərəzi nəzakət gətirir.",
+      "Od və hava bir-birini qidalandırır: söhbətlər canlı keçir, planlar qurulur.",
+      "Yunan və Roma miflərində sevgililər olan Mars və Venera bu iki bürcün hamisidir; astroloqların tez-tez xatırlatdığı bir simvol."
+    ],
+    "friction": [
+      "Qoç Tərəzinin hər seçimi ölçüb-biçmək ehtiyacını ləng, Tərəzi isə Qoçu kobud və ya eqoist hesab edə bilər.",
+      "Qoç mübahisəni udmaq, Tərəzi isə ondan qaçmaq istəyir; ona görə də problemlər danışılmamış qala bilər.",
+      "Hər ikisi kardinaldır: hər biri, fərqli sahələrdə olsa da, rəhbərlik etməyi gözləyir."
+    ],
+    "love": "Sevgidə ənənə güclü cazibə görür: Tərəzi Qoçun birbaşalığına, Qoç isə Tərəzinin zərifliyinə valeh olur. Qoç ikisi adına qərar verməzdən əvvəl soruşmağı, Tərəzi isə sadəcə sülhü qorumaq əvəzinə nə istədiyini deməyi öyrənəndə münasibət uzunömürlü olur.",
+    "together": "Dost və ya iş yoldaşı kimi Qoç başladır, Tərəzi danışıqlar aparır. Həm təşəbbüs, həm də insanlarla işləmək bacarığı tələb edən istənilən iş üçün effektiv komandadırlar, bir şərtlə ki, uğuru bölüşsünlər."
+  },
+  "taurus-cancer": {
+    "intro": "Buğa ilə Xərçəng iki bürc aralıdır, yəni sekstil aspektindədir və hər ikisi qəbuledici elementlərə aiddir: Buğa Veneranın himayəsində olan torpaq bürcü, Xərçəng isə Ayın himayəsində olan su bürcüdür. Astrologiya onları bürc çarxının ən evcanlı cütlüklərindən biri kimi təsvir edir. Hər ikisi təhlükəsizliyi, rahatlığı və sədaqəti dəyərləndirir və hər ikisi qayıda biləcəyi möhkəm yuvası olanda ən xoşbəxtdir.",
+    "works": [
+      "Torpaq və su bir-birini tamamlayır: Buğa sabitlik, Xərçəng emosional istilik təklif edir.",
+      "Hər ikisi ev həyatını, ləzzətli yeməyi və tanış adətləri sevir, ona görə də gündəlik həyat asanlıqla uyuşur.",
+      "Hər ikisi sadiqdir və sevdiyi insanlardan asanlıqla əl çəkmir."
+    ],
+    "friction": [
+      "Xərçəngin əhvalı dəyişəndə Buğa laqeyd görünə, Buğaya isə Xərçəng həddindən artıq həssas gələ bilər.",
+      "Heç biri dəyişikliyi sevmir, ona görə də cütlük uyğunlaşmaq əvəzinə yerində saya bilər.",
+      "Hər ikisi sahiblənən ola bilər: Buğa əşyalara və vərdişlərə, Xərçəng isə insanlara qarşı."
+    ],
+    "love": "Sevgidə ənənə yavaş-yavaş güclənən, uzunömürlü bağ görür. Buğa sadəcə sabit olmaqla Xərçəngə güvən verir, Xərçəng də Buğaya onun nadir hallarda istədiyi zərifliyi göstərir. Əsas vəzifə nəsə ağrıdanda qapanmaq əvəzinə danışmaqdır: Xərçəng öz qabığına, Buğa isə susqunluğa çəkilmədən.",
+    "together": "Dost və ya iş yoldaşı kimi etibarlı və dəstəkləyicidirlər; qayğı və səbir tələb edən istənilən iş üçün yaxşı cütlükdürlər, amma dəyişikliyə təkan verəcək başqa birinə ehtiyac duya bilərlər."
+  },
+  "leo-scorpio": {
+    "intro": "Şir ilə Əqrəb üç bürc aralıdır, yəni kvadrat aspektindədir və hər ikisi sabit bürcdür: Şir Günəşin himayəsində olan od bürcü, Əqrəb isə ənənəvi olaraq Marsın, müasir astrologiyada həm də Plutonun himayəsində olan su bürcüdür. Astrologiya bu cütlüyü bürc çarxının ən ehtiraslı birləşmələrindən biri kimi təsvir edir. Hər ikisi qürurlu, sadiq və qətiyyətlidir və heç biri asanlıqla güzəştə getmir.",
+    "works": [
+      "Hər ikisi son dərəcə sadiqdir: bir dəfə bağlandısa, asanlıqla getmir.",
+      "Şirin səmimiyyəti və açıqlığı Əqrəbi qabığından çıxara, Əqrəbin dərinliyi isə Şiri valeh edə bilər.",
+      "Sabit bürclər kimi hər ikisi əzmkardır, ona görə də ortaq hədəflər sona çatdırılır."
+    ],
+    "friction": [
+      "Şir hamının gözü qarşısında yaşayır və təqdir istəyir; Əqrəb qapalıdır və nəyisə göstərməzdən əvvəl etibar istəyir.",
+      "İki sabit bürc geri çəkilməyə nifrət edən iki insan deməkdir, ona görə də mübahisələr güc mübarizəsinə çevrilə bilər.",
+      "Qürur və qısqanclıq hər iki bürcün ənənəvi zəif nöqtəsidir və bu cütlük hər ikisini oyada bilər."
+    ],
+    "love": "Sevgidə ənənə güclü cazibə və ciddi sınaqlar görür. Şir açıq-aşkar heyranlıq, Əqrəb isə tam etibar istəyir. Şir Əqrəbin məxfilik ehtiyacına hörmət edəndə, Əqrəb də Şirə onun hamıya asanlıqla göstərdiyi səmimiyyəti göstərəndə alınır.",
+    "together": "Dost və ya iş yoldaşı kimi ortaq hədəfləri olanda güclü komanda, olmayanda isə inadkar rəqibdirlər. Aydın rollar kömək edir."
+  }
+}

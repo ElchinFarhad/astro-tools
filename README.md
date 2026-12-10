@@ -2,7 +2,7 @@
 
 Multilingual (en / it / tr / az) astrology calculators and sign pages. Static Astro site on Cloudflare Workers static assets, all calculations client-side, no backend.
 
-> Phase 1 of 4, plus the redesign (zodiac-wheel home page, 12 sign pages per language, Azerbaijani). Full launch checklist, ads and the city dataset are documented in Phase 4.
+> Phase 2 of 4: Phase 1 tools, the redesign (zodiac-wheel home page, 12 sign pages per language, Azerbaijani), the daily sky page, the compatibility tool and the first 3 pair guides per language. Full launch checklist, ads and the city dataset are documented in Phase 4.
 
 ## Local development
 
@@ -33,7 +33,7 @@ Only `/` runs the Worker (`worker/index.ts`, Accept-Language → 302 to `/it/`, 
 |---|---|
 | `src/config/site.ts` | Brand name, domain, legal placeholders (TODO before launch), analytics token |
 | `src/i18n/` | `en.json` / `it.json` / `tr.json` / `az.json` UI strings, `routes.ts` (localized slugs), `locales.ts` |
-| `src/content/<lang>/` | Long-form pages (about, contact, privacy, cookies, disclaimer), Markdown with `{{placeholders}}`; `signs.json` holds the text of the 12 sign pages |
+| `src/content/<lang>/` | Long-form pages (about, contact, privacy, cookies, disclaimer), Markdown with `{{placeholders}}`; `signs.json` holds the text of the 12 sign pages, `pairs.json` the written pair guides |
 | `src/components/` | `Dial.astro` (the home-page zodiac wheel, pure SVG), `Glyph.astro` (sign symbols as SVG paths: Android renders the Unicode symbols as emoji) |
 | `public/fonts/` | Unbounded (SIL OFL), subset to Latin + Turkish/Azerbaijani letters by `scripts/subset-font.sh`, display headings only |
 | `src/lib/` | Pure calculation code (no DOM): sun sign, Chinese zodiac, time zones. Fully unit-tested. |
@@ -48,10 +48,22 @@ Only `/` runs the Worker (`worker/index.ts`, Accept-Language → 302 to `/it/`, 
 
 `src/data/sun-ingress.json` (every moment the Sun enters a sign, Dec 1899 – Jan 2101), `src/data/cny.json` (Chinese New Year and Lichun dates, 1899–2101) and `src/data/sun-constellations.json` (when the Sun is in each IAU constellation, 2025–2040, for the “real sky” section of sign pages) are generated with [astronomy-engine](https://github.com/cosinekitty/astronomy) and committed. Regenerate with `npm run gen:data`; the tests check them against published references.
 
+`src/data/sky/<year>.json` (2020–2040, ~1.5 KB gzipped each) feeds the daily sky page. Each file holds the sign and direction of the Sun, Moon and planets on 1 January, then every sign change, retrograde/direct station, lunar quarter and eclipse of the year, to the minute. The page loads only the year it needs. Accuracy against published ephemerides: Sun, Moon, Mercury, Venus and Mars within a few minutes (shown with a time); Jupiter to Pluto within ~2 hours (shown as a date only, because a slow planet near a sign boundary makes the exact minute meaningless). To extend past 2040, change the year loop in `scripts/gen-sky-events.ts` and `LATEST_YEAR` in `src/lib/sky-events.ts`.
+
+The daily sky page is not a horoscope: it shows computed positions and the traditional meaning of solar houses and aspects, never predictions.
+
+## Adding a compatibility pair guide
+
+Pair pages exist only where a guide is written (78 pairs possible; the tool covers all of them without a page).
+
+1. Add the pair to `PAIRS` in `src/i18n/routes.ts`, in zodiac order (e.g. `['gemini', 'sagittarius']`).
+2. Add a `"gemini-sagittarius"` entry to `src/content/<lang>/pairs.json` for every language (`intro`, 3 `works`, 3 `friction`, `love`, `together`). Write it from the pair's real relationship (aspect, elements, qualities, rulers) so each page is distinct.
+3. `npm run build`: the i18n check fails if a language is missing the entry.
+
 ## Adding a language (e.g. Russian)
 
 1. Add `'ru'` to `LOCALES` in `src/i18n/locales.ts` and to `LOCALE_META`; also to `SUPPORTED` in `worker/index.ts`.
 2. Copy `src/i18n/en.json` to `ru.json` and translate it.
 3. Add a `ru` slug to every entry in `src/i18n/routes.ts` (including `SIGN_SLUGS`).
-4. Add `src/content/ru/*.md` and `signs.json` (same files as `en`). If the script isn't Latin, extend the font subset (or let headings fall back to the system font).
+4. Add `src/content/ru/*.md`, `signs.json` and `pairs.json` (same files as `en`). If the script isn't Latin, extend the font subset (or let headings fall back to the system font).
 5. `npm run build`: the build fails and lists anything missing (keys, placeholders, content files).

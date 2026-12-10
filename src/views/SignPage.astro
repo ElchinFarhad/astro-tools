@@ -5,7 +5,8 @@ import { signDates, signAt } from '../lib/sign-data';
 import { dayMonth } from '../lib/format';
 import { SIGNS, signFacts, type Element, type Sign } from '../lib/zodiac';
 import { wedge } from '../lib/wheel';
-import { dict, fmt, pathFor, signRoute, type Locale } from '../i18n';
+import { dict, fmt, pathFor, PAIRS, pairRoute, signRoute, type Locale } from '../i18n';
+import { SIGN_SLUGS } from '../i18n/routes';
 import en from '../content/en/signs.json';
 import it from '../content/it/signs.json';
 import tr from '../content/tr/signs.json';
@@ -37,6 +38,7 @@ const same = SIGNS.filter((s) => s !== sign && signFacts(s).element === f.elemen
 const COMPLEMENT: Record<Element, Element> = { fire: 'air', air: 'fire', earth: 'water', water: 'earth' };
 const complementary = SIGNS.filter((s) => signFacts(s).element === COMPLEMENT[f.element]);
 const prev = signAt(f.index - 1), next = signAt(f.index + 1);
+const pairs = PAIRS.filter(([x, y]) => x === sign || y === sign);
 const wheelSegments = SIGNS.map((s, i) => ({ s, d: wedge(30, 48, i * 30, i * 30 + 30) }));
 ---
 <section class={`band sign-hero el-${f.element}`}>
@@ -52,6 +54,7 @@ const wheelSegments = SIGNS.map((s, i) => ({ s, d: wedge(30, 48, i * 30, i * 30 
         <div><dt>{p.polarity}</dt><dd>{z.polarity[f.polarity]}</dd></div>
         <div><dt>{p.longitude}</dt><dd>{fmt(p.longitudeValue, { from: f.index * 30, to: f.index * 30 + 30 })}</dd></div>
       </dl>
+      <p class="hero-link"><a href={pathFor('today', locale) + '#' + SIGN_SLUGS[sign][locale]}>{fmt(p.todayLink, { sign: name })}</a></p>
     </div>
     <svg class="mini-wheel" viewBox="-50 -50 100 100" aria-hidden="true">
       {wheelSegments.map((w) => <path d={w.d} class={w.s === sign ? 'on' : undefined} />)}
@@ -92,6 +95,16 @@ const wheelSegments = SIGNS.map((s, i) => ({ s, d: wedge(30, 48, i * 30, i * 30 
       {complementary.map((s) => <a href={pathFor(signRoute(s), locale)}><Glyph sign={s} class={`glyph-${COMPLEMENT[f.element]}`} />{z.signs[s].name}</a>)}</span></li>
   </ul>
   <p class="small">{p.relationsNote}</p>
+
+  <h2>{fmt(p.compatH, { sign: name })}</h2>
+  <ul class="pair-list">
+    {pairs.map(([x, y]) => (
+      <li><a href={pathFor(pairRoute(x, y)!, locale)}>
+        <Glyph sign={x} class={`glyph-${signFacts(x).element}`} /><Glyph sign={y} class={`glyph-${signFacts(y).element}`} />
+        {fmt(t.compat.resultHeading, { a: z.signs[x].name, b: z.signs[y].name })}</a></li>
+    ))}
+  </ul>
+  <p><a class="cta-check" href={pathFor('compatibility', locale) + '#' + SIGN_SLUGS[sign][locale] + '-' + SIGN_SLUGS[opposite][locale]}>{t.pairPage.toolCta}</a></p>
 
   <nav class="pager" aria-label={t.common.allSigns}>
     <a href={pathFor(signRoute(prev), locale)} rel="prev"><span>{p.prev}</span><strong>{z.signs[prev].name}</strong></a>

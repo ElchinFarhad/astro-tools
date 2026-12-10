@@ -9,7 +9,9 @@
     "language": "Lingua",
     "signFinder": "Calcola il segno",
     "chineseZodiac": "Oroscopo cinese",
-    "signs": "Segni"
+    "signs": "Segni",
+    "today": "Oggi",
+    "compatibility": "Compatibilità"
   },
   "footer": {
     "about": "Chi siamo",
@@ -218,7 +220,10 @@
     "signsCard": "Tutti e dodici i segni, ordinati per elemento e qualità.",
     "signFinderCard": "Il tuo segno solare dalla data di nascita, preciso anche nei giorni di cuspide.",
     "chineseCard": "Il tuo animale, elemento e yin/yang, in base alla data reale del Capodanno cinese.",
-    "elementsHeading": "I quattro elementi"
+    "elementsHeading": "I quattro elementi",
+    "todayCard": "Dove sono oggi la Luna e i pianeti, e in quale casa cadono per il tuo segno.",
+    "compatCard": "Come si combinano due segni: aspetto, elementi e qualità.",
+    "todayLink": "Il cielo di oggi per il tuo segno"
   },
   "signFinder": {
     "title": "Che segno zodiacale sono? Calcolo segno zodiacale",
@@ -392,6 +397,242 @@
     "relationsNote": "I segni opposti si fronteggiano sulla ruota. Tradizionalmente fuoco e aria sono considerati complementari, così come terra e acqua.",
     "prev": "Segno precedente",
     "next": "Segno successivo",
-    "checkCta": "Sei nato vicino all'inizio o alla fine di queste date? Verifica il tuo segno esatto"
+    "checkCta": "Sei nato vicino all'inizio o alla fine di queste date? Verifica il tuo segno esatto",
+    "todayLink": "Il cielo di oggi: {sign}",
+    "compatH": "{sign}: guide di coppia"
+  },
+  "today": {
+    "title": "Il cielo di oggi per il tuo segno: Luna, pianeti e retrogradi",
+    "description": "Dove si trovano oggi la Luna e i pianeti, quali sono retrogradi e in quale casa cadono per il tuo segno. Calcolato nel tuo fuso orario, con le prossime fasi lunari ed eclissi.",
+    "h1": "Il cielo di oggi",
+    "intro": "Dove sono oggi la Luna e i pianeti, e dove cadono per il tuo segno. Scegli un altro giorno per guardare avanti o indietro.",
+    "dateLabel": "Giorno",
+    "prev": "Giorno precedente",
+    "next": "Giorno successivo",
+    "now": "Oggi",
+    "rangeError": "Scegli un giorno tra il 2020 e il 2040.",
+    "timesNote": "Orari nel tuo fuso orario ({tz}).",
+    "yourSign": "Il tuo segno",
+    "chooseSign": "Scegli il tuo segno per vedere dove cadono per te la Luna e i pianeti di oggi.",
+    "forSign": "{sign} in questo giorno",
+    "houses": [
+      "1ª casa solare",
+      "2ª casa solare",
+      "3ª casa solare",
+      "4ª casa solare",
+      "5ª casa solare",
+      "6ª casa solare",
+      "7ª casa solare",
+      "8ª casa solare",
+      "9ª casa solare",
+      "10ª casa solare",
+      "11ª casa solare",
+      "12ª casa solare"
+    ],
+    "houseThemes": [
+      "te stesso, il corpo e i nuovi inizi",
+      "denaro, beni e ciò a cui dai valore",
+      "conversazioni, fratelli, vicini e brevi viaggi",
+      "casa, famiglia e radici",
+      "creatività, amore, svago e figli",
+      "lavoro quotidiano, abitudini e salute",
+      "partner e rapporti a due",
+      "denaro condiviso, intimità e trasformazione",
+      "viaggi, studi e convinzioni",
+      "carriera, reputazione e obiettivi",
+      "amici, gruppi e speranze",
+      "riposo, solitudine e ciò che è nascosto"
+    ],
+    "moonHouse": "La Luna è in {moonSign}, nella tua {house}: {theme}.",
+    "moonInYourSign": "La Luna è nel tuo segno e ne esce il {when}.",
+    "moonNextYourSign": "Rientrerà nel tuo segno il {when}.",
+    "aspectLine": "{moonSign} e {sign}: {aspect}, {note}.",
+    "planetsHere": "Nel tuo segno anche: {list}.",
+    "planetsOpposite": "Nel segno opposto, {sign}: {list}.",
+    "rulerLine": "Il tuo pianeta governatore, {ruler}, è in {rulerSign}, nella tua {house}.",
+    "rulerRetro": "{ruler} è in moto retrogrado fino al {when}.",
+    "moonH": "La Luna",
+    "lit": "{phase}, illuminata al {pct}%",
+    "nextFull": "Luna piena in {sign}: {when}",
+    "nextNew": "Luna nuova in {sign}: {when}",
+    "planetsH": "I pianeti in questo giorno",
+    "colPlanet": "Pianeta",
+    "colSign": "Segno",
+    "colMotion": "Moto",
+    "colNext": "Prossimo cambio",
+    "direct": "Diretto",
+    "retrograde": "Retrogrado",
+    "entersOn": "Entra in {sign} il {when}",
+    "turnsRetro": "Inizia il moto retrogrado il {when}",
+    "turnsDirect": "Riprende il moto diretto il {when}",
+    "eventsH": "In questo giorno",
+    "noEvents": "Nessun cambio di segno, stazione o fase lunare in questo giorno.",
+    "upcomingH": "Prossimamente",
+    "ev": {
+      "ingress": "{body} entra in {sign}",
+      "retro": "{body} inizia il moto retrogrado in {sign}",
+      "direct": "{body} riprende il moto diretto in {sign}",
+      "phase0": "Luna nuova in {sign}",
+      "phase1": "Primo quarto in {sign}",
+      "phase2": "Luna piena in {sign}",
+      "phase3": "Ultimo quarto in {sign}",
+      "eclipse": "{kind} in {sign}"
+    },
+    "eclipseKinds": {
+      "lunarPenumbral": "Eclissi lunare di penombra",
+      "lunarPartial": "Eclissi lunare parziale",
+      "lunarTotal": "Eclissi lunare totale",
+      "solarPartial": "Eclissi solare parziale",
+      "solarAnnular": "Eclissi solare anulare",
+      "solarTotal": "Eclissi solare totale",
+      "solarHybrid": "Eclissi solare ibrida"
+    },
+    "dateTime": "{date} alle {time}",
+    "aspects": {
+      "semisextile": "semisestile",
+      "sextile": "sestile",
+      "square": "quadratura",
+      "trine": "trigono",
+      "quincunx": "quinconce",
+      "opposition": "opposizione",
+      "conjunction": "stesso segno"
+    },
+    "aspectNotes": {
+      "conjunction": "per tradizione accentua i temi del segno",
+      "semisextile": "segni vicini con poco in comune",
+      "sextile": "per tradizione facile e collaborativo",
+      "square": "per tradizione teso, richiede impegno",
+      "trine": "per tradizione armonioso e scorrevole",
+      "quincunx": "per tradizione scomodo, richiede aggiustamenti",
+      "opposition": "per tradizione una tensione tra due poli, che chiede equilibrio"
+    },
+    "explain1h": "Come leggere questa pagina",
+    "explain1": "Questa pagina non scrive previsioni. Mostra il cielo: in quale segno si trova ogni pianeta, quali pianeti sembrano muoversi all'indietro e quando la situazione cambia. L'astrologia dei segni solari legge poi il cielo attraverso le case solari: il tuo segno è la 1ª casa, il segno successivo la 2ª e così via lungo la ruota. Un pianeta che attraversa una casa è tradizionalmente legato ai temi di quella casa. Gli oroscopi del giorno più diffusi sono costruiti allo stesso modo.",
+    "explain2h": "Che cosa significa retrogrado",
+    "explain2": "Visto dalla Terra, ogni pianeta tranne il Sole e la Luna a volte sembra fermarsi e tornare indietro rispetto alle stelle per un certo periodo. È un'illusione: succede quando la Terra sorpassa un pianeta più lento, o quando un pianeta interno più veloce sorpassa la Terra. Mercurio lo fa tre o quattro volte l'anno per circa tre settimane. L'astrologia interpreta tradizionalmente i temi di un pianeta retrogrado come rallentati o rivolti verso l'interno.",
+    "explain3h": "Perché la Luna cambia così in fretta",
+    "explain3": "La Luna percorre lo zodiaco in circa 27 giorni e un terzo, quindi cambia segno ogni due giorni o due giorni e mezzo. Per questo l'astrologia la usa per l'umore di tutti i giorni, mentre i lenti pianeti esterni descrivono periodi più lunghi.",
+    "explain4h": "Come calcoliamo",
+    "explain4": "Ogni cambio di segno, stazione, fase lunare ed eclissi dal 2020 al 2040 è calcolato in anticipo con la libreria astronomy-engine, nello zodiaco tropicale. Gli orari di Sole, Luna, Mercurio, Venere e Marte sono precisi a pochi minuti; per i pianeti esterni, più lenti, indichiamo solo la data, perché una minima differenza di posizione sposta i loro cambi di segno di un'ora o più.",
+    "faq": [
+      {
+        "q": "È un oroscopo del giorno?",
+        "a": "È ciò su cui si basa un oroscopo del giorno: le posizioni reali della Luna e dei pianeti in quel giorno e le case in cui cadono per il tuo segno. Mostriamo le posizioni e il significato tradizionale di ogni casa, senza inventare previsioni."
+      },
+      {
+        "q": "Mercurio è retrogrado adesso?",
+        "a": "Guarda la tabella dei pianeti: nella colonna Moto compare Retrogrado quando lo è, insieme alla data in cui riprende il moto diretto. Mercurio è retrogrado per circa tre settimane, tre o quattro volte l'anno."
+      },
+      {
+        "q": "In quale fuso orario sono gli orari?",
+        "a": "Nel fuso orario del tuo dispositivo. Il giorno scelto va da mezzanotte a mezzanotte in quel fuso."
+      },
+      {
+        "q": "Devo guardare il segno solare o l'ascendente?",
+        "a": "Si usano entrambi. L'astrologia dei segni solari conta le case dal segno solare. Se conosci il tuo ascendente, gli astrologi di solito contano da quello: basta scegliere l'ascendente qui sopra."
+      }
+    ],
+    "dayHeading": "{weekday} {date}"
+  },
+  "compat": {
+    "title": "Compatibilità tra segni zodiacali: come si combinano due segni",
+    "description": "Confronta due segni zodiacali: l'aspetto tra loro, gli elementi e le qualità, e che cosa dice l'astrologia tradizionale della coppia. Nessuna percentuale inventata.",
+    "h1": "Compatibilità tra segni",
+    "intro": "Scegli due segni per vedere come l'astrologia tradizionale descrive la coppia: l'angolo tra loro sulla ruota, i loro elementi e le loro qualità.",
+    "signA": "Primo segno",
+    "signB": "Secondo segno",
+    "submit": "Confronta",
+    "resultHeading": "{a} e {b}",
+    "aspectLabel": "Aspetto",
+    "elementsLabel": "Elementi",
+    "modalitiesLabel": "Qualità",
+    "polarityLabel": "Polarità",
+    "distances": [
+      "stesso segno",
+      "1 segno di distanza",
+      "2 segni di distanza",
+      "3 segni di distanza",
+      "4 segni di distanza",
+      "5 segni di distanza",
+      "6 segni di distanza"
+    ],
+    "pairValue": "{a} + {b}",
+    "polarity": {
+      "positive": "entrambi positivi (yang)",
+      "negative": "entrambi negativi (yin)",
+      "mixed": "uno positivo e uno negativo"
+    },
+    "aspectText": {
+      "conjunction": "Due persone dello stesso segno condividono elemento, qualità e pianeta governatore, quindi si riconoscono subito. Per tradizione è un'intesa facile ma con poco equilibrio: la coppia raddoppia sia i punti di forza del segno sia i suoi punti ciechi.",
+      "semisextile": "I segni vicini distano un solo passo sulla ruota. Non condividono mai elemento né qualità, quindi la tradizione considera la coppia più scollegata che difficile: ognuno ha ciò che manca all'altro, ma serve curiosità per accorgersene.",
+      "sextile": "I segni a due passi di distanza condividono la polarità: entrambi estroversi (fuoco e aria) o entrambi ricettivi (terra e acqua). I loro elementi si completano, perciò la tradizione legge il sestile come amichevole e collaborativo: una coppia facile, che cresce con l'impegno.",
+      "square": "I segni a tre passi di distanza condividono la qualità (entrambi cardinali, fissi o mobili), ma hanno elementi che si mescolano a fatica. Per tradizione la quadratura è l'aspetto più teso e dinamico: due persone che spingono con la stessa forza in direzioni diverse, con attriti ma anche tanta energia.",
+      "trine": "I segni a quattro passi di distanza condividono l'elemento. Per tradizione il trigono è l'aspetto più armonioso: i due capiscono le motivazioni l'uno dell'altro senza bisogno di spiegazioni. Il rischio è la comodità: una coppia facile può diventare pigra.",
+      "quincunx": "I segni a cinque passi di distanza non condividono né elemento, né qualità, né polarità. La tradizione definisce la coppia scomoda: i due ragionano su lunghezze d'onda diverse e per farla funzionare servono continui piccoli aggiustamenti da entrambe le parti.",
+      "opposition": "I segni opposti si guardano da un lato all'altro della ruota. Condividono qualità e polarità, e i loro elementi si completano (fuoco con aria, terra con acqua). Per tradizione c'è attrazione e tensione insieme: ognuno ha ciò che manca all'altro, e la sfida è l'equilibrio, non la competizione."
+    },
+    "elementText": {
+      "fire-fire": "Due segni di fuoco portano energia, entusiasmo e un amore comune per l'azione. La vita insieme è vivace; il rischio è che nessuno rallenti, e le liti si accendono in fretta quanto si spengono.",
+      "fire-earth": "Il fuoco vuole muoversi subito, la terra vuole prima essere sicura. La terra può dare forma concreta alle idee del fuoco e il fuoco può scuotere la terra dalla routine, ma la differenza di ritmo richiede pazienza da entrambe le parti.",
+      "fire-air": "L'aria alimenta il fuoco: per tradizione sono gli elementi estroversi più complementari. Idee ed entusiasmo rimbalzano tra loro e raramente si annoiano, anche se nessuno dei due è per natura quello che porta a termine le cose.",
+      "fire-water": "Il fuoco è diretto e rivolto all'esterno, l'acqua sensibile e rivolta all'interno. L'attrazione può essere forte, ma il fuoco può ferire l'acqua senza accorgersene e l'acqua può spegnere lo slancio del fuoco. Funziona quando entrambi prendono sul serio sentimenti e libertà.",
+      "earth-earth": "Due segni di terra condividono valori pratici, lealtà e il gusto per la stabilità. La coppia costruisce cose che durano; il rischio è adagiarsi nella routine e dimenticare di sorprendersi.",
+      "earth-air": "La terra si occupa di fatti e cose concrete, l'aria di idee e parole. L'aria può allargare gli orizzonti della terra e la terra può trasformare in risultati i progetti dell'aria, ma ciascuno può trovare l'altro troppo testardo o troppo distaccato.",
+      "earth-water": "L'acqua nutre la terra: per tradizione sono gli elementi ricettivi più complementari. L'acqua porta sentimento e intuito, la terra sicurezza e cura delle cose pratiche, ed entrambe danno valore alla lealtà.",
+      "air-air": "Due segni d'aria si incontrano nella conversazione, nelle idee e nella vita sociale. Si lasciano spazio e raramente restano senza argomenti, anche se possono evitare i temi emotivi più pesanti.",
+      "air-water": "L'aria pensa i sentimenti, l'acqua li vive. L'aria può aiutare l'acqua a dare un nome alle emozioni e l'acqua può dare profondità all'aria, ma l'acqua può trovare l'aria fredda e l'aria può faticare a seguire gli stati d'animo dell'acqua.",
+      "water-water": "Due segni d'acqua capiscono gli stati d'animo l'uno dell'altro quasi senza parole. Il legame è intenso e premuroso; il rischio è che entrambi assorbano le preoccupazioni dell'altro, senza nessuno che mantenga la calma."
+    },
+    "modalityText": {
+      "cardinal-cardinal": "Entrambi sono segni cardinali, iniziatori a cui piace prendere l'iniziativa. L'energia è alta, ma devono mettersi d'accordo su chi decide cosa.",
+      "cardinal-fixed": "Un segno cardinale avvia le cose e un segno fisso le porta avanti. Insieme costruiscono bene, purché il cardinale non spinga troppo e il fisso non si rifiuti di muoversi.",
+      "cardinal-mutable": "Un segno cardinale indica la direzione e un segno mobile si adatta. Di solito è una divisione dei ruoli semplice, purché anche il partner mobile abbia voce in capitolo.",
+      "fixed-fixed": "Entrambi sono segni fissi: leali, tenaci e difficili da smuovere. Il rapporto è stabile, ma i disaccordi possono trasformarsi in lunghi bracci di ferro.",
+      "fixed-mutable": "Un segno fisso porta costanza, un segno mobile flessibilità. Il partner fisso offre sicurezza, quello mobile evita che le cose diventino stantie.",
+      "mutable-mutable": "Entrambi sono segni mobili: flessibili, curiosi e mutevoli. Si adattano facilmente l'uno all'altro, ma senza qualcuno che li fissi i progetti possono restare progetti."
+    },
+    "fullPage": "Leggi la guida completa su {a} e {b}",
+    "noScore": "Qui non trovi percentuali. L'astrologia descrive come si combinano due segni, non un numero: i punteggi che vedi altrove sono inventati dai siti che li mostrano.",
+    "aspectsH": "I sette modi in cui due segni si combinano",
+    "colAspect": "Aspetto",
+    "colApart": "Distanza",
+    "colReading": "Lettura tradizionale",
+    "colExample": "Esempio",
+    "pairsH": "Guide di coppia",
+    "pairsNote": "Stiamo scrivendo una guida dettagliata per ogni coppia di segni. Pronte finora:",
+    "faq": [
+      {
+        "q": "Quali sono i segni zodiacali più compatibili?",
+        "a": "Per tradizione, i segni dello stesso elemento (trigono) e quelli di elementi complementari (sestile e opposizione: fuoco con aria, terra con acqua) sono considerati le coppie più facili, mentre quadrature e quinconce sono considerate più difficili. La tradizione dice però anche che gli aspetti difficili fanno crescere, e il segno solare è solo una parte del tema natale."
+      },
+      {
+        "q": "I segni opposti sono compatibili?",
+        "a": "I segni opposti condividono la qualità e hanno elementi complementari, quindi l'astrologia vede una forte attrazione con una tensione incorporata. Spesso funzionano bene perché ognuno porta ciò che manca all'altro."
+      },
+      {
+        "q": "La compatibilità dipende solo dal segno solare?",
+        "a": "No. Gli astrologi che confrontano due temi natali (sinastria) guardano anche Luna, Venere, Marte e ascendente. La compatibilità tra segni solari è il livello più semplice e generale."
+      },
+      {
+        "q": "Perché non c'è una percentuale di compatibilità?",
+        "a": "Perché l'astrologia non ne prevede una. La descrizione tradizionale è qualitativa: quale aspetto formano i due segni e come si combinano elementi e qualità. Le percentuali che si trovano altrove sono inventate dai siti che le mostrano."
+      },
+      {
+        "q": "Stare con una persona dello stesso segno è una buona idea?",
+        "a": "L'astrologia lo descrive come un riconoscersi facile ma con poco equilibrio: si condividono punti di forza e punti ciechi. Che sia un bene dipende dalle persone, non dal segno."
+      }
+    ]
+  },
+  "pairPage": {
+    "title": "Compatibilità {a} e {b}: amore, amicizia e lavoro",
+    "description": "{a} e {b}: {aspect}, {elements}. Che cosa li attrae, dove si scontrano e come funziona la coppia in amore, in amicizia e al lavoro.",
+    "worksH": "Cosa funziona",
+    "frictionH": "Dove nascono le difficoltà",
+    "loveH": "In amore",
+    "togetherH": "In amicizia e al lavoro",
+    "astroH": "L'astrologia della coppia",
+    "rulersLabel": "Pianeti governatori",
+    "otherPairs": "Altre guide di coppia",
+    "toolCta": "Confronta altri due segni"
   }
 }

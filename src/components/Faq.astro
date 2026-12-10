@@ -1,6 +1,11 @@
 ---
 interface Props { heading: string; items: { q: string; a: string }[] }
 const { heading, items } = Astro.props;
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: items.map((i) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })),
+};
 ---
 <section class="faq">
   <h2>{heading}</h2>
@@ -11,3 +16,4 @@ const { heading, items } = Astro.props;
     </details>
   ))}
 </section>
+<script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />

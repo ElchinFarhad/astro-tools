@@ -1,0 +1,47 @@
+{
+  "aries-libra": {
+    "intro": "Ariete e Bilancia si trovano esattamente uno di fronte all'altra sulla ruota dello zodiaco, agli equinozi di primavera e d'autunno. L'Ariete è un segno di fuoco governato da Marte, la Bilancia un segno d'aria governato da Venere. L'astrologia legge da sempre questa coppia come la classica attrazione degli opposti: chi parte da solo e chi cerca un compagno, il guerriero e il diplomatico. Entrambi sono segni cardinali, quindi a entrambi piace mettere le cose in moto, ma in modi molto diversi.",
+    "works": [
+      "L'Ariete porta decisione dove la Bilancia esita, e la Bilancia porta tatto dove l'Ariete va dritto alla carica.",
+      "Fuoco e aria si alimentano a vicenda: le conversazioni sono vivaci e i progetti prendono forma.",
+      "Marte e Venere, amanti nel mito greco e romano, governano i due segni: un simbolo che gli astrologi citano spesso."
+    ],
+    "friction": [
+      "L'Ariete può trovare lento il bisogno della Bilancia di soppesare ogni opzione; la Bilancia può trovare l'Ariete brusco o egocentrico.",
+      "L'Ariete vuole vincere una discussione, la Bilancia vuole evitarla, così i problemi possono restare non detti.",
+      "Sono entrambi cardinali: ognuno si aspetta di guidare, solo in campi diversi."
+    ],
+    "love": "In amore la tradizione vede una forte attrazione: la Bilancia è conquistata dalla schiettezza dell'Ariete, l'Ariete dalla grazia della Bilancia. La coppia dura quando l'Ariete impara a chiedere prima di decidere per tutti e due, e la Bilancia impara a dire ciò che vuole invece di limitarsi a mantenere la pace.",
+    "together": "Da amici o colleghi, l'Ariete avvia e la Bilancia negozia. È una squadra efficace per tutto ciò che richiede sia iniziativa sia capacità di trattare con le persone, a patto di condividere i meriti."
+  },
+  "taurus-cancer": {
+    "intro": "Toro e Cancro distano due segni, un sestile, ed entrambi appartengono agli elementi ricettivi: il Toro è terra, governato da Venere, il Cancro è acqua, governato dalla Luna. L'astrologia li descrive come una delle coppie più casalinghe dello zodiaco. Entrambi danno valore a sicurezza, comodità e lealtà, ed entrambi sono più felici con una base stabile a cui tornare.",
+    "works": [
+      "Terra e acqua si completano: il Toro offre stabilità, il Cancro calore affettivo.",
+      "A entrambi piacciono la vita domestica, la buona tavola e i rituali familiari, quindi la quotidianità si incastra facilmente.",
+      "Entrambi sono leali e non rinunciano facilmente alle persone che amano."
+    ],
+    "friction": [
+      "Il Toro può sembrare impassibile quando l'umore del Cancro cambia, e il Cancro può sembrare troppo sensibile al Toro.",
+      "Nessuno dei due ama i cambiamenti, così la coppia rischia di bloccarsi invece di adattarsi.",
+      "Entrambi possono essere possessivi: il Toro con le cose e le abitudini, il Cancro con le persone."
+    ],
+    "love": "In amore la tradizione vede un legame che cresce lentamente e dura. Il Toro rassicura il Cancro semplicemente con la sua costanza, e il Cancro dà al Toro la tenerezza che raramente chiede. Il compito principale è parlare quando qualcosa fa male invece di chiudersi: il Cancro nel suo guscio, il Toro nel silenzio.",
+    "together": "Da amici o colleghi sono affidabili e di supporto, una buona coppia per tutto ciò che richiede cura e pazienza, anche se può servire qualcun altro che spinga verso il cambiamento."
+  },
+  "leo-scorpio": {
+    "intro": "Leone e Scorpione distano tre segni, una quadratura, ed entrambi sono segni fissi: il Leone è fuoco, governato dal Sole; lo Scorpione è acqua, governato tradizionalmente da Marte e nell'astrologia moderna anche da Plutone. L'astrologia descrive questa coppia come una delle più intense dello zodiaco. Entrambi sono orgogliosi, leali e determinati, e nessuno dei due cede facilmente.",
+    "works": [
+      "Entrambi sono lealissimi: una volta che si legano, nessuno dei due se ne va facilmente.",
+      "Il calore e l'apertura del Leone possono far uscire allo scoperto lo Scorpione, e la profondità dello Scorpione può affascinare il Leone.",
+      "Da segni fissi, sono entrambi tenaci: gli obiettivi comuni vengono portati a termine."
+    ],
+    "friction": [
+      "Il Leone vive alla luce del sole e cerca apprezzamento; lo Scorpione è riservato e vuole fiducia prima di mostrare qualcosa.",
+      "Due segni fissi sono due persone che odiano fare un passo indietro, così le discussioni possono diventare lotte di potere.",
+      "Orgoglio e gelosia sono i punti deboli tradizionali dei due segni, e questa coppia può risvegliarli entrambi."
+    ],
+    "love": "In amore la tradizione vede una forte attrazione e prove impegnative. Il Leone ha bisogno di essere ammirato apertamente, lo Scorpione di potersi fidare completamente. Funziona quando il Leone rispetta il bisogno di riservatezza dello Scorpione e lo Scorpione mostra al Leone il calore che il Leone dà così facilmente a tutti gli altri.",
+    "together": "Da amici o colleghi sono una squadra formidabile quando condividono un obiettivo, e rivali testardi quando non succede. Ruoli chiari aiutano."
+  }
+}

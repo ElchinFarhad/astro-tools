@@ -36,6 +36,9 @@ function compare(ref: Json, other: Json, path: string, errors: string[]) {
 /** Long-form content files every locale must provide (src/content/<locale>/<name>.md). */
 export const CONTENT_FILES = ['about', 'contact', 'privacy', 'cookies', 'disclaimer'];
 
+/** Structured content every locale must provide with the same keys as English. */
+export const JSON_CONTENT_FILES = ['signs.json', 'pairs.json'];
+
 export function checkI18n(root: URL, locales: readonly string[], ref = 'en'): string[] {
   const load = (l: string) => JSON.parse(readFileSync(new URL(`src/i18n/${l}.json`, root), 'utf8')) as Json;
   const errors: string[] = [];
@@ -43,10 +46,12 @@ export function checkI18n(root: URL, locales: readonly string[], ref = 'en'): st
   for (const l of locales) {
     if (!existsSync(new URL(`src/i18n/${l}.json`, root))) { errors.push(`${l}.json: missing file`); continue; }
     if (l !== ref) compare(base, load(l), l, errors);
-    const signsRef = JSON.parse(readFileSync(new URL(`src/content/${ref}/signs.json`, root), 'utf8')) as Json;
-    const signsPath = new URL(`src/content/${l}/signs.json`, root);
-    if (!existsSync(signsPath)) errors.push(`src/content/${l}/signs.json: missing`);
-    else if (l !== ref) compare(signsRef, JSON.parse(readFileSync(signsPath, 'utf8')) as Json, `${l}/signs.json`, errors);
+    for (const f of JSON_CONTENT_FILES) {
+      const refJson = JSON.parse(readFileSync(new URL(`src/content/${ref}/${f}`, root), 'utf8')) as Json;
+      const p = new URL(`src/content/${l}/${f}`, root);
+      if (!existsSync(p)) errors.push(`src/content/${l}/${f}: missing`);
+      else if (l !== ref) compare(refJson, JSON.parse(readFileSync(p, 'utf8')) as Json, `${l}/${f}`, errors);
+    }
     for (const f of CONTENT_FILES) {
       const p = new URL(`src/content/${l}/${f}.md`, root);
       if (!existsSync(p)) errors.push(`src/content/${l}/${f}.md: missing`);

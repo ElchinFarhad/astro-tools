@@ -1,7 +1,9 @@
 import { expect, it } from 'vitest';
 import { checkI18n } from '../src/i18n/check';
 import { LOCALES } from '../src/i18n/locales';
-import { ROUTES } from '../src/i18n/routes';
+import { readFileSync } from 'node:fs';
+import { PAIRS, ROUTES } from '../src/i18n/routes';
+import { SIGNS } from '../src/lib/zodiac';
 
 it('every locale has every translation key and content file', () => {
   expect(checkI18n(new URL('../', import.meta.url), LOCALES)).toEqual([]);
@@ -13,4 +15,10 @@ it('every route has a unique slug per locale', () => {
     expect(new Set(slugs).size).toBe(slugs.length);
     for (const s of slugs) expect(s).toMatch(/^[a-z0-9-]*(\/[a-z0-9-]+)?$/);
   }
+});
+
+it('every pair page has a written guide, and every guide has a page', () => {
+  const en = JSON.parse(readFileSync(new URL('../src/content/en/pairs.json', import.meta.url), 'utf8'));
+  expect(Object.keys(en).sort()).toEqual(PAIRS.map(([a, b]) => `${a}-${b}`).sort());
+  for (const [a, b] of PAIRS) expect(SIGNS.indexOf(a)).toBeLessThan(SIGNS.indexOf(b));
 });

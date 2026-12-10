@@ -21,6 +21,10 @@ export const dayMonth = (locale: Locale, m: number, d: number) =>
 export const monthNames = (locale: Locale) =>
   Array.from({ length: 12 }, (_, i) => dayMonth(locale, i + 1, 15).replace(/^15\s*/, ''));
 
+/** Weekday names, Monday first (index = (getDay() + 6) % 7), computed at build time for the same reason. */
+export const weekdayNames = (locale: Locale) =>
+  Array.from({ length: 7 }, (_, i) => f(locale, { weekday: 'long' }).format(Date.UTC(2024, 0, 1 + i)));
+
 /** "27 January 1990" / "27 gennaio 1990" / "27 Ocak 1990" */
 export const fullDate = (locale: Locale, y: number, m: number, d: number) => {
   const dt = new Date(Date.UTC(2000, m - 1, d));
