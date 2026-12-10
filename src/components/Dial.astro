@@ -48,14 +48,14 @@ const [sunX, sunY] = pt(R_TRACK, 0);
   <svg viewBox="-200 -200 400 400" role="group" aria-label={t.home.wheelLabel}>
     <defs>
       <radialGradient id="dial-sky" cx="0" cy="0" r="1">
-        <stop offset="0" stop-color="#26306a" />
-        <stop offset="1" stop-color="#151b40" />
+        <stop offset="0" stop-color="#33246b" />
+        <stop offset="1" stop-color="#11153a" />
       </radialGradient>
       {sectors.map((s) => <path id={`arc-${s.sign}`} d={s.arc} fill="none" />)}
     </defs>
     <circle r={R_IN} fill="url(#dial-sky)" />
     <g class="dial-stars" aria-hidden="true">
-      {stars.map((s) => <circle cx={s.x} cy={s.y} r={s.s} fill="#e9ecff" opacity={s.o} />)}
+      {stars.map((s) => <circle cx={s.x} cy={s.y} r={s.s} fill="#f6f1e6" opacity={s.o} />)}
     </g>
     <path class="dial-ticks" d={ticks.join('')} aria-hidden="true" />
     {sectors.map((s) => (

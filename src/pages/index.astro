@@ -4,6 +4,7 @@
  * redirects by Accept-Language, so this is only a fallback language picker.
  */
 import '../styles/global.css';
+import Logo from '../components/Logo.astro';
 import { site, isIndexable, origin } from '../config/site';
 import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
 ---
@@ -12,7 +13,7 @@ import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{site.name}</title>
+    <title>{site.name}: {dict('en').brand.tagline}</title>
     <meta name="description" content={dict('en').home.description} />
     {!isIndexable && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={origin + '/'} />
@@ -21,13 +22,16 @@ import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </head>
   <body>
-    <main class="wrap">
-      <h1>{site.name}</h1>
-      <ul class="tools">
-        {LOCALES.map((l) => (
-          <li><a href={pathFor('home', l)} hreflang={l} lang={l}><div class="card"><h3>{LOCALE_META[l].name}</h3><p>{dict(l).site.tagline}</p></div></a></li>
-        ))}
-      </ul>
+    <main class="band picker">
+      <div class="wrap">
+        <Logo class="picker-mark" />
+        <h1>{site.name}</h1>
+        <ul class="picker-list">
+          {LOCALES.map((l) => (
+            <li lang={LOCALE_META[l].htmlLang}><a href={pathFor('home', l)} hreflang={l}><strong>{LOCALE_META[l].name}</strong><span>{dict(l).brand.tagline}</span></a></li>
+          ))}
+        </ul>
+      </div>
     </main>
   </body>
 </html>

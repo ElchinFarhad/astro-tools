@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import Logo from '../components/Logo.astro';
 import { site, isIndexable, origin } from '../config/site';
 import { dict, LOCALES, LOCALE_META, alternates, pathFor, isSignRoute, isPairRoute, type Locale, type RouteId } from '../i18n';
 
@@ -39,12 +40,12 @@ const needsExtGlyphs = locale === 'tr' || locale === 'az';
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     {!isIndexable && <meta name="robots" content="noindex, nofollow" />}
-    <link rel="preload" href="/fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin />
-    {needsExtGlyphs && <link rel="preload" href="/fonts/unbounded-ext.woff2" as="font" type="font/woff2" crossorigin />}
+    <link rel="preload" href="/fonts/cormorant-latin.woff2" as="font" type="font/woff2" crossorigin />
+    {needsExtGlyphs && <link rel="preload" href="/fonts/cormorant-ext.woff2" as="font" type="font/woff2" crossorigin />}
     <link rel="canonical" href={canonical} />
     {alts.map((a) => <link rel="alternate" hreflang={LOCALE_META[a.locale].htmlLang} href={origin + a.path} />)}
     <link rel="alternate" hreflang="x-default" href={origin + '/'} />
-    <meta name="theme-color" content="#18204a" />
+    <meta name="theme-color" content="#0f1433" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={site.name} />
@@ -58,13 +59,9 @@ const needsExtGlyphs = locale === 'tr' || locale === 'az';
     <a class="skip" href="#main">{t.nav.skip}</a>
     <header class="site-header">
       <div class="wrap wide">
-        <a class="brand" href={pathFor('home', locale)}>
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="1.6">
-            <circle cx="12" cy="12" r="10" stroke="#b4bbe2" />
-            <circle cx="12" cy="12" r="6" stroke="#b4bbe2" stroke-opacity=".5" />
-            <circle cx="5.2" cy="8" r="2.4" fill="#ffb23f" stroke="none" />
-          </svg>
-          {site.name}
+        <a class="brand" href={pathFor('home', locale)} aria-label={t.brand.homeLink}>
+          <Logo />
+          <span aria-hidden="true">{site.name}</span>
         </a>
         <nav class="langs" aria-label={t.nav.language}>
           {alts.map((a) => (
@@ -84,6 +81,14 @@ const needsExtGlyphs = locale === 'tr' || locale === 'az';
     </main>
     <footer class="site-footer">
       <div class="wrap wide">
+        <div class="footer-brand">
+          <Logo class="footer-mark" />
+          <div>
+            <p class="footer-name">{site.name}</p>
+            <p class="footer-tagline">{t.brand.tagline}</p>
+            <p class="footer-story">{t.brand.story}</p>
+          </div>
+        </div>
         <ul>
           {footerItems.map((f) => <li><a href={pathFor(f.route, locale)}>{f.label}</a></li>)}
         </ul>

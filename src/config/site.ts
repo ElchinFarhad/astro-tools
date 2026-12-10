@@ -2,8 +2,8 @@
  * Site-wide settings. Fill in every TODO before launch (see README → Launch checklist).
  */
 export const site = {
-  /** Brand name shown in the header and page titles. Working name until the domain is chosen. */
-  name: 'AstroTools',
+  /** Brand name shown in the header and page titles. */
+  name: 'UMAY',
   /**
    * Production origin, e.g. 'https://example.com'. While empty, every page is
    * served with noindex and robots.txt disallows crawling, so preview

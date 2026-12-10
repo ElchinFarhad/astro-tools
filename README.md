@@ -1,6 +1,6 @@
-# AstroTools
+# UMAY
 
-Multilingual (en / it / tr / az) astrology calculators and sign pages. Static Astro site on Cloudflare Workers static assets, all calculations client-side, no backend.
+*Discover Your Cosmic Story.* Multilingual (en / it / tr / az) astrology calculators and sign pages, named after Umay, the mother goddess of old Turkic belief. Static Astro site on Cloudflare Workers static assets, all calculations client-side, no backend.
 
 > Phase 2 of 4: Phase 1 tools, the redesign (zodiac-wheel home page, 12 sign pages per language, Azerbaijani), the daily sky page, the compatibility tool and the first 3 pair guides per language. Full launch checklist, ads and the city dataset are documented in Phase 4.
 
@@ -35,7 +35,10 @@ Only `/` runs the Worker (`worker/index.ts`, Accept-Language → 302 to `/it/`, 
 | `src/i18n/` | `en.json` / `it.json` / `tr.json` / `az.json` UI strings, `routes.ts` (localized slugs), `locales.ts` |
 | `src/content/<lang>/` | Long-form pages (about, contact, privacy, cookies, disclaimer), Markdown with `{{placeholders}}`; `signs.json` holds the text of the 12 sign pages, `pairs.json` the written pair guides |
 | `src/components/` | `Dial.astro` (the home-page zodiac wheel, pure SVG), `Glyph.astro` (sign symbols as SVG paths: Android renders the Unicode symbols as emoji) |
-| `public/fonts/` | Unbounded (SIL OFL), subset to Latin + Turkish/Azerbaijani letters by `scripts/subset-font.sh`, display headings only |
+| `public/fonts/` | Cormorant Garamond (SIL OFL), subset to Latin + Turkish/Azerbaijani letters by `scripts/subset-font.sh`, display headings only; body text uses the system font |
+| `src/components/Logo.astro`, `public/favicon.svg` | The UMAY mark: a cradle moon holding an eight-pointed star |
+| `public/stars.svg`, `public/constellation.svg` | Star-field tile and Big Dipper ornament for the night bands |
+| Brand colours | `--navy` #0F1433, `--purple` #6A4FC0, `--gold` #D9C08E, `--ivory` #F8F4EA at the top of `src/styles/global.css`; element colours (fire, earth, air, water) carry meaning and stay separate |
 | `src/lib/` | Pure calculation code (no DOM): sun sign, Chinese zodiac, time zones. Fully unit-tested. |
 | `src/client/` | Small browser scripts for the tool pages |
 | `src/views/`, `src/layouts/` | Page templates |

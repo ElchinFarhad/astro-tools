@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import Logo from '../components/Logo.astro';
 import { site } from '../config/site';
 import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
 ---
@@ -14,6 +15,7 @@ import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
   </head>
   <body>
     <main class="wrap">
+      <p class="brand-404"><Logo /> {site.name}</p>
       {LOCALES.map((l) => (
         <section lang={LOCALE_META[l].htmlLang}>
           <h2>{dict(l).notFound.title}</h2>
