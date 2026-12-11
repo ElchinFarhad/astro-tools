@@ -20,6 +20,10 @@ interface Data {
   moon: Record<MoonPhase, string>;
   planets: Record<Planet, string>;
   signs: Record<Sign, SignInfo>;
+  moonTones: Record<Sign, string>;
+  phaseNotes: Record<MoonPhase, string>;
+  planetRoles: Record<Exclude<Body, 'moon'>, string>;
+  retroNotes: Record<Exclude<Body, 'sun' | 'moon'>, string>;
 }
 
 const DAY = 86400000;
@@ -93,12 +97,15 @@ export function initToday() {
 
   function renderForSign(tl: Timeline, at: number) {
     const box = $('td-for');
-    if (!sign) { box.innerHTML = `<p class="muted">${esc(s.chooseSign)}</p>`; return; }
+    const pf = $('td-pf');
+    if (!sign) { box.innerHTML = `<p class="muted">${esc(s.chooseSign)}</p>`; pf.hidden = true; return; }
     const st = stateAt(tl, at);
     const me = sign;
     const moonSign = st.moon.sign;
     const house = solarHouse(me, moonSign);
-    const lines: string[] = [];
+    const lines: string[] = [
+      `<strong>${esc(fill(s.moodLead, { moonSign: data.signs[moonSign].name }))}</strong> ${esc(data.moonTones[moonSign])}`,
+    ];
     if (house === 1) {
       const out = nextEvent(tl, at, (e) => e.type === 'ingress' && e.body === 'moon');
       if (out) lines.push(fillHtml(s.moonInYourSign, { when: esc(when(out.t, true)) }));
@@ -124,8 +131,35 @@ export function initToday() {
         if (d) lines.push(fillHtml(s.rulerRetro, { ruler: esc(data.planets[ruler]), when: esc(when(d.t, FAST_BODIES.includes(ruler))) }));
       }
     }
+    // Where the bodies up to Saturn gather: the solar house holding most of them, if two or more share one.
+    const byHouse = new Map<number, Body[]>();
+    for (const b of BODIES.slice(0, 7)) {
+      const h = solarHouse(me, st[b].sign);
+      byHouse.set(h, [...(byHouse.get(h) ?? []), b]);
+    }
+    const [busy, crowd] = [...byHouse].sort((a, b) => b[1].length - a[1].length || a[0] - b[0])[0];
+    if (crowd.length > 1) {
+      lines.push(fillHtml(s.emphasis, {
+        house: esc(data.houses[busy - 1]), list: list(crowd.map((b) => esc(data.planets[b]))), theme: esc(data.themes[busy - 1]),
+      }));
+    }
+
+    const rows = BODIES.filter((b): b is Exclude<Body, 'moon'> => b !== 'moon').map((b) => {
+      const ps = st[b].sign;
+      const h = solarHouse(me, ps);
+      const retro = b !== 'sun' && st[b].retro
+        ? `<p class="pf-retro">${esc(fill(s.retroNote, { note: data.retroNotes[b] }))}</p>`
+        : '';
+      return `<li class="pf-item${b === data.signs[me].ruler ? ' is-ruler' : ''}">
+        <p class="pf-head"><strong>${esc(data.planets[b])}</strong>${signLink(ps)}</p>
+        <p class="pf-role">${esc(data.planetRoles[b])}</p>
+        <p class="pf-house"><strong>${esc(data.houses[h - 1])}:</strong> ${esc(data.themes[h - 1])}</p>${retro}</li>`;
+    });
+
     box.innerHTML = `<h2>${glyph(me)}${esc(fill(s.forSign, { sign: data.signs[me].name }))}</h2>`
       + lines.map((l) => `<p>${l}</p>`).join('');
+    $('td-pf-list').innerHTML = rows.join('');
+    pf.hidden = false;
   }
 
   function renderMoon(tl: Timeline, at: number) {
@@ -141,6 +175,7 @@ export function initToday() {
         <div><p class="moon-sign">${signLink(st.moon.sign)}</p>
         <p class="muted">${esc(fill(s.lit, { phase: data.moon[m.phase], pct: String(Math.round(m.illumination * 100)) }))}</p></div>
       </div>
+      <p class="phase-note">${esc(data.phaseNotes[m.phase])}</p>
       ${out && out.type === 'ingress' ? `<p>${fillHtml(s.entersOn, { sign: signName(out.sign), when: esc(when(out.t, true)) })}</p>` : ''}
       ${phases.map((p) => `<p>${fillHtml(p.tpl, { sign: signName(p.e.sign), when: esc(when(p.e.t, true)) })}</p>`).join('')}`;
   }

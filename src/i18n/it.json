@@ -608,7 +608,57 @@
         "a": "Si usano entrambi. L'astrologia dei segni solari conta le case dal segno solare. Se conosci il tuo ascendente, gli astrologi di solito contano da quello: basta scegliere l'ascendente qui sopra."
       }
     ],
-    "dayHeading": "{weekday} {date}"
+    "dayHeading": "{weekday} {date}",
+    "moodLead": "Luna in {moonSign}:",
+    "emphasis": "Oggi il cielo è più affollato nella tua {house}, con {list}: {theme}.",
+    "planetsForYouH": "Dove cadono i pianeti per te",
+    "planetsForYouIntro": "Ogni pianeta è tradizionalmente legato a certi temi e colora l'area della vita (la casa solare) che attraversa. I pianeti interni si spostano in pochi giorni o settimane; Giove resta circa un anno e Saturno due anni e mezzo; i pianeti esterni restano per molti anni.",
+    "retroNote": "Moto retrogrado: {note}.",
+    "moonTones": {
+      "aries": "tradizionalmente un umore rapido e impaziente, adatto a cominciare, decidere in fretta e muoversi, meno alla pazienza.",
+      "taurus": "tradizionalmente un umore calmo e costante, adatto al comfort, al buon cibo e ai lavori pratici, meno ai cambi improvvisi.",
+      "gemini": "tradizionalmente un umore curioso e irrequieto, adatto a messaggi, commissioni e a imparare qualcosa di nuovo, meno alla concentrazione lunga.",
+      "cancer": "tradizionalmente un umore tenero e casalingo, adatto alla famiglia, alla cucina e a prendersi cura degli altri, con i ricordi a fior di pelle.",
+      "leo": "tradizionalmente un umore caldo ed espansivo, adatto al gioco, alla creatività e a farsi notare, con un pizzico di orgoglio.",
+      "virgo": "tradizionalmente un umore ordinato e analitico, adatto a liste, routine di salute e piccoli dettagli da sistemare.",
+      "libra": "tradizionalmente un umore socievole e diplomatico, adatto alla coppia, alla bellezza e alla ricerca di equilibrio, a volte lento a decidere.",
+      "scorpio": "tradizionalmente un umore intenso e riservato: le emozioni sono forti, adatto alle conversazioni profonde e ad andare a fondo delle cose.",
+      "sagittarius": "tradizionalmente un umore ottimista e schietto, adatto ai viaggi, allo studio e al quadro generale, meno ai dettagli.",
+      "capricorn": "tradizionalmente un umore serio e organizzato, adatto al lavoro, ai progetti e alle responsabilità, con le emozioni più contenute.",
+      "aquarius": "tradizionalmente un umore distaccato e cordiale, adatto ai gruppi, alle idee nuove e all'indipendenza.",
+      "pisces": "tradizionalmente un umore sognante e sensibile, adatto al riposo, all'arte e all'intuizione, con confini più sfumati del solito."
+    },
+    "phaseNotes": {
+      "newMoon": "Tradizionalmente un momento per fissare intenzioni e cominciare in silenzio.",
+      "waxingCrescent": "Tradizionalmente un momento per muovere i primi passi sui nuovi progetti.",
+      "firstQuarter": "Tradizionalmente un punto di decisione: gli ostacoli chiedono di agire.",
+      "waxingGibbous": "Tradizionalmente un momento per rifinire e aggiustare prima dei risultati.",
+      "fullMoon": "Tradizionalmente un momento di culmine, in cui emozioni e risultati vengono alla luce.",
+      "waningGibbous": "Tradizionalmente un momento per condividere ciò che si è imparato e fare il punto.",
+      "lastQuarter": "Tradizionalmente un momento per lasciar andare, fare ordine e rivalutare.",
+      "waningCrescent": "Tradizionalmente un momento per riposare e chiudere le cose prima del nuovo ciclo."
+    },
+    "planetRoles": {
+      "sun": "identità, energia e scopo",
+      "mercury": "pensiero, parole e messaggi",
+      "venus": "amore, piacere, bellezza e denaro",
+      "mars": "grinta, coraggio e conflitti",
+      "jupiter": "crescita, fortuna e opportunità",
+      "saturn": "doveri, limiti e duro lavoro",
+      "uranus": "cambiamento, sorprese e libertà",
+      "neptune": "sogni, intuizione e confusione",
+      "pluto": "potere, fine e trasformazione"
+    },
+    "retroNotes": {
+      "mercury": "tradizionalmente un momento per ricontrollare messaggi, contratti e viaggi",
+      "venus": "tradizionalmente un momento per riconsiderare relazioni, gusti e spese",
+      "mars": "tradizionalmente la grinta si rivolge all'interno: meglio rivedere i piani che forzare",
+      "jupiter": "tradizionalmente la crescita si rivolge all'interno, più riflessione che espansione",
+      "saturn": "tradizionalmente un momento per rivedere impegni e strutture",
+      "uranus": "tradizionalmente il cambiamento interiore precede quello esteriore",
+      "neptune": "tradizionalmente le illusioni svaniscono e le cose diventano più chiare",
+      "pluto": "tradizionalmente un momento di resa dei conti interiore"
+    }
   },
   "compat": {
     "title": "Compatibilità tra segni zodiacali: come si combinano due segni",

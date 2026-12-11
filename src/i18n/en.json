@@ -608,7 +608,57 @@
         "a": "Both are used. Sun-sign astrology counts the houses from your sun sign. If you know your rising sign (ascendant), astrologers usually count from that instead: just choose your rising sign above."
       }
     ],
-    "dayHeading": "{weekday} {date}"
+    "dayHeading": "{weekday} {date}",
+    "moodLead": "Moon in {moonSign}:",
+    "emphasis": "Today the sky is busiest in your {house}, with {list}: {theme}.",
+    "planetsForYouH": "Where the planets fall for you",
+    "planetsForYouIntro": "Each planet is traditionally linked with certain themes and colours the area of life (solar house) it passes through. The inner planets move on within days or weeks; Jupiter and Saturn stay about a year and two and a half years; the outer planets stay for many years.",
+    "retroNote": "Retrograde: {note}.",
+    "moonTones": {
+      "aries": "traditionally a brisk, impatient mood, good for starting things, quick decisions and physical activity, less so for patience.",
+      "taurus": "traditionally a calm, steady mood, good for comfort, good food and practical tasks, less so for sudden change.",
+      "gemini": "traditionally a curious, restless mood, good for messages, errands and learning something new, less so for long concentration.",
+      "cancer": "traditionally a tender, home-loving mood, good for family, cooking and looking after others, with memories close to the surface.",
+      "leo": "traditionally a warm, expressive mood, good for play, creative work and being seen, with a touch of pride.",
+      "virgo": "traditionally a tidy, analytical mood, good for lists, health routines and fixing small details.",
+      "libra": "traditionally a sociable, diplomatic mood, good for partnership, beauty and finding balance, sometimes slow to decide.",
+      "scorpio": "traditionally an intense, private mood: feelings run strong, good for deep conversations and getting to the bottom of things.",
+      "sagittarius": "traditionally an optimistic, frank mood, good for travel, study and the big picture, less so for details.",
+      "capricorn": "traditionally a serious, organised mood, good for work, plans and responsibilities, with feelings kept in check.",
+      "aquarius": "traditionally a cool, friendly mood, good for groups, new ideas and independence.",
+      "pisces": "traditionally a dreamy, sensitive mood, good for rest, art and intuition, with boundaries more blurred than usual."
+    },
+    "phaseNotes": {
+      "newMoon": "Traditionally a time to set intentions and begin quietly.",
+      "waxingCrescent": "Traditionally a time to take the first steps on new plans.",
+      "firstQuarter": "Traditionally a point of decision: obstacles ask for action.",
+      "waxingGibbous": "Traditionally a time to refine and adjust before results show.",
+      "fullMoon": "Traditionally a time of culmination, when feelings and results come to light.",
+      "waningGibbous": "Traditionally a time to share what you have learned and take stock.",
+      "lastQuarter": "Traditionally a time to let go, clear out and re-evaluate.",
+      "waningCrescent": "Traditionally a time to rest and close things before the next cycle."
+    },
+    "planetRoles": {
+      "sun": "identity, energy and purpose",
+      "mercury": "thinking, talking and messages",
+      "venus": "love, pleasure, beauty and money",
+      "mars": "drive, courage and conflict",
+      "jupiter": "growth, luck and opportunity",
+      "saturn": "duty, limits and hard work",
+      "uranus": "change, surprises and freedom",
+      "neptune": "dreams, intuition and confusion",
+      "pluto": "power, endings and transformation"
+    },
+    "retroNotes": {
+      "mercury": "traditionally a time to double-check messages, contracts and travel plans",
+      "venus": "traditionally a time to reconsider relationships, tastes and spending",
+      "mars": "traditionally drive turns inward: better to revise plans than to push",
+      "jupiter": "traditionally growth turns inward, favouring reflection over expansion",
+      "saturn": "traditionally a time to review commitments and structures",
+      "uranus": "traditionally inner change comes before outer change",
+      "neptune": "traditionally illusions fade and things come into focus",
+      "pluto": "traditionally a time for inner reckoning"
+    }
   },
   "compat": {
     "title": "Zodiac Compatibility: How Any Two Signs Relate",

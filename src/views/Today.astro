@@ -25,8 +25,13 @@ const clientData = {
     rulerLine: s.rulerLine, rulerRetro: s.rulerRetro, lit: s.lit, nextFull: s.nextFull, nextNew: s.nextNew,
     direct: s.direct, retrograde: s.retrograde, entersOn: s.entersOn, turnsRetro: s.turnsRetro,
     turnsDirect: s.turnsDirect, noEvents: s.noEvents, dateTime: s.dateTime, dayHeading: s.dayHeading,
+    moodLead: s.moodLead, emphasis: s.emphasis, retroNote: s.retroNote,
     and: t.common.and, error: t.common.error,
   },
+  moonTones: s.moonTones,
+  phaseNotes: s.phaseNotes,
+  planetRoles: s.planetRoles,
+  retroNotes: s.retroNotes,
   houses: s.houses,
   themes: s.houseThemes,
   ev: s.ev,
@@ -74,6 +79,11 @@ const clientData = {
       <div id="td-moon" class="moon-body"></div>
     </section>
   </div>
+  <section id="td-pf" class="pf-section" aria-labelledby="td-pf-h" hidden>
+    <h2 id="td-pf-h">{s.planetsForYouH}</h2>
+    <p class="small">{s.planetsForYouIntro}</p>
+    <ul id="td-pf-list" class="pf-list"></ul>
+  </section>
   <noscript><p class="small">{t.common.noscript}</p></noscript>
   <p id="td-tz" class="small">&nbsp;</p>
 </section>

@@ -608,7 +608,57 @@
         "a": "İkisi de kullanılır. Güneş burcu astrolojisi evleri güneş burcundan sayar. Yükselen burcunu biliyorsan astrologlar genellikle ondan sayar: yukarıdan yükselen burcunu seçmen yeterli."
       }
     ],
-    "dayHeading": "{date} {weekday}"
+    "dayHeading": "{date} {weekday}",
+    "moodLead": "Ay {moonSign} burcunda:",
+    "emphasis": "Bugün gökyüzünün senin için en kalabalık yeri {house}: {list} orada. Bu evin konuları: {theme}.",
+    "planetsForYouH": "Gezegenler senin için nerede",
+    "planetsForYouIntro": "Her gezegen geleneksel olarak belirli konularla ilişkilendirilir ve içinden geçtiği yaşam alanını (güneş evi) renklendirir. İç gezegenler birkaç gün ya da hafta içinde yer değiştirir; Jüpiter yaklaşık bir yıl, Satürn iki buçuk yıl kalır; dış gezegenler ise uzun yıllar aynı burçta kalır.",
+    "retroNote": "Retro: {note}.",
+    "moonTones": {
+      "aries": "geleneksel olarak hızlı ve sabırsız bir ruh hali; bir şeye başlamak, çabuk karar vermek ve hareket etmek için uygun, sabır için daha az.",
+      "taurus": "geleneksel olarak sakin ve dengeli bir ruh hali; konfor, güzel yemek ve pratik işler için uygun, ani değişiklikler için daha az.",
+      "gemini": "geleneksel olarak meraklı ve kıpır kıpır bir ruh hali; mesajlar, ufak işler ve yeni bir şey öğrenmek için uygun, uzun süreli odak için daha az.",
+      "cancer": "geleneksel olarak şefkatli ve eve dönük bir ruh hali; aile, yemek yapmak ve başkalarına bakmak için uygun, anılar yüzeye yakın.",
+      "leo": "geleneksel olarak sıcak ve dışa dönük bir ruh hali; oyun, yaratıcı işler ve görünür olmak için uygun, biraz da gururlu.",
+      "virgo": "geleneksel olarak düzenli ve analitik bir ruh hali; listeler, sağlık rutinleri ve küçük ayrıntıları düzeltmek için uygun.",
+      "libra": "geleneksel olarak sosyal ve diplomatik bir ruh hali; ortaklık, güzellik ve denge kurmak için uygun, bazen karar vermek zor.",
+      "scorpio": "geleneksel olarak yoğun ve içine kapanık bir ruh hali: duygular güçlü; derin sohbetler ve işin özüne inmek için uygun.",
+      "sagittarius": "geleneksel olarak iyimser ve açık sözlü bir ruh hali; yolculuk, öğrenmek ve büyük resmi görmek için uygun, ayrıntılar için daha az.",
+      "capricorn": "geleneksel olarak ciddi ve düzenli bir ruh hali; iş, planlar ve sorumluluklar için uygun, duygular daha kontrollü.",
+      "aquarius": "geleneksel olarak mesafeli ama dostça bir ruh hali; gruplar, yeni fikirler ve bağımsızlık için uygun.",
+      "pisces": "geleneksel olarak hayalperest ve hassas bir ruh hali; dinlenmek, sanat ve sezgi için uygun, sınırlar her zamankinden bulanık."
+    },
+    "phaseNotes": {
+      "newMoon": "Geleneksel olarak niyet belirlemek ve sessizce başlamak için bir zaman.",
+      "waxingCrescent": "Geleneksel olarak yeni planlarda ilk adımları atmak için bir zaman.",
+      "firstQuarter": "Geleneksel olarak bir karar noktası: engeller harekete geçmeyi ister.",
+      "waxingGibbous": "Geleneksel olarak sonuçlar görünmeden önce düzeltme ve ince ayar zamanı.",
+      "fullMoon": "Geleneksel olarak doruk noktası; duygular ve sonuçlar gün yüzüne çıkar.",
+      "waningGibbous": "Geleneksel olarak öğrendiklerini paylaşmak ve durumu değerlendirmek için bir zaman.",
+      "lastQuarter": "Geleneksel olarak bırakmak, temizlemek ve yeniden değerlendirmek için bir zaman.",
+      "waningCrescent": "Geleneksel olarak yeni döngüden önce dinlenmek ve işleri kapatmak için bir zaman."
+    },
+    "planetRoles": {
+      "sun": "kimlik, enerji ve amaç",
+      "mercury": "düşünce, konuşma ve mesajlar",
+      "venus": "aşk, keyif, güzellik ve para",
+      "mars": "istek, cesaret ve çatışma",
+      "jupiter": "büyüme, şans ve fırsatlar",
+      "saturn": "sorumluluk, sınırlar ve emek",
+      "uranus": "değişim, sürprizler ve özgürlük",
+      "neptune": "hayaller, sezgi ve belirsizlik",
+      "pluto": "güç, sonlar ve dönüşüm"
+    },
+    "retroNotes": {
+      "mercury": "geleneksel olarak mesajları, sözleşmeleri ve yolculuk planlarını iki kez kontrol etme zamanı",
+      "venus": "geleneksel olarak ilişkileri, zevkleri ve harcamaları yeniden düşünme zamanı",
+      "mars": "geleneksel olarak enerji içe döner: zorlamak yerine planları gözden geçirmek daha iyi",
+      "jupiter": "geleneksel olarak büyüme içe döner; genişlemeden çok düşünme zamanı",
+      "saturn": "geleneksel olarak taahhütleri ve yapıları gözden geçirme zamanı",
+      "uranus": "geleneksel olarak iç değişim dış değişimden önce gelir",
+      "neptune": "geleneksel olarak yanılsamalar dağılır ve şeyler netleşir",
+      "pluto": "geleneksel olarak içsel bir hesaplaşma zamanı"
+    }
   },
   "compat": {
     "title": "Burç uyumu: iki burç nasıl anlaşır",

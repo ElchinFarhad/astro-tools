@@ -72,6 +72,26 @@ check('hovering a sign shows it in the wheel centre', (await page.locator('.dial
   && (await page.locator('#peek-name').textContent()) === 'Leo' && ((await page.locator('#peek-dates').textContent()) ?? '').includes('July'));
 await page.mouse.move(0, 0);
 check('leaving the sign restores the Sun readout', (await page.locator('.dial.is-peek').count()) === 0);
+check('clicking a sign shows no browser focus box', await page.locator('.sector[data-sign="leo"]').evaluate((a) => {
+  a.focus(); const cs = getComputedStyle(a); return cs.outlineStyle === 'none' && cs.webkitTapHighlightColor === 'rgba(0, 0, 0, 0)';
+}));
+
+// Desktop hero: the logo never overlaps the headline, in any language
+{
+  const desk = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+  for (const l of ['en', 'it', 'tr', 'az']) {
+    await desk.goto(`${base}/${l}/`);
+    const clear = await desk.evaluate(() => {
+      const a = document.querySelector('img.hero-art').getBoundingClientRect();
+      return [...document.querySelectorAll('.home-head h1 span')].every((s) => {
+        const b = s.getBoundingClientRect();
+        return b.top >= a.bottom || b.left >= a.right || b.right <= a.left;
+      });
+    });
+    check(`home ${l}: hero logo clear of the headline at 1440px`, clear);
+  }
+  await desk.close();
+}
 
 // Today's sky: picking a sign by hash fills the per-sign box, the planets table and the event lists
 await page.goto(base + '/it/cielo-di-oggi/#ariete');
@@ -81,6 +101,10 @@ check('today: per-sign box filled', ((await page.locator('#td-for').textContent(
 check('today: planets table filled', !((await page.locator('#td-planets').textContent()) ?? '').includes('–\n') && (await page.locator('#td-planets a').count()) === 10);
 check('today: upcoming events listed', (await page.locator('#td-upcoming li').count()) > 0);
 check('today: moon card filled', ((await page.locator('#td-moon').textContent()) ?? '').trim().length > 0);
+check('today: day mood from the Moon sign', ((await page.locator('#td-for').textContent()) ?? '').includes('tradizionalmente un umore'));
+check('today: lunar phase note', ((await page.locator('#td-moon .phase-note').textContent()) ?? '').startsWith('Tradizionalmente'));
+check('today: nine planet cards for the sign', !(await page.locator('#td-pf').isHidden()) && (await page.locator('#td-pf-list .pf-item').count()) === 9
+  && (await page.locator('#td-pf-list .pf-item.is-ruler').count()) === 1);
 await page.locator('#td-date').fill('2024-04-08');
 await page.locator('#td-date').dispatchEvent('change');
 await page.waitForTimeout(300);

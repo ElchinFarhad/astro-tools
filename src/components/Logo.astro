@@ -12,7 +12,7 @@ const H = 1672 / 1716; // height ÷ width of the mark
 const SIZES = {
   sm: { widths: [112, 168, 240], sizes: '52px' }, // header, 3.1rem high
   md: { widths: [168, 240, 320], sizes: '100px' }, // footer (4.6rem) and language picker (6rem)
-  lg: { widths: [480, 720, 960], sizes: '(min-width: 87rem) 20rem, 23vw' }, // home hero illustration
+  lg: { widths: [240, 320, 480], sizes: '13.5rem' }, // home hero illustration
 } as const;
 const { widths, sizes } = SIZES[size];
 const url = (w: number) => withBase(`/img/umay-mark-${w}.webp`);

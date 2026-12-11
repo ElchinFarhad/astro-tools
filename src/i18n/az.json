@@ -608,7 +608,57 @@
         "a": "Hər ikisindən istifadə olunur. Günəş bürcü astrologiyası evləri Günəş bürcündən sayır. Yüksələn bürcünüzü bilirsinizsə, astroloqlar adətən ondan sayır: sadəcə yuxarıda yüksələn bürcünüzü seçin."
       }
     ],
-    "dayHeading": "{date}, {weekday}"
+    "dayHeading": "{date}, {weekday}",
+    "moodLead": "Ay {moonSign} bürcündə:",
+    "emphasis": "Bu gün səmanın sizin üçün ən sıx yeri {house}dir: {list} oradadır. Bu evin mövzuları: {theme}.",
+    "planetsForYouH": "Planetlər sizin üçün harada",
+    "planetsForYouIntro": "Hər planet ənənəvi olaraq müəyyən mövzularla bağlıdır və keçdiyi həyat sahəsini (günəş evini) rəngləndirir. Daxili planetlər bir neçə gün və ya həftə ərzində yer dəyişir; Yupiter təxminən bir il, Saturn iki il yarım qalır; xarici planetlər isə uzun illər eyni bürcdə qalır.",
+    "retroNote": "Retroqrad: {note}.",
+    "moonTones": {
+      "aries": "ənənəvi olaraq cəld və səbirsiz əhval; nəyəsə başlamaq, tez qərar vermək və hərəkət üçün uyğundur, səbir üçün daha az.",
+      "taurus": "ənənəvi olaraq sakit və sabit əhval; rahatlıq, dadlı yemək və praktik işlər üçün uyğundur, qəfil dəyişikliklər üçün daha az.",
+      "gemini": "ənənəvi olaraq maraqlı və narahat əhval; mesajlar, xırda işlər və yeni nəsə öyrənmək üçün uyğundur, uzun diqqət üçün daha az.",
+      "cancer": "ənənəvi olaraq zərif və evcil əhval; ailə, yemək bişirmək və başqalarının qayğısına qalmaq üçün uyğundur, xatirələr səthə yaxındır.",
+      "leo": "ənənəvi olaraq isti və açıq əhval; oyun, yaradıcı iş və diqqət mərkəzində olmaq üçün uyğundur, bir az da qürurla.",
+      "virgo": "ənənəvi olaraq səliqəli və analitik əhval; siyahılar, sağlamlıq qaydaları və xırda detalları düzəltmək üçün uyğundur.",
+      "libra": "ənənəvi olaraq ünsiyyətcil və diplomatik əhval; tərəfdaşlıq, gözəllik və tarazlıq axtarmaq üçün uyğundur, bəzən qərar vermək çətinləşir.",
+      "scorpio": "ənənəvi olaraq gərgin və qapalı əhval: hisslər güclüdür; dərin söhbətlər və işin mahiyyətinə varmaq üçün uyğundur.",
+      "sagittarius": "ənənəvi olaraq nikbin və açıq sözlü əhval; səyahət, təhsil və böyük mənzərəni görmək üçün uyğundur, detallar üçün daha az.",
+      "capricorn": "ənənəvi olaraq ciddi və nizamlı əhval; iş, planlar və məsuliyyətlər üçün uyğundur, hisslər daha təmkinlidir.",
+      "aquarius": "ənənəvi olaraq soyuqqanlı, lakin mehriban əhval; qruplar, yeni ideyalar və müstəqillik üçün uyğundur.",
+      "pisces": "ənənəvi olaraq xəyalpərəst və həssas əhval; istirahət, sənət və intuisiya üçün uyğundur, sərhədlər həmişəkindən daha bulanıqdır."
+    },
+    "phaseNotes": {
+      "newMoon": "Ənənəvi olaraq niyyət qoymaq və sakitcə başlamaq vaxtı.",
+      "waxingCrescent": "Ənənəvi olaraq yeni planlarda ilk addımları atmaq vaxtı.",
+      "firstQuarter": "Ənənəvi olaraq qərar nöqtəsi: maneələr hərəkətə keçməyi tələb edir.",
+      "waxingGibbous": "Ənənəvi olaraq nəticələr görünməzdən əvvəl düzəliş etmək vaxtı.",
+      "fullMoon": "Ənənəvi olaraq zirvə anı: hisslər və nəticələr üzə çıxır.",
+      "waningGibbous": "Ənənəvi olaraq öyrəndiklərinizi bölüşmək və yekun vurmaq vaxtı.",
+      "lastQuarter": "Ənənəvi olaraq buraxmaq, təmizləmək və yenidən dəyərləndirmək vaxtı.",
+      "waningCrescent": "Ənənəvi olaraq yeni dövrdən əvvəl dincəlmək və işləri bağlamaq vaxtı."
+    },
+    "planetRoles": {
+      "sun": "şəxsiyyət, enerji və məqsəd",
+      "mercury": "düşüncə, danışıq və mesajlar",
+      "venus": "sevgi, həzz, gözəllik və pul",
+      "mars": "iradə, cəsarət və münaqişə",
+      "jupiter": "inkişaf, uğur və imkanlar",
+      "saturn": "vəzifə, hədlər və zəhmət",
+      "uranus": "dəyişiklik, sürprizlər və azadlıq",
+      "neptune": "xəyallar, intuisiya və qarışıqlıq",
+      "pluto": "güc, sonlar və çevrilmə"
+    },
+    "retroNotes": {
+      "mercury": "ənənəvi olaraq mesajları, müqavilələri və səfər planlarını yenidən yoxlamaq vaxtı",
+      "venus": "ənənəvi olaraq münasibətləri, zövqləri və xərcləri yenidən düşünmək vaxtı",
+      "mars": "ənənəvi olaraq enerji içə yönəlir: zorlamaqdansa planları nəzərdən keçirmək daha yaxşıdır",
+      "jupiter": "ənənəvi olaraq inkişaf içə yönəlir; genişlənmədən çox düşünmək vaxtı",
+      "saturn": "ənənəvi olaraq öhdəlikləri və strukturları nəzərdən keçirmək vaxtı",
+      "uranus": "ənənəvi olaraq daxili dəyişiklik xarici dəyişiklikdən əvvəl gəlir",
+      "neptune": "ənənəvi olaraq illüziyalar dağılır və hər şey aydınlaşır",
+      "pluto": "ənənəvi olaraq daxili hesablaşma vaxtı"
+    }
   },
   "compat": {
     "title": "Bürclərin uyğunluğu: iki bürc necə uyuşur",

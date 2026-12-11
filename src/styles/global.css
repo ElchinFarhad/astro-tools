@@ -191,13 +191,14 @@ main { padding-bottom: 3rem; }
   .home-grid .dial { max-width: 29rem; justify-self: end; margin-right: 0; }
   .home-head { align-self: end; }
   .home-cta { align-self: start; }
-  /* Umay in the cradle moon, between the headline and the wheel. */
-  .hero-art { display: block; position: absolute; z-index: 0; top: .5rem; left: 31%; width: clamp(14rem, 23vw, 20rem); height: auto;
-    filter: drop-shadow(0 0 2.2rem rgb(217 192 142 / .28)); pointer-events: none; }
+  .hero-art { grid-area: art; justify-self: start; width: clamp(11rem, 14vw, 13.5rem); height: auto; margin: 0 0 .25rem -.6rem;
+    filter: drop-shadow(0 0 2rem rgb(217 192 142 / .28)); pointer-events: none; }
 }
-@media (min-width: 56rem) and (max-width: 71.99rem) {
-  /* Tablets: the headline fills its column, leaving no room beside it; the header logo carries the brand. */
-  .hero-art { display: none; }
+@media (min-width: 72rem) {
+  /* Umay in the cradle moon sits above the headline, in its own row, so long headlines never run into her. */
+  .home-grid { grid-template-areas: "art dial" "head dial" "cta dial"; }
+  .hero-art { display: block; }
+  .home-head { align-self: start; }
 }
 .home-head h1 { font-size: clamp(2.7rem, 8.5vw, 5rem); line-height: 1.02; margin-bottom: .45em; }
 .home-head h1 span { display: block; }
@@ -242,7 +243,8 @@ main { padding-bottom: 3rem; }
 .sector:hover .sector-glyph, .sector:focus-visible .sector-glyph { transform: scale(1.32); stroke: #fff6df; filter: url(#dial-glow); }
 .sector:hover .sector-name, .sector:focus-visible .sector-name { fill: #f6e3b4; }
 .dial svg:has(.sector:hover, .sector:focus-visible) .sector:not(:hover, :focus-visible) .sector-in { opacity: .5; }
-.sector:focus-visible { outline: none; }
+/* No browser focus box or tap flash on the wheel: the lift and glow above mark the chosen sign, for mouse, touch and keyboard alike. */
+.sector, .sector:focus, .sector:focus-visible { outline: none; -webkit-tap-highlight-color: transparent; }
 /* Centre: the Sun readout gives way to the hovered sign. */
 .dial-readout, .dial-sunicon, .dial-peek { transition: opacity .3s, transform .4s cubic-bezier(.2, .9, .25, 1); }
 .dial-peek { opacity: 0; transform: scale(.92); pointer-events: none; }
@@ -479,6 +481,22 @@ input:disabled { opacity: .45; }
 .moon-card { border-left: 3px solid var(--sun); padding-left: 1rem; min-height: 11rem; }
 .moon-card h2 { color: var(--sun); }
 .moon-card p { margin-bottom: .35rem; }
+.pf-section { margin-top: 2rem; }
+.pf-section h2 { margin: 0 0 .3rem; font-size: 1.45rem; }
+.pf-section > .small { max-width: 46rem; }
+.pf-list { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: .7rem; grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr)); }
+.pf-item { padding: .65rem .85rem; border: 1px solid var(--night-line); border-radius: var(--r-sm); background: rgb(246 241 230 / .03); }
+.pf-item.is-ruler { border-color: rgb(217 192 142 / .6); }
+.pf-item p { margin: 0; }
+.pf-head { display: flex; align-items: baseline; justify-content: space-between; gap: .6rem; }
+.pf-head a { display: inline-flex; align-items: center; gap: .3rem; font-size: .92rem; text-decoration: none; color: var(--star); }
+.pf-head a:hover { text-decoration: underline; }
+.pf-head svg { width: 1.05rem; height: 1.05rem; flex: none; align-self: center; }
+.pf-item .pf-role { font-size: .85rem; color: var(--star-muted); margin-bottom: .3rem; }
+.pf-house { font-size: .92rem; }
+.pf-house strong { color: var(--sun); font-weight: 600; }
+.pf-item .pf-retro { font-size: .85rem; margin-top: .35rem; padding-top: .35rem; border-top: 1px dashed rgb(232 124 92 / .45); }
+.phase-note { font-size: .95rem; color: var(--star-muted); }
 .moon-head { display: flex; align-items: center; gap: .9rem; margin-bottom: .6rem; }
 .moon-head p { margin: 0; }
 .moon-svg { width: 3.4rem; height: 3.4rem; flex: none; }
