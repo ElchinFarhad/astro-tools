@@ -66,6 +66,13 @@ await page.locator('.dial.is-live').waitFor({ timeout: 5000 }).catch(() => {});
 check('home dial is live', (await page.locator('.dial.is-live').count()) === 1);
 check('home dial highlights one sector', (await page.locator('.sector.is-now').count()) === 1);
 check('home wheel shows the Sun\'s degree', ((await page.locator('#dial-deg').textContent()) ?? '').includes('°'));
+check('home (phone): both buttons on the first screen, inside its width', await page.evaluate(() => [...document.querySelectorAll('.home-cta .btn')]
+  .every((b) => { const r = b.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth && r.bottom <= innerHeight; })
+  && document.documentElement.scrollWidth <= innerWidth));
+await page.click('details.langs summary');
+check('language dropdown lists 4 languages', await page.locator('.langs-menu a').evaluateAll((as) => as.length === 4 && as.every((a) => a.offsetParent !== null)));
+await page.keyboard.press('Escape');
+check('language dropdown closes on Escape', !(await page.locator('details.langs').evaluate((d) => d.open)));
 check('home shows the UMAY logo and hero art', (await page.locator('.brand img.logo-mark').count()) === 1 && (await page.locator('img.hero-art').count()) === 1);
 await page.hover('.sector[data-sign="leo"]');
 check('hovering a sign shows it in the wheel centre', (await page.locator('.dial.is-peek').count()) === 1
@@ -101,8 +108,9 @@ check('today: per-sign box filled', ((await page.locator('#td-for').textContent(
 check('today: planets table filled', !((await page.locator('#td-planets').textContent()) ?? '').includes('–\n') && (await page.locator('#td-planets a').count()) === 10);
 check('today: upcoming events listed', (await page.locator('#td-upcoming li').count()) > 0);
 check('today: moon card filled', ((await page.locator('#td-moon').textContent()) ?? '').trim().length > 0);
-check('today: day mood from the Moon sign', ((await page.locator('#td-for').textContent()) ?? '').includes('tradizionalmente un umore'));
-check('today: lunar phase note', ((await page.locator('#td-moon .phase-note').textContent()) ?? '').startsWith('Tradizionalmente'));
+check('today: day mood from the Moon sign', ((await page.locator('#td-for').textContent()) ?? '').includes("L'atmosfera è"));
+check('today: lunar phase note', ((await page.locator('#td-moon .phase-note').textContent()) ?? '').trim().length > 20);
+check('today: planet cards read as sentences', ((await page.locator('#td-pf-list .pf-line').first().textContent()) ?? '').startsWith('Il Sole'));
 check('today: nine planet cards for the sign', !(await page.locator('#td-pf').isHidden()) && (await page.locator('#td-pf-list .pf-item').count()) === 9
   && (await page.locator('#td-pf-list .pf-item.is-ruler').count()) === 1);
 await page.locator('#td-date').fill('2024-04-08');

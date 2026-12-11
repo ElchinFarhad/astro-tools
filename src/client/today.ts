@@ -1,6 +1,6 @@
 import {
   BODIES, EARLIEST_YEAR, FAST_BODIES, LATEST_YEAR, nextEvent, eventsBetween, signAspect, solarHouse, stateAt, timeline,
-  type Body, type SkyEvent, type Timeline, type YearJSON,
+  type Body, type SignAspect, type SkyEvent, type Timeline, type YearJSON,
 } from '../lib/sky-events';
 import { moonPhase, type MoonPhase } from '../lib/sky';
 import { SIGNS, type Planet, type Sign } from '../lib/zodiac';
@@ -11,18 +11,16 @@ interface Data {
   months: string[];
   weekdays: string[];
   s: Record<string, string>;
-  houses: string[];
-  themes: string[];
   ev: Record<string, string>;
   eclipseKinds: Record<string, string>;
-  aspects: Record<string, string>;
-  aspectNotes: Record<string, string>;
   moon: Record<MoonPhase, string>;
   planets: Record<Planet, string>;
   signs: Record<Sign, SignInfo>;
   moonTones: Record<Sign, string>;
   phaseNotes: Record<MoonPhase, string>;
-  planetRoles: Record<Exclude<Body, 'moon'>, string>;
+  moonAspects: Record<Exclude<SignAspect, 'conjunction'>, string>;
+  areasIn: string[];
+  planetLines: Record<Exclude<Body, 'moon'>, string>;
   retroNotes: Record<Exclude<Body, 'sun' | 'moon'>, string>;
 }
 
@@ -103,6 +101,8 @@ export function initToday() {
     const me = sign;
     const moonSign = st.moon.sign;
     const house = solarHouse(me, moonSign);
+    // Every line is a fixed sentence picked by the real positions; {areaIn} is the solar house as an area of life.
+    const area = (sg: Sign) => esc(data.areasIn[solarHouse(me, sg) - 1]);
     const lines: string[] = [
       `<strong>${esc(fill(s.moodLead, { moonSign: data.signs[moonSign].name }))}</strong> ${esc(data.moonTones[moonSign])}`,
     ];
@@ -110,13 +110,15 @@ export function initToday() {
       const out = nextEvent(tl, at, (e) => e.type === 'ingress' && e.body === 'moon');
       if (out) lines.push(fillHtml(s.moonInYourSign, { when: esc(when(out.t, true)) }));
     } else {
-      lines.push(fillHtml(s.moonHouse, { moonSign: signName(moonSign), house: esc(data.houses[house - 1]), theme: esc(data.themes[house - 1]) }));
+      lines.push(fillHtml(s.moonHouse, { sign: signName(me), areaIn: area(moonSign) }));
+      const a = signAspect(moonSign, me);
+      if (a !== 'conjunction') lines.push(esc(data.moonAspects[a]));
       const back = nextEvent(tl, at, (e) => e.type === 'ingress' && e.body === 'moon' && e.sign === me);
       if (back) lines.push(fillHtml(s.moonNextYourSign, { when: esc(when(back.t, true)) }));
-      const a = signAspect(moonSign, me);
-      lines.push(fillHtml(s.aspectLine, { moonSign: signName(moonSign), sign: signName(me), aspect: esc(data.aspects[a]), note: esc(data.aspectNotes[a]) }));
     }
-    const inSign = (sg: Sign) => BODIES.filter((b) => b !== 'moon' && st[b].sign === sg).map((b) => esc(data.planets[b]));
+    // Planet names inside a sentence ("the Sun" in English, "il Sole" in Italian).
+    const inText = (b: Body) => esc(b === 'sun' ? s.theSun : data.planets[b]);
+    const inSign = (sg: Sign) => BODIES.filter((b) => b !== 'moon' && st[b].sign === sg).map(inText);
     const here = inSign(me);
     if (here.length) lines.push(fillHtml(s.planetsHere, { list: list(here) }));
     const opp = SIGNS[(SIGNS.indexOf(me) + 6) % 12];
@@ -125,10 +127,10 @@ export function initToday() {
     const ruler = data.signs[me].ruler as Body;
     if (ruler !== 'moon') {
       const rs = st[ruler].sign;
-      lines.push(fillHtml(s.rulerLine, { ruler: esc(data.planets[ruler]), rulerSign: signName(rs), house: esc(data.houses[solarHouse(me, rs) - 1]) }));
+      lines.push(fillHtml(s.rulerLine, { ruler: inText(ruler), rulerSign: signName(rs), areaIn: area(rs) }));
       if (st[ruler].retro) {
         const d = nextEvent(tl, at, (e) => e.type === 'station' && e.body === ruler);
-        if (d) lines.push(fillHtml(s.rulerRetro, { ruler: esc(data.planets[ruler]), when: esc(when(d.t, FAST_BODIES.includes(ruler))) }));
+        if (d) lines.push(fillHtml(s.rulerRetro, { ruler: inText(ruler), when: esc(when(d.t, FAST_BODIES.includes(ruler))) }));
       }
     }
     // Where the bodies up to Saturn gather: the solar house holding most of them, if two or more share one.
@@ -139,21 +141,15 @@ export function initToday() {
     }
     const [busy, crowd] = [...byHouse].sort((a, b) => b[1].length - a[1].length || a[0] - b[0])[0];
     if (crowd.length > 1) {
-      lines.push(fillHtml(s.emphasis, {
-        house: esc(data.houses[busy - 1]), list: list(crowd.map((b) => esc(data.planets[b]))), theme: esc(data.themes[busy - 1]),
-      }));
+      lines.push(fillHtml(s.emphasis, { areaIn: esc(data.areasIn[busy - 1]), list: list(crowd.map(inText)) }));
     }
 
     const rows = BODIES.filter((b): b is Exclude<Body, 'moon'> => b !== 'moon').map((b) => {
       const ps = st[b].sign;
-      const h = solarHouse(me, ps);
-      const retro = b !== 'sun' && st[b].retro
-        ? `<p class="pf-retro">${esc(fill(s.retroNote, { note: data.retroNotes[b] }))}</p>`
-        : '';
+      const retro = b !== 'sun' && st[b].retro ? `<p class="pf-retro">${esc(data.retroNotes[b])}</p>` : '';
       return `<li class="pf-item${b === data.signs[me].ruler ? ' is-ruler' : ''}">
         <p class="pf-head"><strong>${esc(data.planets[b])}</strong>${signLink(ps)}</p>
-        <p class="pf-role">${esc(data.planetRoles[b])}</p>
-        <p class="pf-house"><strong>${esc(data.houses[h - 1])}:</strong> ${esc(data.themes[h - 1])}</p>${retro}</li>`;
+        <p class="pf-line">${fillHtml(data.planetLines[b], { areaIn: area(ps) })}</p>${retro}</li>`;
     });
 
     box.innerHTML = `<h2>${glyph(me)}${esc(fill(s.forSign, { sign: data.signs[me].name }))}</h2>`
