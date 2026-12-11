@@ -20,24 +20,17 @@ npm run gen:images   # rebuild logo, favicon and hero images from design/
 
 ## Deploy
 
-### GitHub Pages (current)
+The site runs on **Cloudflare Workers** (static assets plus a tiny Worker for `/`): **https://astro-tools.elchin-farhadov.workers.dev** until a domain is added (see [LAUNCH.md](LAUNCH.md)).
 
-Every push to `main` runs `.github/workflows/pages.yml`: tests, build, publish to **https://elchinfarhad.github.io/astro-tools/**. One-time setup: repository **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-
-The site lives under `/astro-tools/` there, so the workflow builds with `SITE_BASE=/astro-tools` and `SITE_ORIGIN=https://elchinfarhad.github.io`; every link and asset goes through `pathFor()` / `withBase()` (`src/config/site.ts`), never a hard-coded `/…`. GitHub Pages has no Worker, so `/` is a static page that redirects by the browser's languages (same rule as the Worker) and lists the four languages without JavaScript. To check a GitHub-style build locally: `SITE_BASE=/astro-tools npm run build`, then serve `dist/` as the `astro-tools` folder of any static server.
-
-### Cloudflare (later)
-
-```bash
-npx wrangler login   # once
-npm run deploy       # build + wrangler deploy
-```
+Every push to `main` deploys automatically through **Workers Builds**, connected to this GitHub repository (Cloudflare Dashboard → Workers & Pages → astro-tools → Settings → Build). It runs `npm test && npm run build`, then `npx wrangler deploy`; a failing test stops the deploy. Build logs are on the Worker's **Deployments** tab. Node 22 is pinned in `.node-version`.
 
 Only `/` runs the Worker (`worker/index.ts`, Accept-Language → 302 to `/it/`, `/tr/`, `/az/` or `/en/`). Every other path is a static asset (`run_worker_first: ["/"]` in `wrangler.jsonc`), which is free and unmetered.
 
-When switching to Cloudflare, delete `.github/workflows/pages.yml` (and turn Pages off); the Cloudflare build needs no variables, since the defaults are base `/`.
+To deploy by hand instead (for example from your own computer): `npx wrangler login` once, then `npm run deploy`.
 
-**Indexing is off until you set `domain`** in `src/config/site.ts`: while it is empty, every page has `noindex` so preview URLs (github.io, workers.dev) never end up in Google.
+The site was first published on GitHub Pages under `/astro-tools/`. That code path still works (every link and asset goes through `pathFor()` / `withBase()` in `src/config/site.ts`, and `SITE_BASE=/astro-tools npm run build` produces a sub-folder build whose `/` redirects by the browser's languages without a Worker), but nothing deploys there any more.
+
+**Indexing is off until you set `domain`** in `src/config/site.ts`: while it is empty, every page has `noindex` so the workers.dev preview never ends up in Google.
 
 ## SEO, sharing and ads
 

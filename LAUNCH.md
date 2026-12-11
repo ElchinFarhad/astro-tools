@@ -10,8 +10,8 @@ Work through this top to bottom. `npm run check:launch` checks the settings in `
   "routes": [{ "pattern": "example.com", "custom_domain": true }],
   ```
   Optionally add `www.example.com` too, and a redirect rule (Rules → Redirect rules) from `www` to the bare domain.
-- [ ] `npx wrangler login` once, then `npm run deploy`.
-- [ ] Turn GitHub Pages off: delete `.github/workflows/pages.yml` and set **Settings → Pages → Source: None**, so the old copy at github.io doesn't compete with the real site.
+- [x] Hosting on Cloudflare Workers, deployed automatically on every push to `main` (Workers Builds); GitHub Pages workflow removed.
+- [ ] Push the `wrangler.jsonc` change: Workers Builds deploys it and Cloudflare creates the DNS record and certificate for the domain.
 - [ ] Open `https://example.com/`: it should redirect to your browser's language.
 
 ## 2. Site settings (`src/config/site.ts`)
