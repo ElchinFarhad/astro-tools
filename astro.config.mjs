@@ -3,7 +3,7 @@ import { defineConfig } from 'astro/config';
 // GitHub Pages serves the site under /astro-tools/ (SITE_BASE=/astro-tools, see
 // .github/workflows/pages.yml); Cloudflare serves it at the root (defaults).
 export default defineConfig({
-  site: process.env.SITE_ORIGIN || 'https://astro-tools.workers.dev',
+  site: process.env.SITE_ORIGIN || 'https://astro-tools.elchin-farhadov.workers.dev',
   base: process.env.SITE_BASE || '/',
   output: 'static',
   trailingSlash: 'always',

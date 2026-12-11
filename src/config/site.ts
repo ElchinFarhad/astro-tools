@@ -11,7 +11,7 @@ export const site = {
    */
   domain: '',
   /** Used for canonical/hreflang/OG URLs while `domain` is empty (astro.config `site`, set by SITE_ORIGIN at build). */
-  previewOrigin: ((import.meta as { env?: { SITE?: string } }).env?.SITE ?? 'https://astro-tools.workers.dev').replace(/\/$/, ''),
+  previewOrigin: ((import.meta as { env?: { SITE?: string } }).env?.SITE ?? 'https://astro-tools.elchin-farhadov.workers.dev').replace(/\/$/, ''),
   /** Legal pages (GDPR data controller). TODO: fill in before applying for AdSense. */
   controllerName: '[TODO: your full name]',
   controllerCountry: '[TODO: country of residence]',
