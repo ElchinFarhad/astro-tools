@@ -26,7 +26,8 @@
     "cookies": "Çerez politikası",
     "disclaimer": "Sorumluluk reddi",
     "note": "Astroloji eğlence amaçlı sunulmaktadır. Tüm hesaplamalar tarayıcında yapılır: girdiğin bilgileri saklamıyoruz.",
-    "credits": "Astronomik hesaplamalar: astronomy-engine (MIT lisansı). Yer verileri: GeoNames (CC BY 4.0)."
+    "credits": "Astronomik hesaplamalar: astronomy-engine (MIT lisansı). Yer verileri: GeoNames (CC BY 4.0).",
+    "privacySettings": "Gizlilik ayarları"
   },
   "common": {
     "birthDate": "Doğum tarihi",
@@ -41,7 +42,9 @@
     "updated": "Son güncelleme: {date}",
     "toTool": "Hesaplayıcıyı aç",
     "and": "ve",
-    "allSigns": "Tüm burçlar"
+    "allSigns": "Tüm burçlar",
+    "moreTools": "Diğer araçlar",
+    "ad": "Reklam"
   },
   "zodiac": {
     "signs": {

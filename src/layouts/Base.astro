@@ -2,7 +2,9 @@
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
 import MoonPhases from '../components/MoonPhases.astro';
-import { site, isIndexable, origin, withBase } from '../config/site';
+import { site, isIndexable, origin, withBase, adsEnabled } from '../config/site';
+import { schemaFor } from '../lib/schema';
+import { ogName, OG_W, OG_H } from '../lib/og';
 import { dict, LOCALES, LOCALE_META, alternates, pathFor, isSignRoute, isPairRoute, type Locale, type RouteId } from '../i18n';
 
 interface Props {
@@ -34,6 +36,8 @@ const footerItems: { route: RouteId; label: string }[] = [
 ];
 const needsExtGlyphs = locale === 'tr' || locale === 'az';
 const isHome = route === 'home';
+const ogImage = origin + withBase(`/og/${ogName(route, locale)}.jpg`);
+const jsonLd = schemaFor(route, locale, origin, { title, description });
 ---
 <!doctype html>
 <html lang={meta.htmlLang}>
@@ -59,6 +63,14 @@ const isHome = route === 'home';
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={meta.ogLocale} />
     {LOCALES.filter((l) => l !== locale).map((l) => <meta property="og:locale:alternate" content={LOCALE_META[l].ogLocale} />)}
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content={String(OG_W)} />
+    <meta property="og:image:height" content={String(OG_H)} />
+    <meta property="og:image:alt" content={title} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {adsEnabled && <meta name="google-adsense-account" content={site.ads.client} />}
+    {jsonLd.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j).replace(/</g, '\\u003c')} />)}
   </head>
   <body class:list={{ 'is-home': isHome }}>
     <a class="skip" href="#main">{t.nav.skip}</a>
@@ -100,11 +112,25 @@ const isHome = route === 'home';
         <ul>
           {footerItems.map((f) => <li><a href={pathFor(f.route, locale)}>{f.label}</a></li>)}
         </ul>
+        {adsEnabled && <p><button type="button" class="link-button" id="privacy-settings">{t.footer.privacySettings}</button></p>}
         <p>{t.footer.note}</p>
         <p>{t.footer.credits}</p>
         <p>© {new Date().getFullYear()} {site.name}</p>
       </div>
     </footer>
+    {adsEnabled && (
+      /* AdSense (with Google's consent message for EU/EEA/UK/CH visitors, set up in AdSense →
+         Privacy & messaging) loads once the page has finished loading, so it never delays the page itself. */
+      <script is:inline define:vars={{ src: `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.ads.client}` }}>
+        const load = () => { const s = document.createElement('script'); s.src = src; s.async = true; s.crossOrigin = 'anonymous'; document.head.append(s); };
+        if (document.readyState === 'complete') setTimeout(load, 0); else addEventListener('load', () => setTimeout(load, 0));
+        document.getElementById('privacy-settings')?.addEventListener('click', () => {
+          window.googlefc = window.googlefc || {};
+          window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+          window.googlefc.callbackQueue.push({ CONSENT_DATA_READY: () => window.googlefc.showRevocationMessage() });
+        });
+      </script>
+    )}
     {site.cfAnalyticsToken && (
       <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: site.cfAnalyticsToken })}></script>
     )}

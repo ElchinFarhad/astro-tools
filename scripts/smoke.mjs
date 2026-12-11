@@ -162,6 +162,31 @@ for (const p of [
   const hreflangs = await page.locator('link[rel=alternate][hreflang]').count();
   check(`${p} 200, ${hreflangs} hreflang links`, r?.status() === 200 && hreflangs === 5);
 }
+// SEO files, structured data, share images, related links, ads off by default
+const host = new URL(base).origin;
+const text = async (p) => { const r = await page.request.get(base + p); return { status: r.status(), body: await r.text() }; };
+const robots = await text('/robots.txt');
+check('robots.txt served (blocks crawling until site.domain is set)', robots.status === 200 && /^User-agent: \*/m.test(robots.body) && /Disallow: \/|Sitemap:/.test(robots.body));
+const sitemap = await text('/sitemap.xml');
+const locs = [...sitemap.body.matchAll(/<loc>/g)].length;
+check(`sitemap.xml lists ${locs} pages with hreflang alternates`, sitemap.status === 200 && locs >= 400 && sitemap.body.includes('hreflang="x-default"') && sitemap.body.includes('/az/burclar/qoc/'));
+const adsTxt = await text('/ads.txt');
+check('ads.txt served', adsTxt.status === 200);
+for (const p of ['/en/signs/leo/', '/tr/burc-uyumu/koc-aslan/', '/it/calcolo-ascendente/', '/az/']) {
+  await page.goto(base + p);
+  const ld = await page.locator('script[type="application/ld+json"]').allTextContents();
+  const types = ld.map((s) => JSON.parse(s)['@type']);
+  const og = await page.locator('meta[property="og:image"]').getAttribute('content');
+  const img = await page.request.get(host + new URL(og).pathname);
+  check(`${p} structured data (${types.join(', ')}) and share image`, types.length > 0
+    && (p === '/az/' ? types.includes('WebSite') : types.includes('BreadcrumbList'))
+    && img.status() === 200 && img.headers()['content-type'] === 'image/jpeg' && (await img.body()).length > 20000);
+}
+await page.goto(base + '/en/rising-sign-calculator/');
+const more = await page.locator('.more-tools .explore a').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
+check('tool page links to the five other tools', more.length === 5 && !more.some((h) => h.includes('rising')));
+check('no ad code while AdSense is not configured', (await page.locator('ins.adsbygoogle, .ad, script[src*="googlesyndication"]').count()) === 0);
+
 check('no JS errors', errors.length === 0);
 if (errors.length) console.log(errors);
 await browser.close();

@@ -10,6 +10,9 @@ import Legal from '../../views/Legal.astro';
 import Today from '../../views/Today.astro';
 import Compatibility from '../../views/Compatibility.astro';
 import PairPage from '../../views/PairPage.astro';
+import ToolCards from '../../components/ToolCards.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import { isTool } from '../../lib/tools';
 import { compare } from '../../lib/compat';
 import { signDates } from '../../lib/sign-data';
 import { signFacts, type Sign } from '../../lib/zodiac';
@@ -71,4 +74,11 @@ else meta = t.pages[route as Legal];
   {route === 'compatibility' && <Compatibility locale={locale} />}
   {pair && <PairPage locale={locale} a={pair[0]} b={pair[1]} />}
   {isLegal(route) && <Legal locale={locale} page={route} />}
+  {/* Every tool, sign and pair page ends with links to the other tools. */}
+  {(isTool(route) || sign || pair) && (
+    <div class="wrap wide more-tools">
+      <AdSlot name="endOfPage" locale={locale} />
+      <ToolCards locale={locale} heading={t.common.moreTools} exclude={sign ? 'signs' : pair ? 'compatibility' : route} />
+    </div>
+  )}
 </Base>

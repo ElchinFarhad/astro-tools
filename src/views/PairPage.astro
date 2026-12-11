@@ -1,4 +1,5 @@
 ---
+import AdSlot from '../components/AdSlot.astro';
 import Glyph from '../components/Glyph.astro';
 import PartnerGrid from '../components/PartnerGrid.astro';
 import { compare } from '../lib/compat';
@@ -71,6 +72,7 @@ const same = a === b;
   <h2>{p.togetherH}</h2>
   <p>{content.together}</p>
 
+  <AdSlot name="inArticle" locale={locale} />
   <h2>{p.astroH}</h2>
   <p>{c.aspectText[cmp.aspect]}</p>
   <p>{c.elementText[cmp.elements]}</p>

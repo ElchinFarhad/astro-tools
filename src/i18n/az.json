@@ -26,7 +26,8 @@
     "cookies": "Kuki siyasəti",
     "disclaimer": "Məsuliyyətdən imtina",
     "note": "Astrologiya əyləncə məqsədi ilə təqdim olunur. Bütün hesablamalar brauzerinizdə aparılır: daxil etdiklərinizi saxlamırıq.",
-    "credits": "Astronomik hesablamalar: astronomy-engine (MIT lisenziyası). Yerlər: GeoNames (CC BY 4.0)."
+    "credits": "Astronomik hesablamalar: astronomy-engine (MIT lisenziyası). Yerlər: GeoNames (CC BY 4.0).",
+    "privacySettings": "Məxfilik ayarları"
   },
   "common": {
     "birthDate": "Doğum tarixi",
@@ -41,7 +42,9 @@
     "updated": "Son yenilənmə: {date}",
     "toTool": "Kalkulyatoru açın",
     "and": "və",
-    "allSigns": "Bütün bürclər"
+    "allSigns": "Bütün bürclər",
+    "moreTools": "Digər alətlər",
+    "ad": "Reklam"
   },
   "zodiac": {
     "signs": {

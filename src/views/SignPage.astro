@@ -1,4 +1,5 @@
 ---
+import AdSlot from '../components/AdSlot.astro';
 import Glyph from '../components/Glyph.astro';
 import PartnerGrid from '../components/PartnerGrid.astro';
 import constellations from '../data/sun-constellations.json';
@@ -71,6 +72,7 @@ const wheelSegments = SIGNS.map((s, i) => ({ s, d: wedge(30, 48, i * 30, i * 30 
   </div>
   <p><a class="cta-check" href={pathFor('signFinder', locale)}>{p.checkCta}</a></p>
 
+  <AdSlot name="inArticle" locale={locale} />
   <h2>{p.mythH}</h2>
   <p>{content.myth}</p>
 

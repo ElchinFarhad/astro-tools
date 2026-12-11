@@ -26,7 +26,8 @@
     "cookies": "Cookie policy",
     "disclaimer": "Note legali",
     "note": "L'astrologia è proposta a scopo di intrattenimento. Tutti i calcoli avvengono nel tuo browser: non conserviamo i dati che inserisci.",
-    "credits": "Calcoli astronomici: astronomy-engine (licenza MIT). Luoghi: GeoNames (CC BY 4.0)."
+    "credits": "Calcoli astronomici: astronomy-engine (licenza MIT). Luoghi: GeoNames (CC BY 4.0).",
+    "privacySettings": "Impostazioni privacy"
   },
   "common": {
     "birthDate": "Data di nascita",
@@ -41,7 +42,9 @@
     "updated": "Ultimo aggiornamento: {date}",
     "toTool": "Apri il calcolatore",
     "and": "e",
-    "allSigns": "Tutti i segni"
+    "allSigns": "Tutti i segni",
+    "moreTools": "Altri strumenti",
+    "ad": "Pubblicità"
   },
   "zodiac": {
     "signs": {

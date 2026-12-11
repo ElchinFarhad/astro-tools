@@ -20,7 +20,27 @@ export const site = {
   legalUpdated: '2026-12-10',
   /** Cloudflare Web Analytics token (Dashboard → Web Analytics → Add site). Empty = disabled. */
   cfAnalyticsToken: '',
+  /**
+   * Google AdSense. While `client` is empty there is no ad code at all: no script,
+   * no ad slots, no "Privacy settings" link, and ads.txt lists no sellers.
+   */
+  ads: {
+    /** Publisher ID from AdSense → Account → Settings, e.g. 'ca-pub-1234567890123456'. */
+    client: '',
+    /** Ad unit IDs (AdSense → Ads → By ad unit → Display ads, "responsive"). A slot with no ID stays empty. */
+    slots: {
+      /** Inside the long text of sign and pair pages, before the mythology / astronomy section. */
+      inArticle: '',
+      /** At the end of every tool, sign and pair page, after the FAQ and before "More tools". */
+      endOfPage: '',
+    },
+    /** Show dashed boxes where the ads will go, to check the layout before AdSense approval. Never on in production. */
+    preview: false,
+  },
 } as const;
+
+export type AdSlotName = keyof typeof site.ads.slots;
+export const adsEnabled = site.ads.client !== '';
 
 export const isIndexable = site.domain !== '';
 export const origin = site.domain || site.previewOrigin;

@@ -286,7 +286,14 @@ main { padding-bottom: 3rem; }
 .explore { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (max-width: 22rem) { .explore { grid-template-columns: 1fr; } }
 @media (min-width: 48rem) { .explore { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; } }
-@media (min-width: 72rem) { .explore { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .9rem; } }
+@media (min-width: 72rem) { .explore { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .9rem; } .explore-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.more-tools { padding-top: 1rem; }
+/* Ad slots (src/components/AdSlot.astro): height reserved up front so a loading ad does not shift the page. */
+.ad { margin: 2rem auto; max-width: 52rem; min-height: 300px; text-align: center; }
+@media (min-width: 48rem) { .ad { min-height: 280px; } }
+.ad-label { margin: 0 0 .3rem; font-size: .75rem; color: var(--muted); }
+.ad-preview { display: grid; place-items: center; border: 2px dashed var(--card-line); border-radius: var(--r-md); }
+.link-button { padding: 0; border: 0; background: none; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
 .explore a { position: relative; display: flex; flex-direction: column; gap: .4rem; height: 100%; padding: 1.2rem 1rem 2.8rem;
   color: inherit; text-decoration: none; border: 1px solid var(--card-line); border-radius: var(--r-md); box-shadow: var(--card-shadow);
   background: linear-gradient(180deg, var(--card-top), var(--surface)); transition: border-color .2s, transform .2s; }

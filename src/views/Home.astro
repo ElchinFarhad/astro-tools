@@ -3,6 +3,7 @@ import Dial from '../components/Dial.astro';
 import Glyph from '../components/Glyph.astro';
 import MoonPhases from '../components/MoonPhases.astro';
 import Logo from '../components/Logo.astro';
+import ToolCards from '../components/ToolCards.astro';
 import { signDates } from '../lib/sign-data';
 import { SIGNS, signFacts, type Element } from '../lib/zodiac';
 import { dict, pathFor, signRoute, type Locale } from '../i18n';
@@ -45,27 +46,7 @@ const skyData = { names: Object.fromEntries(SIGNS.map((s) => [s, t.zodiac.signs[
 </section>
 
 <div class="wrap wide home-body">
-  <h2 class="h-rule">{h.exploreHeading}</h2>
-  <ul class="explore">
-    <li><a href={pathFor('signs', locale)}>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="5.5"/><path d="M12 2v4.5M12 17.5V22M2 12h4.5M17.5 12H22M4.9 4.9l3.2 3.2M15.9 15.9l3.2 3.2M4.9 19.1l3.2-3.2M15.9 8.1l3.2-3.2"/></svg>
-      <strong>{t.signsIndex.h1}</strong><span>{h.signsCard}</span></a></li>
-    <li><a href={pathFor('today', locale)}>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/><path d="M17 3.5v3M15.5 5h3M20.5 8.5v2M19.5 9.5h2"/></svg>
-      <strong>{t.today.h1}</strong><span>{h.todayCard}</span></a></li>
-    <li><a href={pathFor('compatibility', locale)}>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="8.5" cy="12" r="6"/><circle cx="15.5" cy="12" r="6"/></svg>
-      <strong>{t.compat.h1}</strong><span>{h.compatCard}</span></a></li>
-    <li><a href={pathFor('signFinder', locale)}>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><circle cx="15.5" cy="15" r="2" fill="currentColor"/></svg>
-      <strong>{t.signFinder.h1}</strong><span>{h.signFinderCard}</span></a></li>
-    <li><a href={pathFor('rising', locale)}>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M2 17h20M6 17a6 6 0 0 1 12 0M12 4.5v3M5.3 7.8l2.1 2.1M18.7 7.8l-2.1 2.1M6 20.5h12"/></svg>
-      <strong>{t.rising.h1}</strong><span>{h.risingCard}</span></a></li>
-    <li><a href={pathFor('chineseZodiac', locale)}>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a5 5 0 0 1 0 10 5 5 0 0 0 0 10"/><circle cx="12" cy="7" r="1.2" fill="currentColor"/><circle cx="12" cy="17" r="1.2"/></svg>
-      <strong>{t.chineseZodiac.h1}</strong><span>{h.chineseCard}</span></a></li>
-  </ul>
+  <ToolCards locale={locale} heading={h.exploreHeading} />
 
   <h2 class="h-rule">{h.elementsHeading}</h2>
   <div class="elements">
