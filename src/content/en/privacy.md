@@ -20,6 +20,8 @@ None. All calculations happen on your device. We cannot see what you enter.
 
 The website is delivered by Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, USA). When you open a page, Cloudflare processes your IP address, the page requested, date and time, browser type (user agent) and referring page. This is necessary to deliver the website and to protect it against attacks and abuse. Legal basis: our legitimate interest in a secure, working website (Art. 6(1)(f) GDPR). Cloudflare acts as our processor under its Data Processing Addendum and keeps these logs only for a short time.
 
+Cloudflare also tells us which country your IP address belongs to. We use it only once, when you open the site's main address, to choose the starting language (for example Italian in Italy), and we don't store it.
+
 ### Visitor statistics (Cloudflare Web Analytics)
 
 We count page views with Cloudflare Web Analytics. It sets no cookies, does not use local storage and does not follow you across websites. We only see aggregated figures (pages viewed, referring sites, country, device type, loading speed). Legal basis: legitimate interest in understanding how the site is used (Art. 6(1)(f) GDPR).

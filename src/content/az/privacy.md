@@ -20,6 +20,8 @@ Heç nə. Bütün hesablamalar cihazınızda aparılır. Nə daxil etdiyinizi g�
 
 Sayt Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, ABŞ) vasitəsilə çatdırılır. Səhifəni açdığınız zaman Cloudflare IP ünvanınızı, istənilən səhifəni, tarix və vaxtı, brauzerin növünü (user agent) və keçid etdiyiniz səhifəni emal edir. Bu, saytı çatdırmaq və onu hücumlardan və sui-istifadədən qorumaq üçün zəruridir. Hüquqi əsas: təhlükəsiz və işlək sayta olan legitim marağımız (GDPR-ın 6(1)(f) maddəsi). Cloudflare öz Məlumat Emalı Əlavəsinə əsasən bizim adımızdan emal edən tərəf kimi çıxış edir və bu qeydləri yalnız qısa müddət saxlayır.
 
+Cloudflare həmçinin IP ünvanınızın hansı ölkəyə aid olduğunu bizə bildirir. Biz bundan yalnız bir dəfə, saytın əsas ünvanını açdığınız zaman başlanğıc dili seçmək üçün istifadə edirik (məsələn, Azərbaycanda Azərbaycan dili) və onu saxlamırıq.
+
 ### Ziyarət statistikası (Cloudflare Web Analytics)
 
 Səhifə baxışlarını Cloudflare Web Analytics ilə sayırıq. O, kuki yerləşdirmir, yerli yaddaşdan istifadə etmir və sizi saytlar arasında izləmir. Biz yalnız ümumiləşdirilmiş rəqəmləri görürük (baxılan səhifələr, keçid edilən saytlar, ölkə, cihaz növü, yüklənmə sürəti). Hüquqi əsas: saytdan necə istifadə olunduğunu anlamaqda legitim maraq (GDPR-ın 6(1)(f) maddəsi).

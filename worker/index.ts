@@ -2,7 +2,7 @@
  * Runs only for "/" (see run_worker_first in wrangler.jsonc); every other path
  * is served straight from static assets without invoking this code.
  */
-import { pickLocale } from './locale';
+import { chooseLocale } from './locale';
 
 const SUPPORTED = ['en', 'it', 'tr', 'az'] as const; // keep in sync with src/i18n/locales.ts
 const FALLBACK = 'en';
@@ -13,12 +13,16 @@ export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
     if (url.pathname === '/') {
-      const locale = pickLocale(request.headers.get('accept-language'), SUPPORTED, FALLBACK);
+      // request.cf.country is Cloudflare's country for the visitor's IP; it is not stored anywhere.
+      const country = (request as Request & { cf?: { country?: string } }).cf?.country ?? null;
+      const locale = chooseLocale({
+        cookie: request.headers.get('cookie'), country, acceptLanguage: request.headers.get('accept-language'),
+      }, SUPPORTED, FALLBACK);
       return new Response(null, {
         status: 302,
         headers: {
           Location: `/${locale}/`,
-          Vary: 'Accept-Language',
+          Vary: 'Accept-Language, Cookie',
           'Cache-Control': 'private, max-age=0',
         },
       });

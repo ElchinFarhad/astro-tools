@@ -20,6 +20,8 @@ Nessuno. Tutti i calcoli avvengono sul tuo dispositivo e noi non vediamo ciò ch
 
 Il sito è distribuito da Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, USA). Quando apri una pagina, Cloudflare tratta il tuo indirizzo IP, la pagina richiesta, data e ora, il tipo di browser (user agent) e la pagina di provenienza. Questo trattamento è necessario per distribuire il sito e proteggerlo da attacchi e abusi. Base giuridica: il nostro legittimo interesse a un sito sicuro e funzionante (art. 6, par. 1, lett. f GDPR). Cloudflare agisce come nostro responsabile del trattamento in base al suo Data Processing Addendum e conserva questi log solo per un breve periodo.
 
+Cloudflare ci indica anche a quale paese appartiene il tuo indirizzo IP. Lo usiamo solo una volta, quando apri l'indirizzo principale del sito, per scegliere la lingua iniziale (per esempio l'italiano in Italia), e non lo conserviamo.
+
 ### Statistiche sulle visite (Cloudflare Web Analytics)
 
 Contiamo le pagine visitate con Cloudflare Web Analytics, che non imposta cookie, non usa il local storage e non ti segue su altri siti. Vediamo solo dati aggregati (pagine viste, siti di provenienza, paese, tipo di dispositivo, velocità di caricamento). Base giuridica: legittimo interesse a capire come viene usato il sito (art. 6, par. 1, lett. f GDPR).

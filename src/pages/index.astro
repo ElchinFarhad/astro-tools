@@ -1,7 +1,7 @@
 ---
 /**
  * x-default page. On Cloudflare the Worker (worker/index.ts) intercepts "/" and
- * redirects by Accept-Language before this page is served. Where there is no
+ * redirects (saved choice, then country, then Accept-Language) before this page is served. Where there is no
  * Worker (GitHub Pages), the inline script does the same from the browser's
  * languages; without JavaScript the language list below still works.
  */
@@ -22,10 +22,12 @@ import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
     {LOCALES.map((l) => <link rel="alternate" hreflang={LOCALE_META[l].htmlLang} href={origin + pathFor('home', l)} />)}
     <link rel="alternate" hreflang="x-default" href={origin + withBase('/')} />
     <script is:inline define:vars={{ homes: Object.fromEntries(LOCALES.map((l) => [l, pathFor('home', l)])) }}>
-      // Same rule as worker/locale.ts: first browser language we support, else English.
+      // Without the Worker (no country available): a language picked earlier, else the first browser language we support, else English.
+      const saved = (document.cookie.match(/(?:^|;\s*)umay_lang=([a-z]{2})(?:;|$)/) || [])[1];
+      if (saved && saved in homes) { location.replace(homes[saved]); }
       const langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
       const hit = langs.map((l) => String(l).toLowerCase().split('-')[0]).find((l) => l in homes);
-      location.replace(homes[hit || 'en']);
+      if (!(saved && saved in homes)) location.replace(homes[hit || 'en']);
     </script>
     <link rel="icon" href={withBase('/favicon-32.png')} type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')} />

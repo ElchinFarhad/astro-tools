@@ -148,6 +148,10 @@ const jsonLd = schemaFor(route, locale, origin, { title, description });
       // Language dropdown: close it on a click outside or on Escape (it opens and closes natively otherwise).
       const langs = document.querySelector<HTMLDetailsElement>('details.langs');
       if (langs) {
+        // Remember a language picked here, so the bare address (/) opens in it next time.
+        langs.querySelectorAll<HTMLAnchorElement>('.langs-menu a[lang]').forEach((a) => a.addEventListener('click', () => {
+          document.cookie = `umay_lang=${a.lang}; Path=/; Max-Age=31536000; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`;
+        }));
         document.addEventListener('click', (e) => { if (langs.open && !langs.contains(e.target as Node)) langs.open = false; });
         langs.addEventListener('keydown', (e) => {
           if (e.key === 'Escape' && langs.open) { langs.open = false; langs.querySelector('summary')?.focus(); }

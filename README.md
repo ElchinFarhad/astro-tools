@@ -24,7 +24,7 @@ The site runs on **Cloudflare Workers** (static assets plus a tiny Worker for `/
 
 Every push to `main` deploys automatically through **Workers Builds**, connected to this GitHub repository (Cloudflare Dashboard → Workers & Pages → astro-tools → Settings → Build). It runs `npm test && npm run build`, then `npx wrangler deploy`; a failing test stops the deploy. Build logs are on the Worker's **Deployments** tab. Node 22 is pinned in `.node-version`.
 
-Only `/` runs the Worker (`worker/index.ts`, Accept-Language → 302 to `/it/`, `/tr/`, `/az/` or `/en/`). Every other path is a static asset (`run_worker_first: ["/"]` in `wrangler.jsonc`), which is free and unmetered.
+Only `/` runs the Worker (`worker/index.ts`: 302 to `/it/`, `/tr/`, `/az/` or `/en/`, choosing a language the visitor picked in the menu (`umay_lang` cookie), then the visitor's country (Italy, San Marino, Vatican → it; Türkiye → tr; Azerbaijan → az), then Accept-Language, then English). Every other path is a static asset (`run_worker_first: ["/"]` in `wrangler.jsonc`), which is free and unmetered.
 
 To deploy by hand instead (for example from your own computer): `npx wrangler login` once, then `npm run deploy`.
 

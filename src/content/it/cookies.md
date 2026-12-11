@@ -4,7 +4,9 @@ I cookie sono piccoli file di testo che un sito memorizza nel tuo browser. Tecno
 
 ## Cookie impostati da questo sito
 
-**Nessuno.** I calcolatori non hanno bisogno di cookie. Il tema chiaro o scuro segue l'impostazione del tuo dispositivo e non viene salvato.
+**Uno, e solo se lo usi.** Quando scegli una lingua dal menu delle lingue, salviamo la tua scelta per un anno in un cookie chiamato `umay_lang` (per esempio `umay_lang=it`), così l'indirizzo principale del sito si apre in quella lingua la volta successiva. Non contiene nient'altro, non viene inviato a nessuno oltre a questo sito ed è strettamente necessario per una funzione che hai richiesto, quindi non serve il consenso. Puoi cancellarlo in qualsiasi momento dalle impostazioni del browser.
+
+I calcolatori non hanno bisogno di cookie. Il tema chiaro o scuro segue l'impostazione del tuo dispositivo e non viene salvato.
 
 ## Cloudflare (hosting e sicurezza)
 

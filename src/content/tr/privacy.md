@@ -20,6 +20,8 @@ Hiçbiri. Tüm hesaplamalar cihazınızda yapılır; girdiğiniz bilgileri göre
 
 Site, Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, ABD) tarafından sunulur. Bir sayfayı açtığınızda Cloudflare IP adresinizi, istenen sayfayı, tarih ve saati, tarayıcı türünü (user agent) ve yönlendiren sayfayı işler. Bu, sitenin sunulması ve saldırılara karşı korunması için gereklidir. Hukuki sebep: güvenli ve çalışan bir siteye ilişkin meşru menfaatimiz (GDPR md. 6/1-f; KVKK md. 5/2-f). Cloudflare, Veri İşleme Ek Sözleşmesi kapsamında veri işleyen olarak hareket eder ve bu kayıtları yalnızca kısa bir süre saklar.
 
+Cloudflare ayrıca IP adresinizin hangi ülkeye ait olduğunu bize bildirir. Bunu yalnızca bir kez, sitenin ana adresini açtığınızda başlangıç dilini seçmek için kullanırız (örneğin Türkiye'de Türkçe) ve saklamayız.
+
 ### Ziyaret istatistikleri (Cloudflare Web Analytics)
 
 Sayfa görüntülemelerini Cloudflare Web Analytics ile sayıyoruz. Bu hizmet çerez kullanmaz, yerel depolama (local storage) kullanmaz ve sizi başka sitelerde takip etmez. Yalnızca toplu verileri görürüz (görüntülenen sayfalar, yönlendiren siteler, ülke, cihaz türü, yüklenme hızı). Hukuki sebep: sitenin nasıl kullanıldığını anlamaya yönelik meşru menfaat (GDPR md. 6/1-f; KVKK md. 5/2-f).

@@ -4,7 +4,9 @@
 
 ## Bu sitenin kendi çerezleri
 
-**Yok.** Hesaplayıcılar çerez gerektirmez. Açık veya koyu tema cihazınızın ayarına göre belirlenir ve kaydedilmez.
+**Bir tane, yalnızca kullanırsanız.** Dil menüsünden bir dil seçtiğinizde, sitenin ana adresi bir dahaki sefere o dilde açılsın diye seçiminizi bir yıl boyunca `umay_lang` adlı bir çerezde saklarız (örneğin `umay_lang=tr`). Başka hiçbir bilgi içermez, bu site dışında kimseye gönderilmez ve sizin istediğiniz bir özellik için kesinlikle gereklidir; bu nedenle onay gerektirmez. Tarayıcı ayarlarınızdan istediğiniz zaman silebilirsiniz.
+
+Hesaplayıcılar çerez gerektirmez. Açık veya koyu tema cihazınızın ayarına göre belirlenir ve kaydedilmez.
 
 ## Cloudflare (barındırma ve güvenlik)
 
