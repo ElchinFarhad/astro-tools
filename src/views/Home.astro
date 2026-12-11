@@ -2,10 +2,10 @@
 import Dial from '../components/Dial.astro';
 import Glyph from '../components/Glyph.astro';
 import MoonPhases from '../components/MoonPhases.astro';
+import Logo from '../components/Logo.astro';
 import { signDates } from '../lib/sign-data';
 import { SIGNS, signFacts, type Element } from '../lib/zodiac';
 import { dict, pathFor, signRoute, type Locale } from '../i18n';
-import { monthNames } from '../lib/format';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
@@ -21,38 +21,26 @@ const ELEMENT_ICONS: Record<Element, string> = {
   water: 'M12 3c3.2 4.4 6 7.7 6 11.2a6 6 0 0 1-12 0C6 10.7 8.8 7.4 12 3z M9.2 14.6a3 3 0 0 0 2.6 2.9',
 };
 const byElement = (el: Element) => SIGNS.filter((s) => signFacts(s).element === el);
-const skyData = {
-  months: monthNames(locale),
-  names: Object.fromEntries(SIGNS.map((s) => [s, t.zodiac.signs[s].name])),
-  moon: t.moon,
-  s: { sunNow: h.sunNow, nextIngress: h.nextIngress, moonNow: h.moonNow },
-};
+const skyData = { names: Object.fromEntries(SIGNS.map((s) => [s, t.zodiac.signs[s].name])) };
 ---
 <section class="band home-band">
   <div class="wrap wide home-grid">
     <div class="home-head">
-      <h1>{t.brand.tagline}</h1>
+      <h1><span class="t-lead">{h.titleLead}</span> <span class="t-accent">{h.titleAccent}</span></h1>
       <p class="lede"><strong class="lede-ask">{h.h1}</strong> {h.lede}</p>
       <MoonPhases class="home-moons" />
     </div>
+    <Logo class="hero-art" size="lg" />
     <Dial locale={locale} dates={dates} />
     <div class="home-cta">
       <a class="btn" href={pathFor('signFinder', locale)}>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z" /></svg>
-        {h.ctaFind}</a>
+        {h.ctaFind}
+        <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5" /></svg></a>
       <a class="btn btn-outline" href={pathFor('today', locale)}>
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2" /><path d="M3.5 10h17M8 3v4M16 3v4" /><circle cx="15.5" cy="15" r="1.6" /></svg>
         {h.ctaToday}</a>
     </div>
-    <section class="sky-panel" aria-labelledby="sky-h">
-      <h2 id="sky-h">{h.skyHeading}</h2>
-      <div class="sky-facts">
-        <p id="sky-sun"></p>
-        <p id="sky-next"></p>
-        <p id="sky-moon"></p>
-      </div>
-      <p class="small">{h.skyNote} <a href={pathFor('today', locale)}>{h.todayLink}</a></p>
-    </section>
   </div>
 </section>
 

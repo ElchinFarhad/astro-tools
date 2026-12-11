@@ -65,8 +65,8 @@ await page.goto(base + '/en/');
 await page.locator('.dial.is-live').waitFor({ timeout: 5000 }).catch(() => {});
 check('home dial is live', (await page.locator('.dial.is-live').count()) === 1);
 check('home dial highlights one sector', (await page.locator('.sector.is-now').count()) === 1);
-check('home sky panel filled', ((await page.locator('#sky-sun').textContent()) ?? '').includes('°'));
-check('home next ingress filled', ((await page.locator('#sky-next').textContent()) ?? '').trim().length > 0);
+check('home wheel shows the Sun\'s degree', ((await page.locator('#dial-deg').textContent()) ?? '').includes('°'));
+check('home shows the UMAY logo and hero art', (await page.locator('.brand img.logo-mark').count()) === 1 && (await page.locator('img.hero-art').count()) === 1);
 
 // Today's sky: picking a sign by hash fills the per-sign box, the planets table and the event lists
 await page.goto(base + '/it/cielo-di-oggi/#ariete');

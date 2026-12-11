@@ -1,19 +1,11 @@
-import { moonPhase, sunLongitude, type MoonPhase } from '../lib/sky';
+import { sunLongitude } from '../lib/sky';
 import { SIGNS, type Sign } from '../lib/zodiac';
 import { trail } from '../lib/wheel';
-import { decodeIngress } from '../lib/sun-sign';
-import { utcToZoned } from '../lib/tz';
-import { $, dayMonthFormatter, readData } from './dom';
+import { $, readData } from './dom';
 
-interface Data {
-  months: string[];
-  names: Record<Sign, string>;
-  moon: Record<MoonPhase, string>;
-  s: { sunNow: string; nextIngress: string; moonNow: string };
-}
+interface Data { names: Record<Sign, string> }
 
 const R_TRACK = 98;
-const fill = (tpl: string, v: Record<string, string>) => tpl.replace(/\{(\w+)\}/g, (m, k) => v[k] ?? m);
 
 export function initSky() {
   const data = readData<Data>('sky-data');
@@ -45,24 +37,4 @@ export function initSky() {
     requestAnimationFrame(step);
   }
   document.querySelector('.dial')?.classList.add('is-live');
-
-  // Sky panel.
-  $('sky-sun').textContent = fill(data.s.sunNow, { deg: String(deg), sign: data.names[sign] });
-  const m = moonPhase(now);
-  $('sky-moon').textContent = fill(data.s.moonNow, {
-    phase: data.moon[m.phase], pct: String(Math.round(m.illumination * 100)),
-  });
-  import('../data/sun-ingress.json').then(({ default: json }) => {
-    const table = decodeIngress(json);
-    let i = 0;
-    while (i < table.times.length && table.times[i] <= now) i++;
-    if (i >= table.times.length) return;
-    const at = table.times[i];
-    const next = SIGNS[(table.firstSign + i) % 12];
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
-    const z = utcToZoned(at, tz);
-    const date = dayMonthFormatter(data.months)(z.mo, z.d);
-    const time = `${String(z.h).padStart(2, '0')}:${String(z.mi).padStart(2, '0')}`;
-    $('sky-next').textContent = fill(data.s.nextIngress, { sign: data.names[next], date, time });
-  });
 }

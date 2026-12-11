@@ -30,5 +30,5 @@ export const origin = site.domain || site.previewOrigin;
  * '/astro-tools' on GitHub Pages. Set by SITE_BASE at build (astro.config.mjs).
  */
 export const base = ((import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? '/').replace(/\/$/, '');
-/** A root-relative path ('/favicon.svg') under the base path. */
+/** A root-relative path ('/favicon-32.png') under the base path. */
 export const withBase = (path: string) => base + path;

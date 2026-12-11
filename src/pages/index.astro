@@ -27,12 +27,13 @@ import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
       const hit = langs.map((l) => String(l).toLowerCase().split('-')[0]).find((l) => l in homes);
       location.replace(homes[hit || 'en']);
     </script>
-    <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
+    <link rel="icon" href={withBase('/favicon-32.png')} type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')} />
   </head>
   <body>
     <main class="band picker">
       <div class="wrap">
-        <Logo class="picker-mark" />
+        <Logo class="picker-mark" size="md" />
         <h1>{site.name}</h1>
         <ul class="picker-list">
           {LOCALES.map((l) => (

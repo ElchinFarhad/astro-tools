@@ -1,9 +1,19 @@
 ---
-/** UMAY mark: a cradle moon holding an eight-pointed star. Umay watches over cradles in old Turkic belief; the eight-pointed star is a motif shared across Turkic, Azerbaijani and Anatolian art. */
-interface Props { class?: string }
-const { class: cls } = Astro.props;
+/**
+ * UMAY mark: the goddess Umay in a cradle moon with an eight-pointed star
+ * (gold artwork; source file in design/umay-logo.png, cropped without the
+ * lettering by hand; the name is set as live text next to it).
+ */
+import { withBase } from '../config/site';
+
+interface Props { class?: string; size?: 'sm' | 'md' | 'lg'; lazy?: boolean }
+const { class: cls, size = 'sm', lazy = false } = Astro.props;
+const FILES = {
+  sm: ['umay-mark-112.webp', 115, 112], // header (~3 rem high, 2× density)
+  md: ['umay-mark-200.webp', 205, 200], // footer, language picker
+  lg: ['umay-mark.webp', 429, 418], // home hero illustration
+} as const;
+const [file, w, h] = FILES[size];
 ---
-<svg class={cls} viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-  <path fill="currentColor" d="M5.04 10.99A12.6 12.6 0 1 0 26.96 10.99A11.0 11.0 0 0 1 5.04 10.99Z" />
-  <path fill="currentColor" d="M16.00 5.10L16.93 8.65L20.10 6.80L18.25 9.97L21.80 10.90L18.25 11.83L20.10 15.00L16.93 13.15L16.00 16.70L15.07 13.15L11.90 15.00L13.75 11.83L10.20 10.90L13.75 9.97L11.90 6.80L15.07 8.65Z" />
-</svg>
+<img class:list={['logo-mark', cls]} src={withBase(`/img/${file}`)} width={w} height={h} alt=""
+  decoding="async" loading={lazy ? 'lazy' : undefined} />

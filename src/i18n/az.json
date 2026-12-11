@@ -212,18 +212,15 @@
   "home": {
     "title": "Mənim bürcüm hansıdır? Bürclər, tarixlər və pulsuz kalkulyatorlar",
     "description": "Bürc çarxında bürcünüzü seçin: xüsusiyyətləri, mifi və tarixləri ilə tanış olun. Günəşin və Ayın indi harada olduğunu görün, doğum tarixinizə görə bürcünüzü və Şərq təqvimindəki heyvanınızı tapın.",
+    "titleLead": "Kosmik hekayənizi",
+    "titleAccent": "kəşf edin.",
     "h1": "Bürcünüz hansıdır?",
     "lede": "Oxumaq üçün çarxda ona toxunun.",
     "wheelLabel": "Bürc çarxı: bürcünüzü seçin",
     "dontKnow": "Bürcünüzü bilmirsiniz? Doğum tarixinizə görə tapın",
-    "ctaFind": "Bürcünüzü tapın",
+    "ctaFind": "Bürcünüzü kəşf edin",
     "ctaToday": "Bu günün səması",
     "sunLabel": "Bu gün Günəş",
-    "skyHeading": "Hazırda səma",
-    "sunNow": "Günəş {sign} bürcünün {deg}° nöqtəsindədir.",
-    "nextIngress": "{sign} bürcünə keçid: {date}, saat {time}.",
-    "moonNow": "Ay: {phase}, {pct}% işıqlı.",
-    "skyNote": "Bu an və saat qurşağınız üçün brauzerinizdə hesablanıb.",
     "exploreHeading": "Kəşf edin",
     "signsCard": "On iki bürcün hamısı, element və keyfiyyətə görə düzülüb.",
     "signFinderCard": "Doğum tarixinizə görə Günəş bürcünüz, bürc keçidi günlərində belə dəqiq.",
@@ -231,8 +228,7 @@
     "chineseCard": "Heyvanınız, elementiniz və yin/yan, əsl Çin Yeni ili tarixinə əsasən.",
     "elementsHeading": "Dörd element",
     "todayCard": "Ay və planetlər bu gün haradadır və bürcünüz üçün hansı evə düşür.",
-    "compatCard": "İki bürc necə uyuşur: aspekt, elementlər və keyfiyyətlər.",
-    "todayLink": "Bürcünüz üçün bu günün səması"
+    "compatCard": "İki bürc necə uyuşur: aspekt, elementlər və keyfiyyətlər."
   },
   "signFinder": {
     "title": "Bürc kalkulyatoru: mənim bürcüm hansıdır?",

@@ -212,6 +212,8 @@
   "home": {
     "title": "Burcum Ne? Burçlar, Tarihleri ve Ücretsiz Burç Hesaplama",
     "description": "Zodyak çarkında burcunu seç; özelliklerini, mitolojisini ve tarihlerini oku. Güneş ile Ay'ın şu an nerede olduğunu gör, doğum tarihinden burcunu veya Çin burcunu hesapla.",
+    "titleLead": "Kozmik hikâyeni",
+    "titleAccent": "keşfet.",
     "h1": "Burcun ne?",
     "lede": "Çarkta burcuna dokun, hakkında her şeyi oku.",
     "wheelLabel": "Zodyak çarkı: burcunu seç",
@@ -219,11 +221,6 @@
     "ctaFind": "Burcunu bul",
     "ctaToday": "Bugünkü gökyüzü",
     "sunLabel": "Bugün Güneş",
-    "skyHeading": "Şu an gökyüzü",
-    "sunNow": "Güneş {sign} burcunun {deg}. derecesinde.",
-    "nextIngress": "{sign} burcuna geçişi: {date}, saat {time}.",
-    "moonNow": "Ay: {phase}, %{pct} aydınlık.",
-    "skyNote": "Bu an ve senin saat dilimin için tarayıcında hesaplandı.",
     "exploreHeading": "Keşfet",
     "signsCard": "On iki burcun tamamı, element ve niteliğe göre.",
     "signFinderCard": "Doğum tarihinden Güneş burcun; burç geçiş günlerinde bile kesin.",
@@ -231,8 +228,7 @@
     "chineseCard": "Hayvanın, elementin ve yin/yang'ın; gerçek Çin Yeni Yılı tarihine göre.",
     "elementsHeading": "Dört element",
     "todayCard": "Ay ve gezegenler bugün nerede, burcun için hangi eve düşüyor.",
-    "compatCard": "İki burç nasıl uyuşur: açı, element ve nitelik.",
-    "todayLink": "Burcun için bugünkü gökyüzü"
+    "compatCard": "İki burç nasıl uyuşur: açı, element ve nitelik."
   },
   "signFinder": {
     "title": "Burç Hesaplama: Burcum Ne? Doğum Tarihine Göre Burç",

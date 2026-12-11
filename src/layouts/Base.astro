@@ -33,6 +33,7 @@ const footerItems: { route: RouteId; label: string }[] = [
   { route: 'disclaimer', label: t.footer.disclaimer },
 ];
 const needsExtGlyphs = locale === 'tr' || locale === 'az';
+const isHome = route === 'home';
 ---
 <!doctype html>
 <html lang={meta.htmlLang}>
@@ -48,7 +49,9 @@ const needsExtGlyphs = locale === 'tr' || locale === 'az';
     {alts.map((a) => <link rel="alternate" hreflang={LOCALE_META[a.locale].htmlLang} href={origin + a.path} />)}
     <link rel="alternate" hreflang="x-default" href={origin + withBase('/')} />
     <meta name="theme-color" content="#0f1433" />
-    <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
+    <link rel="icon" href={withBase('/favicon-32.png')} type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')} />
+    {isHome && <link rel="preload" as="image" href={withBase('/img/hero-sky.webp')} fetchpriority="high" />}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={title} />
@@ -57,7 +60,7 @@ const needsExtGlyphs = locale === 'tr' || locale === 'az';
     <meta property="og:locale" content={meta.ogLocale} />
     {LOCALES.filter((l) => l !== locale).map((l) => <meta property="og:locale:alternate" content={LOCALE_META[l].ogLocale} />)}
   </head>
-  <body>
+  <body class:list={{ 'is-home': isHome }}>
     <a class="skip" href="#main">{t.nav.skip}</a>
     <header class="site-header">
       <div class="wrap wide">
@@ -85,7 +88,7 @@ const needsExtGlyphs = locale === 'tr' || locale === 'az';
       <div class="wrap wide">
         <div class="footer-top">
           <div class="footer-brand">
-            <Logo class="footer-mark" />
+            <Logo class="footer-mark" size="md" lazy />
             <div>
               <p class="footer-name">{site.name}</p>
               <p class="footer-tagline">{t.brand.tagline}</p>

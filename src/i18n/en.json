@@ -212,6 +212,8 @@
   "home": {
     "title": "What's My Zodiac Sign? Signs, Dates and Free Calculators",
     "description": "Pick your sign on the zodiac wheel to read its traits, myth and dates. See where the Sun and Moon are right now, and find your sign or Chinese zodiac animal from your birth date.",
+    "titleLead": "Discover Your",
+    "titleAccent": "Cosmic Story.",
     "h1": "What's your sign?",
     "lede": "Tap it on the wheel to read about it.",
     "wheelLabel": "Zodiac wheel: choose your sign",
@@ -219,11 +221,6 @@
     "ctaFind": "Find your sign",
     "ctaToday": "Today's sky",
     "sunLabel": "Sun today",
-    "skyHeading": "The sky right now",
-    "sunNow": "The Sun is at {deg}° {sign}.",
-    "nextIngress": "It moves into {sign} on {date} at {time}.",
-    "moonNow": "Moon: {phase}, {pct}% lit.",
-    "skyNote": "Worked out in your browser for this moment and your time zone.",
     "exploreHeading": "Explore",
     "signsCard": "All twelve signs, arranged by element and quality.",
     "signFinderCard": "Your sun sign from your birth date, exact even on cusp days.",
@@ -231,8 +228,7 @@
     "chineseCard": "Your animal, element and yin/yang, based on the real Chinese New Year date.",
     "elementsHeading": "The four elements",
     "todayCard": "Where the Moon and planets are today, and where they fall for your sign.",
-    "compatCard": "How any two signs relate: aspect, elements and qualities.",
-    "todayLink": "Today's sky for your sign"
+    "compatCard": "How any two signs relate: aspect, elements and qualities."
   },
   "signFinder": {
     "title": "Zodiac Sign Calculator: What Is My Star Sign?",

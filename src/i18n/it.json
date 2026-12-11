@@ -212,6 +212,8 @@
   "home": {
     "title": "Che segno zodiacale sono? Segni, date e calcolatori gratis",
     "description": "Scegli il tuo segno sulla ruota dello zodiaco e scopri carattere, mito e date. Guarda dove si trovano ora il Sole e la Luna e calcola il tuo segno o il segno cinese dalla data di nascita.",
+    "titleLead": "Scopri la tua",
+    "titleAccent": "storia cosmica.",
     "h1": "Di che segno sei?",
     "lede": "Toccalo sulla ruota per scoprirlo.",
     "wheelLabel": "Ruota dello zodiaco: scegli il tuo segno",
@@ -219,11 +221,6 @@
     "ctaFind": "Trova il tuo segno",
     "ctaToday": "Il cielo di oggi",
     "sunLabel": "Il Sole oggi",
-    "skyHeading": "Il cielo in questo momento",
-    "sunNow": "Il Sole è a {deg}° {sign}.",
-    "nextIngress": "Entrerà in {sign} il {date} alle {time}.",
-    "moonNow": "Luna: {phase}, illuminata al {pct}%.",
-    "skyNote": "Calcolato nel tuo browser per questo istante e il tuo fuso orario.",
     "exploreHeading": "Esplora",
     "signsCard": "Tutti e dodici i segni, ordinati per elemento e qualità.",
     "signFinderCard": "Il tuo segno solare dalla data di nascita, preciso anche nei giorni di cuspide.",
@@ -231,8 +228,7 @@
     "chineseCard": "Il tuo animale, elemento e yin/yang, in base alla data reale del Capodanno cinese.",
     "elementsHeading": "I quattro elementi",
     "todayCard": "Dove sono oggi la Luna e i pianeti, e in quale casa cadono per il tuo segno.",
-    "compatCard": "Come si combinano due segni: aspetto, elementi e qualità.",
-    "todayLink": "Il cielo di oggi per il tuo segno"
+    "compatCard": "Come si combinano due segni: aspetto, elementi e qualità."
   },
   "signFinder": {
     "title": "Che segno zodiacale sono? Calcolo segno zodiacale",
