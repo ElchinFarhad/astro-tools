@@ -12,7 +12,7 @@ export const GLOSSARY: Record<string, Term> = {
   dailyHoroscope: { en: 'daily horoscope', it: 'oroscopo del giorno', tr: 'günlük burç yorumu', az: 'gündəlik ulduz falı' },
   birthChart: { en: 'birth chart', it: 'tema natale', tr: 'doğum haritası', az: 'doğum xəritəsi' },
   risingSign: { en: 'rising sign (ascendant)', it: 'ascendente', tr: 'yükselen burç', az: 'yüksələn bürc' },
-  rulingPlanet: { en: 'ruling planet', it: 'pianeta governatore', tr: 'yönetici gezegen', az: 'hamisi planet' },
+  rulingPlanet: { en: 'ruling planet', it: 'pianeta governatore', tr: 'yönetici gezegen', az: 'idarəçi planet' },
   planetaryPosition: { en: 'position', it: 'posizione', tr: 'konum', az: 'mövqe' },
   transit: { en: '(planet) in/enters (sign)', it: 'entra in', tr: 'burcuna geçiş', az: 'bürcünə keçid' },
   retrograde: { en: 'retrograde', it: 'retrogrado', tr: 'retro', az: 'retroqrad' },
@@ -50,5 +50,6 @@ export const AVOID: Record<'en' | 'it' | 'tr' | 'az', { re: RegExp; why: string 
     { re: /(^|[^\p{L}])(için|değil|çok|şimdi|gibi|bugün|haritası)(?![\p{L}])/iu, why: 'Turkish word in Azerbaijani' },
     { re: /\p{L}+(iyor|ıyor|uyor|üyor)/u, why: 'Turkish present tense in Azerbaijani' },
     { re: /\btam Ay\b(?! tutulması)/, why: 'use "bədirlənmiş ay" for the full moon' },
+    { re: /\bhamisi/i, why: 'the ruling planet is "idarəçi planet"' },
   ],
 };

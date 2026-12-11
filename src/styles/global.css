@@ -452,6 +452,8 @@ input:disabled { opacity: .45; }
 .combo [role="option"][aria-selected="true"] { outline: 1px solid var(--gold); }
 .combo [role="status"]:empty { display: none; }
 .coords { margin: 0 0 1.25rem; }
+.sf-more { border: 0; padding: 0; margin: 0 0 .5rem; min-width: 0; }
+.sf-more legend { padding: 0; margin-bottom: .6rem; }
 .coords summary { cursor: pointer; color: var(--night-link); font-weight: 600; padding: .25rem 0; }
 .coords[open] summary { margin-bottom: .75rem; }
 .point h3 { margin: 0 0 .2rem; font: 600 .95rem var(--body); color: var(--star-muted); letter-spacing: 0; }
@@ -497,7 +499,7 @@ input:disabled { opacity: .45; }
 .horo-note a { color: var(--night-link); white-space: nowrap; }
 .for-sign { min-height: 8rem; }
 .for-sign strong, .moon-card strong { color: var(--star); }
-.horo-basis { font-size: .95rem; margin: 0 0 1rem; max-width: 46rem; }
+
 .horo-grid { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr)); }
 .horo-sec { padding: .85rem 1rem; border: 1px solid var(--night-line); border-radius: var(--r-sm); background: rgb(246 241 230 / .03); }
 .horo-sec h3 { margin: 0 0 .45rem; font-size: 1.1rem; color: var(--sun); }

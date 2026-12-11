@@ -237,8 +237,8 @@
     "title": "Zodiac Sign Calculator: What Is My Star Sign?",
     "description": "Enter your date of birth to find your zodiac sign, element and ruling planet. Born on a cusp? We show the exact time the Sun changed sign.",
     "h1": "Zodiac sign calculator",
-    "intro": "Enter your date of birth to find your sun sign (also called star sign). If you were born on a day when the Sun changed sign, add your birth time.",
-    "timeHint": "Only needed if you were born on a day when the Sun changed sign.",
+    "intro": "Enter your date of birth to find your sun sign (also called star sign). If the Sun changed sign that day, we'll ask for your birth time and birthplace too.",
+    "timeHint": "On this day your sign depends on when and where you were born.",
     "submit": "Find my sign",
     "resultHeading": "Your zodiac sign",
     "element": "Element",
@@ -247,9 +247,9 @@
     "rulerBoth": "{modern} (modern), {traditional} (traditional)",
     "dates": "Usual dates",
     "cuspTitle": "You were born on a cusp day",
-    "cuspText": "On {date} the Sun moved from {from} into {to} at {time} ({tz}). Born before {time}: {from}. Born at {time} or later: {to}.",
+    "cuspText": "On {date} the Sun moved from {from} into {to} at {time}, local time in {place}. Born before {time}: {from}. Born at {time} or later: {to}.",
     "cuspAddTime": "Add your birth time above for a definite answer.",
-    "cuspResolved": "With a birth time of {time} ({tz}), your sign is {sign}.",
+    "cuspResolved": "Born at {time} in {place}, your sign is {sign}.",
     "tableHeading": "Zodiac signs and their dates",
     "tableNote": "Start and end dates can shift by a day from one year to the next. Use the calculator for your exact birth date.",
     "colSign": "Sign",
@@ -259,13 +259,13 @@
     "explain1h": "What a sun sign is",
     "explain1": "Your sun sign is the zodiac sign the Sun was in at the moment you were born. Western astrology divides the Sun's yearly path across the sky into twelve equal 30° sections, starting at the spring equinox. This is the tropical zodiac.",
     "explain2h": "Why sign dates differ between websites",
-    "explain2": "A calendar year has 365 or 366 days, but the Sun takes about 365.24 days to return to the same point. So the moment it enters each sign shifts by a few hours every year, and sometimes onto a different date. Most websites print fixed dates. This calculator uses the actual time of every sign change from 1900 to 2100, computed with the astronomy-engine library.",
+    "explain2": "A calendar year has 365 or 366 days, but the Sun takes about 365.24 days to return to the same point. So the moment it enters each sign shifts by a few hours every year, and sometimes onto a different date. Most websites print fixed dates. This calculator uses the actual time of every sign change from 1900 to 2100.",
     "explain3h": "Cusps",
-    "explain3": "At any moment the Sun is in exactly one sign, so nobody is “half” of two signs. But if you were born on the day of a sign change, your sign depends on your birth time and on the time zone you were born in. The calculator tells you the exact time of the change so you can check.",
+    "explain3": "At any moment the Sun is in exactly one sign, so nobody is “half” of two signs. But if you were born on the day of a sign change, your sign depends on your birth time and where you were born. The calculator shows the exact time of the change so you can check.",
     "faq": [
       {
         "q": "What is my zodiac sign if I was born on a cusp?",
-        "a": "You have one sun sign. It depends on whether you were born before or after the moment the Sun changed sign that day. Enter your birth time and the time zone of your birthplace and the calculator gives a definite answer."
+        "a": "You have one sun sign. It depends on whether you were born before or after the moment the Sun changed sign that day. Enter your birth time and birthplace and the calculator gives a definite answer."
       },
       {
         "q": "Why does my horoscope website give different dates?",
@@ -283,7 +283,9 @@
         "q": "Do you save my date of birth?",
         "a": "No. The calculation happens in your browser and nothing you enter is sent to our server."
       }
-    ]
+    ],
+    "cuspMaybe": "Around {date} the Sun moved from {from} into {to}, so you could be either. Add your birth time and birthplace below for a definite answer.",
+    "needPlace": "Choose your birthplace from the list."
   },
   "rising": {
     "title": "Rising Sign Calculator: Find Your Ascendant, Sun and Moon Sign",
@@ -296,7 +298,7 @@
     "placeNone": "No place found. Try another spelling, or the nearest larger town.",
     "placeError": "The list of places could not be loaded. Check your connection, or enter coordinates below.",
     "placeSource": "Place data: GeoNames (CC BY 4.0).",
-    "coords": "Enter coordinates instead",
+    "coords": "Advanced: enter coordinates instead",
     "lat": "Latitude",
     "latHint": "Degrees, north positive (Istanbul: 41.01)",
     "lon": "Longitude",
@@ -328,8 +330,8 @@
     "explain1": "As the Earth turns, the twelve signs rise in the east one after another, roughly one every two hours. The sign on the eastern horizon at the moment of your birth is your rising sign, or ascendant. In astrology it marks the start of the first house of the birth chart and is traditionally linked with your outward manner and the first impression you make, while the Sun sign describes your core nature and the Moon sign your emotional side.",
     "explain2h": "Why the time and place matter",
     "explain2": "The ascendant moves about one degree every four minutes, so a birth time that is a quarter of an hour off changes the degree, and near the edge of a sign it changes the sign. Longitude works the same way: 1° further east or west equals four minutes. Latitude changes how long each sign takes to rise: in Rome or Istanbul some signs rise in under an hour, others take more than three.",
-    "explain3h": "How UMAY calculates it",
-    "explain3": "Your local birth time is converted to universal time with the historical time-zone database built into your browser, including summer time and wartime clock changes; before standard time existed, we use the birthplace's local mean time. From that we compute sidereal time and the tilt of the ecliptic (formulas from Jean Meeus, Astronomical Algorithms) and the degree of the ecliptic rising at your latitude. The Moon uses Meeus's 59-term series, accurate to about 0.01°. Results agree with published reference charts to within a few arcminutes. Places come from GeoNames (CC BY 4.0).",
+    "explain3h": "How accurate it is",
+    "explain3": "Your birthplace gives the coordinates and the clock rules that applied there on your birth date, including summer time, so you don't need to know your time zone. Results agree closely with published reference charts. Place data comes from GeoNames (CC BY 4.0).",
     "faq": [
       {
         "q": "What if I don't know my birth time?",
@@ -375,8 +377,8 @@
     "explain1": "The Chinese calendar is lunisolar: each month starts on the day of a new moon, and the New Year usually begins on the second new moon after the winter solstice. That falls between 21 January and 20 February. Anyone born in January or early February may belong to the previous year's animal.",
     "explain2h": "Elements and yin/yang",
     "explain2": "Each year also has one of five elements (Wood, Fire, Earth, Metal, Water) and is either yin or yang, giving a 60-year cycle. A quick check for the Chinese year: if it ends in 0 or 1 it is Metal, 2–3 Water, 4–5 Wood, 6–7 Fire, 8–9 Earth. Even years are yang, odd years yin.",
-    "explain3h": "How we calculate",
-    "explain3": "The New Year dates for 1899–2101 are computed from the times of new moons and solar terms with the astronomy-engine library, following the official rules of the Chinese calendar. We then check them against published conversion tables.",
+    "explain3h": "How accurate it is",
+    "explain3": "New Year dates for 1899–2101 follow the official rules of the Chinese calendar and are checked against published conversion tables.",
     "faq": [
       {
         "q": "When does the Chinese year start?",
@@ -486,7 +488,8 @@
     "prev": "Previous day",
     "next": "Next day",
     "now": "Today",
-    "rangeError": "Choose a day between 2020 and 2040.",
+    "rangeError": "Choose a day from 1 January 2020 to today.",
+    "futureError": "Daily horoscopes are available for today and past days only.",
     "timesNote": "Times are in your time zone ({tz}).",
     "yourSign": "Your sign",
     "chooseSign": "Choose your sign to read your daily horoscope.",
@@ -553,17 +556,21 @@
       "opposition": "traditionally a pull between two sides, asking for balance"
     },
     "explain1h": "Sky and horoscope: what's the difference",
-    "explain1": "This page has two parts. Today's sky is pure calculation: which sign each planet is in, the Moon's phase, which planets appear to move backwards and when that changes. Your daily horoscope is interpretation: sun-sign astrology reads that sky through solar houses, where your sign counts as the 1st house, the next sign as the 2nd, and so on around the wheel. A planet passing through one of these houses is traditionally linked with that house's themes.",
+    "explain1": "This page has two parts. Today's sky shows where the Sun, Moon and planets are on the day you choose, without interpretation. Your daily horoscope is a traditional astrological reading of that sky for your sign, with notes on love, work, money and wellbeing.",
     "explain2h": "What retrograde means",
     "explain2": "Seen from Earth, every planet except the Sun and Moon sometimes seems to stop and move backwards against the stars for a while. It's an illusion caused by Earth overtaking a slower planet, or a faster inner planet overtaking Earth. Mercury does this three or four times a year for about three weeks. Astrology traditionally reads a retrograde planet's themes as delayed or turned inward.",
     "explain3h": "Why the Moon changes so fast",
     "explain3": "The Moon goes round the zodiac in about 27⅓ days, so it changes sign every two to two and a half days. That's why astrology uses it for day-to-day mood, while the slow outer planets describe longer periods.",
-    "explain4h": "How we calculate",
-    "explain4": "Every sign change, station, lunar phase and eclipse from 2020 to 2040 is computed in advance with the astronomy-engine library, using the tropical zodiac. Times for the Sun, Moon, Mercury, Venus and Mars are accurate to a few minutes; for the slow outer planets we give the date only, because a tiny difference in position shifts their sign changes by an hour or more.",
+    "explain4h": "About the data",
+    "explain4": "Positions are worked out for every day from 2020 to 2040 in the tropical zodiac, the one used in Western astrology. Times are shown in your own time zone; for the slow outer planets only the date of a sign change is given.",
     "faq": [
       {
         "q": "Is this a daily horoscope?",
-        "a": "Yes, kept separate from the facts. Today's sky shows the calculated positions of the Moon and planets. Your daily horoscope is a traditional interpretation of those positions for your sign, built from fixed passages written in advance. It's for reflection and entertainment, not a prediction."
+        "a": "Yes, kept separate from the facts. Today's sky shows the calculated positions of the Moon and planets. Your daily horoscope is a traditional interpretation of that sky for your sign. It's for reflection, not a guaranteed prediction."
+      },
+      {
+        "q": "Can I see tomorrow's horoscope?",
+        "a": "No. The daily horoscope is available for today and past days only. To see what's coming up in the sky, check the “Coming up” list."
       },
       {
         "q": "Is Mercury retrograde right now?",
@@ -575,7 +582,7 @@
       },
       {
         "q": "Should I read my sun sign or my rising sign?",
-        "a": "Both are used. Sun-sign astrology counts the houses from your sun sign. If you know your rising sign (ascendant), astrologers usually count from that instead: just choose your rising sign above."
+        "a": "Your sun sign is the usual choice, and it's the one most people know. If you know your rising sign (ascendant), many astrologers read that one too: just choose it above."
       }
     ],
     "dayHeading": "{weekday} {date}",
@@ -651,35 +658,16 @@
       "pluto": "Pluto works slowly and deeply {areaIn}, bringing real transformation."
     },
     "theSun": "the Sun",
-    "horoscopeNote": "A traditional astrological reading for reflection and fun, not a prediction or advice. It's chosen by today's real sky; see how it works below.",
-    "basis": "Read from today's sky: the Moon in {moonSign}, your {house}, during the {phase}.",
+    "horoscopeNote": "Astrology is interpretive: this reading is for reflection, not a guaranteed prediction.",
     "secOverall": "Overall theme",
     "secLove": "Love and relationships",
     "secWork": "Work and career",
     "secMoney": "Money and practical matters",
-    "secMood": "Mood and energy",
+    "secMood": "Mood and wellbeing",
     "secReflection": "A thought for today",
-    "houseNames": [
-      "1st house",
-      "2nd house",
-      "3rd house",
-      "4th house",
-      "5th house",
-      "6th house",
-      "7th house",
-      "8th house",
-      "9th house",
-      "10th house",
-      "11th house",
-      "12th house"
-    ],
     "skyH": "Today's sky",
     "skyNote": "Calculated positions only: astronomical facts, without interpretation.",
     "calcAt": "Calculated for {when} ({tz}).",
-    "methodH": "How the daily horoscope is put together",
-    "method": "Each section is a short passage written by us in advance and picked by the day's real positions. The overall theme, mood and reflection follow the Moon's house for your sign. Love follows Venus, plus the Moon's element. Work follows Mars, plus the Moon's modality and Mercury retrograde. Money follows Jupiter and the Moon phase. Nothing is generated on the day: the same sign and the same sky always give the same reading.",
-    "limitsH": "What it can't do",
-    "limits": "It reads your sun sign only, not your personal birth chart, so everyone with your sign gets the same reading on the same day. The Moon stays in a sign for about two and a half days and Jupiter for about a year, so parts of the reading repeat on following days. It's meant for reflection and entertainment: it can't predict events, and it's never a substitute for medical, legal or financial advice.",
     "horoscopeH": "Your daily horoscope"
   },
   "compat": {

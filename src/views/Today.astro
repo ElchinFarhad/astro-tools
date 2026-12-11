@@ -13,7 +13,8 @@ import it from '../content/it/horoscope.json';
 import tr from '../content/tr/horoscope.json';
 import az from '../content/az/horoscope.json';
 
-// Hand-written daily horoscope passages; src/lib/horoscope.ts picks among them by the computed sky.
+// Daily horoscope passages written in advance; src/lib/horoscope.ts picks among them by the computed sky
+// (method in docs/localization.md, deliberately not shown on the page).
 const HOROSCOPES: Record<Locale, HoroscopeText> = { en, it, tr, az };
 
 interface Props { locale: Locale }
@@ -29,7 +30,7 @@ const clientData = {
   weekdays: weekdayNames(locale),
   s: {
     rangeError: s.rangeError, timesNote: s.timesNote, chooseSign: s.chooseSign, forSign: s.forSign,
-    horoscopeH: s.horoscopeH, basis: s.basis, calcAt: s.calcAt,
+    horoscopeH: s.horoscopeH, calcAt: s.calcAt, futureError: s.futureError,
     secOverall: s.secOverall, secLove: s.secLove, secWork: s.secWork, secMoney: s.secMoney, secMood: s.secMood,
     secReflection: s.secReflection, moonInYourSign: s.moonInYourSign, moonNextYourSign: s.moonNextYourSign,
     planetsHere: s.planetsHere, planetsOpposite: s.planetsOpposite,
@@ -40,7 +41,6 @@ const clientData = {
     and: t.common.and, error: t.common.error,
   },
   horoscope,
-  houseNames: s.houseNames,
   moonTones: s.moonTones,
   phaseNotes: s.phaseNotes,
   moonAspects: s.moonAspects,
@@ -65,7 +65,7 @@ const clientData = {
   <div class="day-nav">
     <button type="button" id="td-prev" class="btn-icon" aria-label={s.prev}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
     <label class="visually-hidden" for="td-date">{s.dateLabel}</label>
-    <input id="td-date" type="date" min="2020-01-01" max="2040-12-31" />
+    <input id="td-date" type="date" min="2020-01-01" />
     <button type="button" id="td-next" class="btn-icon" aria-label={s.next}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
     <button type="button" id="td-now" class="btn-ghost">{s.now}</button>
   </div>
@@ -86,7 +86,7 @@ const clientData = {
 
   <section id="horoscope" class="horoscope" aria-labelledby="td-horo-h">
     <h2 id="td-horo-h">{s.horoscopeH}</h2>
-    <p class="horo-note">{s.horoscopeNote} <a href="#td-method">{s.methodH}</a></p>
+    <p class="horo-note">{s.horoscopeNote}</p>
     <div id="td-for" class="for-sign"><p class="muted">{s.chooseSign}</p></div>
     <section id="td-pf" class="pf-section" aria-labelledby="td-pf-h" hidden>
       <h3 id="td-pf-h">{s.planetsForYouH}</h3>
@@ -131,10 +131,6 @@ const clientData = {
 <h2>{t.common.howItWorks}</h2>
 <h3>{s.explain1h}</h3>
 <p>{s.explain1}</p>
-<h3 id="td-method">{s.methodH}</h3>
-<p>{s.method}</p>
-<h3>{s.limitsH}</h3>
-<p>{s.limits}</p>
 <h3>{s.explain2h}</h3>
 <p>{s.explain2}</p>
 <h3>{s.explain3h}</h3>

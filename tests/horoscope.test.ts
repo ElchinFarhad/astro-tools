@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { horoscopeText, pickHoroscope, type HoroscopeText } from '../src/lib/horoscope';
+import { horoscopeText, moonStage, moonStageAt, pickHoroscope, type HoroscopeText } from '../src/lib/horoscope';
 import { stateAt, timeline, type YearJSON } from '../src/lib/sky-events';
 import { moonPhase } from '../src/lib/sky';
 import { SIGNS } from '../src/lib/zodiac';
@@ -9,8 +9,9 @@ const year = (y: number) => JSON.parse(readFileSync(new URL(`../src/data/sky/${y
 const text = (l: string) => JSON.parse(readFileSync(new URL(`../src/content/${l}/horoscope.json`, import.meta.url), 'utf8')) as HoroscopeText;
 const tl = timeline([year(2026), year(2027)]);
 const DAY = 86400000;
-const reading = (sign: (typeof SIGNS)[number], t: number, l = 'en') =>
-  horoscopeText(pickHoroscope(sign, stateAt(tl, t), moonPhase(t).phase), text(l));
+const pick = (sign: (typeof SIGNS)[number], t: number) =>
+  pickHoroscope(sign, stateAt(tl, t), moonPhase(t).phase, new Date(t).getUTCDay(), moonStageAt(tl, t));
+const reading = (sign: (typeof SIGNS)[number], t: number, l = 'en') => horoscopeText(pick(sign, t), text(l));
 
 describe('daily horoscope', () => {
   const t0 = Date.UTC(2026, 11, 11, 12);
@@ -20,11 +21,24 @@ describe('daily horoscope', () => {
   });
 
   it('is picked from the computed sky (11 Dec 2026: Moon in Capricorn, Jupiter in Leo)', () => {
-    const p = pickHoroscope('leo', stateAt(tl, t0), moonPhase(t0).phase);
+    const p = pick('leo', t0);
     expect(p.moonHouse).toBe(6); // Capricorn is the 6th sign from Leo
     expect(p.jupiterHouse).toBe(1);
     expect(p.moonElement).toBe('earth');
     expect(p.moonModality).toBe('cardinal');
+    expect(p.weekday).toBe(5); // Friday
+  });
+
+  it("splits the Moon's stay in a sign into thirds", () => {
+    expect(moonStage(10, 0, 90)).toBe('fresh');
+    expect(moonStage(45, 0, 90)).toBe('settled');
+    expect(moonStage(80, 0, 90)).toBe('fading');
+  });
+
+  it('never gives one sign the same overall outlook on two consecutive days', () => {
+    for (const s of SIGNS) for (let d = 0; d < 60; d++) {
+      expect(reading(s, t0 + d * DAY).overall).not.toEqual(reading(s, t0 + (d + 1) * DAY).overall);
+    }
   });
 
   it('gives each sign a different overall theme on the same day', () => {

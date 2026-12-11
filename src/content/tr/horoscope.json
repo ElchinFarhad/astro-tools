@@ -91,5 +91,19 @@
     "Bir hedefe doğru küçük ama görünür bir adım at.",
     "Bir süredir konuşmadığın bir arkadaşına ulaş.",
     "Kendine erken bir gece ya da ekransız sakin bir saat hediye et."
-  ]
+  ],
+  "dayRuler": [
+    "Pazar geleneksel olarak Güneş'in günüdür: sırf sana iyi geldiği için bir şey yap.",
+    "Pazartesi geleneksel olarak Ay'ın günüdür, ev ve duygularla ilgilidir: haftaya sana iyi gelen bir tempoyla başla.",
+    "Salı geleneksel olarak Mars'ın günüdür: enerjini uzun süredir ertelediğin bir işe ver.",
+    "Çarşamba geleneksel olarak Merkür'ün günüdür: mesajlar, aramalar ve küçük işler daha kolay ilerler.",
+    "Perşembe geleneksel olarak Jüpiter'in günüdür: biraz daha büyük düşün ve seni geliştirecek bir şeye evet de.",
+    "Cuma geleneksel olarak Venüs'ün günüdür: keyfe, güzelliğe ve iyi vakit geçirdiğin insanlara yer aç.",
+    "Cumartesi geleneksel olarak Satürn'ün günüdür: ortalığı topla, yarım kalanları bitir ve önümüzdeki günler için sakin bir düzen kur."
+  ],
+  "moonStage": {
+    "fresh": "Bu tema daha yeni başladı; bir sonuca varmadan önce yerine oturmasına zaman tanı.",
+    "settled": "Bu tema şu an en dengeli hâlinde; ona uyum sağlamak için iyi bir zaman.",
+    "fading": "Bu tema yerini bir sonrakine bırakmak üzere; yeni bir şeye başlamak yerine getirdiklerini toparla."
+  }
 }

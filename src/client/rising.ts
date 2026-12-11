@@ -1,36 +1,18 @@
 import { parseISODate, parseTime, type YMD } from '../lib/dates';
 import { decodeIngress, type IngressTable } from '../lib/sun-sign';
-import { fold, shardKey, squash } from '../lib/fold';
-import { HOME_COUNTRY, matchPlaces, type CityRow } from '../lib/places';
 import { calcNoTime, calcRising, type Place, type Position } from '../lib/rising';
 import type { Sign } from '../lib/zodiac';
-import { populateTimeZones } from './sign-finder';
 import { $, dateFormatter, esc, fmtHtml, readData, showError } from './dom';
+import { placePicker } from './place-picker';
 
 interface SignInfo { name: string; glyph: string; el: string; url: string }
 interface Data { months: string[]; s: Record<string, string>; signs: Record<Sign, SignInfo>; countries: Record<string, string> }
-interface Chosen extends Place { label: string }
 
 const EDGE_MINUTES = 15;
 
 let tablePromise: Promise<IngressTable> | null = null;
 const loadTable = () =>
   (tablePromise ??= import('../data/sun-ingress.json').then((m) => decodeIngress(m.default)));
-
-const shards = new Map<string, Promise<CityRow[]>>();
-function loadShard(key: string): Promise<CityRow[]> {
-  let p = shards.get(key);
-  if (!p) {
-    p = fetch(`${import.meta.env.BASE_URL.replace(/\/$/, '')}/cities/${key}.json`).then((r) => {
-      if (r.status === 404) return [];
-      if (!r.ok) throw new Error(`cities ${key}: ${r.status}`);
-      return r.json() as Promise<CityRow[]>;
-    });
-    p.catch(() => shards.delete(key)); // let a later keystroke retry
-    shards.set(key, p);
-  }
-  return p;
-}
 
 const pad = (n: number) => String(n).padStart(2, '0');
 const degMin = (p: Position) => `${p.deg}°${pad(p.min)}′`;
@@ -53,6 +35,18 @@ function parseCoord(s: string): number | null {
   return /^[-+]?\d{1,3}(\.\d+)?$/.test(t) ? Number(t) : null;
 }
 
+/** Time zones for the advanced coordinates fallback only; the city list gives the zone otherwise. */
+function populateTimeZones(select: HTMLSelectElement) {
+  const browserTz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
+  let zones: string[] = [];
+  try { zones = Intl.supportedValuesOf('timeZone'); } catch { /* older browsers */ }
+  if (!zones.includes(browserTz)) zones.unshift(browserTz);
+  if (!zones.includes('UTC')) zones.push('UTC');
+  const frag = document.createDocumentFragment();
+  for (const z of zones) frag.append(new Option(z.replace(/_/g, ' '), z, false, z === browserTz));
+  select.replaceChildren(frag);
+}
+
 export function initRising() {
   const data = readData<Data>('rs-data');
   const s = data.s;
@@ -71,9 +65,6 @@ export function initRising() {
   const out = $('rs-result');
   const fmtDate = dateFormatter(data.months);
 
-  const country = (cc: string) => data.countries[cc] ?? cc;
-  const rowLabel = (r: CityRow) => [r[0], r[3] && fold(r[3]) !== fold(r[0]) ? r[3] : '', country(r[2])].filter(Boolean).join(', ');
-
   populateTimeZones(tzEl);
   dateEl.addEventListener('focus', () => void loadTable(), { once: true });
   noTimeEl.addEventListener('change', () => {
@@ -81,106 +72,22 @@ export function initRising() {
     if (noTimeEl.checked) timeEl.value = '';
   });
 
-  // ---------- Place combobox (ARIA 1.2 pattern: focus stays in the input, aria-activedescendant moves) ----------
-  let chosen: Chosen | null = null;
-  let options: CityRow[] = [];
-  let active = -1;
-  let seq = 0;
-  let timer = 0;
-
-  const setActive = (i: number) => {
-    active = i;
-    [...listEl.children].forEach((li, j) => li.setAttribute('aria-selected', String(j === i)));
-    if (i >= 0) {
-      const li = listEl.children[i] as HTMLElement;
-      placeEl.setAttribute('aria-activedescendant', li.id);
-      li.scrollIntoView({ block: 'nearest' });
-    } else placeEl.removeAttribute('aria-activedescendant');
-  };
-  const close = () => {
-    listEl.hidden = true;
-    placeEl.setAttribute('aria-expanded', 'false');
-    setActive(-1);
-  };
-  const choose = (i: number) => {
-    const r = options[i];
-    if (!r) return;
-    chosen = { label: rowLabel(r), lat: r[4], lon: r[5], tz: r[6] };
-    placeEl.value = chosen.label;
-    statusEl.textContent = `${coordLabel(r[4], r[5])}, ${r[6].replace(/_/g, ' ')}`;
-    // Mirror the place in the coordinate fields so it can be checked or adjusted there.
-    latEl.value = String(r[4]);
-    lonEl.value = String(r[5]);
-    if (![...tzEl.options].some((o) => o.value === r[6])) tzEl.add(new Option(r[6].replace(/_/g, ' '), r[6]));
-    tzEl.value = r[6];
-    close();
-  };
-  const render = (rows: CityRow[]) => {
-    options = rows;
-    listEl.replaceChildren(...rows.map((r, i) => {
-      const li = document.createElement('li');
-      li.id = `rs-opt-${i}`;
-      li.setAttribute('role', 'option');
-      li.setAttribute('aria-selected', 'false');
-      const name = document.createElement('span');
-      name.textContent = r[0];
-      const where = document.createElement('span');
-      where.className = 'where';
-      where.textContent = [r[3] && fold(r[3]) !== fold(r[0]) ? r[3] : '', country(r[2])].filter(Boolean).join(', ');
-      li.append(name, where);
-      li.addEventListener('mousedown', (e) => e.preventDefault()); // keep focus in the input
-      li.addEventListener('click', () => choose(i));
-      return li;
-    }));
-    listEl.hidden = rows.length === 0;
-    placeEl.setAttribute('aria-expanded', String(rows.length > 0));
-    setActive(-1);
-  };
-
-  const search = async () => {
-    const q = placeEl.value.split(',')[0];
-    const mine = ++seq;
-    if (squash(q).length < 2) { render([]); statusEl.textContent = ''; return; }
-    statusEl.textContent = s.placeLoading;
-    try {
-      const rows = matchPlaces(await loadShard(shardKey(q)), q, HOME_COUNTRY[document.documentElement.lang]);
-      if (mine !== seq) return; // a newer keystroke won
-      render(rows);
-      statusEl.textContent = rows.length ? '' : s.placeNone;
-    } catch (err) {
-      if (mine !== seq) return;
-      console.error(err);
-      render([]);
-      statusEl.textContent = s.placeError;
-    }
-  };
-
-  placeEl.addEventListener('input', () => {
-    if (chosen) {
-      // The visitor is changing the place: forget the previous one and the coordinates it filled in.
-      if (latEl.value === String(chosen.lat) && lonEl.value === String(chosen.lon)) { latEl.value = ''; lonEl.value = ''; }
-      chosen = null;
-    }
-    clearTimeout(timer);
-    timer = window.setTimeout(search, 120);
+  // ---------- Place: city autocomplete; the coordinate fields are an optional fallback ----------
+  const picker = placePicker({
+    input: placeEl, list: listEl, status: statusEl, idPrefix: 'rs', countries: data.countries,
+    strings: { placeLoading: s.placeLoading, placeNone: s.placeNone, placeError: s.placeError },
+    onPick: (p) => {
+      // Mirror the place in the coordinate fields so it can be checked or adjusted there.
+      latEl.value = String(p.lat);
+      lonEl.value = String(p.lon);
+      if (![...tzEl.options].some((o) => o.value === p.tz)) tzEl.add(new Option(p.tz.replace(/_/g, ' '), p.tz));
+      tzEl.value = p.tz;
+    },
+    onClear: (prev) => {
+      // The visitor is changing the place: forget the coordinates it filled in.
+      if (latEl.value === String(prev.lat) && lonEl.value === String(prev.lon)) { latEl.value = ''; lonEl.value = ''; }
+    },
   });
-  placeEl.addEventListener('keydown', (e) => {
-    const open = !listEl.hidden && options.length > 0;
-    if (e.key === 'ArrowDown') {
-      e.preventDefault();
-      if (open) setActive((active + 1) % options.length); else void search();
-    } else if (e.key === 'ArrowUp' && open) {
-      e.preventDefault();
-      setActive(active <= 0 ? options.length - 1 : active - 1);
-    } else if (e.key === 'Enter' && open) {
-      e.preventDefault(); // pick the place, don't submit yet
-      choose(active >= 0 ? active : 0);
-    } else if (e.key === 'Escape' && open) {
-      e.preventDefault();
-      close();
-    }
-  });
-  placeEl.addEventListener('blur', () => close());
 
   // ---------- Result ----------
   const glyph = (sign: Sign) => {
@@ -199,6 +106,7 @@ export function initRising() {
     `<div class="note">${title ? `<span class="note-title">${esc(title)}</span>` : ''}${html}</div>`;
 
   function readPlace(): Place & { label: string } | null | 'bad' {
+    const chosen = picker.chosen();
     const latText = latEl.value.trim(), lonText = lonEl.value.trim();
     const typed = coordsEl.open && (latText || lonText) &&
       !(chosen && latText === String(chosen.lat) && lonText === String(chosen.lon) && tzEl.value === chosen.tz);

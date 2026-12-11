@@ -237,8 +237,8 @@
     "title": "Burç Hesaplama: Burcum Ne? Doğum Tarihine Göre Burç",
     "description": "Doğum tarihini gir; burcunu, elementini ve yönetici gezegenini öğren. Burç geçiş gününde mi doğdun? Güneş'in burç değiştirdiği tam saati gösteriyoruz.",
     "h1": "Burç hesaplama",
-    "intro": "Güneş burcunu öğrenmek için doğum tarihini gir. Güneş'in burç değiştirdiği bir günde doğduysan doğum saatini de ekle.",
-    "timeHint": "Yalnızca Güneş'in burç değiştirdiği bir günde doğduysan gerekir.",
+    "intro": "Güneş burcunu öğrenmek için doğum tarihini gir. Güneş o gün burç değiştirdiyse doğum saatini ve doğum yerini de soracağız.",
+    "timeHint": "Bu tarihte burcun, ne zaman ve nerede doğduğuna bağlı.",
     "submit": "Burcumu bul",
     "resultHeading": "Burcun",
     "element": "Element",
@@ -247,9 +247,9 @@
     "rulerBoth": "{modern} (modern), {traditional} (geleneksel)",
     "dates": "Genel tarihler",
     "cuspTitle": "Burç geçiş gününde doğmuşsun",
-    "cuspText": "{date} tarihinde Güneş saat {time} itibarıyla ({tz}) {from} burcundan {to} burcuna geçti. Bu saatten önce doğduysan burcun {from}, bu saatte ya da sonrasında doğduysan {to}.",
+    "cuspText": "{date} tarihinde Güneş, {place} yerel saatiyle {time} itibarıyla {from} burcundan {to} burcuna geçti. Bu saatten önce doğduysan burcun {from}, bu saatte ya da sonrasında doğduysan {to}.",
     "cuspAddTime": "Kesin sonuç için yukarıya doğum saatini ekle.",
-    "cuspResolved": "Doğum saatin {time} ({tz}) olduğuna göre burcun {sign}.",
+    "cuspResolved": "Doğum yerin {place}, doğum saatin {time} olduğuna göre burcun {sign}.",
     "tableHeading": "Burçlar ve tarihleri",
     "tableNote": "Başlangıç ve bitiş tarihleri yıldan yıla bir gün kayabilir. Kendi doğum tarihin için hesaplayıcıyı kullan.",
     "colSign": "Burç",
@@ -259,13 +259,13 @@
     "explain1h": "Güneş burcu nedir?",
     "explain1": "Güneş burcun, doğduğun anda Güneş'in bulunduğu burçtur. Batı astrolojisi, Güneş'in gökyüzündeki yıllık yolunu ilkbahar ekinoksundan başlayarak 30 derecelik on iki eşit parçaya böler. Buna tropikal zodyak denir.",
     "explain2h": "Burç tarihleri neden sitelere göre değişiyor?",
-    "explain2": "Takvim yılı 365 ya da 366 gündür, ama Güneş'in aynı noktaya dönmesi yaklaşık 365,24 gün sürer. Bu yüzden Güneş'in her burca giriş anı her yıl birkaç saat kayar, bazen de başka bir güne denk gelir. Çoğu site sabit tarihler verir. Bu hesaplayıcı ise 1900–2100 arasındaki her burç geçişinin gerçek zamanını kullanır; bu zamanlar astronomy-engine kütüphanesiyle hesaplanmıştır.",
+    "explain2": "Takvim yılı 365 ya da 366 gündür, ama Güneş'in aynı noktaya dönmesi yaklaşık 365,24 gün sürer. Bu yüzden Güneş'in her burca giriş anı her yıl birkaç saat kayar, bazen de başka bir güne denk gelir. Çoğu site sabit tarihler verir. Bu hesaplayıcı ise 1900–2100 arasındaki her burç geçişinin gerçek zamanını kullanır.",
     "explain3h": "Burç geçişleri (kusp)",
-    "explain3": "Güneş her an yalnızca tek bir burçtadır; kimse iki burcun “yarısı” değildir. Ama burç değişiminin olduğu gün doğduysan, burcun doğum saatine ve doğduğun yerin saat dilimine bağlıdır. Hesaplayıcı değişimin tam saatini gösterir, böylece kendin kontrol edebilirsin.",
+    "explain3": "Güneş her an yalnızca tek bir burçtadır; kimse iki burcun “yarısı” değildir. Ama burç değişiminin olduğu gün doğduysan, burcun doğum saatine ve doğduğun yere bağlıdır. Hesaplayıcı değişimin tam saatini gösterir, böylece kendin kontrol edebilirsin.",
     "faq": [
       {
         "q": "Burç geçiş gününde doğduysam burcum ne?",
-        "a": "Tek bir Güneş burcun vardır. O gün Güneş'in burç değiştirdiği andan önce mi sonra mı doğduğuna bağlıdır. Doğum saatini ve doğum yerinin saat dilimini girersen hesaplayıcı kesin sonucu verir."
+        "a": "Tek bir Güneş burcun vardır. O gün Güneş'in burç değiştirdiği andan önce mi sonra mı doğduğuna bağlıdır. Doğum saatini ve doğum yerini girersen hesaplayıcı kesin sonucu verir."
       },
       {
         "q": "Burç sitelerinde tarihler neden farklı?",
@@ -283,7 +283,9 @@
         "q": "Doğum tarihimi kaydediyor musunuz?",
         "a": "Hayır. Hesaplama tarayıcında yapılır ve girdiğin hiçbir bilgi sunucumuza gönderilmez."
       }
-    ]
+    ],
+    "cuspMaybe": "Güneş {date} civarında {from} burcundan {to} burcuna geçti; yani ikisinden biri olabilirsin. Kesin sonuç için aşağıya doğum saatini ve doğum yerini ekle.",
+    "needPlace": "Doğum yerini listeden seç."
   },
   "rising": {
     "title": "Yükselen Burç Hesaplama: Yükselen, Ay ve Güneş Burcun",
@@ -296,7 +298,7 @@
     "placeNone": "Yer bulunamadı. Başka bir yazım dene ya da en yakın büyük yeri seç.",
     "placeError": "Yer listesi yüklenemedi. Bağlantını kontrol et ya da aşağıya koordinat gir.",
     "placeSource": "Yer verileri: GeoNames (CC BY 4.0).",
-    "coords": "Koordinat gir",
+    "coords": "Gelişmiş: koordinat gir",
     "lat": "Enlem",
     "latHint": "Derece olarak, kuzey pozitif (İstanbul: 41.01)",
     "lon": "Boylam",
@@ -328,8 +330,8 @@
     "explain1": "Dünya döndükçe on iki burç sırayla doğudan yükselir; yaklaşık her iki saatte bir yenisi gelir. Doğduğun anda doğu ufkunda olan burç, yükselen burcundur. Astrolojide doğum haritasının birinci evinin başlangıcıdır ve geleneksel olarak dışa yansıyan tavırla, insanlarda bıraktığın ilk izlenimle ilişkilendirilir. Güneş burcu temel karakteri, Ay burcu ise duygusal yanı anlatır.",
     "explain2h": "Saat ve yer neden önemli?",
     "explain2": "Yükselen derece yaklaşık her dört dakikada bir derece ilerler: çeyrek saatlik bir hata dereceyi, iki burcun sınırına yakınsa burcu bile değiştirir. Boylam da aynı şekilde etkiler: doğuya ya da batıya 1° fark dört dakikaya eşittir. Enlem ise burçların ne kadar sürede yükseldiğini değiştirir: İstanbul'da bazı burçlar bir saatten kısa sürede yükselirken bazıları üç saatten uzun sürer.",
-    "explain3h": "UMAY nasıl hesaplıyor?",
-    "explain3": "Yerel doğum saatin, tarayıcındaki geçmişe dönük saat dilimi veritabanıyla evrensel saate çevrilir; yaz saati ve savaş dönemi değişiklikleri de buna dahildir. Standart saatten önceki tarihlerde doğum yerinin yerel ortalama saati kullanılır. Ardından yıldız zamanı ve ekliptiğin eğikliği (Jean Meeus, Astronomical Algorithms formülleri) ile senin enleminde yükselen ekliptik derecesi hesaplanır. Ay için Meeus'un 59 terimli serisi kullanılır; doğruluğu yaklaşık 0,01 derecedir. Sonuçlar yayımlanmış örnek haritalarla birkaç yay dakikası farkla örtüşür. Yer bilgileri GeoNames'ten (CC BY 4.0) alınmıştır.",
+    "explain3h": "Ne kadar doğru?",
+    "explain3": "Doğum yerin, koordinatları ve doğduğun gün orada geçerli olan saat kurallarını (yaz saati dahil) verir; bu yüzden saat dilimini bilmen gerekmez. Sonuçlar yayımlanmış örnek haritalarla büyük ölçüde örtüşür. Yer bilgileri GeoNames'ten (CC BY 4.0) alınmıştır.",
     "faq": [
       {
         "q": "Doğum saatimi bilmiyorsam ne olur?",
@@ -375,8 +377,8 @@
     "explain1": "Çin takvimi ay-güneş takvimidir: her ay yeni ay gününde başlar ve Yeni Yıl genellikle kış gündönümünden sonraki ikinci yeni aya, yani 21 Ocak ile 20 Şubat arasına denk gelir. Bu yüzden ocakta veya şubat başında doğanlar bir önceki yılın burcuna ait olabilir.",
     "explain2h": "Elementler ve yin/yang",
     "explain2": "Her yılın ayrıca beş elementten biri (Ağaç, Ateş, Toprak, Metal, Su) vardır ve yıl ya yin ya da yang'dır; birlikte 60 yıllık bir döngü oluştururlar. Çin yılı için hızlı bir kontrol: yıl 0 veya 1 ile bitiyorsa Metal, 2–3 Su, 4–5 Ağaç, 6–7 Ateş, 8–9 Toprak. Çift yıllar yang, tek yıllar yin'dir.",
-    "explain3h": "Nasıl hesaplıyoruz?",
-    "explain3": "1899–2101 arasındaki Yeni Yıl tarihleri, Çin takviminin resmî kurallarına göre yeni ay ve güneş dönemlerinin (solar terim) zamanlarından astronomy-engine kütüphanesiyle hesaplanır ve yayımlanmış dönüşüm tablolarıyla karşılaştırılır.",
+    "explain3h": "Ne kadar doğru?",
+    "explain3": "1899–2101 arasındaki Yeni Yıl tarihleri Çin takviminin resmî kurallarına uyar ve yayımlanmış dönüşüm tablolarıyla karşılaştırılmıştır.",
     "faq": [
       {
         "q": "Çin yılı ne zaman başlar?",
@@ -486,7 +488,8 @@
     "prev": "Önceki gün",
     "next": "Sonraki gün",
     "now": "Bugün",
-    "rangeError": "2020 ile 2040 arasında bir gün seç.",
+    "rangeError": "1 Ocak 2020 ile bugün arasında bir gün seç.",
+    "futureError": "Günlük burç yorumu yalnızca bugün ve geçmiş günler için var.",
     "timesNote": "Saatler kendi saat dilimine göredir ({tz}).",
     "yourSign": "Burcun",
     "chooseSign": "Günlük burç yorumunu okumak için burcunu seç.",
@@ -553,17 +556,21 @@
       "opposition": "geleneksel olarak iki uç arasında çekişme, denge ister"
     },
     "explain1h": "Gökyüzü ve burç yorumu: fark ne",
-    "explain1": "Bu sayfa iki bölümden oluşur. Bugünkü gökyüzü tamamen hesaptır: her gezegen hangi burçta, Ay hangi evrede, hangi gezegenler geri gidiyormuş gibi görünüyor ve bu ne zaman değişiyor. Günlük burç yorumu ise yorumdur: Güneş burcu astrolojisi bu gökyüzünü güneş evleri üzerinden okur; senin burcun 1. ev, ondan sonraki burç 2. ev sayılır ve çark boyunca böyle devam eder. Bir evden geçen gezegen geleneksel olarak o evin konularıyla ilişkilendirilir.",
+    "explain1": "Bu sayfa iki bölümden oluşur. Bugünkü gökyüzü, seçtiğin günde Güneş'in, Ay'ın ve gezegenlerin nerede olduğunu yorum katmadan gösterir. Günlük burç yorumu ise bu gökyüzünün senin burcun için geleneksel bir astrolojik okumasıdır; aşk, iş, para ve iyi oluş üzerine notlar içerir.",
     "explain2h": "Retro ne demek",
     "explain2": "Dünya'dan bakıldığında Güneş ve Ay dışındaki her gezegen zaman zaman durup bir süre yıldızların önünde geriye gidiyormuş gibi görünür. Bu bir yanılsamadır: Dünya daha yavaş bir gezegeni geçtiğinde ya da daha hızlı bir iç gezegen Dünya'yı geçtiğinde olur. Merkür bunu yılda üç dört kez, yaklaşık üç haftalığına yapar. Astroloji geleneksel olarak retro bir gezegenin temalarını gecikmiş ya da içe dönük olarak yorumlar.",
     "explain3h": "Ay neden bu kadar hızlı değişir",
     "explain3": "Ay zodyakı yaklaşık 27 gün 8 saatte dolaşır, yani iki, iki buçuk günde bir burç değiştirir. Bu yüzden astroloji onu günlük ruh hâli için kullanır; yavaş dış gezegenler ise daha uzun dönemleri anlatır.",
-    "explain4h": "Nasıl hesaplıyoruz",
-    "explain4": "2020–2040 arasındaki her burç değişimi, durağanlık, Ay evresi ve tutulma astronomy-engine kütüphanesiyle, tropikal zodyağa göre önceden hesaplanır. Güneş, Ay, Merkür, Venüs ve Mars için saatler birkaç dakikalık hassasiyettedir; yavaş dış gezegenlerde yalnızca tarihi veriyoruz, çünkü konumdaki çok küçük bir fark burç değişimlerini bir saat ya da daha fazla kaydırır.",
+    "explain4h": "Veriler hakkında",
+    "explain4": "Konumlar 2020–2040 arasındaki her gün için, Batı astrolojisinde kullanılan tropikal zodyağa göre hesaplanır. Saatler kendi saat diliminde gösterilir; yavaş dış gezegenlerde yalnızca burç değişiminin tarihi verilir.",
     "faq": [
       {
         "q": "Bu bir günlük burç yorumu mu?",
-        "a": "Evet, ama bilgilerden ayrı tutulmuş hâlde. Bugünkü gökyüzü Ay'ın ve gezegenlerin hesaplanmış konumlarını gösterir. Günlük burç yorumu ise bu konumların senin burcun için geleneksel bir yorumudur ve önceden yazılmış sabit metinlerden oluşur. Düşünmek ve eğlenmek içindir, kehanet değildir."
+        "a": "Evet, ama bilgilerden ayrı tutulmuş hâlde. Bugünkü gökyüzü Ay'ın ve gezegenlerin hesaplanmış konumlarını gösterir. Günlük burç yorumu ise bu gökyüzünün senin burcun için geleneksel bir yorumudur. Düşünmek içindir, kesin bir kehanet değildir."
+      },
+      {
+        "q": "Yarının burç yorumunu görebilir miyim?",
+        "a": "Hayır. Günlük burç yorumu yalnızca bugün ve geçmiş günler için var. Gökyüzünde yakında neler olacağını görmek için “Yaklaşanlar” listesine bakabilirsin."
       },
       {
         "q": "Merkür şu an retro mu?",
@@ -575,7 +582,7 @@
       },
       {
         "q": "Güneş burcuma mı, yükselenime mi bakmalıyım?",
-        "a": "İkisi de kullanılır. Güneş burcu astrolojisi evleri güneş burcundan sayar. Yükselen burcunu biliyorsan astrologlar genellikle ondan sayar: yukarıdan yükselen burcunu seçmen yeterli."
+        "a": "Genellikle Güneş burcu kullanılır; çoğu kişinin bildiği de odur. Yükselen burcunu biliyorsan birçok astrolog ona da bakar: yukarıdan seçmen yeterli."
       }
     ],
     "dayHeading": "{date} {weekday}",
@@ -651,35 +658,16 @@
       "pluto": "Plüton, {areaIn} yavaş ve derinden çalışarak gerçek bir dönüşüm getiriyor."
     },
     "theSun": "Güneş",
-    "horoscopeNote": "Düşünmek ve eğlenmek için geleneksel bir astroloji yorumu; kehanet ya da tavsiye değil. Bugünkü gerçek gökyüzüne göre seçilir, nasıl seçildiğini aşağıda anlatıyoruz.",
-    "basis": "Bugünkü gökyüzünden okundu: Ay {moonSign} burcunda, senin {house} evinde; evre: {phase}.",
+    "horoscopeNote": "Astroloji bir yorumdur: bu okuma düşünmen için, kesin bir kehanet değil.",
     "secOverall": "Günün teması",
     "secLove": "Aşk ve ilişkiler",
     "secWork": "İş ve kariyer",
     "secMoney": "Para ve pratik işler",
-    "secMood": "Ruh hâli ve enerji",
+    "secMood": "Ruh hâli ve iyi oluş",
     "secReflection": "Bugün için bir düşünce",
-    "houseNames": [
-      "1.",
-      "2.",
-      "3.",
-      "4.",
-      "5.",
-      "6.",
-      "7.",
-      "8.",
-      "9.",
-      "10.",
-      "11.",
-      "12."
-    ],
     "skyH": "Bugünkü gökyüzü",
     "skyNote": "Yalnızca hesaplanmış konumlar: yorum içermeyen astronomik bilgiler.",
     "calcAt": "Hesaplama anı: {when} ({tz}).",
-    "methodH": "Günlük burç yorumu nasıl hazırlanıyor",
-    "method": "Her bölüm, önceden bizim yazdığımız ve günün gerçek konumlarına göre seçilen kısa bir metindir. Günün teması, ruh hâli ve günün düşüncesi Ay'ın senin burcuna göre bulunduğu evi izler. Aşk Venüs'ü ve Ay'ın elementini, iş Mars'ı, Ay'ın niteliğini ve Merkür retrosunu, para ise Jüpiter'i ve Ay evresini izler. O gün hiçbir şey anlık olarak üretilmez: aynı burç ve aynı gökyüzü her zaman aynı yorumu verir.",
-    "limitsH": "Neyi yapamaz",
-    "limits": "Yalnızca Güneş burcunu okur, kişisel doğum haritanı değil; bu yüzden aynı gün aynı burçtan herkes aynı yorumu görür. Ay bir burçta yaklaşık iki buçuk gün, Jüpiter yaklaşık bir yıl kalır; bu yüzden yorumun bazı kısımları ertesi günlerde tekrar eder. Düşünmek ve eğlenmek içindir: olayları önceden bilemez, tıbbi, hukuki ya da mali tavsiyenin yerini asla tutmaz.",
     "horoscopeH": "Günlük burç yorumun"
   },
   "compat": {

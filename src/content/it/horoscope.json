@@ -91,5 +91,19 @@
     "Fai un piccolo passo visibile verso un obiettivo.",
     "Scrivi a un amico che non senti da un po'.",
     "Concediti una serata presto a letto o un'ora tranquilla senza schermi."
-  ]
+  ],
+  "dayRuler": [
+    "La domenica è tradizionalmente il giorno del Sole: fai qualcosa che ti somiglia davvero, senza bisogno di un motivo.",
+    "Il lunedì è tradizionalmente il giorno della Luna, legato alla casa e alle emozioni: comincia la settimana con un ritmo gentile.",
+    "Il martedì è tradizionalmente il giorno di Marte: metti la tua energia in un compito che rimandi da tempo.",
+    "Il mercoledì è tradizionalmente il giorno di Mercurio: messaggi, telefonate e piccole commissioni scorrono più facilmente.",
+    "Il giovedì è tradizionalmente il giorno di Giove: pensa un po' più in grande e accogli ciò che ti aiuta a crescere.",
+    "Il venerdì è tradizionalmente il giorno di Venere: fai spazio al piacere, alla bellezza e alle persone con cui stai bene.",
+    "Il sabato è tradizionalmente il giorno di Saturno: metti in ordine, chiudi ciò che è in sospeso e prepara con calma i prossimi giorni."
+  ],
+  "moonStage": {
+    "fresh": "Questo tema è appena arrivato: lascialo assestare prima di trarre conclusioni.",
+    "settled": "Questo tema è ora al suo punto più stabile: è il momento giusto per assecondarlo.",
+    "fading": "Questo tema sta per lasciare il posto al prossimo: chiudi ciò che ha messo in moto invece di iniziare qualcosa di nuovo."
+  }
 }

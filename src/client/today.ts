@@ -2,7 +2,7 @@ import {
   BODIES, EARLIEST_YEAR, FAST_BODIES, LATEST_YEAR, nextEvent, eventsBetween, signAspect, solarHouse, stateAt, timeline,
   type Body, type SignAspect, type SkyEvent, type Timeline, type YearJSON,
 } from '../lib/sky-events';
-import { horoscopeText, pickHoroscope, type HoroscopeText } from '../lib/horoscope';
+import { horoscopeText, moonStageAt, pickHoroscope, type HoroscopeText } from '../lib/horoscope';
 import { moonPhase, type MoonPhase } from '../lib/sky';
 import { SIGNS, type Planet, type Sign } from '../lib/zodiac';
 import { $, esc, readData, showError } from './dom';
@@ -18,7 +18,6 @@ interface Data {
   planets: Record<Planet, string>;
   signs: Record<Sign, SignInfo>;
   horoscope: HoroscopeText;
-  houseNames: string[];
   moonTones: Record<Sign, string>;
   phaseNotes: Record<MoonPhase, string>;
   moonAspects: Record<Exclude<SignAspect, 'conjunction'>, string>;
@@ -69,11 +68,15 @@ export function initToday() {
   const s = data.s;
   const dateEl = $<HTMLInputElement>('td-date');
   const errEl = $('td-error');
+  const nextEl = $<HTMLButtonElement>('td-next');
   const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
   const bySlug = new Map(SIGNS.map((sg) => [data.signs[sg].slug, sg] as const));
   let sign: Sign | null = bySlug.get(decodeURIComponent(location.hash.slice(1))) ?? null;
-  let day = new Date();
-  day.setHours(0, 0, 0, 0);
+  /** The visitor's own calendar day (local midnight), read fresh each time so the page survives midnight. */
+  const today = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
+  /** yyyy-mm-dd from local date parts; toISOString() would shift to UTC and can give the wrong day. */
+  const isoDay = (d: Date) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  let day = today();
 
   const glyph = (sg: Sign) =>
     `<svg class="glyph-${data.signs[sg].el}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${data.signs[sg].glyph}"/></svg>`;
@@ -116,7 +119,7 @@ export function initToday() {
     const me = sign;
     const moonSign = st.moon.sign;
     // Which hand-written passages apply is decided by src/lib/horoscope.ts from the computed sky only.
-    const pick = pickHoroscope(me, st, phase);
+    const pick = pickHoroscope(me, st, phase, day.getDay(), moonStageAt(tl, at));
     const text = horoscopeText(pick, data.horoscope);
     // {areaIn} is a solar house as an area of life.
     const area = (sg: Sign) => esc(data.areasIn[solarHouse(me, sg) - 1]);
@@ -166,9 +169,7 @@ export function initToday() {
       [s.secMoney, text.money.map(esc)], [s.secMood, mood], [s.secReflection, text.reflection.map(esc)],
     ];
     heading.innerHTML = `${glyph(me)}${esc(fill(s.forSign, { sign: data.signs[me].name }))}`;
-    box.innerHTML = `<p class="horo-basis">${fillHtml(s.basis, {
-      moonSign: signName(moonSign), house: esc(data.houseNames[pick.moonHouse - 1]), phase: esc(data.moon[phase]),
-    })}</p><div class="horo-grid">${sections.map(([title, ps], i) =>
+    box.innerHTML = `<div class="horo-grid">${sections.map(([title, ps], i) =>
       `<section class="horo-sec${i === 5 ? ' horo-thought' : ''}"><h3>${esc(title)}</h3>${ps.map((p) => `<p>${p}</p>`).join('')}</section>`).join('')}</div>`;
 
     $('td-pf-list').innerHTML = BODIES.filter((b): b is Exclude<Body, 'moon'> => b !== 'moon').map((b) => {
@@ -245,10 +246,15 @@ export function initToday() {
 
   async function render() {
     const y = day.getFullYear();
+    const now = today();
+    // The daily horoscope covers today and past days only: no readings for future dates.
+    dateEl.max = isoDay(now);
+    nextEl.disabled = day >= now;
+    if (day > now) { $('td-day').innerHTML = '&nbsp;'; clearResults(s.futureError); return; }
     if (y < EARLIEST_YEAR || y > LATEST_YEAR) { $('td-day').innerHTML = '&nbsp;'; clearResults(s.rangeError); return; }
     showError(errEl, null);
-    dateEl.value = `${y}-${pad(day.getMonth() + 1)}-${pad(day.getDate())}`;
-    const isToday = new Date().toDateString() === day.toDateString();
+    dateEl.value = isoDay(day);
+    const isToday = day.getTime() === now.getTime();
     // Today: this moment. Any other day: local noon, a fair "typical" moment for that day.
     const at = isToday ? Date.now() : day.getTime() + DAY / 2;
     $('td-day').textContent = fill(s.dayHeading, {
@@ -272,8 +278,8 @@ export function initToday() {
 
   const shift = (days: number) => { day = new Date(day.getFullYear(), day.getMonth(), day.getDate() + days); void render(); };
   $('td-prev').addEventListener('click', () => shift(-1));
-  $('td-next').addEventListener('click', () => shift(1));
-  $('td-now').addEventListener('click', () => { day = new Date(); day.setHours(0, 0, 0, 0); void render(); });
+  nextEl.addEventListener('click', () => { if (day < today()) shift(1); });
+  $('td-now').addEventListener('click', () => { day = today(); void render(); });
   dateEl.addEventListener('change', () => {
     const [y, m, d] = dateEl.value.split('-').map(Number);
     if (!y || !m || !d) return;

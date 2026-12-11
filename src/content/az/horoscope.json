@@ -91,5 +91,19 @@
     "Bir məqsədə doğru kiçik, amma görünən bir addım atın.",
     "Çoxdandır danışmadığınız bir dostunuzla əlaqə saxlayın.",
     "Özünüzə erkən yatmaq və ya ekransız sakit bir saat bağışlayın."
-  ]
+  ],
+  "dayRuler": [
+    "Bazar ənənəvi olaraq Günəşin günüdür: sadəcə sizə xoş gəldiyi üçün nəsə edin.",
+    "Bazar ertəsi ənənəvi olaraq Ayın günüdür, ev və hisslərlə bağlıdır: həftəyə sizə rahat gələn tempdə başlayın.",
+    "Çərşənbə axşamı ənənəvi olaraq Marsın günüdür: enerjinizi çoxdandır təxirə saldığınız bir işə yönəldin.",
+    "Çərşənbə ənənəvi olaraq Merkurinin günüdür: mesajlar, zənglər və kiçik işlər daha asan irəliləyir.",
+    "Cümə axşamı ənənəvi olaraq Yupiterin günüdür: bir az daha geniş düşünün və sizi inkişaf etdirəcək bir şeyə “hə” deyin.",
+    "Cümə ənənəvi olaraq Veneranın günüdür: zövqə, gözəlliyə və yanında özünüzü yaxşı hiss etdiyiniz insanlara vaxt ayırın.",
+    "Şənbə ənənəvi olaraq Saturnun günüdür: ətrafı səliqəyə salın, yarımçıq işləri bitirin və növbəti günlər üçün sakit bir ritm qurun."
+  ],
+  "moonStage": {
+    "fresh": "Bu mövzu yenicə başlayıb; nəticə çıxarmazdan əvvəl onun yerini tapmasına bir az vaxt verin.",
+    "settled": "Bu mövzu indi ən sabit vəziyyətindədir; ona uyğun hərəkət etmək üçün yaxşı vaxtdır.",
+    "fading": "Bu mövzu yerini növbətisinə verməyə hazırlaşır; yeni işə başlamaq əvəzinə onun gətirdiklərini yekunlaşdırın."
+  }
 }

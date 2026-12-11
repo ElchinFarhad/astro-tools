@@ -44,7 +44,7 @@ Preferred terms; use them in navigation, headings, metadata, labels and help tex
 | weekly / monthly horoscope | not offered | non offerto | sunulmuyor | təqdim olunmur |
 | birth / natal chart | birth chart | tema natale | doğum haritası | doğum xəritəsi |
 | rising sign / ascendant | rising sign (ascendant) | ascendente | yükselen burç | yüksələn bürc |
-| ruling planet | ruling planet | pianeta governatore | yönetici gezegen | hamisi planet |
+| ruling planet | ruling planet | pianeta governatore | yönetici gezegen | idarəçi planet |
 | planetary position | position | posizione | konum | mövqe |
 | planetary transit (sign change) | enters (sign) | entra in (segno) | (burcuna) geçiş | (bürcünə) keçid |
 | retrograde motion | retrograde | moto retrogrado, retrogrado | retro, geri hareket | retroqrad hərəkət |
@@ -76,17 +76,23 @@ Accepted loanwords that equal English: *Mars*, *Saturn* (az), *Metal*, *Element*
 - the day's events;
 - the upcoming sign changes, phases and eclipses.
 
-It also shows the calculation moment with time zone and UTC offset. The source is `src/data/sky/<year>.json`, precomputed for 2020–2040 with astronomy-engine (tropical zodiac) by `scripts/gen-sky-events.ts` and checked against independent ephemerides in `tests/sky-events.test.ts`. Outside 2020–2040, or if the data fails to load, the page shows a localized message and clears every value. It never shows stale or made-up numbers.
+It also shows the calculation moment with time zone and UTC offset. The source is `src/data/sky/<year>.json`, precomputed for 2020–2040 with astronomy-engine (tropical zodiac) by `scripts/gen-sky-events.ts` and checked against independent ephemerides in `tests/sky-events.test.ts`. Before 2020, or if the data fails to load, the page shows a localized message and clears every value. It never shows stale or made-up numbers.
 
-**Your daily horoscope** is interpretation, labelled as such on the page.
+**Future dates are refused.** The daily page covers today and past days only. The date picker's `max` is the visitor's local today (built from local date parts, never `toISOString()`, which would shift to UTC), the "next day" button is disabled on today, and any later date typed in is rejected with `today.futureError` and no values. There is no date URL parameter; the hash only picks the sign. "Coming up" still lists genuine upcoming sky events.
 
-### Method
+**Your daily horoscope** is interpretation, labelled as such on the page with one short disclaimer (`today.horoscopeNote`).
+
+### Method (internal only)
+
+This section is for developers and editors. **Do not explain it on the site**: visitors see the reading and the short disclaimer, never how passages are chosen (owner's rule).
 
 Sun-sign astrology with solar houses: the reader's sign is the 1st house, the next sign the 2nd, and so on. `src/lib/horoscope.ts` turns the computed sky into a pick, and the pick selects fixed passages from `src/content/<lang>/horoscope.json`:
 
 | Section | Chosen by | Passages |
 |---|---|---|
-| Overall theme | Moon's solar house | 12 |
+| Overall outlook | Moon's solar house | 12 |
+| | + how far into its stay in that sign the Moon is (first, middle or last third, from the real ingress times) | 3 |
+| | + the weekday's traditional planetary ruler (Sunday Sun … Saturday Saturn), in the visitor's calendar | 7 |
 | | + planets in your sign, your ruling planet's sign and house, the busiest house | existing per-sign lines |
 | Love and relationships | Venus's solar house | 12 |
 | | + Moon's element | 4 |
@@ -97,7 +103,7 @@ Sun-sign astrology with solar houses: the reader's sign is the 1st house, the ne
 | | + Mercury retrograde | 1 |
 | Money and practical matters | Jupiter's solar house | 12 |
 | | + Moon phase | 8 |
-| Mood and energy | Moon's sign | 12 |
+| Mood and wellbeing | Moon's sign | 12 |
 | | + Moon's aspect to your sign, or the Moon in your sign | 6 + 1 |
 | | + Moon phase | 8 |
 | A thought for today | Moon's solar house | 12 |
@@ -106,15 +112,15 @@ Under the sections, "What each planet is doing for you" gives one line per plane
 
 The passages are fixed text, written in advance for each language rather than translated sentence by sentence. They were drafted with an AI writing assistant (Claude) and still need a native-speaker review. Nothing is generated at view time: the same sign and moment always give the same reading.
 
-### Limitations (also stated on the page)
+### Limitations
 
 - Sun sign only, not a personal birth chart. Everyone with the same sign sees the same reading on the same day.
-- The Moon changes sign about every 2½ days, Venus and Mercury every few weeks, Mars every 6–7 weeks and Jupiter yearly. So the overall theme and reflection stay the same for 2–3 days, and the money and love openings change slowly. The combination still changes from day to day; `tests/horoscope.test.ts` checks that a month never repeats a whole reading and that all 12 signs differ on any day.
+- The Moon changes sign about every 2½ days, Venus and Mercury every few weeks, Mars every 6–7 weeks and Jupiter yearly. So the reflection stays the same for 2–3 days and the money and love openings change slowly. The weekday line and the Moon-stage line change the overall outlook every day; `tests/horoscope.test.ts` checks that no sign gets the same overall outlook on two consecutive days, that a month never repeats a whole reading and that all 12 signs differ on any day.
 - For reflection and entertainment. No predictions of events, no medical, legal or financial advice. Passages use "may", "can" and "traditionally", never certainty or fear.
 
 ### Editing
 
-Edit a passage in place in each language; keep the same keys and the 12/8/4/3 counts. Write the meaning naturally in each language rather than translating the English. Run `npm test` (structure, coverage, no duplicates, glossary) and `npm run check:i18n`.
+Edit a passage in place in each language; keep the same keys and the 12/8/7/4/3 counts. Write the meaning naturally in each language rather than translating the English. Run `npm test` (structure, coverage, no duplicates, glossary) and `npm run check:i18n`.
 
 ## Review status and what's still open
 

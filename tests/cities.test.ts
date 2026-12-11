@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fold, shardKey } from '../src/lib/fold';
-import { matchPlaces, type CityRow } from '../src/lib/places';
+import { cityName, matchPlaces, regionName, type CityRow } from '../src/lib/places';
 
 const shard = (q: string): CityRow[] => JSON.parse(readFileSync(`public/cities/${shardKey(q)}.json`, 'utf8'));
 /** The first suggestion the page would show for this text. */
@@ -45,6 +45,16 @@ describe('place data (public/cities, from GeoNames cities15000)', () => {
     expect(rows.length).toBe(8);
     expect(rows[0][0]).toBe('Istanbul');
     expect(matchPlaces(shard('x'), 'x')).toEqual([]);
+  });
+  it('shows names in the page language, falling back to the GeoNames default', () => {
+    const milan = first('Milano');
+    expect([cityName(milan, 'it'), regionName(milan, 'it')]).toEqual(['Milano', 'Lombardia']);
+    expect(cityName(milan, 'en')).toBe('Milan');
+    expect(cityName(first('London'), 'tr')).toBe('Londra');
+    expect(cityName(first('Baku'), 'az')).toBe('Bakı');
+    expect(cityName(first('Gəncə'), 'az')).toBe('Gəncə');
+    // No historical Italian exonyms for Turkish places
+    expect(cityName(first('İzmir'), 'it')).toBe('İzmir');
   });
   it('coordinates are plausible (Rome ≈ 41.9 N, 12.5 E)', () => {
     const r = first('Roma');

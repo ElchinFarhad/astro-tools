@@ -44,12 +44,29 @@ for (const c of cases) {
   if (shots) await page.screenshot({ path: `${shots}/${c.path.split('/').filter(Boolean).join('_')}.png`, fullPage: false });
 }
 
-// Cusp resolved with a birth time
+// Sun sign: the date alone is enough away from a sign change; birth time and birthplace only on a cusp
 await page.goto(base + '/it/calcolo-segno-zodiacale/');
+check('sign finder: no time zone selector', (await page.locator('#sf-tz, select').count()) === 0);
+await page.locator('#sf-date').fill('1990-07-15');
+await page.locator('#sf-form button[type=submit]').click();
+check('sign finder: plain date asks for nothing more', await page.locator('#sf-more').isHidden()
+  && ((await page.locator('#sf-result').textContent()) ?? '').includes('Cancro'));
 await page.locator('#sf-date').fill('2024-03-20');
+await page.locator('#sf-form button[type=submit]').click();
+check('sign finder: cusp date asks for time and birthplace', await page.locator('#sf-more').isVisible()
+  && await page.locator('#sf-place').isVisible());
 await page.locator('#sf-time').fill('05:00');
-await page.locator('#sf-form button').click();
+await page.locator('#sf-form button[type=submit]').click();
+check('sign finder: time without a place asks for the birthplace', !(await page.locator('#sf-error').isHidden()));
+await page.locator('#sf-place').pressSequentially('Roma');
+await page.locator('#sf-list [role=option]').first().waitFor();
+check('sign finder: city option shows region and country', ((await page.locator('#sf-list [role=option]').first().textContent()) ?? '').includes('Italia'));
+await page.locator('#sf-list [role=option]').first().click();
+await page.locator('#sf-form button[type=submit]').click();
 check('cusp + time 05:00 Rome → Ariete', ((await page.locator('#sf-result').textContent()) ?? '').includes('il tuo segno è Ariete'));
+await page.locator('#sf-place').fill('Romaqqzx');
+await page.waitForTimeout(400);
+check('sign finder: unknown city says so in Italian', /nessun|non trov/i.test((await page.locator('#sf-status').textContent()) ?? ''));
 
 // Azerbaijani browser → /az/
 {
@@ -109,8 +126,15 @@ check('today: planets table filled', !((await page.locator('#td-planets').textCo
 check('today: upcoming events listed', (await page.locator('#td-upcoming li').count()) > 0);
 check('today: moon card filled', ((await page.locator('#td-moon').textContent()) ?? '').trim().length > 0);
 check('today: day mood from the Moon sign', ((await page.locator('#td-for').textContent()) ?? '').includes("L'atmosfera è"));
-check('today: six horoscope sections with a basis line', (await page.locator('#td-for .horo-sec').count()) === 6
-  && ((await page.locator('#td-for .horo-basis').textContent()) ?? '').includes('Luna in'));
+check('today: six horoscope sections, no method text', (await page.locator('#td-for .horo-sec').count()) === 6
+  && (await page.locator('#td-for .horo-basis, #td-method').count()) === 0);
+check('today: next day disabled on today', await page.locator('#td-next').isDisabled());
+{
+  const max = await page.locator('#td-date').getAttribute('max');
+  const d = new Date();
+  const local = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  check('today: date picker stops at the local today', max === local);
+}
 check('today: horoscope heading names the sign', ((await page.locator('#td-horo-h').textContent()) ?? '').includes('Ariete'));
 check('today: sky section shows calculation time and zone', /UTC[+-]\d/.test((await page.locator('#td-calc').textContent()) ?? ''));
 check('today: moon card holds facts only', (await page.locator('#td-moon .phase-note').count()) === 0);
@@ -128,11 +152,18 @@ await page.locator('#td-date').dispatchEvent('change');
 await page.waitForTimeout(300);
 check('today: 8 Apr 2024 shows the total solar eclipse', ((await page.locator('#td-events').textContent()) ?? '').toLowerCase().includes('eclissi'));
 if (shots) await page.screenshot({ path: `${shots}/today_it.png`, fullPage: true });
-await page.locator('#td-date').fill('2041-01-05');
+{
+  const t = new Date(); t.setDate(t.getDate() + 1);
+  await page.locator('#td-date').fill(`${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`);
+}
 await page.locator('#td-date').dispatchEvent('change');
 await page.waitForTimeout(300);
-check('today: out-of-range day clears old values and says why', (await page.locator('#td-for .horo-sec').count()) === 0
-  && (await page.locator('#td-planets a').count()) === 0 && !(await page.locator('#td-error').isHidden()));
+check('today: tomorrow is refused, no reading shown', (await page.locator('#td-for .horo-sec').count()) === 0
+  && (await page.locator('#td-planets a').count()) === 0 && ((await page.locator('#td-error').textContent()) ?? '').includes('giorni passati'));
+await page.locator('#td-date').fill('2019-06-01');
+await page.locator('#td-date').dispatchEvent('change');
+await page.waitForTimeout(300);
+check('today: before 2020 says why', ((await page.locator('#td-error').textContent()) ?? '').includes('2020'));
 
 // Compatibility tool: a hash preselects both signs and the result links to the written pair page
 await page.goto(base + '/en/compatibility/#leo-scorpio');
@@ -175,7 +206,7 @@ await page.locator('#rs-list [role=option]').first().waitFor();
 await page.locator('#rs-place').press('ArrowDown');
 check('rising: arrow key marks an option', (await page.locator('#rs-list [aria-selected=true]').count()) === 1);
 await page.locator('#rs-place').press('Enter');
-check('rising: Bakı → Baku, Azerbaijan', ((await page.locator('#rs-place').inputValue()) ?? '').startsWith('Baku'));
+check('rising: Bakı → Bakı, Azərbaycan (names in the page language)', ((await page.locator('#rs-place').inputValue()) ?? '') === 'Bakı, Azərbaycan');
 await page.locator('#rs-date').fill('1985-01-15');
 await page.locator('#rs-time').fill('12:00');
 await page.locator('#rs-form button').click();

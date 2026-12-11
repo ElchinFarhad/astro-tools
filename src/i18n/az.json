@@ -235,37 +235,37 @@
   },
   "signFinder": {
     "title": "Bürc kalkulyatoru: mənim bürcüm hansıdır?",
-    "description": "Doğum tarixinizi daxil edin: bürcünüzü, elementinizi və hamisi planetinizi tapın. Bürc keçidi günü doğulmusunuz? Günəşin bürc dəyişdiyi dəqiq vaxtı göstəririk.",
+    "description": "Doğum tarixinizi daxil edin: bürcünüzü, elementinizi və idarəçi planetinizi tapın. Bürc keçidi günü doğulmusunuz? Günəşin bürc dəyişdiyi dəqiq vaxtı göstəririk.",
     "h1": "Bürc kalkulyatoru",
-    "intro": "Günəş bürcünüzü tapmaq üçün doğum tarixinizi daxil edin. Günəşin bürc dəyişdiyi gün doğulmusunuzsa, doğum vaxtınızı da əlavə edin.",
-    "timeHint": "Yalnız Günəşin bürc dəyişdiyi gün doğulmusunuzsa lazımdır.",
+    "intro": "Günəş bürcünüzü tapmaq üçün doğum tarixinizi daxil edin. Həmin gün Günəş bürc dəyişibsə, doğum vaxtınızı və doğulduğunuz şəhəri də soruşacağıq.",
+    "timeHint": "Bu tarixdə bürcünüz nə vaxt və harada doğulduğunuzdan asılıdır.",
     "submit": "Bürcümü tap",
     "resultHeading": "Sizin bürcünüz",
     "element": "Element",
     "modality": "Keyfiyyət",
-    "ruler": "Hamisi planet",
+    "ruler": "İdarəçi planet",
     "rulerBoth": "{modern} (müasir), {traditional} (ənənəvi)",
     "dates": "Adi tarixlər",
     "cuspTitle": "Siz bürc keçidi günündə doğulmusunuz",
-    "cuspText": "Günəş {date} tarixində, saat {time} ({tz}) olanda {from} bürcündən {to} bürcünə keçdi. Bu vaxtdan əvvəl doğulmusunuzsa: {from}. Saat {time} və ya daha gec doğulmusunuzsa: {to}.",
+    "cuspText": "Günəş {date} tarixində, {place} yerli vaxtı ilə saat {time} olanda {from} bürcündən {to} bürcünə keçdi. Bu vaxtdan əvvəl doğulmusunuzsa: {from}. Saat {time} və ya daha gec doğulmusunuzsa: {to}.",
     "cuspAddTime": "Dəqiq cavab üçün yuxarıda doğum vaxtınızı əlavə edin.",
-    "cuspResolved": "Doğum vaxtı {time} ({tz}) olduqda bürcünüz: {sign}.",
+    "cuspResolved": "{place}, saat {time}: bürcünüz {sign}.",
     "tableHeading": "Bürclər və onların tarixləri",
     "tableNote": "Başlanğıc və bitmə tarixləri ildən-ilə bir gün sürüşə bilər. Dəqiq doğum tarixiniz üçün kalkulyatordan istifadə edin.",
     "colSign": "Bürc",
     "colDates": "Tarixlər",
     "colElement": "Element",
-    "colRuler": "Hamisi",
+    "colRuler": "İdarəçi planet",
     "explain1h": "Günəş bürcü nədir",
     "explain1": "Günəş bürcünüz doğulduğunuz anda Günəşin olduğu bürcdür. Qərb astrologiyası Günəşin səmadakı illik yolunu yaz gecə-gündüz bərabərliyindən başlayaraq on iki bərabər 30°-lik hissəyə bölür. Bu, tropik bürc sistemidir.",
     "explain2h": "Bürc tarixləri saytlarda niyə fərqlənir",
-    "explain2": "Təqvim ilində 365 və ya 366 gün var, Günəşin isə eyni nöqtəyə qayıtması təxminən 365,24 gün çəkir. Buna görə də onun hər bürcə daxil olduğu an hər il bir neçə saat sürüşür, bəzən hətta başqa tarixə keçir. Saytların çoxu sabit tarixlər yazır. Bu kalkulyator isə 1900–2100-cü illər arasında hər bürc dəyişikliyinin real vaxtından istifadə edir; bu vaxtlar astronomy-engine kitabxanası ilə hesablanıb.",
+    "explain2": "Təqvim ilində 365 və ya 366 gün var, Günəşin isə eyni nöqtəyə qayıtması təxminən 365,24 gün çəkir. Buna görə də onun hər bürcə daxil olduğu an hər il bir neçə saat sürüşür, bəzən hətta başqa tarixə keçir. Saytların çoxu sabit tarixlər yazır. Bu kalkulyator isə 1900–2100-cü illər arasında hər bürc dəyişikliyinin real vaxtından istifadə edir.",
     "explain3h": "Bürc keçidləri",
-    "explain3": "İstənilən anda Günəş yalnız bir bürcdə olur, ona görə də heç kim iki bürcün “yarısı” deyil. Lakin bürc dəyişən gün doğulmusunuzsa, bürcünüz doğum vaxtınızdan və doğulduğunuz yerin saat qurşağından asılıdır. Özünüz yoxlaya biləsiniz deyə kalkulyator dəyişikliyin dəqiq vaxtını göstərir.",
+    "explain3": "İstənilən anda Günəş yalnız bir bürcdə olur, ona görə də heç kim iki bürcün “yarısı” deyil. Lakin bürc dəyişən gün doğulmusunuzsa, bürcünüz doğum vaxtınızdan və doğulduğunuz yerdən asılıdır. Özünüz yoxlaya biləsiniz deyə kalkulyator dəyişikliyin dəqiq vaxtını göstərir.",
     "faq": [
       {
         "q": "Bürc keçidi günündə doğulmuşamsa, bürcüm hansıdır?",
-        "a": "Sizin yalnız bir Günəş bürcünüz var. O, həmin gün Günəşin bürc dəyişdiyi andan əvvəl, yoxsa sonra doğulmağınızdan asılıdır. Doğum vaxtınızı və doğulduğunuz yerin saat qurşağını daxil edin, kalkulyator dəqiq cavab verəcək."
+        "a": "Sizin yalnız bir Günəş bürcünüz var. O, həmin gün Günəşin bürc dəyişdiyi andan əvvəl, yoxsa sonra doğulmağınızdan asılıdır. Doğum vaxtınızı və doğulduğunuz yeri daxil edin, kalkulyator dəqiq cavab verəcək."
       },
       {
         "q": "Niyə müxtəlif saytlar fərqli tarixlər göstərir?",
@@ -283,7 +283,9 @@
         "q": "Doğum tariximi saxlayırsınız?",
         "a": "Xeyr. Hesablama brauzerinizdə aparılır və daxil etdiyiniz heç nə serverimizə göndərilmir."
       }
-    ]
+    ],
+    "cuspMaybe": "Günəş {date} ərəfəsində {from} bürcündən {to} bürcünə keçib, yəni bürcünüz bunlardan biri ola bilər. Dəqiq cavab üçün aşağıda doğum vaxtınızı və doğulduğunuz yeri əlavə edin.",
+    "needPlace": "Doğulduğunuz yeri siyahıdan seçin."
   },
   "rising": {
     "title": "Yüksələn bürc hesablama: yüksələn, Ay və Günəş bürcünüz",
@@ -296,7 +298,7 @@
     "placeNone": "Yer tapılmadı. Başqa yazılışı və ya ən yaxın böyük məntəqəni yoxlayın.",
     "placeError": "Yerlər siyahısını yükləmək mümkün olmadı. İnternet bağlantınızı yoxlayın və ya aşağıda koordinatları daxil edin.",
     "placeSource": "Yerlər haqqında məlumat: GeoNames (CC BY 4.0).",
-    "coords": "Koordinatları daxil edin",
+    "coords": "Əlavə seçim: koordinatları özünüz daxil edin",
     "lat": "En dairəsi",
     "latHint": "Dərəcə ilə, şimal müsbət (Bakı: 40.38)",
     "lon": "Uzunluq dairəsi",
@@ -328,8 +330,8 @@
     "explain1": "Yer fırlandıqca on iki bürc növbə ilə şərqdən yüksəlir: təxminən hər iki saatdan bir yenisi gəlir. Doğulduğunuz anda şərq üfüqündə olan bürc sizin yüksələn bürcünüzdür. Astrologiyada o, doğum xəritəsinin birinci evinin başlanğıcıdır və ənənəvi olaraq zahiri davranışla, insanlarda yaratdığınız ilk təəssüratla əlaqələndirilir. Günəş bürcü əsas xarakteri, Ay bürcü isə emosional tərəfi təsvir edir.",
     "explain2h": "Saat və yer niyə önəmlidir?",
     "explain2": "Yüksələn dərəcə təxminən hər dörd dəqiqədə bir dərəcə irəliləyir: on beş dəqiqəlik xəta dərəcəni, iki bürcün sərhədinə yaxın olduqda isə bürcün özünü də dəyişir. Uzunluq dairəsi də eyni təsiri göstərir: şərqə və ya qərbə 1° fərq dörd dəqiqəyə bərabərdir. En dairəsi isə bürclərin nə qədər müddətə yüksəldiyini dəyişir: Bakıda bəzi bürclər bir saatdan az, bəziləri isə üç saatdan çox müddətə yüksəlir.",
-    "explain3h": "UMAY bunu necə hesablayır?",
-    "explain3": "Yerli doğum vaxtınız brauzerinizə daxil olan tarixi saat qurşaqları bazası ilə ümumdünya vaxtına çevrilir; yay vaxtı və müharibə dövrünün dəyişiklikləri də nəzərə alınır. Standart vaxtdan əvvəlki tarixlər üçün doğum yerinin yerli orta vaxtından istifadə olunur. Sonra ulduz vaxtı və ekliptikanın meyli (Jean Meeus, Astronomical Algorithms düsturları), eləcə də sizin en dairənizdə yüksələn ekliptika dərəcəsi hesablanır. Ay üçün Meeusun 59 həddli sırası istifadə olunur, dəqiqliyi təxminən 0,01 dərəcədir. Nəticələr dərc olunmuş nümunə xəritələrlə bir neçə qövs dəqiqəsi daxilində üst-üstə düşür. Yerlər haqqında məlumat GeoNames-dən (CC BY 4.0) götürülüb.",
+    "explain3h": "Nə qədər dəqiqdir?",
+    "explain3": "Doğum yeriniz koordinatları və doğulduğunuz gün orada qüvvədə olan saat qaydalarını (yay vaxtı daxil olmaqla) verir, ona görə saat qurşağınızı bilməyiniz lazım deyil. Nəticələr dərc olunmuş nümunə xəritələrlə çox yaxından üst-üstə düşür. Yerlər haqqında məlumat GeoNames-dən (CC BY 4.0) götürülüb.",
     "faq": [
       {
         "q": "Doğum saatımı bilmirəmsə, nə etməliyəm?",
@@ -375,8 +377,8 @@
     "explain1": "Çin təqvimi ay-günəş təqvimidir: hər ay yeni ay günündə başlayır, Yeni il isə adətən qış gündönümündən sonrakı ikinci yeni ayda gəlir. Bu, 21 yanvar ilə 20 fevral arasına düşür. Yanvarda və ya fevralın əvvəlində doğulan hər kəs əvvəlki ilin heyvanına aid ola bilər.",
     "explain2h": "Elementlər və yin/yan",
     "explain2": "Hər il həm də beş elementdən birinə (Ağac, Od, Torpaq, Metal, Su) aiddir və ya yin, ya da yan olur; nəticədə 60 illik dövr yaranır. Çin ili üçün sürətli yoxlama: il 0 və ya 1 ilə bitirsə Metal, 2–3 Su, 4–5 Ağac, 6–7 Od, 8–9 Torpaq. Cüt illər yan, tək illər yindir.",
-    "explain3h": "Necə hesablayırıq",
-    "explain3": "1899–2101-ci illər üçün Yeni il tarixləri Çin təqviminin rəsmi qaydalarına uyğun olaraq, astronomy-engine kitabxanası ilə yeni ayların və günəş dövrlərinin vaxtlarından hesablanır. Sonra onları dərc olunmuş çevirmə cədvəlləri ilə tutuşdururuq.",
+    "explain3h": "Nə qədər dəqiqdir?",
+    "explain3": "1899–2101-ci illər üçün Yeni il tarixləri Çin təqviminin rəsmi qaydalarına uyğundur və dərc olunmuş çevirmə cədvəlləri ilə tutuşdurulub.",
     "faq": [
       {
         "q": "Çin ili nə vaxt başlayır?",
@@ -439,7 +441,7 @@
   },
   "signsIndex": {
     "title": "12 bürc: tarixlər, elementlər və keyfiyyətlər",
-    "description": "On iki bürcün hamısı tarixləri, elementi, keyfiyyəti və hamisi planeti ilə, klassik element-keyfiyyət cədvəlində. Üstəlik, İlandaşıyan haqqında həqiqət.",
+    "description": "On iki bürcün hamısı tarixləri, elementi, keyfiyyəti və idarəçi planeti ilə, klassik element-keyfiyyət cədvəlində. Üstəlik, İlandaşıyan haqqında həqiqət.",
     "h1": "On iki bürc",
     "intro": "Hər bürc dörd elementdən birini üç keyfiyyətdən biri ilə birləşdirir. Heç bir iki bürc eyni cütə malik deyil, ona görə də on iki bürc bu cədvələ tam yerləşir.",
     "gridCaption": "Element və keyfiyyətə görə bürclər",
@@ -450,11 +452,11 @@
   },
   "signPage": {
     "title": "{sign} bürcü ({dates}): xüsusiyyətləri, elementi və mifi",
-    "description": "{sign} ({dates}): {element} bürcü, hamisi {ruler}. Xüsusiyyətləri, güclü və zəif tərəfləri, mifi və Günəşin bu tarixlərdə əslində harada olduğu.",
+    "description": "{sign} ({dates}): {element} bürcü, idarəçi planeti {ruler}. Xüsusiyyətləri, güclü və zəif tərəfləri, mifi və bu tarixlərdə Günəşin real yeri.",
     "dates": "Tarixlər",
     "element": "Element",
     "modality": "Keyfiyyət",
-    "ruler": "Hamisi planet",
+    "ruler": "İdarəçi planet",
     "polarity": "Qütblük",
     "longitude": "Ekliptikada",
     "longitudeValue": "{from}° – {to}°",
@@ -486,7 +488,8 @@
     "prev": "Əvvəlki gün",
     "next": "Növbəti gün",
     "now": "Bu gün",
-    "rangeError": "2020–2040-cı illər arasında bir gün seçin.",
+    "rangeError": "1 yanvar 2020-ci ildən bu günə qədər bir gün seçin.",
+    "futureError": "Gündəlik ulduz falı yalnız bu gün və keçmiş günlər üçün mövcuddur.",
     "timesNote": "Vaxtlar saat qurşağınıza görədir ({tz}).",
     "yourSign": "Bürcünüz",
     "chooseSign": "Gündəlik ulduz falınızı oxumaq üçün bürcünüzü seçin.",
@@ -495,7 +498,7 @@
     "moonNextYourSign": "Bürcünüzə yenidən qayıdışı: {when}.",
     "planetsHere": "Bu gün bürcünüzdə qonaqlar var: {list}.",
     "planetsOpposite": "Bürclər dairəsinin qarşı tərəfində, əks bürcünüz olan {sign} bürcündə: {list}.",
-    "rulerLine": "Hamisi planetiniz {ruler} hazırda {rulerSign} bürcündədir; {areaIn} fəal işləyir.",
+    "rulerLine": "İdarəçi planetiniz {ruler} hazırda {rulerSign} bürcündədir; {areaIn} fəal işləyir.",
     "rulerRetro": "{ruler} hazırda geriyə hərəkət edir (retroqrad), ona görə tələsməmək daha yaxşıdır. Düz hərəkətə keçməsi: {when}.",
     "moonH": "Ay",
     "lit": "{phase}, {pct}% işıqlı",
@@ -553,17 +556,21 @@
       "opposition": "ənənəvi olaraq iki qütb arasında çəkişmə, tarazlıq tələb edir"
     },
     "explain1h": "Səma və ulduz falı: fərq nədir",
-    "explain1": "Bu səhifə iki hissədən ibarətdir. Bu günün səması sırf hesablamadır: hər planet hansı bürcdədir, Ay hansı fazadadır, hansı planetlər geriyə hərəkət edirmiş kimi görünür və bu nə vaxt dəyişir. Gündəlik ulduz falı isə yozumdur: Günəş bürcü astrologiyası həmin səmanı günəş evləri vasitəsilə oxuyur. Sizin bürcünüz 1-ci ev, növbəti bürc 2-ci ev sayılır və çarx boyu belə davam edir. Bir evdən keçən planet ənənəvi olaraq həmin evin mövzuları ilə əlaqələndirilir.",
+    "explain1": "Bu səhifə iki hissədən ibarətdir. Bu günün səması seçdiyiniz gündə Günəşin, Ayın və planetlərin harada olduğunu yozumsuz göstərir. Gündəlik ulduz falı isə həmin səmanın sizin bürcünüz üçün ənənəvi astroloji yozumudur: sevgi, iş, pul və daxili rahatlıq haqqında qeydlərlə.",
     "explain2h": "Retroqrad nə deməkdir",
     "explain2": "Yerdən baxanda Günəş və Aydan başqa hər planet bəzən dayanıb bir müddət ulduzların fonunda geriyə hərəkət edirmiş kimi görünür. Bu, illüziyadır: Yer daha yavaş planeti ötəndə və ya daha sürətli daxili planet Yeri ötəndə baş verir. Merkuri bunu ildə üç-dörd dəfə, təxminən üç həftəlik edir. Astrologiya ənənəvi olaraq retroqrad planetin mövzularını gecikmiş və ya içəriyə yönəlmiş kimi yozur.",
     "explain3h": "Ay niyə belə tez dəyişir",
     "explain3": "Ay bürc çarxını təxminən 27 gün 8 saata dolanır, yəni iki-iki yarım gündən bir bürc dəyişir. Ona görə də astrologiya ondan gündəlik əhval-ruhiyyə üçün istifadə edir, yavaş hərəkət edən xarici planetlər isə daha uzun dövrləri təsvir edir.",
-    "explain4h": "Necə hesablayırıq",
-    "explain4": "2020–2040-cı illər arasındakı hər bürc dəyişikliyi, dayanma, Ay fazası və tutulma astronomy-engine kitabxanası ilə tropik bürc sisteminə görə əvvəlcədən hesablanır. Günəş, Ay, Merkuri, Venera və Mars üçün vaxtlar bir neçə dəqiqə dəqiqliyindədir; yavaş xarici planetlər üçün yalnız tarixi göstəririk, çünki mövqedəki çox kiçik fərq onların bürc dəyişikliklərini bir saat və ya daha çox sürüşdürür.",
+    "explain4h": "Məlumatlar haqqında",
+    "explain4": "Mövqelər 2020–2040-cı illərin hər günü üçün Qərb astrologiyasında istifadə olunan tropik bürc sisteminə görə hesablanır. Vaxtlar öz saat qurşağınızda göstərilir; yavaş xarici planetlər üçün yalnız bürc dəyişikliyinin tarixi verilir.",
     "faq": [
       {
         "q": "Bu, gündəlik ulduz falıdır?",
-        "a": "Bəli, amma məlumatlardan ayrı saxlanılıb. Bu günün səması Ayın və planetlərin hesablanmış mövqelərini göstərir. Gündəlik ulduz falı isə həmin mövqelərin sizin bürcünüz üçün ənənəvi yozumudur və əvvəlcədən yazılmış sabit mətnlərdən ibarətdir. Düşünmək və əylənmək üçündür, proqnoz deyil."
+        "a": "Bəli, amma məlumatlardan ayrı saxlanılıb. Bu günün səması Ayın və planetlərin hesablanmış mövqelərini göstərir. Gündəlik ulduz falı isə həmin səmanın sizin bürcünüz üçün ənənəvi yozumudur. Düşünmək üçündür, zəmanətli proqnoz deyil."
+      },
+      {
+        "q": "Sabahın ulduz falını görə bilərəmmi?",
+        "a": "Xeyr. Gündəlik ulduz falı yalnız bu gün və keçmiş günlər üçün mövcuddur. Səmada yaxın günlərdə nə baş verəcəyini görmək üçün “Yaxınlaşan hadisələr” siyahısına baxın."
       },
       {
         "q": "Merkuri hazırda retroqraddır?",
@@ -575,7 +582,7 @@
       },
       {
         "q": "Günəş bürcümə, yoxsa yüksələn bürcümə baxım?",
-        "a": "Hər ikisindən istifadə olunur. Günəş bürcü astrologiyası evləri Günəş bürcündən sayır. Yüksələn bürcünüzü bilirsinizsə, astroloqlar adətən ondan sayır: sadəcə yuxarıda yüksələn bürcünüzü seçin."
+        "a": "Adətən Günəş bürcündən istifadə olunur, çoxları da məhz onu bilir. Yüksələn bürcünüzü bilirsinizsə, bir çox astroloq ona da baxır: sadəcə yuxarıda onu seçin."
       }
     ],
     "dayHeading": "{date}, {weekday}",
@@ -651,35 +658,16 @@
       "pluto": "Pluton {areaIn} yavaş və dərindən işləyərək əsl çevrilmə gətirir."
     },
     "theSun": "Günəş",
-    "horoscopeNote": "Düşünmək və əylənmək üçün ənənəvi astroloji yozum; proqnoz və ya məsləhət deyil. Bu günün real səmasına görə seçilir, necə seçildiyini aşağıda izah edirik.",
-    "basis": "Bu günün səmasına əsasən: Ay {moonSign} bürcündə, sizin {house} evinizdə; faza: {phase}.",
+    "horoscopeNote": "Astrologiya bir yozumdur: bu mətn düşünmək üçündür, zəmanətli proqnoz deyil.",
     "secOverall": "Günün mövzusu",
     "secLove": "Sevgi və münasibətlər",
     "secWork": "İş və karyera",
     "secMoney": "Pul və praktik işlər",
-    "secMood": "Əhval və enerji",
+    "secMood": "Əhval və daxili rahatlıq",
     "secReflection": "Bu gün üçün bir fikir",
-    "houseNames": [
-      "1-ci",
-      "2-ci",
-      "3-cü",
-      "4-cü",
-      "5-ci",
-      "6-cı",
-      "7-ci",
-      "8-ci",
-      "9-cu",
-      "10-cu",
-      "11-ci",
-      "12-ci"
-    ],
     "skyH": "Bu günün səması",
     "skyNote": "Yalnız hesablanmış mövqelər: yozumsuz astronomik məlumatlar.",
     "calcAt": "Hesablama vaxtı: {when} ({tz}).",
-    "methodH": "Gündəlik ulduz falı necə hazırlanır",
-    "method": "Hər bölmə bizim əvvəlcədən yazdığımız və günün real mövqelərinə görə seçilən qısa mətndir. Günün mövzusu, əhval və günün fikri Ayın sizin bürcünüzə görə olduğu evə əsaslanır. Sevgi Veneraya və Ayın elementinə, iş Marsa, Ayın keyfiyyətinə və Merkurinin retroqradlığına, pul isə Yupiterə və Ay fazasına əsaslanır. Həmin gün heç nə anlıq yaradılmır: eyni bürc və eyni səma həmişə eyni yozumu verir.",
-    "limitsH": "Nəyi edə bilməz",
-    "limits": "Yalnız Günəş bürcünüzü oxuyur, şəxsi doğum xəritənizi yox. Ona görə də eyni gün eyni bürcdən olan hər kəs eyni yozumu görür. Ay bir bürcdə təxminən iki gün yarım, Yupiter isə təxminən bir il qalır, buna görə yozumun bəzi hissələri sonrakı günlərdə təkrarlanır. Düşünmək və əylənmək üçündür: hadisələri qabaqcadan bilə bilməz və heç vaxt tibbi, hüquqi və ya maliyyə məsləhətini əvəz etmir.",
     "horoscopeH": "Gündəlik ulduz falınız"
   },
   "compat": {
@@ -711,7 +699,7 @@
       "mixed": "biri müsbət, biri mənfi"
     },
     "aspectText": {
-      "conjunction": "Eyni bürcdən olan iki nəfər elementi, keyfiyyəti və hamisi planeti bölüşür, ona görə də bir-birini tez tanıyır. Ənənə bunu asan anlaşma, amma az tarazlıq kimi görür: cütlük bürcün həm güclü tərəflərini, həm də kor nöqtələrini ikiqat artırır.",
+      "conjunction": "Eyni bürcdən olan iki nəfər elementi, keyfiyyəti və idarəçi planeti bölüşür, ona görə də bir-birini tez tanıyır. Ənənə bunu asan anlaşma, amma az tarazlıq kimi görür: cütlük bürcün həm güclü tərəflərini, həm də kor nöqtələrini ikiqat artırır.",
       "semisextile": "Qonşu bürclər çarxda bir addım aralıdır. Onlar heç vaxt element və ya keyfiyyət bölüşmür, ona görə də ənənə bu cütlüyü çətin deyil, əlaqəsiz sayır: hər biri digərində olmayana malikdir, amma bunu görmək maraq tələb edir.",
       "sextile": "İki addım aralı bürclər eyni qütblüyü bölüşür: hər ikisi açıq (od və hava) və ya hər ikisi qəbuledici (torpaq və su). Elementləri bir-birini tamamlayır, ona görə də ənənə sekstili dostcasına və əməkdaşlığa açıq aspekt kimi oxuyur: zəhmətlə böyüyən asan cütlük.",
       "square": "Üç addım aralı bürclər eyni keyfiyyəti bölüşür (hər ikisi kardinal, sabit və ya dəyişkən), amma elementləri asanlıqla qarışmır. Ənənə kvadratı ən gərgin və ən dinamik aspekt sayır: eyni güclə müxtəlif istiqamətlərə itələyən iki insan; həm sürtünmə, həm də hərəkətverici qüvvə yaranır.",
@@ -779,7 +767,7 @@
     "loveH": "Sevgidə",
     "togetherH": "Dostluqda və işdə",
     "astroH": "Arxasındakı astrologiya",
-    "rulersLabel": "Hamisi planetlər",
+    "rulersLabel": "İdarəçi planetlər",
     "otherPairs": "Digər cütlük bələdçiləri",
     "toolCta": "Başqa iki bürcü müqayisə edin"
   }

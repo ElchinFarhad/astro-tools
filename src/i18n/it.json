@@ -237,8 +237,8 @@
     "title": "Che segno zodiacale sono? Calcolo segno zodiacale",
     "description": "Inserisci la data di nascita e scopri segno zodiacale, elemento e pianeta governatore. Nato in cuspide? Ti mostriamo l'ora esatta del cambio di segno.",
     "h1": "Calcolo del segno zodiacale",
-    "intro": "Inserisci la tua data di nascita per scoprire il tuo segno zodiacale (segno solare). Se sei nato in un giorno in cui il Sole ha cambiato segno, aggiungi anche l'ora di nascita.",
-    "timeHint": "Serve solo se sei nato in un giorno in cui il Sole ha cambiato segno.",
+    "intro": "Inserisci la tua data di nascita per scoprire il tuo segno zodiacale (segno solare). Se quel giorno il Sole ha cambiato segno, ti chiederemo anche l'ora e il luogo di nascita.",
+    "timeHint": "In questa data il segno dipende dall'ora e dal luogo di nascita.",
     "submit": "Scopri il mio segno",
     "resultHeading": "Il tuo segno zodiacale",
     "element": "Elemento",
@@ -247,9 +247,9 @@
     "rulerBoth": "{modern} (moderno), {traditional} (tradizionale)",
     "dates": "Date abituali",
     "cuspTitle": "Sei nato in un giorno di cuspide",
-    "cuspText": "Il {date} il Sole è passato da {from} a {to} alle {time} ({tz}). Se sei nato prima delle {time}: {from}. Alle {time} o dopo: {to}.",
+    "cuspText": "Il {date} il Sole è passato da {from} a {to} alle {time}, ora locale di {place}. Nascita prima delle {time}: {from}. Alle {time} o dopo: {to}.",
     "cuspAddTime": "Aggiungi l'ora di nascita qui sopra per una risposta certa.",
-    "cuspResolved": "Con l'ora di nascita {time} ({tz}), il tuo segno è {sign}.",
+    "cuspResolved": "Con la nascita alle {time} a {place}, il tuo segno è {sign}.",
     "tableHeading": "I segni zodiacali e le loro date",
     "tableNote": "Le date di inizio e fine possono spostarsi di un giorno da un anno all'altro. Per la tua data esatta usa il calcolatore.",
     "colSign": "Segno",
@@ -259,13 +259,13 @@
     "explain1h": "Che cos'è il segno solare",
     "explain1": "Il segno solare è il segno zodiacale in cui si trovava il Sole nel momento della tua nascita. L'astrologia occidentale divide il percorso annuale del Sole nel cielo in dodici settori uguali di 30°, a partire dall'equinozio di primavera: è lo zodiaco tropicale.",
     "explain2h": "Perché le date dei segni cambiano da un sito all'altro",
-    "explain2": "Un anno di calendario ha 365 o 366 giorni, mentre il Sole impiega circa 365,24 giorni per tornare allo stesso punto. Per questo l'ingresso in ogni segno si sposta di qualche ora ogni anno, a volte anche di un giorno. Molti siti riportano date fisse; questo calcolatore usa l'ora reale di ogni cambio di segno dal 1900 al 2100, calcolata con la libreria astronomy-engine.",
+    "explain2": "Un anno di calendario ha 365 o 366 giorni, mentre il Sole impiega circa 365,24 giorni per tornare allo stesso punto. Per questo l'ingresso in ogni segno si sposta di qualche ora ogni anno, a volte anche di un giorno. Molti siti riportano date fisse; questo calcolatore usa l'ora reale di ogni cambio di segno dal 1900 al 2100.",
     "explain3h": "La cuspide",
-    "explain3": "In ogni istante il Sole si trova in un solo segno: nessuno è “metà” di due segni. Ma se sei nato nel giorno di un cambio di segno, il tuo segno dipende dall'ora di nascita e dal fuso orario del luogo in cui sei nato. Il calcolatore ti indica l'ora esatta del cambio, così puoi verificarlo.",
+    "explain3": "In ogni istante il Sole si trova in un solo segno: nessuno è “metà” di due segni. Ma se sei nato nel giorno di un cambio di segno, il tuo segno dipende dall'ora e dal luogo di nascita. Il calcolatore ti indica l'ora esatta del cambio, così puoi verificarlo.",
     "faq": [
       {
         "q": "Che segno sono se sono nato in cuspide?",
-        "a": "Hai un solo segno solare: dipende da se sei nato prima o dopo l'istante in cui, quel giorno, il Sole ha cambiato segno. Inserisci l'ora di nascita e il fuso orario del luogo di nascita e il calcolatore ti darà una risposta certa."
+        "a": "Hai un solo segno solare: dipende da se sei nato prima o dopo l'istante in cui, quel giorno, il Sole ha cambiato segno. Inserisci l'ora e il luogo di nascita e il calcolatore ti darà una risposta certa."
       },
       {
         "q": "Perché il mio sito di oroscopi indica date diverse?",
@@ -283,7 +283,9 @@
         "q": "Salvate la mia data di nascita?",
         "a": "No. Il calcolo avviene nel tuo browser e nulla di ciò che inserisci viene inviato al nostro server."
       }
-    ]
+    ],
+    "cuspMaybe": "Intorno al {date} il Sole è passato da {from} a {to}, quindi potresti essere dell'uno o dell'altro. Aggiungi qui sotto l'ora e il luogo di nascita per una risposta certa.",
+    "needPlace": "Scegli il luogo di nascita dall'elenco."
   },
   "rising": {
     "title": "Calcolo ascendente: scopri ascendente, segno solare e lunare",
@@ -296,7 +298,7 @@
     "placeNone": "Nessun luogo trovato. Prova un'altra grafia o il centro più grande più vicino.",
     "placeError": "Impossibile caricare l'elenco dei luoghi. Controlla la connessione oppure inserisci le coordinate qui sotto.",
     "placeSource": "Dati dei luoghi: GeoNames (CC BY 4.0).",
-    "coords": "Inserisci le coordinate",
+    "coords": "Avanzate: inserisci le coordinate",
     "lat": "Latitudine",
     "latHint": "In gradi, positiva a nord (Roma: 41.90)",
     "lon": "Longitudine",
@@ -328,8 +330,8 @@
     "explain1": "Mentre la Terra ruota, i dodici segni sorgono a est uno dopo l'altro, circa uno ogni due ore. Il segno che si trovava all'orizzonte orientale al momento della nascita è l'ascendente. In astrologia segna l'inizio della prima casa del tema natale ed è tradizionalmente legato al modo di presentarsi e alla prima impressione che si dà agli altri, mentre il segno solare descrive la natura di fondo e quello lunare la sfera emotiva.",
     "explain2h": "Perché contano l'ora e il luogo",
     "explain2": "L'ascendente si sposta di circa un grado ogni quattro minuti: un errore di un quarto d'ora cambia il grado e, vicino al confine tra due segni, anche il segno. Lo stesso vale per la longitudine: 1° più a est o più a ovest equivale a quattro minuti. La latitudine invece cambia la durata della levata: a Roma o a Istanbul alcuni segni sorgono in meno di un'ora, altri in più di tre.",
-    "explain3h": "Come lo calcola UMAY",
-    "explain3": "L'ora locale di nascita viene convertita in tempo universale con il database storico dei fusi orari integrato nel tuo browser, comprese l'ora legale e le variazioni del periodo bellico; prima dell'introduzione dei fusi orari usiamo il tempo medio locale del luogo di nascita. Da qui calcoliamo il tempo siderale e l'inclinazione dell'eclittica (formule di Jean Meeus, Astronomical Algorithms) e il grado dell'eclittica che sorge alla tua latitudine. Per la Luna usiamo la serie di Meeus a 59 termini, precisa a circa 0,01°. I risultati coincidono con temi di riferimento pubblicati entro pochi primi d'arco. I luoghi provengono da GeoNames (CC BY 4.0).",
+    "explain3h": "Quanto è preciso",
+    "explain3": "Il luogo di nascita fornisce le coordinate e le regole dell'orologio in vigore lì nel giorno della tua nascita, ora legale compresa, quindi non serve conoscere il fuso orario. I risultati coincidono con i temi di riferimento pubblicati. I luoghi provengono da GeoNames (CC BY 4.0).",
     "faq": [
       {
         "q": "E se non conosco l'ora di nascita?",
@@ -375,8 +377,8 @@
     "explain1": "Il calendario cinese è lunisolare: ogni mese inizia nel giorno della luna nuova e il Capodanno cade di solito con la seconda luna nuova dopo il solstizio d'inverno, tra il 21 gennaio e il 20 febbraio. Chi è nato a gennaio o all'inizio di febbraio può quindi appartenere al segno dell'anno precedente.",
     "explain2h": "Elementi e yin/yang",
     "explain2": "Ogni anno ha anche uno dei cinque elementi (Legno, Fuoco, Terra, Metallo, Acqua) ed è yin o yang: insieme formano un ciclo di 60 anni. Un controllo rapido sull'anno cinese: se finisce per 0 o 1 è Metallo, 2–3 Acqua, 4–5 Legno, 6–7 Fuoco, 8–9 Terra. Gli anni pari sono yang, quelli dispari yin.",
-    "explain3h": "Come calcoliamo",
-    "explain3": "Le date del Capodanno dal 1899 al 2101 sono calcolate con la libreria astronomy-engine a partire dalle lune nuove e dai termini solari, seguendo le regole ufficiali del calendario cinese, e poi confrontate con le tabelle di conversione pubblicate.",
+    "explain3h": "Quanto è preciso",
+    "explain3": "Le date del Capodanno dal 1899 al 2101 seguono le regole ufficiali del calendario cinese e sono confrontate con le tabelle di conversione pubblicate.",
     "faq": [
       {
         "q": "Quando inizia l'anno cinese?",
@@ -486,7 +488,8 @@
     "prev": "Giorno precedente",
     "next": "Giorno successivo",
     "now": "Oggi",
-    "rangeError": "Scegli un giorno tra il 2020 e il 2040.",
+    "rangeError": "Scegli un giorno dal 1° gennaio 2020 a oggi.",
+    "futureError": "L'oroscopo del giorno è disponibile solo per oggi e per i giorni passati.",
     "timesNote": "Orari nel tuo fuso orario ({tz}).",
     "yourSign": "Il tuo segno",
     "chooseSign": "Scegli il tuo segno per leggere l'oroscopo del giorno.",
@@ -553,17 +556,21 @@
       "opposition": "per tradizione una tensione tra due poli, che chiede equilibrio"
     },
     "explain1h": "Cielo e oroscopo: che differenza c'è",
-    "explain1": "Questa pagina ha due parti. Il cielo di oggi è puro calcolo: in quale segno si trova ogni pianeta, la fase della Luna, quali pianeti sembrano muoversi all'indietro e quando cambia qualcosa. L'oroscopo del giorno è interpretazione: l'astrologia dei segni solari legge quel cielo attraverso le case solari, dove il tuo segno è la I casa, il segno successivo la II e così via lungo la ruota. Un pianeta che attraversa una casa è tradizionalmente legato ai temi di quella casa.",
+    "explain1": "Questa pagina ha due parti. Il cielo di oggi mostra dove si trovano il Sole, la Luna e i pianeti nel giorno che scegli, senza interpretazioni. L'oroscopo del giorno è una lettura astrologica tradizionale di quel cielo per il tuo segno, con spunti su amore, lavoro, denaro e benessere.",
     "explain2h": "Che cosa significa retrogrado",
     "explain2": "Visto dalla Terra, ogni pianeta tranne il Sole e la Luna a volte sembra fermarsi e tornare indietro rispetto alle stelle per un certo periodo. È un'illusione: succede quando la Terra sorpassa un pianeta più lento, o quando un pianeta interno più veloce sorpassa la Terra. Mercurio lo fa tre o quattro volte l'anno per circa tre settimane. L'astrologia interpreta tradizionalmente i temi di un pianeta retrogrado come rallentati o rivolti verso l'interno.",
     "explain3h": "Perché la Luna cambia così in fretta",
     "explain3": "La Luna percorre lo zodiaco in circa 27 giorni e un terzo, quindi cambia segno ogni due giorni o due giorni e mezzo. Per questo l'astrologia la usa per l'umore di tutti i giorni, mentre i lenti pianeti esterni descrivono periodi più lunghi.",
-    "explain4h": "Come calcoliamo",
-    "explain4": "Ogni cambio di segno, stazione, fase lunare ed eclissi dal 2020 al 2040 è calcolato in anticipo con la libreria astronomy-engine, nello zodiaco tropicale. Gli orari di Sole, Luna, Mercurio, Venere e Marte sono precisi a pochi minuti; per i pianeti esterni, più lenti, indichiamo solo la data, perché una minima differenza di posizione sposta i loro cambi di segno di un'ora o più.",
+    "explain4h": "I dati",
+    "explain4": "Le posizioni sono calcolate per ogni giorno dal 2020 al 2040 nello zodiaco tropicale, quello dell'astrologia occidentale. Gli orari sono nel tuo fuso orario; per i pianeti esterni, più lenti, indichiamo solo la data del cambio di segno.",
     "faq": [
       {
         "q": "È un oroscopo del giorno?",
-        "a": "Sì, tenuto separato dai dati. Il cielo di oggi mostra le posizioni calcolate della Luna e dei pianeti. L'oroscopo del giorno è un'interpretazione tradizionale di quelle posizioni per il tuo segno, fatta di testi fissi scritti in anticipo. Serve a riflettere e a divertirsi, non è una previsione."
+        "a": "Sì, tenuto separato dai dati. Il cielo di oggi mostra le posizioni calcolate della Luna e dei pianeti. L'oroscopo del giorno è un'interpretazione tradizionale di quel cielo per il tuo segno. Serve a riflettere, non è una previsione certa."
+      },
+      {
+        "q": "Posso leggere l'oroscopo di domani?",
+        "a": "No. L'oroscopo del giorno è disponibile solo per oggi e per i giorni passati. Per sapere cosa succede in cielo nei prossimi giorni, guarda la sezione «Prossimamente»."
       },
       {
         "q": "Mercurio è retrogrado adesso?",
@@ -575,7 +582,7 @@
       },
       {
         "q": "Devo guardare il segno solare o l'ascendente?",
-        "a": "Si usano entrambi. L'astrologia dei segni solari conta le case dal segno solare. Se conosci il tuo ascendente, gli astrologi di solito contano da quello: basta scegliere l'ascendente qui sopra."
+        "a": "Di solito si usa il segno solare, quello che quasi tutti conoscono. Se conosci il tuo ascendente, molti astrologi leggono anche quello: basta sceglierlo qui sopra."
       }
     ],
     "dayHeading": "{weekday} {date}",
@@ -651,35 +658,16 @@
       "pluto": "Plutone lavora lento e in profondità {areaIn}, portando una vera trasformazione."
     },
     "theSun": "il Sole",
-    "horoscopeNote": "Una lettura astrologica tradizionale, per riflettere e divertirsi: non è una previsione né un consiglio. La scegliamo in base al cielo reale di oggi; più sotto spieghiamo come.",
-    "basis": "Letto nel cielo di oggi: Luna in {moonSign}, nella tua {house}, in fase di {phase}.",
+    "horoscopeNote": "L'astrologia è interpretazione: questa lettura serve a riflettere, non è una previsione certa.",
     "secOverall": "Tema del giorno",
     "secLove": "Amore e relazioni",
     "secWork": "Lavoro e carriera",
     "secMoney": "Soldi e questioni pratiche",
-    "secMood": "Umore ed energia",
+    "secMood": "Umore e benessere",
     "secReflection": "Uno spunto per oggi",
-    "houseNames": [
-      "I casa",
-      "II casa",
-      "III casa",
-      "IV casa",
-      "V casa",
-      "VI casa",
-      "VII casa",
-      "VIII casa",
-      "IX casa",
-      "X casa",
-      "XI casa",
-      "XII casa"
-    ],
     "skyH": "Il cielo di oggi",
     "skyNote": "Solo posizioni calcolate: dati astronomici, senza interpretazioni.",
     "calcAt": "Posizioni calcolate: {when} ({tz}).",
-    "methodH": "Come nasce l'oroscopo del giorno",
-    "method": "Ogni sezione è un breve testo scritto da noi in anticipo e scelto in base alle posizioni reali del giorno. Tema del giorno, umore e spunto seguono la casa in cui si trova la Luna per il tuo segno. L'amore segue Venere e l'elemento della Luna. Il lavoro segue Marte, la modalità della Luna e Mercurio retrogrado. I soldi seguono Giove e la fase lunare. Niente viene generato sul momento: stesso segno e stesso cielo danno sempre la stessa lettura.",
-    "limitsH": "Cosa non può fare",
-    "limits": "Legge solo il tuo segno solare, non il tuo tema natale, quindi tutti i nati sotto il tuo segno ricevono la stessa lettura nello stesso giorno. La Luna resta in un segno circa due giorni e mezzo e Giove circa un anno, perciò alcune parti si ripetono nei giorni successivi. Serve a riflettere e a divertirsi: non può prevedere eventi e non sostituisce mai un consiglio medico, legale o finanziario.",
     "horoscopeH": "Il tuo oroscopo del giorno"
   },
   "compat": {

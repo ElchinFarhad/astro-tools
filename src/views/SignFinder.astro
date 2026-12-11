@@ -6,6 +6,7 @@ import { signFacts } from '../lib/zodiac';
 import { GLYPHS } from '../lib/glyphs';
 import Glyph from '../components/Glyph.astro';
 import { dayMonth, monthNames } from '../lib/format';
+import countryCodes from '../data/countries.json';
 import { dict, pathFor, signRoute, type Locale } from '../i18n';
 
 interface Props { locale: Locale }
@@ -35,8 +36,12 @@ const clientData = {
   s: {
     element: s.element, modality: s.modality, ruler: s.ruler, rulerBoth: s.rulerBoth, dates: s.dates,
     cuspTitle: s.cuspTitle, cuspText: s.cuspText, cuspAddTime: s.cuspAddTime, cuspResolved: s.cuspResolved,
+    cuspMaybe: s.cuspMaybe, needPlace: s.needPlace,
+    placeLoading: t.rising.placeLoading, placeNone: t.rising.placeNone, placeError: t.rising.placeError,
     resultHeading: s.resultHeading, invalidDate: t.common.invalidDate, error: t.common.error,
   },
+  // Country names in this language, from the build machine's full ICU data (not every browser has them for az).
+  countries: Object.fromEntries(countryCodes.map((cc) => [cc, new Intl.DisplayNames([locale], { type: 'region' }).of(cc) ?? cc])),
   signs: Object.fromEntries(rows.map((r) => [r.sign, {
     name: r.name, glyph: GLYPHS[r.sign], el: signFacts(r.sign).element, traits: z.signs[r.sign].traits, dates: r.dates,
     element: r.element, modality: r.modality, ruler: z.planets[r.ruler],
@@ -50,21 +55,30 @@ const clientData = {
 
 <section class="tool">
   <form id="sf-form" novalidate>
-    <div class="row">
-      <div class="field">
-        <label for="sf-date">{t.common.birthDate}</label>
-        <input id="sf-date" name="date" type="date" min="1900-01-01" max="2100-12-31" required />
-      </div>
-      <div class="field">
-        <label for="sf-time">{t.common.birthTime} <span class="small">({t.common.optional})</span></label>
-        <input id="sf-time" name="time" type="time" aria-describedby="sf-time-hint" />
-        <span id="sf-time-hint" class="hint">{s.timeHint}</span>
-      </div>
-    </div>
     <div class="field">
-      <label for="sf-tz">{t.common.timeZone}</label>
-      <select id="sf-tz" name="tz"><option value="UTC">UTC</option></select>
+      <label for="sf-date">{t.common.birthDate}</label>
+      <input id="sf-date" name="date" type="date" min="1900-01-01" max="2100-12-31" required />
     </div>
+    <!-- Shown only when the Sun changed sign on the chosen day: then time and birthplace decide. -->
+    <fieldset id="sf-more" class="sf-more" hidden>
+      <legend class="hint">{s.timeHint}</legend>
+      <div class="row">
+        <div class="field">
+          <label for="sf-time">{t.common.birthTime}</label>
+          <input id="sf-time" name="time" type="time" />
+        </div>
+        <div class="field combo">
+          <label for="sf-place">{t.rising.place}</label>
+          <div class="combo-box">
+            <input id="sf-place" type="text" role="combobox" autocomplete="off" spellcheck="false"
+              aria-autocomplete="list" aria-expanded="false" aria-controls="sf-list" aria-describedby="sf-place-hint" />
+            <ul id="sf-list" role="listbox" aria-label={t.rising.place} hidden></ul>
+          </div>
+          <span id="sf-place-hint" class="hint">{t.rising.placeHint}</span>
+          <p id="sf-status" class="hint" role="status"></p>
+        </div>
+      </div>
+    </fieldset>
     <button class="btn" type="submit">{s.submit}</button>
     <p id="sf-error" class="error" role="alert" hidden></p>
   </form>

@@ -91,5 +91,19 @@
     "Take one small, visible step toward a goal.",
     "Reach out to a friend you haven't spoken to in a while.",
     "Give yourself an early night or a quiet hour without screens."
-  ]
+  ],
+  "dayRuler": [
+    "Sunday is traditionally the Sun's day: do something simply because it feels like you.",
+    "Monday is traditionally the Moon's day, tied to home and feelings: start the week at a pace that is kind to you.",
+    "Tuesday is traditionally the day of Mars: put your energy into one task you have been putting off.",
+    "Wednesday is traditionally Mercury's day: messages, calls and small errands tend to move more easily.",
+    "Thursday is traditionally Jupiter's day: think a little bigger and say yes to something that helps you grow.",
+    "Friday is traditionally the day of Venus: make room for pleasure, beauty and the people you enjoy.",
+    "Saturday is traditionally Saturn's day: tidy up, finish what is pending and set a calm rhythm for the days ahead."
+  ],
+  "moonStage": {
+    "fresh": "This theme has only just arrived, so give it a little time to settle before you draw conclusions.",
+    "settled": "This theme is at its steadiest now, a good moment to lean into it.",
+    "fading": "This theme is about to give way to the next one, so wrap up what it stirred rather than starting something new."
+  }
 }
