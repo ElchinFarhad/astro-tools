@@ -263,7 +263,7 @@ export function initToday() {
       renderMoon(tl, at);
       renderPlanets(tl, at);
       renderEvents(tl, day.getTime());
-      $('td-calc').textContent = fill(s.calcAt, { when: when(at, true), tz: `${tzName}, ${utcOffset(at)}` });
+      $('td-calc').textContent = fill(s.calcAt, { when: when(at, true), tz: /^(UTC|Etc\/)/.test(tz) ? utcOffset(at) : `${tzName}, ${utcOffset(at)}` });
     } catch (err) {
       console.error(err);
       clearResults(s.error);
