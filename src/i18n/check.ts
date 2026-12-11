@@ -37,7 +37,7 @@ function compare(ref: Json, other: Json, path: string, errors: string[]) {
 export const CONTENT_FILES = ['about', 'contact', 'privacy', 'cookies', 'disclaimer'];
 
 /** Structured content every locale must provide with the same keys as English. */
-export const JSON_CONTENT_FILES = ['signs.json', 'pairs.json'];
+export const JSON_CONTENT_FILES = ['signs.json', 'pairs.json', 'horoscope.json'];
 
 export function checkI18n(root: URL, locales: readonly string[], ref = 'en'): string[] {
   const load = (l: string) => JSON.parse(readFileSync(new URL(`src/i18n/${l}.json`, root), 'utf8')) as Json;

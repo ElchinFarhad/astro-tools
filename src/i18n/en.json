@@ -214,7 +214,7 @@
   },
   "home": {
     "title": "What's My Zodiac Sign? Signs, Dates and Free Calculators",
-    "description": "Pick your sign on the zodiac wheel to read its traits, myth and dates. See where the Sun and Moon are right now, and find your sign or Chinese zodiac animal from your birth date.",
+    "description": "Tap your sign on the zodiac wheel for its traits, myth and dates. See where the Sun and Moon are now, and find your sign or Chinese zodiac animal.",
     "titleLead": "Discover Your",
     "titleAccent": "Cosmic Story.",
     "h1": "What's your sign?",
@@ -222,7 +222,7 @@
     "wheelLabel": "Zodiac wheel: choose your sign",
     "dontKnow": "Not sure of your sign? Find it from your birth date",
     "ctaFind": "Find your sign",
-    "ctaToday": "Today's sky",
+    "ctaToday": "Daily horoscope",
     "sunLabel": "Sun today",
     "exploreHeading": "Explore",
     "signsCard": "All twelve signs, arranged by element and quality.",
@@ -230,7 +230,7 @@
     "risingCard": "Your ascendant and Moon sign from your birth date, time and place.",
     "chineseCard": "Your animal, element and yin/yang, based on the real Chinese New Year date.",
     "elementsHeading": "The four elements",
-    "todayCard": "Where the Moon and planets are today, and where they fall for your sign.",
+    "todayCard": "Your daily horoscope, plus where the Moon and planets really are today.",
     "compatCard": "How any two signs relate: aspect, elements and qualities."
   },
   "signFinder": {
@@ -355,7 +355,7 @@
   },
   "chineseZodiac": {
     "title": "Chinese Zodiac Calculator: Your Animal and Element",
-    "description": "Find your Chinese zodiac animal, element and yin/yang from your date of birth, using the real Chinese New Year date. Essential if you were born in January or February.",
+    "description": "Find your Chinese zodiac animal, element and yin/yang from your birth date, using the real Chinese New Year date. Vital for January and February births.",
     "h1": "Chinese zodiac calculator",
     "intro": "Enter your date of birth to find your Chinese zodiac animal and element. The Chinese year starts at Chinese New Year (between 21 January and 20 February), not on 1 January, and the calculator takes this into account.",
     "submit": "Find my animal",
@@ -450,7 +450,7 @@
   },
   "signPage": {
     "title": "{sign} Zodiac Sign ({dates}): Traits, Element and Myth",
-    "description": "{sign} ({dates}) is a {element} sign ruled by {ruler}. Its traits, strengths and challenges, the myth behind it, and where the Sun really is on those dates.",
+    "description": "{sign} ({dates}): a {element} sign ruled by {ruler}. Traits, strengths and challenges, its myth, and where the Sun really is on those dates.",
     "dates": "Dates",
     "element": "Element",
     "modality": "Quality",
@@ -474,14 +474,14 @@
     "prev": "Previous sign",
     "next": "Next sign",
     "checkCta": "Born near the start or end of these dates? Check your exact sign",
-    "todayLink": "Today's sky for {sign}",
+    "todayLink": "Daily horoscope for {sign}",
     "compatH": "{sign} with other signs"
   },
   "today": {
-    "title": "Today's Sky for Your Sign: Moon, Planets and Retrogrades",
-    "description": "Where the Moon and planets are today, which are retrograde, and where they fall for your zodiac sign. Calculated for your time zone, with upcoming moon phases and eclipses.",
-    "h1": "Today's sky",
-    "intro": "Where the Moon and planets are today, and where they fall for your sign. Pick another day to look ahead or back.",
+    "title": "Daily Horoscope and Today's Sky: Moon, Planets and Retrogrades",
+    "description": "Your daily horoscope for love, work, money and mood, read from the real sky, plus today's Moon phase, planet positions and retrogrades.",
+    "h1": "Daily horoscope and today's sky",
+    "intro": "Pick your sign for today's horoscope, read from the real positions of the Moon and planets. Below it, the sky itself: calculated facts, no interpretation.",
     "dateLabel": "Day",
     "prev": "Previous day",
     "next": "Next day",
@@ -489,9 +489,8 @@
     "rangeError": "Choose a day between 2020 and 2040.",
     "timesNote": "Times are in your time zone ({tz}).",
     "yourSign": "Your sign",
-    "chooseSign": "Choose your sign to see where today's Moon and planets fall for you.",
-    "forSign": "{sign} on this day",
-    "moonHouse": "For you, {sign}, its light falls {areaIn}.",
+    "chooseSign": "Choose your sign to read your daily horoscope.",
+    "forSign": "Daily horoscope for {sign}",
     "moonInYourSign": "Even better, the Moon is in your own sign until {when}. Your feelings run stronger, and it's your moment to shine.",
     "moonNextYourSign": "It returns to your sign on {when}.",
     "planetsHere": "Your sign has company today: {list}.",
@@ -553,8 +552,8 @@
       "quincunx": "traditionally awkward, asking for adjustment",
       "opposition": "traditionally a pull between two sides, asking for balance"
     },
-    "explain1h": "How to read this page",
-    "explain1": "This page doesn't write predictions. It shows the sky: which sign each planet is in, which planets appear to move backwards, and when that changes. Sun-sign astrology then reads the sky through solar houses: your sign counts as the 1st house, the next sign as the 2nd, and so on around the wheel. A planet passing through one of these houses is traditionally linked with that house's themes. Popular daily horoscopes are built the same way.",
+    "explain1h": "Sky and horoscope: what's the difference",
+    "explain1": "This page has two parts. Today's sky is pure calculation: which sign each planet is in, the Moon's phase, which planets appear to move backwards and when that changes. Your daily horoscope is interpretation: sun-sign astrology reads that sky through solar houses, where your sign counts as the 1st house, the next sign as the 2nd, and so on around the wheel. A planet passing through one of these houses is traditionally linked with that house's themes.",
     "explain2h": "What retrograde means",
     "explain2": "Seen from Earth, every planet except the Sun and Moon sometimes seems to stop and move backwards against the stars for a while. It's an illusion caused by Earth overtaking a slower planet, or a faster inner planet overtaking Earth. Mercury does this three or four times a year for about three weeks. Astrology traditionally reads a retrograde planet's themes as delayed or turned inward.",
     "explain3h": "Why the Moon changes so fast",
@@ -564,7 +563,7 @@
     "faq": [
       {
         "q": "Is this a daily horoscope?",
-        "a": "It's what a daily horoscope is based on: the real positions of the Moon and planets on that day, and the houses they fall in for your sign. We show the positions and the traditional meaning of each house, without inventing predictions."
+        "a": "Yes, kept separate from the facts. Today's sky shows the calculated positions of the Moon and planets. Your daily horoscope is a traditional interpretation of those positions for your sign, built from fixed passages written in advance. It's for reflection and entertainment, not a prediction."
       },
       {
         "q": "Is Mercury retrograde right now?",
@@ -651,11 +650,41 @@
       "neptune": "Neptune stirs dreams, intuition and a little mystery {areaIn}.",
       "pluto": "Pluto works slowly and deeply {areaIn}, bringing real transformation."
     },
-    "theSun": "the Sun"
+    "theSun": "the Sun",
+    "horoscopeNote": "A traditional astrological reading for reflection and fun, not a prediction or advice. It's chosen by today's real sky; see how it works below.",
+    "basis": "Read from today's sky: the Moon in {moonSign}, your {house}, during the {phase}.",
+    "secOverall": "Overall theme",
+    "secLove": "Love and relationships",
+    "secWork": "Work and career",
+    "secMoney": "Money and practical matters",
+    "secMood": "Mood and energy",
+    "secReflection": "A thought for today",
+    "houseNames": [
+      "1st house",
+      "2nd house",
+      "3rd house",
+      "4th house",
+      "5th house",
+      "6th house",
+      "7th house",
+      "8th house",
+      "9th house",
+      "10th house",
+      "11th house",
+      "12th house"
+    ],
+    "skyH": "Today's sky",
+    "skyNote": "Calculated positions only: astronomical facts, without interpretation.",
+    "calcAt": "Calculated for {when} ({tz}).",
+    "methodH": "How the daily horoscope is put together",
+    "method": "Each section is a short passage written by us in advance and picked by the day's real positions. The overall theme, mood and reflection follow the Moon's house for your sign. Love follows Venus, plus the Moon's element. Work follows Mars, plus the Moon's modality and Mercury retrograde. Money follows Jupiter and the Moon phase. Nothing is generated on the day: the same sign and the same sky always give the same reading.",
+    "limitsH": "What it can't do",
+    "limits": "It reads your sun sign only, not your personal birth chart, so everyone with your sign gets the same reading on the same day. The Moon stays in a sign for about two and a half days and Jupiter for about a year, so parts of the reading repeat on following days. It's meant for reflection and entertainment: it can't predict events, and it's never a substitute for medical, legal or financial advice.",
+    "horoscopeH": "Your daily horoscope"
   },
   "compat": {
     "title": "Zodiac Compatibility: How Any Two Signs Relate",
-    "description": "Compare any two zodiac signs: the aspect between them, their elements and qualities, and what traditional astrology says about the pair. No made-up percentage scores.",
+    "description": "Compare any two zodiac signs: their aspect, elements and qualities, and what traditional astrology says about the pair. No made-up percentages.",
     "h1": "Zodiac compatibility",
     "intro": "Pick two signs to see how traditional astrology describes the pair: the angle between them on the wheel, their elements and their qualities.",
     "signA": "First sign",

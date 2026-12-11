@@ -214,7 +214,7 @@
   },
   "home": {
     "title": "Burcum Ne? Burçlar, Tarihleri ve Ücretsiz Burç Hesaplama",
-    "description": "Zodyak çarkında burcunu seç; özelliklerini, mitolojisini ve tarihlerini oku. Güneş ile Ay'ın şu an nerede olduğunu gör, doğum tarihinden burcunu veya Çin burcunu hesapla.",
+    "description": "Zodyak çarkında burcunu seç; özelliklerini, mitolojisini ve tarihlerini oku. Güneş ile Ay şu an nerede gör, burcunu ya da Çin burcunu hesapla.",
     "titleLead": "Kozmik hikâyeni",
     "titleAccent": "keşfet.",
     "h1": "Burcun ne?",
@@ -222,7 +222,7 @@
     "wheelLabel": "Zodyak çarkı: burcunu seç",
     "dontKnow": "Burcundan emin değil misin? Doğum tarihinden hesapla",
     "ctaFind": "Burcunu bul",
-    "ctaToday": "Bugünkü gökyüzü",
+    "ctaToday": "Günlük burç yorumu",
     "sunLabel": "Bugün Güneş",
     "exploreHeading": "Keşfet",
     "signsCard": "On iki burcun tamamı, element ve niteliğe göre.",
@@ -230,7 +230,7 @@
     "risingCard": "Doğum tarihin, saatin ve yerinden yükselen burcun ve Ay burcun.",
     "chineseCard": "Hayvanın, elementin ve yin/yang'ın; gerçek Çin Yeni Yılı tarihine göre.",
     "elementsHeading": "Dört element",
-    "todayCard": "Ay ve gezegenler bugün nerede, burcun için hangi eve düşüyor.",
+    "todayCard": "Günlük burç yorumun ve Ay ile gezegenlerin bugün gerçekte nerede olduğu.",
     "compatCard": "İki burç nasıl uyuşur: açı, element ve nitelik."
   },
   "signFinder": {
@@ -450,7 +450,7 @@
   },
   "signPage": {
     "title": "{sign} Burcu ({dates}): Özellikleri, Elementi ve Mitolojisi",
-    "description": "{sign} burcu ({dates}), yönetici gezegeni {ruler} olan bir {element} burcudur. Özellikleri, güçlü ve zayıf yönleri, mitolojisi ve o tarihlerde Güneş'in gerçekte nerede olduğu.",
+    "description": "{sign} burcu ({dates}): yönetici gezegeni {ruler} olan bir {element} burcu. Özellikleri, güçlü ve zayıf yönleri, mitolojisi ve gerçek gökyüzü.",
     "dates": "Tarihler",
     "element": "Element",
     "modality": "Nitelik",
@@ -474,14 +474,14 @@
     "prev": "Önceki burç",
     "next": "Sonraki burç",
     "checkCta": "Bu tarihlerin başına ya da sonuna yakın mı doğdun? Burcunu kesin olarak kontrol et",
-    "todayLink": "{sign} burcu için bugünkü gökyüzü",
+    "todayLink": "{sign} burcu günlük yorumu",
     "compatH": "{sign} burcunun uyumu"
   },
   "today": {
-    "title": "Burcun için bugünkü gökyüzü: Ay, gezegenler ve retrolar",
-    "description": "Ay ve gezegenler bugün nerede, hangileri retro ve burcun için hangi eve düşüyor. Kendi saat dilimine göre hesaplanır; yaklaşan Ay evreleri ve tutulmalarla birlikte.",
-    "h1": "Bugünkü gökyüzü",
-    "intro": "Ay ve gezegenler bugün nerede, burcun için nereye düşüyor. İleriye ya da geriye bakmak için başka bir gün seç.",
+    "title": "Günlük burç yorumu ve bugünkü gökyüzü: Ay, gezegenler ve retrolar",
+    "description": "Aşk, iş, para ve ruh hâli için günlük burç yorumun, gerçek gökyüzünden okunur. Ayrıca bugünün Ay evresi, gezegen konumları ve retroları.",
+    "h1": "Günlük burç yorumu ve bugünkü gökyüzü",
+    "intro": "Bugünkü yorumun için burcunu seç; yorum Ay'ın ve gezegenlerin gerçek konumlarından okunur. Altında da gökyüzünün kendisi var: yorumsuz, hesaplanmış bilgiler.",
     "dateLabel": "Gün",
     "prev": "Önceki gün",
     "next": "Sonraki gün",
@@ -489,9 +489,8 @@
     "rangeError": "2020 ile 2040 arasında bir gün seç.",
     "timesNote": "Saatler kendi saat dilimine göredir ({tz}).",
     "yourSign": "Burcun",
-    "chooseSign": "Bugünkü Ay'ın ve gezegenlerin senin için nereye düştüğünü görmek için burcunu seç.",
-    "forSign": "{sign} burcu için bu gün",
-    "moonHouse": "Sevgili {sign}, Ay'ın ışığı bugün en çok {areaIn} parlıyor.",
+    "chooseSign": "Günlük burç yorumunu okumak için burcunu seç.",
+    "forSign": "{sign} burcu günlük yorumu",
     "moonInYourSign": "Üstelik Ay şu an tam senin burcunda (ayrılışı: {when}). Duyguların daha güçlü, parlama sırası sende!",
     "moonNextYourSign": "Burcuna yeniden dönüşü: {when}.",
     "planetsHere": "Bugün burcunda misafirler var: {list}.",
@@ -502,7 +501,7 @@
     "lit": "{phase}, %{pct} aydınlık",
     "nextFull": "{sign} burcunda dolunay: {when}",
     "nextNew": "{sign} burcunda yeni ay: {when}",
-    "planetsH": "Bu gün gezegenler",
+    "planetsH": "Bu tarihte gezegenler",
     "colPlanet": "Gezegen",
     "colSign": "Burç",
     "colMotion": "Hareket",
@@ -512,8 +511,8 @@
     "entersOn": "{sign} burcuna geçiş: {when}",
     "turnsRetro": "Retroya başlıyor: {when}",
     "turnsDirect": "Düz harekete geçiyor: {when}",
-    "eventsH": "Bu gün",
-    "noEvents": "Bu gün burç değişimi, durağanlık ya da Ay evresi yok.",
+    "eventsH": "Bu tarihte",
+    "noEvents": "Bu tarihte burç değişimi, durağanlık ya da Ay evresi yok.",
     "upcomingH": "Yaklaşanlar",
     "ev": {
       "ingress": "{body}, {sign} burcuna geçiyor",
@@ -553,8 +552,8 @@
       "quincunx": "geleneksel olarak uyumsuz, ayar ister",
       "opposition": "geleneksel olarak iki uç arasında çekişme, denge ister"
     },
-    "explain1h": "Bu sayfa nasıl okunur",
-    "explain1": "Bu sayfa kehanet yazmaz. Gökyüzünü gösterir: her gezegen hangi burçta, hangi gezegenler geri gidiyormuş gibi görünüyor ve bu durum ne zaman değişiyor. Güneş burcu astrolojisi gökyüzünü güneş evleri üzerinden okur: senin burcun 1. ev, ondan sonraki burç 2. ev sayılır ve çark boyunca böyle devam eder. Bir evden geçen gezegen geleneksel olarak o evin temalarıyla ilişkilendirilir. Yaygın günlük burç yorumları da aynı yöntemle hazırlanır.",
+    "explain1h": "Gökyüzü ve burç yorumu: fark ne",
+    "explain1": "Bu sayfa iki bölümden oluşur. Bugünkü gökyüzü tamamen hesaptır: her gezegen hangi burçta, Ay hangi evrede, hangi gezegenler geri gidiyormuş gibi görünüyor ve bu ne zaman değişiyor. Günlük burç yorumu ise yorumdur: Güneş burcu astrolojisi bu gökyüzünü güneş evleri üzerinden okur; senin burcun 1. ev, ondan sonraki burç 2. ev sayılır ve çark boyunca böyle devam eder. Bir evden geçen gezegen geleneksel olarak o evin konularıyla ilişkilendirilir.",
     "explain2h": "Retro ne demek",
     "explain2": "Dünya'dan bakıldığında Güneş ve Ay dışındaki her gezegen zaman zaman durup bir süre yıldızların önünde geriye gidiyormuş gibi görünür. Bu bir yanılsamadır: Dünya daha yavaş bir gezegeni geçtiğinde ya da daha hızlı bir iç gezegen Dünya'yı geçtiğinde olur. Merkür bunu yılda üç dört kez, yaklaşık üç haftalığına yapar. Astroloji geleneksel olarak retro bir gezegenin temalarını gecikmiş ya da içe dönük olarak yorumlar.",
     "explain3h": "Ay neden bu kadar hızlı değişir",
@@ -563,8 +562,8 @@
     "explain4": "2020–2040 arasındaki her burç değişimi, durağanlık, Ay evresi ve tutulma astronomy-engine kütüphanesiyle, tropikal zodyağa göre önceden hesaplanır. Güneş, Ay, Merkür, Venüs ve Mars için saatler birkaç dakikalık hassasiyettedir; yavaş dış gezegenlerde yalnızca tarihi veriyoruz, çünkü konumdaki çok küçük bir fark burç değişimlerini bir saat ya da daha fazla kaydırır.",
     "faq": [
       {
-        "q": "Bu günlük burç yorumu mu?",
-        "a": "Günlük burç yorumunun dayandığı şey bu: Ay'ın ve gezegenlerin o günkü gerçek konumları ve burcun için düştükleri evler. Konumları ve her evin geleneksel anlamını gösteriyoruz; kehanet uydurmuyoruz."
+        "q": "Bu bir günlük burç yorumu mu?",
+        "a": "Evet, ama bilgilerden ayrı tutulmuş hâlde. Bugünkü gökyüzü Ay'ın ve gezegenlerin hesaplanmış konumlarını gösterir. Günlük burç yorumu ise bu konumların senin burcun için geleneksel bir yorumudur ve önceden yazılmış sabit metinlerden oluşur. Düşünmek ve eğlenmek içindir, kehanet değildir."
       },
       {
         "q": "Merkür şu an retro mu?",
@@ -651,7 +650,37 @@
       "neptune": "Neptün, {areaIn} hayaller, sezgi ve biraz da gizem katıyor.",
       "pluto": "Plüton, {areaIn} yavaş ve derinden çalışarak gerçek bir dönüşüm getiriyor."
     },
-    "theSun": "Güneş"
+    "theSun": "Güneş",
+    "horoscopeNote": "Düşünmek ve eğlenmek için geleneksel bir astroloji yorumu; kehanet ya da tavsiye değil. Bugünkü gerçek gökyüzüne göre seçilir, nasıl seçildiğini aşağıda anlatıyoruz.",
+    "basis": "Bugünkü gökyüzünden okundu: Ay {moonSign} burcunda, senin {house} evinde; evre: {phase}.",
+    "secOverall": "Günün teması",
+    "secLove": "Aşk ve ilişkiler",
+    "secWork": "İş ve kariyer",
+    "secMoney": "Para ve pratik işler",
+    "secMood": "Ruh hâli ve enerji",
+    "secReflection": "Bugün için bir düşünce",
+    "houseNames": [
+      "1.",
+      "2.",
+      "3.",
+      "4.",
+      "5.",
+      "6.",
+      "7.",
+      "8.",
+      "9.",
+      "10.",
+      "11.",
+      "12."
+    ],
+    "skyH": "Bugünkü gökyüzü",
+    "skyNote": "Yalnızca hesaplanmış konumlar: yorum içermeyen astronomik bilgiler.",
+    "calcAt": "Hesaplama anı: {when} ({tz}).",
+    "methodH": "Günlük burç yorumu nasıl hazırlanıyor",
+    "method": "Her bölüm, önceden bizim yazdığımız ve günün gerçek konumlarına göre seçilen kısa bir metindir. Günün teması, ruh hâli ve günün düşüncesi Ay'ın senin burcuna göre bulunduğu evi izler. Aşk Venüs'ü ve Ay'ın elementini, iş Mars'ı, Ay'ın niteliğini ve Merkür retrosunu, para ise Jüpiter'i ve Ay evresini izler. O gün hiçbir şey anlık olarak üretilmez: aynı burç ve aynı gökyüzü her zaman aynı yorumu verir.",
+    "limitsH": "Neyi yapamaz",
+    "limits": "Yalnızca Güneş burcunu okur, kişisel doğum haritanı değil; bu yüzden aynı gün aynı burçtan herkes aynı yorumu görür. Ay bir burçta yaklaşık iki buçuk gün, Jüpiter yaklaşık bir yıl kalır; bu yüzden yorumun bazı kısımları ertesi günlerde tekrar eder. Düşünmek ve eğlenmek içindir: olayları önceden bilemez, tıbbi, hukuki ya da mali tavsiyenin yerini asla tutmaz.",
+    "horoscopeH": "Günlük burç yorumun"
   },
   "compat": {
     "title": "Burç uyumu: iki burç nasıl anlaşır",

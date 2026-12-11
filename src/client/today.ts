@@ -2,6 +2,7 @@ import {
   BODIES, EARLIEST_YEAR, FAST_BODIES, LATEST_YEAR, nextEvent, eventsBetween, signAspect, solarHouse, stateAt, timeline,
   type Body, type SignAspect, type SkyEvent, type Timeline, type YearJSON,
 } from '../lib/sky-events';
+import { horoscopeText, pickHoroscope, type HoroscopeText } from '../lib/horoscope';
 import { moonPhase, type MoonPhase } from '../lib/sky';
 import { SIGNS, type Planet, type Sign } from '../lib/zodiac';
 import { $, esc, readData, showError } from './dom';
@@ -16,6 +17,8 @@ interface Data {
   moon: Record<MoonPhase, string>;
   planets: Record<Planet, string>;
   signs: Record<Sign, SignInfo>;
+  horoscope: HoroscopeText;
+  houseNames: string[];
   moonTones: Record<Sign, string>;
   phaseNotes: Record<MoonPhase, string>;
   moonAspects: Record<Exclude<SignAspect, 'conjunction'>, string>;
@@ -43,6 +46,12 @@ const fill = (tpl: string, v: Record<string, string>) => tpl.replace(/\{(\w+)\}/
 const fillHtml = (tpl: string, v: Record<string, string>) =>
   esc(tpl).replace(/\{(\w+)\}/g, (m, k) => (k in v ? `<strong>${v[k]}</strong>` : m));
 const pad = (n: number) => String(n).padStart(2, '0');
+/** "UTC+1", "UTC+5:30", "UTC-3": the device's offset at that instant. */
+const utcOffset = (t: number) => {
+  const m = -new Date(t).getTimezoneOffset();
+  const a = Math.abs(m);
+  return `UTC${m < 0 ? '-' : '+'}${Math.floor(a / 60)}${a % 60 ? `:${pad(a % 60)}` : ''}`;
+};
 
 /** Moon phase drawing: lit part for a given elongation (0 new, 180 full), as seen from the northern hemisphere. */
 function moonSvg(elongation: number, illumination: number) {
@@ -93,44 +102,38 @@ export function initToday() {
     }
   };
 
-  function renderForSign(tl: Timeline, at: number) {
+  function renderForSign(tl: Timeline, at: number, phase: MoonPhase) {
     const box = $('td-for');
     const pf = $('td-pf');
-    if (!sign) { box.innerHTML = `<p class="muted">${esc(s.chooseSign)}</p>`; pf.hidden = true; return; }
+    const heading = $('td-horo-h');
+    if (!sign) {
+      heading.textContent = s.horoscopeH;
+      box.innerHTML = `<p class="muted">${esc(s.chooseSign)}</p>`;
+      pf.hidden = true;
+      return;
+    }
     const st = stateAt(tl, at);
     const me = sign;
     const moonSign = st.moon.sign;
-    const house = solarHouse(me, moonSign);
-    // Every line is a fixed sentence picked by the real positions; {areaIn} is the solar house as an area of life.
+    // Which hand-written passages apply is decided by src/lib/horoscope.ts from the computed sky only.
+    const pick = pickHoroscope(me, st, phase);
+    const text = horoscopeText(pick, data.horoscope);
+    // {areaIn} is a solar house as an area of life.
     const area = (sg: Sign) => esc(data.areasIn[solarHouse(me, sg) - 1]);
-    const lines: string[] = [
-      `<strong>${esc(fill(s.moodLead, { moonSign: data.signs[moonSign].name }))}</strong> ${esc(data.moonTones[moonSign])}`,
-    ];
-    if (house === 1) {
-      const out = nextEvent(tl, at, (e) => e.type === 'ingress' && e.body === 'moon');
-      if (out) lines.push(fillHtml(s.moonInYourSign, { when: esc(when(out.t, true)) }));
-    } else {
-      lines.push(fillHtml(s.moonHouse, { sign: signName(me), areaIn: area(moonSign) }));
-      const a = signAspect(moonSign, me);
-      if (a !== 'conjunction') lines.push(esc(data.moonAspects[a]));
-      const back = nextEvent(tl, at, (e) => e.type === 'ingress' && e.body === 'moon' && e.sign === me);
-      if (back) lines.push(fillHtml(s.moonNextYourSign, { when: esc(when(back.t, true)) }));
-    }
     // Planet names inside a sentence ("the Sun" in English, "il Sole" in Italian).
     const inText = (b: Body) => esc(b === 'sun' ? s.theSun : data.planets[b]);
     const inSign = (sg: Sign) => BODIES.filter((b) => b !== 'moon' && st[b].sign === sg).map(inText);
+
+    const overall = text.overall.map(esc);
     const here = inSign(me);
-    if (here.length) lines.push(fillHtml(s.planetsHere, { list: list(here) }));
-    const opp = SIGNS[(SIGNS.indexOf(me) + 6) % 12];
-    const there = inSign(opp);
-    if (there.length) lines.push(fillHtml(s.planetsOpposite, { sign: signName(opp), list: list(there) }));
+    if (here.length) overall.push(fillHtml(s.planetsHere, { list: list(here) }));
     const ruler = data.signs[me].ruler as Body;
     if (ruler !== 'moon') {
       const rs = st[ruler].sign;
-      lines.push(fillHtml(s.rulerLine, { ruler: inText(ruler), rulerSign: signName(rs), areaIn: area(rs) }));
+      overall.push(fillHtml(s.rulerLine, { ruler: inText(ruler), rulerSign: signName(rs), areaIn: area(rs) }));
       if (st[ruler].retro) {
         const d = nextEvent(tl, at, (e) => e.type === 'station' && e.body === ruler);
-        if (d) lines.push(fillHtml(s.rulerRetro, { ruler: inText(ruler), when: esc(when(d.t, FAST_BODIES.includes(ruler))) }));
+        if (d) overall.push(fillHtml(s.rulerRetro, { ruler: inText(ruler), when: esc(when(d.t, FAST_BODIES.includes(ruler))) }));
       }
     }
     // Where the bodies up to Saturn gather: the solar house holding most of them, if two or more share one.
@@ -139,22 +142,42 @@ export function initToday() {
       const h = solarHouse(me, st[b].sign);
       byHouse.set(h, [...(byHouse.get(h) ?? []), b]);
     }
-    const [busy, crowd] = [...byHouse].sort((a, b) => b[1].length - a[1].length || a[0] - b[0])[0];
-    if (crowd.length > 1) {
-      lines.push(fillHtml(s.emphasis, { areaIn: esc(data.areasIn[busy - 1]), list: list(crowd.map(inText)) }));
-    }
+    const [busy, crowd] = [...byHouse].sort((x, y) => y[1].length - x[1].length || x[0] - y[0])[0];
+    if (crowd.length > 1) overall.push(fillHtml(s.emphasis, { areaIn: esc(data.areasIn[busy - 1]), list: list(crowd.map(inText)) }));
 
-    const rows = BODIES.filter((b): b is Exclude<Body, 'moon'> => b !== 'moon').map((b) => {
+    const love = text.love.map(esc);
+    const opp = SIGNS[(SIGNS.indexOf(me) + 6) % 12];
+    const there = inSign(opp);
+    if (there.length) love.push(fillHtml(s.planetsOpposite, { sign: signName(opp), list: list(there) }));
+
+    const mood = [`<strong>${esc(fill(s.moodLead, { moonSign: data.signs[moonSign].name }))}</strong> ${esc(data.moonTones[moonSign])}`];
+    if (pick.moonHouse === 1) {
+      const out = nextEvent(tl, at, (e) => e.type === 'ingress' && e.body === 'moon');
+      if (out) mood.push(fillHtml(s.moonInYourSign, { when: esc(when(out.t, true)) }));
+    } else {
+      if (pick.moonAspect !== 'conjunction') mood.push(esc(data.moonAspects[pick.moonAspect]));
+      const back = nextEvent(tl, at, (e) => e.type === 'ingress' && e.body === 'moon' && e.sign === me);
+      if (back) mood.push(fillHtml(s.moonNextYourSign, { when: esc(when(back.t, true)) }));
+    }
+    mood.push(esc(data.phaseNotes[phase]));
+
+    const sections: [string, string[]][] = [
+      [s.secOverall, overall], [s.secLove, love], [s.secWork, text.work.map(esc)],
+      [s.secMoney, text.money.map(esc)], [s.secMood, mood], [s.secReflection, text.reflection.map(esc)],
+    ];
+    heading.innerHTML = `${glyph(me)}${esc(fill(s.forSign, { sign: data.signs[me].name }))}`;
+    box.innerHTML = `<p class="horo-basis">${fillHtml(s.basis, {
+      moonSign: signName(moonSign), house: esc(data.houseNames[pick.moonHouse - 1]), phase: esc(data.moon[phase]),
+    })}</p><div class="horo-grid">${sections.map(([title, ps], i) =>
+      `<section class="horo-sec${i === 5 ? ' horo-thought' : ''}"><h3>${esc(title)}</h3>${ps.map((p) => `<p>${p}</p>`).join('')}</section>`).join('')}</div>`;
+
+    $('td-pf-list').innerHTML = BODIES.filter((b): b is Exclude<Body, 'moon'> => b !== 'moon').map((b) => {
       const ps = st[b].sign;
       const retro = b !== 'sun' && st[b].retro ? `<p class="pf-retro">${esc(data.retroNotes[b])}</p>` : '';
       return `<li class="pf-item${b === data.signs[me].ruler ? ' is-ruler' : ''}">
         <p class="pf-head"><strong>${esc(data.planets[b])}</strong>${signLink(ps)}</p>
         <p class="pf-line">${fillHtml(data.planetLines[b], { areaIn: area(ps) })}</p>${retro}</li>`;
-    });
-
-    box.innerHTML = `<h2>${glyph(me)}${esc(fill(s.forSign, { sign: data.signs[me].name }))}</h2>`
-      + lines.map((l) => `<p>${l}</p>`).join('');
-    $('td-pf-list').innerHTML = rows.join('');
+    }).join('');
     pf.hidden = false;
   }
 
@@ -171,7 +194,6 @@ export function initToday() {
         <div><p class="moon-sign">${signLink(st.moon.sign)}</p>
         <p class="muted">${esc(fill(s.lit, { phase: data.moon[m.phase], pct: String(Math.round(m.illumination * 100)) }))}</p></div>
       </div>
-      <p class="phase-note">${esc(data.phaseNotes[m.phase])}</p>
       ${out && out.type === 'ingress' ? `<p>${fillHtml(s.entersOn, { sign: signName(out.sign), when: esc(when(out.t, true)) })}</p>` : ''}
       ${phases.map((p) => `<p>${fillHtml(p.tpl, { sign: signName(p.e.sign), when: esc(when(p.e.t, true)) })}</p>`).join('')}`;
   }
@@ -205,9 +227,25 @@ export function initToday() {
       .map((e) => `<li><span class="ev-when">${esc(when(e.t, false))}</span>${esc(eventText(tl, e))}</li>`).join('');
   }
 
+  /** Unavailable state: never leave the previous day's values on screen next to an error. */
+  function clearResults(msg: string) {
+    showError(errEl, msg);
+    $('td-horo-h').textContent = s.horoscopeH;
+    $('td-for').innerHTML = `<p class="muted">${esc(msg)}</p>`;
+    $('td-pf').hidden = true;
+    $('td-moon').innerHTML = '';
+    $('td-calc').innerHTML = '&nbsp;';
+    document.querySelectorAll<HTMLTableRowElement>('#td-planets tr').forEach((row) => {
+      for (let i = 1; i < row.cells.length; i++) row.cells[i].textContent = '–';
+      row.classList.remove('is-retro');
+    });
+    $('td-events').innerHTML = '';
+    $('td-upcoming').innerHTML = '';
+  }
+
   async function render() {
     const y = day.getFullYear();
-    if (y < EARLIEST_YEAR || y > LATEST_YEAR) { showError(errEl, s.rangeError); return; }
+    if (y < EARLIEST_YEAR || y > LATEST_YEAR) { $('td-day').innerHTML = '&nbsp;'; clearResults(s.rangeError); return; }
     showError(errEl, null);
     dateEl.value = `${y}-${pad(day.getMonth() + 1)}-${pad(day.getDate())}`;
     const isToday = new Date().toDateString() === day.toDateString();
@@ -216,16 +254,19 @@ export function initToday() {
     $('td-day').textContent = fill(s.dayHeading, {
       weekday: data.weekdays[(day.getDay() + 6) % 7], date: `${day.getDate()} ${data.months[day.getMonth()]} ${y}`,
     });
-    $('td-tz').textContent = fill(s.timesNote, { tz: tz.replace(/_/g, ' ') });
+    const tzName = tz.replace(/_/g, ' ');
+    $('td-tz').textContent = fill(s.timesNote, { tz: tzName });
     try {
       const tl = await loadTimeline(y);
-      renderForSign(tl, at);
+      const phase = moonPhase(at).phase;
+      renderForSign(tl, at, phase);
       renderMoon(tl, at);
       renderPlanets(tl, at);
       renderEvents(tl, day.getTime());
+      $('td-calc').textContent = fill(s.calcAt, { when: when(at, true), tz: `${tzName}, ${utcOffset(at)}` });
     } catch (err) {
       console.error(err);
-      showError(errEl, s.error);
+      clearResults(s.error);
     }
   }
 

@@ -1,0 +1,124 @@
+# Localization and daily horoscope
+
+How UMAY's four languages are written and checked, and how the daily horoscope is put together.
+
+## Where text lives
+
+| What | File | Checked by |
+|---|---|---|
+| Interface strings, metadata, labels, FAQs | `src/i18n/<lang>.json` | `npm run check:i18n` (keys and `{placeholders}` match English) |
+| Sign profiles | `src/content/<lang>/signs.json` | same |
+| 78 pair guides | `src/content/<lang>/pairs.json` (edit one by one) | same |
+| Daily horoscope passages | `src/content/<lang>/horoscope.json` | same, plus `tests/horoscope.test.ts` |
+| Legal and about pages | `src/content/<lang>/*.md` | file must exist and not be empty |
+| Terminology | `src/i18n/glossary.ts` (this page explains it) | `tests/localization.test.ts` |
+
+Calculation code (`src/lib/`) never contains wording. Components and client scripts read strings from the files above, so the wording can change without touching the astronomy.
+
+**Fallback.** There is none at runtime: every locale must have every key. A missing or empty key, a changed placeholder, or a string still identical to English (outside a short allowlist of names and loanwords) fails the build and the tests. A mixed-language page can't ship silently.
+
+**Locale selection.** The URL decides the language (`/en/`, `/it/`, `/tr/`, `/az/`). Only `/` picks one for you: first a language chosen earlier in the menu (the `umay_lang` cookie), then the visitor's country (Italy, San Marino and the Vatican: `it`; Turkey: `tr`; Azerbaijan: `az`), then the browser's languages, otherwise English. See `worker/locale.ts`.
+
+**Dates and times.** Month and weekday names come from each dictionary. Times are shown in the visitor's own time zone; on the daily page the calculation moment is shown with the IANA zone and UTC offset (for example "Europe/Rome, UTC+1"). The underlying instant is never shifted.
+
+**SEO.** Each page has a localized `<title>`, meta description and Open Graph image text, `<html lang>`, a self-referencing canonical, and `hreflang` links (plus `x-default`) to the same page in the other languages, also listed in the sitemap.
+
+## Voice per language
+
+- **az**: contemporary Azerbaijani, the reader is addressed as *siz*. Watch for Turkish leaking in (*burç*, *için*, *değil*, *yükselen*, *-iyor*): the tests reject these.
+- **tr**: contemporary Turkish, friendly *sen*. No Azerbaijani letters or spellings (*ə*, *bürc*).
+- **it**: natural Italian with *tu*, short sentences, established astrological terms; masculine generic agreement where unavoidable (*sei nato*).
+- **en**: plain international English. English is one of four locales, not the source text to translate from.
+
+Brand name **UMAY** stays the same everywhere.
+
+## Terminology glossary
+
+Preferred terms; use them in navigation, headings, metadata, labels and help text alike.
+
+| Concept | en | it | tr | az |
+|---|---|---|---|---|
+| zodiac sign | zodiac sign, sign | segno zodiacale, segno | burç | bürc |
+| horoscope | horoscope | oroscopo | burç yorumu | ulduz falı |
+| daily horoscope | daily horoscope | oroscopo del giorno | günlük burç yorumu | gündəlik ulduz falı |
+| weekly / monthly horoscope | not offered | non offerto | sunulmuyor | təqdim olunmur |
+| birth / natal chart | birth chart | tema natale | doğum haritası | doğum xəritəsi |
+| rising sign / ascendant | rising sign (ascendant) | ascendente | yükselen burç | yüksələn bürc |
+| ruling planet | ruling planet | pianeta governatore | yönetici gezegen | hamisi planet |
+| planetary position | position | posizione | konum | mövqe |
+| planetary transit (sign change) | enters (sign) | entra in (segno) | (burcuna) geçiş | (bürcünə) keçid |
+| retrograde motion | retrograde | moto retrogrado, retrogrado | retro, geri hareket | retroqrad hərəkət |
+| astrological house | house, solar house | casa, casa solare | ev, güneş evi | ev, günəş evi |
+| Moon phase | Moon phase | fase lunare | Ay evresi | Ay fazası |
+| new moon / full moon | new moon / full moon | luna nuova / luna piena | yeni ay / dolunay | yeni ay / bədirlənmiş ay |
+| zodiac compatibility | compatibility | compatibilità | burç uyumu | bürclərin uyğunluğu |
+| elements | Fire, Earth, Air, Water | Fuoco, Terra, Aria, Acqua | Ateş, Toprak, Hava, Su | Od, Torpaq, Hava, Su |
+| qualities | cardinal, fixed, mutable | cardinale, fisso, mobile | öncü, sabit, değişken | kardinal, sabit, dəyişkən |
+| aspects | sextile, square, trine, quincunx, opposition | sestile, quadratura, trigono, quinconce, opposizione | sekstil, kare, üçgen, quincunx, karşıtlık | sekstil, kvadrat, trin, kvinkunks, oppozisiya |
+
+**Avoid** (enforced by `tests/localization.test.ts` from `src/i18n/glossary.ts`):
+
+- **it**: *pianeta dominante* or *pianeta guida* (use *pianeta governatore*); *oroscopo giornaliero* (use *oroscopo del giorno*); Turkish or Azerbaijani letters.
+- **tr**: *fal* (it means fortune-telling; use *burç yorumu*); Azerbaijani *ə*, *bürc*, *ulduz*.
+- **az**: Turkish forms *burç*, *yükselen*, *gezegen*, *yorum*, *için*, *değil*, *çok*, *şimdi*, *gibi*, *bugün*, *haritası*, present tense *-iyor*; *tam Ay* for the full moon (it's *bədirlənmiş ay*; *tam Ay tutulması* means a total lunar eclipse and is correct).
+- **all**: presenting the horoscope as a prediction, certainty ("will happen"), fear, or medical, legal or financial advice.
+
+Accepted loanwords that equal English: *Mars*, *Saturn* (az), *Metal*, *Element*, *yin/yang*, *quincunx* (tr, as used by Turkish astrologers), *Home* and *Cookie policy* (it).
+
+## The daily page: two separate parts
+
+**Today's sky** shows only computed values:
+
+- the sign of the Sun, Moon and eight planets;
+- the Moon's phase and percentage lit;
+- retrograde status;
+- the next sign change or station of each body;
+- the day's events;
+- the upcoming sign changes, phases and eclipses.
+
+It also shows the calculation moment with time zone and UTC offset. The source is `src/data/sky/<year>.json`, precomputed for 2020–2040 with astronomy-engine (tropical zodiac) by `scripts/gen-sky-events.ts` and checked against independent ephemerides in `tests/sky-events.test.ts`. Outside 2020–2040, or if the data fails to load, the page shows a localized message and clears every value. It never shows stale or made-up numbers.
+
+**Your daily horoscope** is interpretation, labelled as such on the page.
+
+### Method
+
+Sun-sign astrology with solar houses: the reader's sign is the 1st house, the next sign the 2nd, and so on. `src/lib/horoscope.ts` turns the computed sky into a pick, and the pick selects fixed passages from `src/content/<lang>/horoscope.json`:
+
+| Section | Chosen by | Passages |
+|---|---|---|
+| Overall theme | Moon's solar house | 12 |
+| | + planets in your sign, your ruling planet's sign and house, the busiest house | existing per-sign lines |
+| Love and relationships | Venus's solar house | 12 |
+| | + Moon's element | 4 |
+| | + Venus retrograde | 1 |
+| | + planets in your opposite sign | |
+| Work and career | Mars's solar house | 12 |
+| | + Moon's modality | 3 |
+| | + Mercury retrograde | 1 |
+| Money and practical matters | Jupiter's solar house | 12 |
+| | + Moon phase | 8 |
+| Mood and energy | Moon's sign | 12 |
+| | + Moon's aspect to your sign, or the Moon in your sign | 6 + 1 |
+| | + Moon phase | 8 |
+| A thought for today | Moon's solar house | 12 |
+
+Under the sections, "What each planet is doing for you" gives one line per planet for the house it occupies, plus a note while it is retrograde.
+
+The passages are fixed text, written in advance for each language rather than translated sentence by sentence. They were drafted with an AI writing assistant (Claude) and still need a native-speaker review. Nothing is generated at view time: the same sign and moment always give the same reading.
+
+### Limitations (also stated on the page)
+
+- Sun sign only, not a personal birth chart. Everyone with the same sign sees the same reading on the same day.
+- The Moon changes sign about every 2½ days, Venus and Mercury every few weeks, Mars every 6–7 weeks and Jupiter yearly. So the overall theme and reflection stay the same for 2–3 days, and the money and love openings change slowly. The combination still changes from day to day; `tests/horoscope.test.ts` checks that a month never repeats a whole reading and that all 12 signs differ on any day.
+- For reflection and entertainment. No predictions of events, no medical, legal or financial advice. Passages use "may", "can" and "traditionally", never certainty or fear.
+
+### Editing
+
+Edit a passage in place in each language; keep the same keys and the 12/8/4/3 counts. Write the meaning naturally in each language rather than translating the English. Run `npm test` (structure, coverage, no duplicates, glossary) and `npm run check:i18n`.
+
+## Review status and what's still open
+
+- All four languages were reviewed across navigation, home, sign pages, calculators, compatibility, the daily page, legal pages, metadata and accessibility labels, by an AI editor (Claude).
+- A review by fluent native speakers (az, tr, it) is still recommended before calling the copy final: automated checks can't certify natural writing.
+- Russian (`ru`) isn't included. Add it only with owner confirmation, and only with the whole journey localized before it appears in the language menu.
+- Weekly and monthly horoscopes don't exist on the site and weren't added.

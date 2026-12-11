@@ -7,12 +7,21 @@ import { BODIES } from '../lib/sky-events';
 import { SIGNS, signFacts } from '../lib/zodiac';
 import { SIGN_SLUGS } from '../i18n/routes';
 import { dict, pathFor, signRoute, type Locale } from '../i18n';
+import type { HoroscopeText } from '../lib/horoscope';
+import en from '../content/en/horoscope.json';
+import it from '../content/it/horoscope.json';
+import tr from '../content/tr/horoscope.json';
+import az from '../content/az/horoscope.json';
+
+// Hand-written daily horoscope passages; src/lib/horoscope.ts picks among them by the computed sky.
+const HOROSCOPES: Record<Locale, HoroscopeText> = { en, it, tr, az };
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = dict(locale);
 const s = t.today;
 const z = t.zodiac;
+const horoscope = HOROSCOPES[locale];
 
 // Everything the client script needs, in this page's language only.
 const clientData = {
@@ -20,7 +29,9 @@ const clientData = {
   weekdays: weekdayNames(locale),
   s: {
     rangeError: s.rangeError, timesNote: s.timesNote, chooseSign: s.chooseSign, forSign: s.forSign,
-    moonHouse: s.moonHouse, moonInYourSign: s.moonInYourSign, moonNextYourSign: s.moonNextYourSign,
+    horoscopeH: s.horoscopeH, basis: s.basis, calcAt: s.calcAt,
+    secOverall: s.secOverall, secLove: s.secLove, secWork: s.secWork, secMoney: s.secMoney, secMood: s.secMood,
+    secReflection: s.secReflection, moonInYourSign: s.moonInYourSign, moonNextYourSign: s.moonNextYourSign,
     planetsHere: s.planetsHere, planetsOpposite: s.planetsOpposite,
     rulerLine: s.rulerLine, rulerRetro: s.rulerRetro, lit: s.lit, nextFull: s.nextFull, nextNew: s.nextNew,
     direct: s.direct, retrograde: s.retrograde, entersOn: s.entersOn, turnsRetro: s.turnsRetro,
@@ -28,6 +39,8 @@ const clientData = {
     moodLead: s.moodLead, emphasis: s.emphasis, theSun: s.theSun,
     and: t.common.and, error: t.common.error,
   },
+  horoscope,
+  houseNames: s.houseNames,
   moonTones: s.moonTones,
   phaseNotes: s.phaseNotes,
   moonAspects: s.moonAspects,
@@ -70,25 +83,33 @@ const clientData = {
   </fieldset>
 
   <p id="td-day" class="day-heading">&nbsp;</p>
-  <div class="today-grid">
-    <section id="td-for" class="for-sign" aria-live="polite"><p class="muted">{s.chooseSign}</p></section>
-    <section class="moon-card" aria-labelledby="td-moon-h">
-      <h2 id="td-moon-h">{s.moonH}</h2>
-      <div id="td-moon" class="moon-body"></div>
+
+  <section id="horoscope" class="horoscope" aria-labelledby="td-horo-h">
+    <h2 id="td-horo-h">{s.horoscopeH}</h2>
+    <p class="horo-note">{s.horoscopeNote} <a href="#td-method">{s.methodH}</a></p>
+    <div id="td-for" class="for-sign"><p class="muted">{s.chooseSign}</p></div>
+    <section id="td-pf" class="pf-section" aria-labelledby="td-pf-h" hidden>
+      <h3 id="td-pf-h">{s.planetsForYouH}</h3>
+      <p class="small">{s.planetsForYouIntro}</p>
+      <ul id="td-pf-list" class="pf-list"></ul>
     </section>
-  </div>
-  <section id="td-pf" class="pf-section" aria-labelledby="td-pf-h" hidden>
-    <h2 id="td-pf-h">{s.planetsForYouH}</h2>
-    <p class="small">{s.planetsForYouIntro}</p>
-    <ul id="td-pf-list" class="pf-list"></ul>
   </section>
   <noscript><p class="small">{t.common.noscript}</p></noscript>
-  <p id="td-tz" class="small">&nbsp;</p>
+</section>
+
+<section id="sky" class="sky-facts" aria-labelledby="td-sky-h">
+  <h2 id="td-sky-h">{s.skyH}</h2>
+  <p class="small">{s.skyNote}</p>
+  <p id="td-calc" class="calc-at">&nbsp;</p>
+  <div class="moon-card">
+    <h3 id="td-moon-h">{s.moonH}</h3>
+    <div id="td-moon" class="moon-body"></div>
+  </div>
 </section>
 </div></section>
 
 <div class="wrap mid">
-<h2>{s.planetsH}</h2>
+<h3 class="sky-sub">{s.planetsH}</h3>
 <div class="table-wrap">
   <table class="data planets">
     <thead><tr><th>{s.colPlanet}</th><th>{s.colSign}</th><th>{s.colMotion}</th><th>{s.colNext}</th></tr></thead>
@@ -99,9 +120,10 @@ const clientData = {
 </div>
 
 <div class="two-col events-cols">
-  <section><h2>{s.eventsH}</h2><ul id="td-events" class="events"></ul></section>
-  <section><h2>{s.upcomingH}</h2><ul id="td-upcoming" class="events"></ul></section>
+  <section><h3 class="sky-sub">{s.eventsH}</h3><ul id="td-events" class="events"></ul></section>
+  <section><h3 class="sky-sub">{s.upcomingH}</h3><ul id="td-upcoming" class="events"></ul></section>
 </div>
+<p id="td-tz" class="small">&nbsp;</p>
 </div>
 
 <div class="wrap">
@@ -109,6 +131,10 @@ const clientData = {
 <h2>{t.common.howItWorks}</h2>
 <h3>{s.explain1h}</h3>
 <p>{s.explain1}</p>
+<h3 id="td-method">{s.methodH}</h3>
+<p>{s.method}</p>
+<h3>{s.limitsH}</h3>
+<p>{s.limits}</p>
 <h3>{s.explain2h}</h3>
 <p>{s.explain2}</p>
 <h3>{s.explain3h}</h3>

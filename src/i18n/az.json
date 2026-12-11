@@ -86,7 +86,7 @@
       },
       "capricorn": {
         "name": "Oğlaq",
-        "traits": "İddia, intizam və məsuliyyətlə əlaqələndirilir. Oğlaq səbirli və strateji düşünən, uzunmüddətli hədəflər quran kimi təsvir edilir."
+        "traits": "Əzm, intizam və məsuliyyətlə əlaqələndirilir. Oğlaq səbirli və strateji düşünən, uzunmüddətli hədəflər quran kimi təsvir edilir."
       },
       "aquarius": {
         "name": "Dolça",
@@ -214,7 +214,7 @@
   },
   "home": {
     "title": "Mənim bürcüm hansıdır? Bürclər, tarixlər və pulsuz kalkulyatorlar",
-    "description": "Bürc çarxında bürcünüzü seçin: xüsusiyyətləri, mifi və tarixləri ilə tanış olun. Günəşin və Ayın indi harada olduğunu görün, doğum tarixinizə görə bürcünüzü və Şərq təqvimindəki heyvanınızı tapın.",
+    "description": "Bürc çarxında bürcünüzü seçin: xüsusiyyətləri, mifi və tarixləri. Günəşin və Ayın indi harada olduğunu görün, bürcünüzü və Şərq təqvimi heyvanınızı tapın.",
     "titleLead": "Kosmik hekayənizi",
     "titleAccent": "kəşf edin.",
     "h1": "Bürcünüz hansıdır?",
@@ -222,7 +222,7 @@
     "wheelLabel": "Bürc çarxı: bürcünüzü seçin",
     "dontKnow": "Bürcünüzü bilmirsiniz? Doğum tarixinizə görə tapın",
     "ctaFind": "Bürcünüzü kəşf edin",
-    "ctaToday": "Bu günün səması",
+    "ctaToday": "Gündəlik ulduz falı",
     "sunLabel": "Bu gün Günəş",
     "exploreHeading": "Kəşf edin",
     "signsCard": "On iki bürcün hamısı, element və keyfiyyətə görə düzülüb.",
@@ -230,12 +230,12 @@
     "risingCard": "Doğum tarixi, saatı və yerinə görə yüksələn və Ay bürcünüz.",
     "chineseCard": "Heyvanınız, elementiniz və yin/yan, əsl Çin Yeni ili tarixinə əsasən.",
     "elementsHeading": "Dörd element",
-    "todayCard": "Ay və planetlər bu gün haradadır və bürcünüz üçün hansı evə düşür.",
+    "todayCard": "Gündəlik ulduz falınız və Ayla planetlərin bu gün həqiqətən harada olduğu.",
     "compatCard": "İki bürc necə uyuşur: aspekt, elementlər və keyfiyyətlər."
   },
   "signFinder": {
     "title": "Bürc kalkulyatoru: mənim bürcüm hansıdır?",
-    "description": "Bürcünüzü, elementinizi və hamisi planetinizi tapmaq üçün doğum tarixinizi daxil edin. Bürc keçidi günündə doğulmusunuz? Günəşin bürc dəyişdiyi dəqiq vaxtı göstəririk.",
+    "description": "Doğum tarixinizi daxil edin: bürcünüzü, elementinizi və hamisi planetinizi tapın. Bürc keçidi günü doğulmusunuz? Günəşin bürc dəyişdiyi dəqiq vaxtı göstəririk.",
     "h1": "Bürc kalkulyatoru",
     "intro": "Günəş bürcünüzü tapmaq üçün doğum tarixinizi daxil edin. Günəşin bürc dəyişdiyi gün doğulmusunuzsa, doğum vaxtınızı da əlavə edin.",
     "timeHint": "Yalnız Günəşin bürc dəyişdiyi gün doğulmusunuzsa lazımdır.",
@@ -450,7 +450,7 @@
   },
   "signPage": {
     "title": "{sign} bürcü ({dates}): xüsusiyyətləri, elementi və mifi",
-    "description": "{sign} ({dates}) {element} elementinə aid bürcdür, hamisi {ruler}. Xüsusiyyətləri, güclü və zəif tərəfləri, arxasındakı mif və bu tarixlərdə Günəşin əslində harada olduğu.",
+    "description": "{sign} ({dates}): {element} bürcü, hamisi {ruler}. Xüsusiyyətləri, güclü və zəif tərəfləri, mifi və Günəşin bu tarixlərdə əslində harada olduğu.",
     "dates": "Tarixlər",
     "element": "Element",
     "modality": "Keyfiyyət",
@@ -474,14 +474,14 @@
     "prev": "Əvvəlki bürc",
     "next": "Növbəti bürc",
     "checkCta": "Bu tarixlərin əvvəlində və ya sonunda doğulmusunuz? Dəqiq bürcünüzü yoxlayın",
-    "todayLink": "{sign} bürcü üçün bu günün səması",
+    "todayLink": "{sign} üçün gündəlik ulduz falı",
     "compatH": "{sign} bürcünün uyğunluğu"
   },
   "today": {
-    "title": "Bürcünüz üçün bu günün səması: Ay, planetlər və retroqradlar",
-    "description": "Ay və planetlər bu gün haradadır, hansıları retroqraddır və bürcünüz üçün hansı evə düşür. Saat qurşağınıza görə hesablanır; yaxınlaşan Ay fazaları və tutulmalarla birlikdə.",
-    "h1": "Bu günün səması",
-    "intro": "Ay və planetlər bu gün haradadır və bürcünüz üçün hara düşür. İrəli və ya geri baxmaq üçün başqa gün seçin.",
+    "title": "Gündəlik ulduz falı və bu günün səması: Ay, planetlər və retroqradlar",
+    "description": "Sevgi, iş, pul və əhval üçün gündəlik ulduz falınız, real səmaya əsasən. Həmçinin bu günün Ay fazası, planetlərin mövqeləri və retroqradlar.",
+    "h1": "Gündəlik ulduz falı və bu günün səması",
+    "intro": "Bu günün ulduz falı üçün bürcünüzü seçin: o, Ayın və planetlərin real mövqelərinə əsasən oxunur. Aşağıda isə səmanın özü var: yozumsuz, hesablanmış məlumatlar.",
     "dateLabel": "Gün",
     "prev": "Əvvəlki gün",
     "next": "Növbəti gün",
@@ -489,9 +489,8 @@
     "rangeError": "2020–2040-cı illər arasında bir gün seçin.",
     "timesNote": "Vaxtlar saat qurşağınıza görədir ({tz}).",
     "yourSign": "Bürcünüz",
-    "chooseSign": "Bu günün Ayının və planetlərinin sizin üçün hara düşdüyünü görmək üçün bürcünüzü seçin.",
-    "forSign": "{sign} bürcü üçün bu gün",
-    "moonHouse": "Əziz {sign}, Ayın işığı bu gün ən çox {areaIn} parlayır.",
+    "chooseSign": "Gündəlik ulduz falınızı oxumaq üçün bürcünüzü seçin.",
+    "forSign": "{sign} üçün gündəlik ulduz falı",
     "moonInYourSign": "Üstəlik, Ay hazırda məhz sizin bürcünüzdədir (oradan çıxışı: {when}). Hissləriniz daha güclüdür, parlamaq növbəsi sizdədir!",
     "moonNextYourSign": "Bürcünüzə yenidən qayıdışı: {when}.",
     "planetsHere": "Bu gün bürcünüzdə qonaqlar var: {list}.",
@@ -553,8 +552,8 @@
       "quincunx": "ənənəvi olaraq narahat, uyğunlaşma tələb edir",
       "opposition": "ənənəvi olaraq iki qütb arasında çəkişmə, tarazlıq tələb edir"
     },
-    "explain1h": "Bu səhifəni necə oxumalı",
-    "explain1": "Bu səhifə proqnoz yazmır. O, səmanı göstərir: hər planet hansı bürcdədir, hansı planetlər geriyə hərəkət edirmiş kimi görünür və bu nə vaxt dəyişir. Günəş bürcü astrologiyası isə səmanı günəş evləri vasitəsilə oxuyur: sizin bürcünüz 1-ci ev, növbəti bürc 2-ci ev sayılır və çarx boyu belə davam edir. Bir evdən keçən planet ənənəvi olaraq həmin evin mövzuları ilə əlaqələndirilir. Geniş yayılmış gündəlik bürc proqnozları da elə bu üsulla hazırlanır.",
+    "explain1h": "Səma və ulduz falı: fərq nədir",
+    "explain1": "Bu səhifə iki hissədən ibarətdir. Bu günün səması sırf hesablamadır: hər planet hansı bürcdədir, Ay hansı fazadadır, hansı planetlər geriyə hərəkət edirmiş kimi görünür və bu nə vaxt dəyişir. Gündəlik ulduz falı isə yozumdur: Günəş bürcü astrologiyası həmin səmanı günəş evləri vasitəsilə oxuyur. Sizin bürcünüz 1-ci ev, növbəti bürc 2-ci ev sayılır və çarx boyu belə davam edir. Bir evdən keçən planet ənənəvi olaraq həmin evin mövzuları ilə əlaqələndirilir.",
     "explain2h": "Retroqrad nə deməkdir",
     "explain2": "Yerdən baxanda Günəş və Aydan başqa hər planet bəzən dayanıb bir müddət ulduzların fonunda geriyə hərəkət edirmiş kimi görünür. Bu, illüziyadır: Yer daha yavaş planeti ötəndə və ya daha sürətli daxili planet Yeri ötəndə baş verir. Merkuri bunu ildə üç-dörd dəfə, təxminən üç həftəlik edir. Astrologiya ənənəvi olaraq retroqrad planetin mövzularını gecikmiş və ya içəriyə yönəlmiş kimi yozur.",
     "explain3h": "Ay niyə belə tez dəyişir",
@@ -563,8 +562,8 @@
     "explain4": "2020–2040-cı illər arasındakı hər bürc dəyişikliyi, dayanma, Ay fazası və tutulma astronomy-engine kitabxanası ilə tropik bürc sisteminə görə əvvəlcədən hesablanır. Günəş, Ay, Merkuri, Venera və Mars üçün vaxtlar bir neçə dəqiqə dəqiqliyindədir; yavaş xarici planetlər üçün yalnız tarixi göstəririk, çünki mövqedəki çox kiçik fərq onların bürc dəyişikliklərini bir saat və ya daha çox sürüşdürür.",
     "faq": [
       {
-        "q": "Bu, gündəlik bürc proqnozudur?",
-        "a": "Bu, gündəlik bürc proqnozunun əsaslandığı məlumatdır: Ayın və planetlərin həmin gün real mövqeləri və bürcünüz üçün düşdükləri evlər. Biz mövqeləri və hər evin ənənəvi mənasını göstəririk, proqnoz uydurmuruq."
+        "q": "Bu, gündəlik ulduz falıdır?",
+        "a": "Bəli, amma məlumatlardan ayrı saxlanılıb. Bu günün səması Ayın və planetlərin hesablanmış mövqelərini göstərir. Gündəlik ulduz falı isə həmin mövqelərin sizin bürcünüz üçün ənənəvi yozumudur və əvvəlcədən yazılmış sabit mətnlərdən ibarətdir. Düşünmək və əylənmək üçündür, proqnoz deyil."
       },
       {
         "q": "Merkuri hazırda retroqraddır?",
@@ -651,11 +650,41 @@
       "neptune": "Neptun {areaIn} xəyallar, intuisiya və bir az sirr qatır.",
       "pluto": "Pluton {areaIn} yavaş və dərindən işləyərək əsl çevrilmə gətirir."
     },
-    "theSun": "Günəş"
+    "theSun": "Günəş",
+    "horoscopeNote": "Düşünmək və əylənmək üçün ənənəvi astroloji yozum; proqnoz və ya məsləhət deyil. Bu günün real səmasına görə seçilir, necə seçildiyini aşağıda izah edirik.",
+    "basis": "Bu günün səmasına əsasən: Ay {moonSign} bürcündə, sizin {house} evinizdə; faza: {phase}.",
+    "secOverall": "Günün mövzusu",
+    "secLove": "Sevgi və münasibətlər",
+    "secWork": "İş və karyera",
+    "secMoney": "Pul və praktik işlər",
+    "secMood": "Əhval və enerji",
+    "secReflection": "Bu gün üçün bir fikir",
+    "houseNames": [
+      "1-ci",
+      "2-ci",
+      "3-cü",
+      "4-cü",
+      "5-ci",
+      "6-cı",
+      "7-ci",
+      "8-ci",
+      "9-cu",
+      "10-cu",
+      "11-ci",
+      "12-ci"
+    ],
+    "skyH": "Bu günün səması",
+    "skyNote": "Yalnız hesablanmış mövqelər: yozumsuz astronomik məlumatlar.",
+    "calcAt": "Hesablama vaxtı: {when} ({tz}).",
+    "methodH": "Gündəlik ulduz falı necə hazırlanır",
+    "method": "Hər bölmə bizim əvvəlcədən yazdığımız və günün real mövqelərinə görə seçilən qısa mətndir. Günün mövzusu, əhval və günün fikri Ayın sizin bürcünüzə görə olduğu evə əsaslanır. Sevgi Veneraya və Ayın elementinə, iş Marsa, Ayın keyfiyyətinə və Merkurinin retroqradlığına, pul isə Yupiterə və Ay fazasına əsaslanır. Həmin gün heç nə anlıq yaradılmır: eyni bürc və eyni səma həmişə eyni yozumu verir.",
+    "limitsH": "Nəyi edə bilməz",
+    "limits": "Yalnız Günəş bürcünüzü oxuyur, şəxsi doğum xəritənizi yox. Ona görə də eyni gün eyni bürcdən olan hər kəs eyni yozumu görür. Ay bir bürcdə təxminən iki gün yarım, Yupiter isə təxminən bir il qalır, buna görə yozumun bəzi hissələri sonrakı günlərdə təkrarlanır. Düşünmək və əylənmək üçündür: hadisələri qabaqcadan bilə bilməz və heç vaxt tibbi, hüquqi və ya maliyyə məsləhətini əvəz etmir.",
+    "horoscopeH": "Gündəlik ulduz falınız"
   },
   "compat": {
     "title": "Bürclərin uyğunluğu: iki bürc necə uyuşur",
-    "description": "İstənilən iki bürcü müqayisə edin: aralarındakı aspekt, elementləri və keyfiyyətləri, ənənəvi astrologiyanın bu cütlük haqqında dedikləri. Uydurma faiz göstəriciləri yoxdur.",
+    "description": "İki bürcü müqayisə edin: aralarındakı aspekt, elementlər və keyfiyyətlər, ənənəvi astrologiyanın bu cütlük haqqında dedikləri. Uydurma faizlər yoxdur.",
     "h1": "Bürclərin uyğunluğu",
     "intro": "Ənənəvi astrologiyanın cütlüyü necə təsvir etdiyini görmək üçün iki bürc seçin: çarxda aralarındakı bucaq, elementləri və keyfiyyətləri.",
     "signA": "Birinci bürc",

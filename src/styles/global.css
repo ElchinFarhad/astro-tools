@@ -491,19 +491,29 @@ input:disabled { opacity: .45; }
 .sign-pick button:hover { border-color: var(--star-muted); }
 .sign-pick button[aria-pressed="true"] { border-color: var(--sun); background: rgb(217 192 142 / .14); font-weight: 700; }
 .day-heading { font: 600 clamp(1.5rem, 4.5vw, 1.9rem)/1.2 var(--display); margin: 1.75rem 0 1rem; font-variant-numeric: lining-nums; }
-.today-grid { display: grid; gap: 1.5rem 2.5rem; }
-@media (min-width: 52rem) { .today-grid { grid-template-columns: 1.35fr 1fr; } }
-.for-sign { min-height: 11rem; }
-.for-sign h2, .moon-card h2 { margin: 0 0 .7rem; font-size: 1.45rem; }
-.for-sign h2 { display: flex; align-items: center; gap: .45rem; }
-.for-sign h2 svg { width: 1.35em; height: 1.35em; flex: none; }
-.for-sign p { margin-bottom: .55rem; }
+.horoscope > h2 { display: flex; align-items: center; gap: .45rem; margin: 0 0 .4rem; font-size: 1.6rem; }
+.horoscope > h2 svg { width: 1.35em; height: 1.35em; flex: none; }
+.horo-note { font-size: .92rem; color: var(--star-muted); max-width: 46rem; margin: 0 0 1.1rem; }
+.horo-note a { color: var(--night-link); white-space: nowrap; }
+.for-sign { min-height: 8rem; }
 .for-sign strong, .moon-card strong { color: var(--star); }
-.moon-card { border-left: 3px solid var(--sun); padding-left: 1rem; min-height: 11rem; }
-.moon-card h2 { color: var(--sun); }
+.horo-basis { font-size: .95rem; margin: 0 0 1rem; max-width: 46rem; }
+.horo-grid { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr)); }
+.horo-sec { padding: .85rem 1rem; border: 1px solid var(--night-line); border-radius: var(--r-sm); background: rgb(246 241 230 / .03); }
+.horo-sec h3 { margin: 0 0 .45rem; font-size: 1.1rem; color: var(--sun); }
+.horo-sec p { margin: 0 0 .5rem; line-height: 1.55; }
+.horo-sec p:last-child { margin-bottom: 0; }
+.horo-thought p { font-style: italic; }
+.sky-facts { margin-top: 2.5rem; padding-top: 1.75rem; border-top: 1px solid var(--night-line); }
+.sky-facts h2 { margin: 0 0 .3rem; font-size: 1.6rem; }
+.sky-facts > .small { max-width: 46rem; }
+.calc-at { font-size: .95rem; margin: .25rem 0 1.25rem; }
+.moon-card { border-left: 3px solid var(--sun); padding-left: 1rem; max-width: 34rem; }
+.moon-card h3 { margin: 0 0 .7rem; font-size: 1.3rem; color: var(--sun); }
 .moon-card p { margin-bottom: .35rem; }
+.sky-sub { font-size: 1.3rem; }
 .pf-section { margin-top: 2rem; }
-.pf-section h2 { margin: 0 0 .3rem; font-size: 1.45rem; }
+.pf-section h3 { margin: 0 0 .3rem; font-size: 1.3rem; }
 .pf-section > .small { max-width: 46rem; }
 .pf-list { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: .7rem; grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr)); }
 .pf-item { padding: .65rem .85rem; border: 1px solid var(--night-line); border-radius: var(--r-sm); background: rgb(246 241 230 / .03); }
@@ -517,7 +527,6 @@ input:disabled { opacity: .45; }
 .pf-line { font-size: .95rem; line-height: 1.5; }
 .pf-line strong { color: var(--sun); font-weight: 600; }
 .pf-item .pf-retro { font-size: .85rem; margin-top: .35rem; padding-top: .35rem; border-top: 1px dashed rgb(232 124 92 / .45); }
-.phase-note { font-size: .95rem; color: var(--star-muted); }
 .moon-head { display: flex; align-items: center; gap: .9rem; margin-bottom: .6rem; }
 .moon-head p { margin: 0; }
 .moon-svg { width: 3.4rem; height: 3.4rem; flex: none; }

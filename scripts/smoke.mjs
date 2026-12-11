@@ -104,12 +104,22 @@ check('clicking a sign shows no browser focus box', await page.locator('.sector[
 await page.goto(base + '/it/cielo-di-oggi/#ariete');
 await page.locator('#td-for :is(p, li)').first().waitFor({ timeout: 5000 }).catch(() => {});
 check('today: Aries preselected from #ariete', (await page.locator('.sign-pick [aria-pressed=true]').count()) === 1);
-check('today: per-sign box filled', ((await page.locator('#td-for').textContent()) ?? '').includes('Ariete'));
+check('today: per-sign box filled', ((await page.locator('#td-for').textContent()) ?? '').length > 400);
 check('today: planets table filled', !((await page.locator('#td-planets').textContent()) ?? '').includes('–\n') && (await page.locator('#td-planets a').count()) === 10);
 check('today: upcoming events listed', (await page.locator('#td-upcoming li').count()) > 0);
 check('today: moon card filled', ((await page.locator('#td-moon').textContent()) ?? '').trim().length > 0);
 check('today: day mood from the Moon sign', ((await page.locator('#td-for').textContent()) ?? '').includes("L'atmosfera è"));
-check('today: lunar phase note', ((await page.locator('#td-moon .phase-note').textContent()) ?? '').trim().length > 20);
+check('today: six horoscope sections with a basis line', (await page.locator('#td-for .horo-sec').count()) === 6
+  && ((await page.locator('#td-for .horo-basis').textContent()) ?? '').includes('Luna in'));
+check('today: horoscope heading names the sign', ((await page.locator('#td-horo-h').textContent()) ?? '').includes('Ariete'));
+check('today: sky section shows calculation time and zone', /UTC[+-]\d/.test((await page.locator('#td-calc').textContent()) ?? ''));
+check('today: moon card holds facts only', (await page.locator('#td-moon .phase-note').count()) === 0);
+const ariesOverall = await page.locator('#td-for .horo-sec').first().textContent();
+await page.locator('.sign-pick button[data-sign="libra"]').click();
+await page.waitForTimeout(200);
+check('today: another sign gets a different reading', (await page.locator('#td-for .horo-sec').first().textContent()) !== ariesOverall);
+await page.locator('.sign-pick button[data-sign="aries"]').click();
+await page.waitForTimeout(200);
 check('today: planet cards read as sentences', ((await page.locator('#td-pf-list .pf-line').first().textContent()) ?? '').startsWith('Il Sole'));
 check('today: nine planet cards for the sign', !(await page.locator('#td-pf').isHidden()) && (await page.locator('#td-pf-list .pf-item').count()) === 9
   && (await page.locator('#td-pf-list .pf-item.is-ruler').count()) === 1);
@@ -118,6 +128,11 @@ await page.locator('#td-date').dispatchEvent('change');
 await page.waitForTimeout(300);
 check('today: 8 Apr 2024 shows the total solar eclipse', ((await page.locator('#td-events').textContent()) ?? '').toLowerCase().includes('eclissi'));
 if (shots) await page.screenshot({ path: `${shots}/today_it.png`, fullPage: true });
+await page.locator('#td-date').fill('2041-01-05');
+await page.locator('#td-date').dispatchEvent('change');
+await page.waitForTimeout(300);
+check('today: out-of-range day clears old values and says why', (await page.locator('#td-for .horo-sec').count()) === 0
+  && (await page.locator('#td-planets a').count()) === 0 && !(await page.locator('#td-error').isHidden()));
 
 // Compatibility tool: a hash preselects both signs and the result links to the written pair page
 await page.goto(base + '/en/compatibility/#leo-scorpio');
