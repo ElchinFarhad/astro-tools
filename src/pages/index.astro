@@ -1,11 +1,13 @@
 ---
 /**
- * x-default page. In production the Worker (worker/index.ts) intercepts "/" and
- * redirects by Accept-Language, so this is only a fallback language picker.
+ * x-default page. On Cloudflare the Worker (worker/index.ts) intercepts "/" and
+ * redirects by Accept-Language before this page is served. Where there is no
+ * Worker (GitHub Pages), the inline script does the same from the browser's
+ * languages; without JavaScript the language list below still works.
  */
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
-import { site, isIndexable, origin } from '../config/site';
+import { site, isIndexable, origin, withBase } from '../config/site';
 import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
 ---
 <!doctype html>
@@ -16,10 +18,16 @@ import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
     <title>{site.name}: {dict('en').brand.tagline}</title>
     <meta name="description" content={dict('en').home.description} />
     {!isIndexable && <meta name="robots" content="noindex, nofollow" />}
-    <link rel="canonical" href={origin + '/'} />
+    <link rel="canonical" href={origin + withBase('/')} />
     {LOCALES.map((l) => <link rel="alternate" hreflang={LOCALE_META[l].htmlLang} href={origin + pathFor('home', l)} />)}
-    <link rel="alternate" hreflang="x-default" href={origin + '/'} />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" hreflang="x-default" href={origin + withBase('/')} />
+    <script is:inline define:vars={{ homes: Object.fromEntries(LOCALES.map((l) => [l, pathFor('home', l)])) }}>
+      // Same rule as worker/locale.ts: first browser language we support, else English.
+      const langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+      const hit = langs.map((l) => String(l).toLowerCase().split('-')[0]).find((l) => l in homes);
+      location.replace(homes[hit || 'en']);
+    </script>
+    <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
   </head>
   <body>
     <main class="band picker">

@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
-import { site } from '../config/site';
+import { site, withBase } from '../config/site';
 import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
 ---
 <!doctype html>
@@ -11,7 +11,7 @@ import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>404 | {site.name}</title>
     <meta name="robots" content="noindex" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
   </head>
   <body>
     <main class="wrap">

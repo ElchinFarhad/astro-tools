@@ -10,8 +10,8 @@ export const site = {
    * deployments (*.workers.dev) never get indexed.
    */
   domain: '',
-  /** Used for canonical/hreflang/OG URLs while `domain` is empty. */
-  previewOrigin: 'https://astro-tools.workers.dev',
+  /** Used for canonical/hreflang/OG URLs while `domain` is empty (astro.config `site`, set by SITE_ORIGIN at build). */
+  previewOrigin: ((import.meta as { env?: { SITE?: string } }).env?.SITE ?? 'https://astro-tools.workers.dev').replace(/\/$/, ''),
   /** Legal pages (GDPR data controller). TODO: fill in before applying for AdSense. */
   controllerName: '[TODO: your full name]',
   controllerCountry: '[TODO: country of residence]',
@@ -24,3 +24,11 @@ export const site = {
 
 export const isIndexable = site.domain !== '';
 export const origin = site.domain || site.previewOrigin;
+
+/**
+ * Path prefix the site is served under: '' at a domain root (Cloudflare),
+ * '/astro-tools' on GitHub Pages. Set by SITE_BASE at build (astro.config.mjs).
+ */
+export const base = ((import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? '/').replace(/\/$/, '');
+/** A root-relative path ('/favicon.svg') under the base path. */
+export const withBase = (path: string) => base + path;

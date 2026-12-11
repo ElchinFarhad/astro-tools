@@ -18,6 +18,14 @@ npm run typecheck
 
 ## Deploy
 
+### GitHub Pages (current)
+
+Every push to `main` runs `.github/workflows/pages.yml`: tests, build, publish to **https://elchinfarhad.github.io/astro-tools/**. One-time setup: repository **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+The site lives under `/astro-tools/` there, so the workflow builds with `SITE_BASE=/astro-tools` and `SITE_ORIGIN=https://elchinfarhad.github.io`; every link and asset goes through `pathFor()` / `withBase()` (`src/config/site.ts`), never a hard-coded `/…`. GitHub Pages has no Worker, so `/` is a static page that redirects by the browser's languages (same rule as the Worker) and lists the four languages without JavaScript. To check a GitHub-style build locally: `SITE_BASE=/astro-tools npm run build`, then serve `dist/` as the `astro-tools` folder of any static server.
+
+### Cloudflare (later)
+
 ```bash
 npx wrangler login   # once
 npm run deploy       # build + wrangler deploy
@@ -25,7 +33,9 @@ npm run deploy       # build + wrangler deploy
 
 Only `/` runs the Worker (`worker/index.ts`, Accept-Language → 302 to `/it/`, `/tr/`, `/az/` or `/en/`). Every other path is a static asset (`run_worker_first: ["/"]` in `wrangler.jsonc`), which is free and unmetered.
 
-**Indexing is off until you set `domain`** in `src/config/site.ts`: while it is empty, every page has `noindex` so preview URLs never end up in Google.
+When switching to Cloudflare, delete `.github/workflows/pages.yml` (and turn Pages off); the Cloudflare build needs no variables, since the defaults are base `/`.
+
+**Indexing is off until you set `domain`** in `src/config/site.ts`: while it is empty, every page has `noindex` so preview URLs (github.io, workers.dev) never end up in Google.
 
 ## Project layout
 

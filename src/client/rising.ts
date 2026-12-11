@@ -21,7 +21,7 @@ const shards = new Map<string, Promise<CityRow[]>>();
 function loadShard(key: string): Promise<CityRow[]> {
   let p = shards.get(key);
   if (!p) {
-    p = fetch(`/cities/${key}.json`).then((r) => {
+    p = fetch(`${import.meta.env.BASE_URL.replace(/\/$/, '')}/cities/${key}.json`).then((r) => {
       if (r.status === 404) return [];
       if (!r.ok) throw new Error(`cities ${key}: ${r.status}`);
       return r.json() as Promise<CityRow[]>;

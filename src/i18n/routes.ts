@@ -1,5 +1,6 @@
 import { LOCALES, type Locale } from './locales';
 import { SIGNS, type Sign } from '../lib/zodiac';
+import { base } from '../config/site';
 
 /**
  * Every page of the site, with its slug per language (without the /<lang>/ prefix).
@@ -73,10 +74,10 @@ export function pairRoute(a: Sign, b: Sign): PairRouteId | null {
   return id in ROUTES ? id : null;
 }
 
-/** Absolute path, always with a trailing slash: /it/oroscopo-cinese/ */
+/** Absolute path, always with a trailing slash: /it/oroscopo-cinese/ (with the base path in front on GitHub Pages). */
 export function pathFor(route: RouteId, locale: Locale): string {
   const slug = ROUTES[route][locale];
-  return `/${locale}/${slug ? slug + '/' : ''}`;
+  return `${base}/${locale}/${slug ? slug + '/' : ''}`;
 }
 
 /** Same page in every language, for hreflang and the language switcher. */
