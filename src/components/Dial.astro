@@ -14,17 +14,23 @@ const { locale, dates } = Astro.props;
 const t = dict(locale);
 
 const R_IN = 116, R_OUT = 188, R_GLYPH = 136, R_TRACK = 98;
+const LIFT = 7; // how far a sector slides outward on hover/focus
 const sectors = SIGNS.map((sign, i) => {
   const a0 = i * 30, a1 = a0 + 30, mid = a0 + 15;
   const lower = isLowerHalf(mid);
   const [gx, gy] = pt(R_GLYPH, mid);
+  const [dx, dy] = pt(LIFT, mid);
+  const element = signFacts(sign).element;
   return {
-    sign, element: signFacts(sign).element,
+    sign, element, dx, dy,
+    elementName: t.zodiac.elements[element],
+    dates: dates[sign],
     href: pathFor(signRoute(sign), locale),
     name: t.zodiac.signs[sign].name,
     label: `${t.zodiac.signs[sign].name}, ${dates[sign]}`,
     d: wedge(R_IN, R_OUT, a0, a1),
     arc: textArc(lower ? 173 : 162, a0 + 1, a1 - 1),
+    rim: textArc(R_OUT - 1.5, a0 + .6, a1 - .6),
     gx, gy,
   };
 });
@@ -52,6 +58,24 @@ const [sunX, sunY] = pt(R_TRACK, 0);
         <stop offset="1" stop-color="#11153a" />
       </radialGradient>
       {sectors.map((s) => <path id={`arc-${s.sign}`} d={s.arc} fill="none" />)}
+      {/* Hover light: each element's colour grows from the inner rim outward. */}
+      {['fire', 'earth', 'air', 'water'].map((el) => (
+        <radialGradient id={`sg-${el}`} gradientUnits="userSpaceOnUse" cx="0" cy="0" r={R_OUT}>
+          <stop offset=".6" stop-color="#0d0a2a" stop-opacity=".8" />
+          <stop offset=".78" style={`stop-color:var(--${el});stop-opacity:.22`} />
+          <stop offset="1" style={`stop-color:var(--${el});stop-opacity:.5`} />
+        </radialGradient>
+      ))}
+      <filter id="dial-glow" x="-60%" y="-60%" width="220%" height="220%">
+        <feGaussianBlur stdDeviation="2.4" result="b" />
+        <feMerge><feMergeNode in="b" /><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+      </filter>
+      <filter id="dial-halo" x="-30%" y="-30%" width="160%" height="160%">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b" />
+        <feFlood flood-color="#e9cf94" flood-opacity=".5" />
+        <feComposite operator="in" in2="b" result="h" />
+        <feMerge><feMergeNode in="h" /><feMergeNode in="SourceGraphic" /></feMerge>
+      </filter>
     </defs>
     <circle r={R_IN} fill="url(#dial-sky)" />
     <g class="dial-stars" aria-hidden="true">
@@ -59,10 +83,13 @@ const [sunX, sunY] = pt(R_TRACK, 0);
     </g>
     <path class="dial-ticks" d={ticks.join('')} aria-hidden="true" />
     {sectors.map((s) => (
-      <a href={s.href} class={`sector el-${s.element}`} data-sign={s.sign} aria-label={s.label}>
-        <path class="sector-bg" d={s.d} />
-        <path class="sector-glyph" d={GLYPHS[s.sign]} transform={`translate(${s.gx - 13.2} ${s.gy - 13.2}) scale(1.1)`} />
-        <text class="sector-name"><textPath href={`#arc-${s.sign}`} startOffset="50%" text-anchor="middle">{s.name}</textPath></text>
+      <a href={s.href} class={`sector el-${s.element}`} data-sign={s.sign} data-dates={s.dates} data-el={s.elementName} aria-label={s.label}>
+        <g class="sector-in" style={`--dx:${s.dx}px;--dy:${s.dy}px`}>
+          <path class="sector-bg" d={s.d} />
+          <path class="sector-rim" d={s.rim} pathLength="1" />
+          <g transform={`translate(${s.gx - 13.2} ${s.gy - 13.2}) scale(1.1)`}><path class="sector-glyph" d={GLYPHS[s.sign]} /></g>
+          <text class="sector-name"><textPath href={`#arc-${s.sign}`} startOffset="50%" text-anchor="middle">{s.name}</textPath></text>
+        </g>
       </a>
     ))}
     <circle r={R_OUT} class="dial-rim" aria-hidden="true" />
@@ -80,6 +107,13 @@ const [sunX, sunY] = pt(R_TRACK, 0);
       <text y="-36" class="readout-label">{t.home.sunLabel}</text>
       <text y="16" id="dial-deg" class="readout-deg"></text>
       <text y="42" id="dial-sign" class="readout-sign"></text>
+    </g>
+    {/* Filled by src/client/sky.ts while a sign is hovered or focused. */}
+    <g class="dial-peek" aria-hidden="true">
+      <text y="-42" id="peek-el" class="peek-el"></text>
+      <g transform="translate(-25.2 -33.2) scale(2.1)"><path id="peek-glyph" class="peek-glyph" d="" /></g>
+      <text y="38" id="peek-name" class="peek-name"></text>
+      <text y="56" id="peek-dates" class="peek-dates"></text>
     </g>
   </svg>
 </figure>

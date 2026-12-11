@@ -67,6 +67,11 @@ check('home dial is live', (await page.locator('.dial.is-live').count()) === 1);
 check('home dial highlights one sector', (await page.locator('.sector.is-now').count()) === 1);
 check('home wheel shows the Sun\'s degree', ((await page.locator('#dial-deg').textContent()) ?? '').includes('°'));
 check('home shows the UMAY logo and hero art', (await page.locator('.brand img.logo-mark').count()) === 1 && (await page.locator('img.hero-art').count()) === 1);
+await page.hover('.sector[data-sign="leo"]');
+check('hovering a sign shows it in the wheel centre', (await page.locator('.dial.is-peek').count()) === 1
+  && (await page.locator('#peek-name').textContent()) === 'Leo' && ((await page.locator('#peek-dates').textContent()) ?? '').includes('July'));
+await page.mouse.move(0, 0);
+check('leaving the sign restores the Sun readout', (await page.locator('.dial.is-peek').count()) === 0);
 
 // Today's sky: picking a sign by hash fills the per-sign box, the planets table and the event lists
 await page.goto(base + '/it/cielo-di-oggi/#ariete');

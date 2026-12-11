@@ -1,19 +1,22 @@
 ---
 /**
  * UMAY mark: the goddess Umay in a cradle moon with an eight-pointed star
- * (gold artwork; source file in design/umay-logo.png, cropped without the
- * lettering by hand; the name is set as live text next to it).
+ * (gold artwork; source in design/, built by scripts/gen-images.mjs; the name is
+ * set as live text next to it). Each size lists enough widths for 3× screens.
  */
 import { withBase } from '../config/site';
 
 interface Props { class?: string; size?: 'sm' | 'md' | 'lg'; lazy?: boolean }
 const { class: cls, size = 'sm', lazy = false } = Astro.props;
-const FILES = {
-  sm: ['umay-mark-112.webp', 115, 112], // header (~3 rem high, 2× density)
-  md: ['umay-mark-200.webp', 205, 200], // footer, language picker
-  lg: ['umay-mark.webp', 429, 418], // home hero illustration
+const H = 1672 / 1716; // height ÷ width of the mark
+const SIZES = {
+  sm: { widths: [112, 168, 240], sizes: '52px' }, // header, 3.1rem high
+  md: { widths: [168, 240, 320], sizes: '100px' }, // footer (4.6rem) and language picker (6rem)
+  lg: { widths: [480, 720, 960], sizes: '(min-width: 87rem) 20rem, 23vw' }, // home hero illustration
 } as const;
-const [file, w, h] = FILES[size];
+const { widths, sizes } = SIZES[size];
+const url = (w: number) => withBase(`/img/umay-mark-${w}.webp`);
+const w0 = widths[0];
 ---
-<img class:list={['logo-mark', cls]} src={withBase(`/img/${file}`)} width={w} height={h} alt=""
-  decoding="async" loading={lazy ? 'lazy' : undefined} />
+<img class:list={['logo-mark', cls]} src={url(w0)} srcset={widths.map((w) => `${url(w)} ${w}w`).join(', ')} sizes={sizes}
+  width={w0} height={Math.round(w0 * H)} alt="" decoding="async" loading={lazy ? 'lazy' : undefined} />

@@ -17,6 +17,7 @@
     "smoke": "node scripts/smoke.mjs",
     "gen:data": "node --experimental-strip-types scripts/gen-sun-ingress.ts && node --experimental-strip-types scripts/gen-cny.ts && node --experimental-strip-types scripts/gen-constellations.ts && node --experimental-strip-types scripts/gen-sky-events.ts",
     "gen:cities": "node --experimental-strip-types scripts/gen-cities.ts",
+    "gen:images": "node scripts/gen-images.mjs",
     "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {

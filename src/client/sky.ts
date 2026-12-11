@@ -7,8 +7,10 @@ interface Data { names: Record<Sign, string> }
 
 const R_TRACK = 98;
 
+let data: Data;
+
 export function initSky() {
-  const data = readData<Data>('sky-data');
+  data = readData<Data>('sky-data');
   const now = Date.now();
   const lon = sunLongitude(now);
   const sign = SIGNS[Math.floor(lon / 30)];
@@ -37,4 +39,30 @@ export function initSky() {
     requestAnimationFrame(step);
   }
   document.querySelector('.dial')?.classList.add('is-live');
+  initPeek();
+}
+
+/** While a sign is hovered or focused, the centre of the wheel shows its glyph, name, element and dates. */
+function initPeek() {
+  const dial = document.querySelector<HTMLElement>('.dial');
+  if (!dial) return;
+  const glyph = document.getElementById('peek-glyph');
+  const set = (id: string, v: string) => { $(id).textContent = v; };
+  const show = (sector: Element | null) => {
+    if (!(sector instanceof SVGAElement)) return;
+    const d = sector.dataset;
+    glyph?.setAttribute('d', sector.querySelector('.sector-glyph')?.getAttribute('d') ?? '');
+    dial.dataset.el = sector.classList.value.match(/el-(\w+)/)?.[1] ?? '';
+    set('peek-el', d.el ?? '');
+    set('peek-name', data.names[d.sign as Sign]);
+    set('peek-dates', d.dates ?? '');
+    dial.classList.add('is-peek');
+  };
+  const hide = () => dial.classList.remove('is-peek');
+  for (const s of dial.querySelectorAll('.sector')) {
+    s.addEventListener('pointerenter', (e) => { if ((e as PointerEvent).pointerType === 'mouse') show(s); });
+    s.addEventListener('pointerleave', hide);
+    s.addEventListener('focus', () => show(s));
+    s.addEventListener('blur', hide);
+  }
 }

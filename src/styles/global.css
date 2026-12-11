@@ -162,11 +162,20 @@ main { padding-bottom: 3rem; }
 /* ---------- Home ---------- */
 /* Hero: the header floats over the night-sky photo (mountains along the bottom), as in the brand mockup. */
 .is-home .site-header { position: absolute; inset: 0 0 auto; z-index: 3; background: transparent; border-bottom-color: rgb(246 241 230 / .08); }
-.home-band { padding-top: var(--hdr-h); border-bottom: 0;
-  background: #120b31 url("/img/hero-sky.webp") center bottom / cover no-repeat; }
+.home-band { --scrim: 10 9 34; padding-top: var(--hdr-h); border-bottom: 0; background-color: #0c0a26;
+  /* The photo is dimmed and cooled so the headline and wheel carry the page: a darker band under the header,
+     a soft shade behind the headline, and the whole sky at roughly half strength; the mountains stay at the bottom. */
+  background-image:
+    linear-gradient(to bottom, rgb(var(--scrim) / .75), rgb(var(--scrim) / 0) 30%),
+    linear-gradient(90deg, rgb(var(--scrim) / .7) 0%, rgb(var(--scrim) / .35) 45%, rgb(var(--scrim) / .2) 100%),
+    linear-gradient(to bottom, rgb(var(--scrim) / .35), rgb(var(--scrim) / .1) 75%, rgb(var(--scrim) / .25)),
+    url("/img/hero-sky.webp");
+  background-size: cover; background-position: center bottom; background-repeat: no-repeat; }
 @media (max-width: 56rem) {
   /* Phones: keep the photo's mountains at the bottom and let its sky fade into night above the wheel. */
-  .home-band { background-image: linear-gradient(to bottom, #120b31 40%, rgb(18 11 49 / 0) 62%), url("/img/hero-sky.webp");
+  .home-band { background-image:
+      linear-gradient(to bottom, #0c0a26 38%, rgb(var(--scrim) / .55) 60%, rgb(var(--scrim) / .2)),
+      url("/img/hero-sky.webp");
     background-size: 100% 100%, auto 60%; background-position: 0 0, 62% bottom; }
 }
 .home-grid { position: relative; display: grid; gap: 0 3rem; padding-block: 2rem 6.5rem;
@@ -213,14 +222,43 @@ main { padding-bottom: 3rem; }
 .sector.el-fire { --el: var(--fire); }
 .sector.el-earth { --el: var(--earth); }
 .sector.el-air { --el: var(--air); }
-.sector-bg { fill: #0d0a2a; fill-opacity: .62; stroke: rgb(217 192 142 / .45); stroke-width: 1; transition: fill .2s, fill-opacity .2s; }
-.sector-glyph { fill: none; stroke: var(--el); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.sector-name { fill: var(--star); font: 600 11.5px/1 var(--body); letter-spacing: .02em; }
-.sector:hover .sector-bg, .sector:focus-visible .sector-bg { fill: var(--el); fill-opacity: .3; }
-.sector:focus-visible { outline: none; }
-.sector:focus-visible .sector-bg { stroke: var(--sun); stroke-width: 2.5; }
+.sector-in { transition: transform .45s cubic-bezier(.2, .9, .25, 1.25), opacity .35s; }
+.sector-bg { fill: #0d0a2a; fill-opacity: .62; stroke: rgb(217 192 142 / .45); stroke-width: 1; transition: fill-opacity .3s, stroke .3s; }
+.sector-rim { fill: none; stroke: #f3dca4; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0;
+  transition: stroke-dashoffset .55s cubic-bezier(.3, .7, .2, 1), opacity .2s; }
+.sector-glyph { fill: none; stroke: var(--el); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+  transform-box: fill-box; transform-origin: center; transition: transform .45s cubic-bezier(.2, .9, .25, 1.4), stroke .3s; }
+.sector-name { fill: var(--star); font: 600 11.5px/1 var(--body); letter-spacing: .02em; transition: fill .3s; }
 .sector.is-now .sector-bg { fill: #a8783c; fill-opacity: .5; }
 .sector.is-now .sector-glyph { stroke: #f6e3b4; }
+/* Hover / keyboard focus: the sign slides out of the ring, fills with its element's light,
+   a gold edge draws along the rim, the glyph grows and glows, and the other signs dim. */
+.sector:hover .sector-in, .sector:focus-visible .sector-in { transform: translate(var(--dx), var(--dy)); filter: url(#dial-halo); }
+.sector:hover .sector-bg, .sector:focus-visible .sector-bg { fill: url(#sg-water); fill-opacity: 1; stroke: rgb(243 220 164 / .7); }
+.sector.el-fire:hover .sector-bg, .sector.el-fire:focus-visible .sector-bg { fill: url(#sg-fire); }
+.sector.el-earth:hover .sector-bg, .sector.el-earth:focus-visible .sector-bg { fill: url(#sg-earth); }
+.sector.el-air:hover .sector-bg, .sector.el-air:focus-visible .sector-bg { fill: url(#sg-air); }
+.sector:hover .sector-rim, .sector:focus-visible .sector-rim { stroke-dashoffset: 0; opacity: 1; }
+.sector:hover .sector-glyph, .sector:focus-visible .sector-glyph { transform: scale(1.32); stroke: #fff6df; filter: url(#dial-glow); }
+.sector:hover .sector-name, .sector:focus-visible .sector-name { fill: #f6e3b4; }
+.dial svg:has(.sector:hover, .sector:focus-visible) .sector:not(:hover, :focus-visible) .sector-in { opacity: .5; }
+.sector:focus-visible { outline: none; }
+/* Centre: the Sun readout gives way to the hovered sign. */
+.dial-readout, .dial-sunicon, .dial-peek { transition: opacity .3s, transform .4s cubic-bezier(.2, .9, .25, 1); }
+.dial-peek { opacity: 0; transform: scale(.92); pointer-events: none; }
+.dial.is-peek .dial-peek { opacity: 1; transform: none; }
+.dial.is-peek .dial-readout, .dial.is-peek .dial-sunicon { opacity: 0; }
+.dial-peek text { text-anchor: middle; }
+.peek-el { font: 600 11px var(--body); letter-spacing: .06em; fill: var(--peek, var(--gold)); }
+.dial[data-el="fire"] { --peek: var(--fire); } .dial[data-el="earth"] { --peek: var(--earth); }
+.dial[data-el="air"] { --peek: var(--air); } .dial[data-el="water"] { --peek: var(--water); }
+.peek-glyph { fill: none; stroke: #f6e3b4; stroke-width: 1.15; stroke-linecap: round; stroke-linejoin: round; filter: url(#dial-glow); }
+.peek-name { font: 600 26px var(--display); fill: var(--star); }
+.peek-dates { font: 500 11px var(--body); fill: var(--star-muted); }
+@media (prefers-reduced-motion: reduce) {
+  .sector-in, .sector-glyph, .sector-rim, .dial-peek, .dial-readout { transition: none; }
+  .sector:hover .sector-in, .sector:focus-visible .sector-in, .sector:hover .sector-glyph, .sector:focus-visible .sector-glyph { transform: none; }
+}
 .dial-sunicon { fill: none; stroke: var(--sun); stroke-width: 1.5; stroke-linecap: round; }
 .dial:not(.is-live) .dial-sunicon { visibility: hidden; }
 .dial-track { fill: none; stroke: var(--star-muted); stroke-opacity: .25; stroke-dasharray: 2 5; }
