@@ -818,7 +818,15 @@
       "friendship": "Friendship",
       "growth": "Personal growth"
     },
-    "pickPrompt": "Take a breath and pick the card you feel drawn to.",
+    "focus": "Hold your question in mind. Breathe slowly, and shuffle the deck when you feel ready.",
+    "shuffle": "Shuffle the cards",
+    "whispers": [
+      "The cards are shuffling…",
+      "Listening to your question…",
+      "Five cards step forward…"
+    ],
+    "pickPrompt": "Choose the card that calls to you.",
+    "reading": "UMAY is reading your card…",
     "cardBack": "Face-down card {n}",
     "yourCard": "Your card for {theme}",
     "reflectH": "A question to reflect on",

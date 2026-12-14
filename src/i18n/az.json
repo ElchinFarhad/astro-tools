@@ -818,7 +818,15 @@
       "friendship": "Dostluq",
       "growth": "Şəxsi inkişaf"
     },
-    "pickPrompt": "Dərindən nəfəs alın və sizi cəlb edən kartı seçin.",
+    "focus": "Sualınızı ağlınızda saxlayın. Yavaş-yavaş nəfəs alın və hazır olanda dəsti qarışdırın.",
+    "shuffle": "Kartları qarışdırın",
+    "whispers": [
+      "Kartlar qarışdırılır…",
+      "Sualınız dinlənilir…",
+      "Beş kart önə çıxır…"
+    ],
+    "pickPrompt": "Sizi çağıran kartı seçin.",
+    "reading": "UMAY kartınızı oxuyur…",
     "cardBack": "Üzü aşağı kart {n}",
     "yourCard": "Kartınız: {theme}",
     "reflectH": "Üzərində düşünmək üçün sual",

@@ -818,7 +818,15 @@
       "friendship": "Arkadaşlık",
       "growth": "Kişisel gelişim"
     },
-    "pickPrompt": "Derin bir nefes al ve seni çeken kartı seç.",
+    "focus": "Sorunu aklında tut. Yavaşça nefes al ve hazır hissettiğinde desteyi karıştır.",
+    "shuffle": "Kartları karıştır",
+    "whispers": [
+      "Kartlar karışıyor…",
+      "Sorun dinleniyor…",
+      "Beş kart öne çıkıyor…"
+    ],
+    "pickPrompt": "Seni çağıran kartı seç.",
+    "reading": "UMAY kartını okuyor…",
     "cardBack": "Kapalı kart {n}",
     "yourCard": "Kartın: {theme}",
     "reflectH": "Üzerine düşünebileceğin bir soru",

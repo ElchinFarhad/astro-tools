@@ -17,14 +17,22 @@ const deck = ({ en, it, tr, az, ru } as Record<Locale, typeof en>)[locale];
 
 const clientData = {
   base: withBase('/'),
-  s: { yourCard: o.yourCard, reflectH: o.reflectH, actionH: o.actionH, again: o.again, changeTheme: o.changeTheme,
+  s: { focus: o.focus, shuffle: o.shuffle, whispers: o.whispers, pickPrompt: o.pickPrompt, reading: o.reading, yourCard: o.yourCard, reflectH: o.reflectH, actionH: o.actionH, again: o.again, changeTheme: o.changeTheme,
     sharedNote: o.sharedNote, drawOwn: o.drawOwn, shareText: o.shareText, shareH: t.share.heading, title: o.h1 },
   share: t.share,
   themes: o.themes,
   art: CARD_ART,
   deck,
 };
-const back = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="13"/><circle cx="24" cy="24" r="7.5"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6M10 10l4 4M34 34l4 4M10 38l4-4M34 14l4-4"/></svg>';
+/** Card back: crescent and star inside a ring of rays, with corner stars. */
+const back = '<svg viewBox="0 0 48 76" aria-hidden="true"><circle cx="24" cy="38" r="15"/><circle cx="24" cy="38" r="18.5" stroke-dasharray="1 2.6"/>'
+  + '<path d="M27.5 29.5a9 9 0 1 0 0 17 7.2 7.2 0 1 1 0-17z" class="fill"/><path d="M31 31.5l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9z" class="fill"/>'
+  + '<path d="M24 12v5M24 59v5M9 38H4M44 38h-5M13 27l-3-3M35 49l3 3M13 49l-3 3M35 27l3-3"/>'
+  + '<path d="M8 8l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7zM40 8l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7zM8 64l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7zM40 64l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7z" class="fill"/></svg>';
+/** The sigil that turns behind the deck: two rings, twelve marks and an eight-pointed star. */
+const ticks = Array.from({ length: 12 }, (_, i) => { const a = (i * Math.PI) / 6; const p = (r: number) => `${(100 + r * Math.sin(a)).toFixed(1)} ${(100 - r * Math.cos(a)).toFixed(1)}`; return `M${p(78)}L${p(90)}`; }).join('');
+const star = Array.from({ length: 16 }, (_, i) => { const a = (i * Math.PI) / 8; const r = i % 2 ? 26 : 62; return `${(100 + r * Math.sin(a)).toFixed(1)},${(100 - r * Math.cos(a)).toFixed(1)}`; }).join(' ');
+const sigil = `<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="94"/><circle cx="100" cy="100" r="74" stroke-dasharray="2 5"/><path d="${ticks}"/><polygon points="${star}"/><circle cx="100" cy="100" r="20"/></svg>`;
 ---
 <section class="band"><div class="wrap band-body">
 <h1>{o.h1}</h1>
@@ -41,15 +49,23 @@ const back = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24
       ))}
     </div>
   </div>
-  <div id="or-table" hidden>
-    <p class="or-label" id="or-pick-label">{o.pickPrompt}</p>
-    <div class="or-cards" role="group" aria-labelledby="or-pick-label">
-      {[1, 2, 3, 4, 5].map((n) => (
-        <button type="button" class="or-card" aria-label={fmt(o.cardBack, { n: String(n) })} style={`--i:${n - 1}`}>
-          <span class="or-inner"><span class="or-back" set:html={back} /><span class="or-front"></span></span>
-        </button>
-      ))}
+  <div id="or-stage" class="or-stage" hidden>
+    <canvas class="or-sparks" aria-hidden="true"></canvas>
+    <div class="or-sigil" aria-hidden="true" set:html={sigil} />
+    <p class="or-whisper" id="or-whisper" aria-live="polite"></p>
+    <div class="or-center">
+      <div class="or-pile" aria-hidden="true">
+        {Array.from({ length: 12 }, (_, k) => <span class="or-pc or-cardback" style={`--k:${k}`} set:html={back} />)}
+      </div>
+      <div class="or-cards" role="group" aria-labelledby="or-whisper" hidden>
+        {[1, 2, 3, 4, 5].map((n) => (
+          <button type="button" class="or-card" aria-label={fmt(o.cardBack, { n: String(n) })} style={`--i:${n - 1}`}>
+            <span class="or-fan"><span class="or-float"><span class="or-inner"><span class="or-back or-cardback" set:html={back} /><span class="or-front"></span></span></span></span>
+          </button>
+        ))}
+      </div>
     </div>
+    <button type="button" class="btn or-shuffle" id="or-shuffle">{o.shuffle}</button>
   </div>
   <noscript><p class="small">{t.common.noscript}</p></noscript>
   <div id="or-result" class="result or-result" aria-live="polite" hidden></div>

@@ -818,7 +818,15 @@
       "friendship": "Amicizia",
       "growth": "Crescita personale"
     },
-    "pickPrompt": "Fai un respiro e scegli la carta che ti attira.",
+    "focus": "Tieni a mente la tua domanda. Respira con calma e mescola il mazzo quando ti senti pronta o pronto.",
+    "shuffle": "Mescola le carte",
+    "whispers": [
+      "Le carte si stanno mescolando…",
+      "In ascolto della tua domanda…",
+      "Cinque carte si fanno avanti…"
+    ],
+    "pickPrompt": "Scegli la carta che ti chiama.",
+    "reading": "UMAY sta leggendo la tua carta…",
     "cardBack": "Carta coperta {n}",
     "yourCard": "La tua carta per il tema: {theme}",
     "reflectH": "Una domanda su cui riflettere",
