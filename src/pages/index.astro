@@ -8,7 +8,7 @@
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
 import { site, isIndexable, origin, withBase } from '../config/site';
-import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
+import { LOCALES, LOCALE_META, pathFor, dict, hreflangLinks } from '../i18n';
 ---
 <!doctype html>
 <html lang="en">
@@ -19,8 +19,7 @@ import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
     <meta name="description" content={dict('en').home.description} />
     {!isIndexable && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={origin + withBase('/')} />
-    {LOCALES.map((l) => <link rel="alternate" hreflang={LOCALE_META[l].htmlLang} href={origin + pathFor('home', l)} />)}
-    <link rel="alternate" hreflang="x-default" href={origin + withBase('/')} />
+    {hreflangLinks('home').map((a) => <link rel="alternate" hreflang={a.hreflang} href={origin + a.path} />)}
     <script is:inline define:vars={{ homes: Object.fromEntries(LOCALES.map((l) => [l, pathFor('home', l)])) }}>
       // Without the Worker (no country available): a language picked earlier, else the first browser language we support, else English.
       const saved = (document.cookie.match(/(?:^|;\s*)umay_lang=([a-z]{2})(?:;|$)/) || [])[1];

@@ -1,4 +1,4 @@
-import { LOCALES, type Locale } from './locales';
+import { DEFAULT_LOCALE, LOCALE_META, LOCALES, type Locale } from './locales';
 import { SIGNS, type Sign } from '../lib/zodiac';
 import { base } from '../config/site';
 
@@ -85,4 +85,15 @@ export function pathFor(route: RouteId, locale: Locale): string {
 /** Same page in every language, for hreflang and the language switcher. */
 export function alternates(route: RouteId) {
   return LOCALES.map((locale) => ({ locale, path: pathFor(route, locale) }));
+}
+
+/**
+ * The one hreflang set for a page, used by both the HTML head and the sitemap so they never disagree.
+ * x-default: the language chooser at "/" for the home pages, the English page everywhere else.
+ */
+export function hreflangLinks(route: RouteId): { hreflang: string; path: string }[] {
+  return [
+    ...alternates(route).map((a) => ({ hreflang: LOCALE_META[a.locale].hreflang, path: a.path })),
+    { hreflang: 'x-default', path: route === 'home' ? `${base}/` : pathFor(route, DEFAULT_LOCALE) },
+  ];
 }

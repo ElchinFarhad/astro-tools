@@ -64,3 +64,27 @@ describe('share images', () => {
     expect(ogCard('home', 'az').art.kind).toBe('logo');
   });
 });
+
+describe('hreflang and legal redirects', () => {
+  it('every page has en, it-IT, tr-TR, az-AZ, ru-RU and one x-default', async () => {
+    const { ROUTE_IDS, hreflangLinks, pathFor } = await import('../src/i18n');
+    for (const route of ROUTE_IDS) {
+      const links = hreflangLinks(route);
+      expect(links.map((l) => l.hreflang)).toEqual(['en', 'it-IT', 'tr-TR', 'az-AZ', 'ru-RU', 'x-default']);
+      expect(links[5].path).toBe(route === 'home' ? '/' : pathFor(route, 'en'));
+    }
+  });
+  it('dated legal URLs redirect permanently to the clean legal pages', async () => {
+    const { readFileSync } = await import('node:fs');
+    const { LOCALES, pathFor } = await import('../src/i18n');
+    const rules = readFileSync('public/_redirects', 'utf8').split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split(' '));
+    for (const route of ['about', 'contact', 'privacy', 'cookies', 'disclaimer'] as const) {
+      for (const l of LOCALES) {
+        const clean = pathFor(route, l);
+        expect(rules).toContainEqual([`${clean}2026-12-11`, clean, '301']);
+        expect(rules).toContainEqual([`${clean}2026-12-11/`, clean, '301']);
+        expect(clean).not.toMatch(/\d{4}-\d\d-\d\d/);
+      }
+    }
+  });
+});
