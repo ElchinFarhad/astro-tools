@@ -597,7 +597,7 @@ table.data td svg { width: 1.1rem; height: 1.1rem; vertical-align: -.2rem; margi
 .site-footer a:hover { color: var(--star); }
 .site-footer p { margin: 0 0 .35rem; }
 
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+@media (prefers-reduced-motion: reduce) { *:not(.or-stage *) { transition: none !important; } * { scroll-behavior: auto !important; } }
 
 /* Planets table on phones: the "next change" cell drops to its own line under each planet. */
 @media (max-width: 40rem) {
@@ -739,15 +739,32 @@ table.data td svg { width: 1.1rem; height: 1.1rem; vertical-align: -.2rem; margi
 @keyframes or-tremble { 0%, 40% { rotate: 0deg; } 50% { rotate: -1.5deg; } 60% { rotate: 1.5deg; } 70% { rotate: -1deg; } 80% { rotate: 1deg; } 90%, 100% { rotate: 0deg; } }
 .or-card.is-flipped .or-inner { transform: rotateY(180deg); }
 .or-card.is-dim { opacity: .3; transition: opacity .5s; }
-.or-back, .or-front { position: absolute; inset: 0; backface-visibility: hidden; }
+.or-back, .or-front { position: absolute; inset: 0; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
 .or-front { display: grid; place-items: center; align-content: center; gap: .35rem; padding: .5rem; transform: rotateY(180deg); border-radius: .7rem;
   background: radial-gradient(circle at 50% 38%, #4b3a9a, #1d1752 65%, #120e36); border: 1.5px solid #f3dca4;
   box-shadow: inset 0 0 0 4px #17123f, inset 0 0 0 5px rgb(243 220 164 / .5), 0 0 40px rgb(243 220 164 / .45);
   color: var(--star); font: 600 clamp(.62rem, 2vw, 1rem)/1.1 var(--display); text-align: center; }
 .or-front svg, .or-face svg { width: 70%; fill: none; stroke: #f3dca4; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 6px rgb(243 220 164 / .6)); }
+/* Gentle mode (reduced motion): fades and glows instead of movement */
+.or-stage.calm .or-sigil svg { animation: or-glow 4s ease-in-out infinite; }
+.or-stage.calm.is-chosen .or-sigil svg { animation-duration: 1.6s; }
+@keyframes or-glow { 50% { filter: drop-shadow(0 0 14px rgb(243 220 164 / .9)); } }
+.or-stage.calm .or-sigil { transition: opacity 1s; scale: none !important; }
+.or-stage.calm.is-focus .or-pile { animation: or-glow 3s ease-in-out infinite; }
+.or-stage.calm .or-float, .or-stage.calm .or-card.is-chosen .or-inner { animation: none; }
+.or-stage.calm .or-fan { transform: none !important; transition: filter .5s; }
+.or-stage.calm .or-card:hover .or-fan, .or-stage.calm .or-card.is-chosen .or-fan { filter: drop-shadow(0 0 20px rgb(243 220 164 / .8)); }
+.or-stage.calm .or-inner { transition: none; transform: none !important; }
+.or-stage.calm .or-back, .or-stage.calm .or-front { transition: opacity 1s ease; }
+.or-stage.calm .or-front { transform: none; opacity: 0; }
+.or-stage.calm .or-card.is-flipped .or-front { opacity: 1; }
+.or-stage.calm .or-card.is-flipped .or-back { opacity: 0; }
+.or-stage.calm .or-whisper.is-in { animation-name: or-fade; }
+.or-card.is-alone { max-width: 9rem; flex-basis: 9rem; }
+@keyframes or-fade { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) {
-  .or-sigil svg, .or-shuffle, .is-focus .or-pile, .is-spread .or-float, .or-cardback::after, .or-card.is-chosen .or-inner, .or-whisper.is-in, .or-result.is-in .or-text > * { animation: none !important; }
-  .or-inner, .or-fan { transition: none; }
+  .or-cardback::after { animation: none; }
+  .or-result.is-in .or-text > * { animation-name: or-fade; }
 }
 .or-reveal { display: grid; gap: 1.25rem; align-items: start; }
 .or-reveal.no-face { grid-template-columns: 1fr !important; max-width: 40rem; }

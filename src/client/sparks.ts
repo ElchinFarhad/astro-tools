@@ -18,7 +18,8 @@ export class Sparks {
   private swirl: { x: number; y: number; until: number } | null = null;
   ambient = true;
 
-  constructor(private canvas: HTMLCanvasElement) {
+  /** `calm`: particles twinkle almost in place instead of flying (reduced motion). */
+  constructor(private canvas: HTMLCanvasElement, private calm = false) {
     this.ctx = canvas.getContext('2d')!;
     new ResizeObserver(() => this.resize()).observe(canvas);
     new IntersectionObserver(([e]) => { this.visible = e.isIntersecting; this.kick(); }).observe(canvas);
@@ -35,6 +36,7 @@ export class Sparks {
 
   private add(x: number, y: number, vx: number, vy: number, max: number, size: number, star = false) {
     if (this.ps.length > 420) return;
+    if (this.calm) { vx *= 0.08; vy *= 0.08; }
     this.ps.push({ x, y, vx, vy, life: 0, max, size, hue: Math.floor(Math.random() * COLORS.length), star });
   }
 
@@ -42,6 +44,7 @@ export class Sparks {
   burst(x: number, y: number, n = 90) {
     for (let i = 0; i < n; i++) {
       const a = Math.random() * Math.PI * 2, v = 1.2 + Math.random() * 4.5;
+      if (this.calm) { const r = 30 + Math.random() * 110; this.add(x + Math.cos(a) * r, y + Math.sin(a) * r, 0, 0, 50 + Math.random() * 60, 0.8 + Math.random() * 2, Math.random() < 0.35); continue; }
       this.add(x, y, Math.cos(a) * v, Math.sin(a) * v, 50 + Math.random() * 50, 1 + Math.random() * 2.6, Math.random() < 0.25);
     }
     this.kick();
@@ -60,7 +63,7 @@ export class Sparks {
   private frame = () => {
     this.raf = 0;
     const { ctx, w, h } = this;
-    if (this.ambient && Math.random() < 0.35) this.add(Math.random() * w, h + 4, (Math.random() - 0.5) * 0.25, -0.25 - Math.random() * 0.45, 260 + Math.random() * 200, 0.6 + Math.random() * 1.4);
+    if (this.ambient && Math.random() < 0.35) this.add(Math.random() * w, this.calm ? Math.random() * h : h + 4, (Math.random() - 0.5) * 0.25, -0.25 - Math.random() * 0.45, 260 + Math.random() * 200, 0.6 + Math.random() * 1.4);
     const sw = this.swirl;
     if (sw) {
       if (performance.now() > sw.until) this.swirl = null;

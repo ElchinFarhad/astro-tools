@@ -15,7 +15,12 @@ interface Data {
 }
 
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-const wait = (ms: number) => new Promise((r) => setTimeout(r, reduced() ? Math.min(ms, 150) : ms));
+/**
+ * Gentle mode: when the device asks for reduced motion (iOS Reduce Motion, Android
+ * "Remove animations", and many Android battery savers), nothing flies, turns or
+ * shakes; the ritual keeps its pacing, glow, twinkles and fades instead.
+ */
+const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const EASE = 'cubic-bezier(.45,.05,.25,1)';
 
 /** Five different cards, uniformly at random. */
@@ -43,7 +48,9 @@ export function initOracle() {
   const shared = $('or-shared');
   const themeBtns = [...document.querySelectorAll<HTMLButtonElement>('.or-theme')];
   const cardBtns = [...cardsWrap.querySelectorAll<HTMLButtonElement>('.or-card')];
-  const sparks = reduced() ? null : new Sparks(stage.querySelector('canvas')!);
+  const calm = reduced();
+  stage.classList.toggle('calm', calm);
+  const sparks = new Sparks(stage.querySelector('canvas')!, calm);
   let theme: Theme | null = null;
   let dealt: Card[] = [];
   let run = 0; // bumps on every restart, so an old sequence stops where it is
@@ -63,7 +70,12 @@ export function initOracle() {
 
   /** Two riffles and a cut, with the deck coming back square each time. */
   async function shuffleDeck(my: number) {
-    if (reduced()) return;
+    if (calm) {
+      // The deck glows and dims three times instead of being riffled.
+      await pile.animate([{ filter: 'brightness(1)' }, { filter: 'brightness(1.6) drop-shadow(0 0 28px rgb(243 220 164 / .8))' }, { filter: 'brightness(1)' }],
+        { duration: 900, iterations: 3, easing: 'ease-in-out' }).finished;
+      return;
+    }
     const n = pileCards.length;
     for (let pass = 0; pass < 3 && my === run; pass++) {
       const flip = pass % 2 ? -1 : 1;
@@ -83,10 +95,13 @@ export function initOracle() {
   /** The five cards fly out of the deck into a fan. */
   async function spread() {
     const from = centre(pile);
-    await pile.animate([{ opacity: 1, transform: 'scale(1)' }, { opacity: 0, transform: 'scale(.85)' }], { duration: reduced() ? 1 : 260, fill: 'forwards' }).finished;
+    await pile.animate([{ opacity: 1, transform: 'scale(1)' }, { opacity: 0, transform: 'scale(.85)' }], { duration: calm ? 400 : 260, fill: 'forwards' }).finished;
     pile.hidden = true;
     cardsWrap.hidden = false;
-    if (reduced()) return;
+    if (calm) {
+      await Promise.all(cardBtns.map((b, i) => b.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 600, delay: i * 180, fill: 'backwards' }).finished));
+      return;
+    }
     await Promise.all(cardBtns.map((b, i) => {
       const c = centre(b);
       return b.animate([
@@ -108,7 +123,8 @@ export function initOracle() {
     cardsWrap.hidden = true;
     cardBtns.forEach((b) => {
       b.getAnimations().forEach((a) => a.cancel());
-      b.classList.remove('is-flipped', 'is-dim', 'is-chosen');
+      b.classList.remove('is-flipped', 'is-dim', 'is-chosen', 'is-alone');
+      b.hidden = false;
       b.disabled = false;
       b.querySelector('.or-front')!.innerHTML = '';
     });
@@ -122,7 +138,7 @@ export function initOracle() {
     themeBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.theme === th)));
     stage.hidden = false;
     resetStage();
-    if (!reduced()) stage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    stage.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'center' });
   }
 
   async function startShuffle() {
@@ -161,7 +177,7 @@ export function initOracle() {
     whisper(s.reading);
     b.classList.add('is-chosen');
     b.querySelector('.or-front')!.innerHTML = `${art(c)}<span>${esc(data.deck[c].name)}</span>`;
-    if (!reduced()) {
+    if (!calm) {
       const to = centre(cardsWrap), at = centre(b);
       const scale = Math.min(2.3, Math.max(1.3, 132 / b.offsetWidth));
       cardBtns.forEach((x, j) => {
@@ -171,7 +187,14 @@ export function initOracle() {
       });
       b.animate([{ transform: 'none' }, { transform: `translate(${to.x - at.x}px, ${to.y - at.y - 8}px) scale(${scale})` }],
         { duration: 900, easing: EASE, fill: 'forwards' });
-    } else cardBtns.forEach((x) => { if (x !== b) x.classList.add('is-dim'); });
+    } else {
+      // Gentle mode: the others fade away, then the chosen card fades in alone at the centre.
+      await Promise.all(cardBtns.filter((x) => x !== b).map((x) => x.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 700, fill: 'forwards' }).finished));
+      if (my !== run) return;
+      cardBtns.forEach((x) => { if (x !== b) x.hidden = true; });
+      b.classList.add('is-alone');
+      b.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 600 });
+    }
     await wait(2100); if (my !== run) return;
     b.classList.add('is-flipped');
     await wait(380); if (my !== run) return;
@@ -181,7 +204,7 @@ export function initOracle() {
     whisper(data.deck[c].idea);
     await wait(900); if (my !== run) return;
     showResult(th, c);
-    out.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' });
+    out.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
   }
 
   function showResult(th: Theme, c: Card, fromLink = false) {
@@ -221,7 +244,7 @@ export function initOracle() {
     out.querySelector('[data-act="theme"]')?.addEventListener('click', () => {
       run++; out.hidden = true; stage.hidden = true; history.replaceState(null, '', location.pathname);
       themeBtns.forEach((b) => b.setAttribute('aria-pressed', 'false'));
-      themeStep.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'center' });
+      themeStep.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'center' });
       themeBtns.find((b) => b.dataset.theme === th)?.focus({ preventScroll: true });
     });
     out.querySelector('[data-act="own"]')?.addEventListener('click', () => {
