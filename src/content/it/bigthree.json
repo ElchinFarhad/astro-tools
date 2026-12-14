@@ -1,0 +1,44 @@
+{
+  "sun": {
+    "aries": "Nel profondo sei una persona che dà il via alle cose: diretta, coraggiosa e felice quando c'è qualcosa da cominciare.",
+    "taurus": "Nel profondo sei una persona che costruisce: costante, sensuale e fedele a ciò a cui tieni.",
+    "gemini": "Nel profondo sei una persona che crea legami: curiosa, rapida e nutrita da idee e conversazioni.",
+    "cancer": "Nel profondo sei una persona che protegge: premurosa, intuitiva e dedicata a chi senti come casa.",
+    "leo": "Nel profondo sei una persona creativa: calorosa, generosa e al meglio quando puoi brillare.",
+    "virgo": "Nel profondo sei una persona artigiana: attenta, disponibile e desiderosa di fare le cose per bene.",
+    "libra": "Nel profondo sei una persona che porta pace: equa, aggraziata e attratta dalla bellezza e dall'intesa a due.",
+    "scorpio": "Nel profondo sei una persona che cerca la profondità: intensa, leale e senza paura di ciò che sta sotto la superficie.",
+    "sagittarius": "Nel profondo sei una persona che esplora: ottimista, schietta e sempre in cerca di un senso.",
+    "capricorn": "Nel profondo sei una persona che scala: paziente, responsabile e concentrata sul lungo periodo.",
+    "aquarius": "Nel profondo sei una persona originale: indipendente, inventiva e attenta al gruppo più ampio.",
+    "pisces": "Nel profondo sei una persona sognatrice: compassionevole, piena di immaginazione e sensibile a ciò che provano gli altri."
+  },
+  "moon": {
+    "aries": "Le tue emozioni tendono ad arrivare in fretta e ad ardere forte. Ti riprendi presto, e hai bisogno di spazio per agire su ciò che senti.",
+    "taurus": "Ti senti al sicuro con le comodità e la routine. Il buon cibo, la calma e i volti familiari ti rasserenano.",
+    "gemini": "Elabori le emozioni parlandone. La varietà e una bella conversazione ti risollevano l'umore.",
+    "cancer": "Senti in profondità e ricordi tutto. Una casa accogliente e i legami stretti sono la tua àncora emotiva.",
+    "leo": "Hai bisogno di sentirti apprezzato e offri calore con generosità. Il gioco e la creatività ti rigenerano.",
+    "virgo": "Ti calmi mettendo ordine. Essere utile ti aiuta a sentirti a tuo agio.",
+    "libra": "Stai meglio quando c'è armonia. I conflitti ti turbano, la gentilezza ti dà equilibrio.",
+    "scorpio": "Le tue emozioni sono profonde e riservate. La fiducia arriva lentamente, e una volta data dura.",
+    "sagittarius": "Per stare bene hai bisogno di libertà e di un po' di avventura. L'ottimismo è il tuo modo di affrontare le cose.",
+    "capricorn": "Tieni le emozioni sotto controllo e mostri affetto con l'affidabilità. I risultati raggiunti ti danno stabilità.",
+    "aquarius": "Ti servono spazio e un po' di distanza per mettere ordine nelle emozioni. L'amicizia conta per te quanto l'amore.",
+    "pisces": "Assorbi gli stati d'animo intorno a te come una spugna. Il silenzio, la musica e l'immaginazione ti ricaricano."
+  },
+  "rising": {
+    "aries": "Gli altri tendono a vederti energico e diretto. Entri in una stanza pronto ad agire.",
+    "taurus": "Dai un'impressione di calma e affidabilità, con una presenza tranquilla e radicata.",
+    "gemini": "Appari vivace e socievole, pronto con le parole e con le domande.",
+    "cancer": "Appari gentile e alla mano, con un modo di fare protettivo e premuroso.",
+    "leo": "Fai una prima impressione calorosa e sicura, e gli altri tendono a notarti.",
+    "virgo": "Appari composto, attento e all'inizio un po' riservato.",
+    "libra": "Appari affascinante e diplomatico, con un occhio per lo stile.",
+    "scorpio": "Appari intenso e padrone di te, con un tocco di mistero.",
+    "sagittarius": "Appari aperto, cordiale e pronto all'avventura.",
+    "capricorn": "Appari serio, capace e composto più di quanto la tua età farebbe pensare.",
+    "aquarius": "Appari cordiale ma originale, con uno stile tutto tuo.",
+    "pisces": "Appari dolce, sognante e una persona a cui è facile confidarsi."
+  }
+}

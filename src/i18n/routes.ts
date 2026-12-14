@@ -10,6 +10,8 @@ const STATIC_ROUTES = {
   home: { en: '', it: '', tr: '', az: '', ru: '' },
   signs: { en: 'signs', it: 'segni', tr: 'burclar', az: 'burclar', ru: 'znaki-zodiaka' },
   today: { en: 'sky-today', it: 'cielo-di-oggi', tr: 'gunluk-gokyuzu', az: 'gunun-semasi', ru: 'goroskop-na-segodnya' },
+  oracle: { en: 'oracle', it: 'oracolo', tr: 'umay-kartlari', az: 'umay-kartlari', ru: 'orakul' },
+  profile: { en: 'big-three', it: 'sole-luna-ascendente', tr: 'buyuk-uclu', az: 'gunes-ay-yukselen', ru: 'solntse-luna-astsendent' },
   compatibility: { en: 'compatibility', it: 'compatibilita', tr: 'burc-uyumu', az: 'burc-uygunlugu', ru: 'sovmestimost' },
   signFinder: { en: 'zodiac-sign-calculator', it: 'calcolo-segno-zodiacale', tr: 'burc-hesaplama', az: 'burc-hesablama', ru: 'kalkulyator-znaka-zodiaka' },
   rising: { en: 'rising-sign-calculator', it: 'calcolo-ascendente', tr: 'yukselen-burc-hesaplama', az: 'yukselen-burc-hesablama', ru: 'raschet-astsendenta' },

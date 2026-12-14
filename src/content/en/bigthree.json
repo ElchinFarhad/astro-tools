@@ -1,0 +1,44 @@
+{
+  "sun": {
+    "aries": "At your core you are a starter: direct, brave and happiest when there is something to begin.",
+    "taurus": "At your core you are a builder: steady, sensual and loyal to what you value.",
+    "gemini": "At your core you are a connector: curious, quick and fed by ideas and conversation.",
+    "cancer": "At your core you are a protector: caring, intuitive and devoted to the people you call home.",
+    "leo": "At your core you are a creator: warm, generous and at your best when you can shine.",
+    "virgo": "At your core you are a craftsperson: observant, helpful and keen to get things right.",
+    "libra": "At your core you are a peacemaker: fair, graceful and drawn to beauty and partnership.",
+    "scorpio": "At your core you are a seeker of depth: intense, loyal and unafraid of what lies beneath.",
+    "sagittarius": "At your core you are an explorer: optimistic, frank and always looking for meaning.",
+    "capricorn": "At your core you are a climber: patient, responsible and focused on the long term.",
+    "aquarius": "At your core you are an original: independent, inventive and attentive to the wider group.",
+    "pisces": "At your core you are a dreamer: compassionate, imaginative and sensitive to what others feel."
+  },
+  "moon": {
+    "aries": "Your feelings tend to arrive fast and burn bright. You recover quickly, and you need room to act on what you feel.",
+    "taurus": "You feel safest with comfort and routine. Good food, calm and familiar faces settle you.",
+    "gemini": "You process feelings by talking them through. Variety and a good conversation lift your mood.",
+    "cancer": "You feel deeply and remember everything. A warm home and close bonds are your emotional anchor.",
+    "leo": "You need to feel appreciated, and you give warmth generously. Play and creativity restore you.",
+    "virgo": "You calm yourself by putting things in order. Being useful helps you feel at ease.",
+    "libra": "You feel best when things are harmonious. Conflict unsettles you, and kindness steadies you.",
+    "scorpio": "Your emotions run deep and private. Trust comes slowly, and once given it is lasting.",
+    "sagittarius": "You need freedom and a sense of adventure to feel well. Optimism is your way of coping.",
+    "capricorn": "You keep feelings under control and show care through reliability. Achievement steadies you.",
+    "aquarius": "You need space and some distance to sort out your feelings. Friendship matters to you as much as romance.",
+    "pisces": "You absorb the moods around you like a sponge. Quiet, music and imagination help you recharge."
+  },
+  "rising": {
+    "aries": "People tend to see you as energetic and direct. You enter a room ready to act.",
+    "taurus": "You come across as calm and dependable, with a quiet, grounded presence.",
+    "gemini": "You come across as lively and sociable, quick with words and questions.",
+    "cancer": "You come across as gentle and approachable, with a protective, caring manner.",
+    "leo": "You make a warm, confident first impression and people tend to notice you.",
+    "virgo": "You come across as composed, attentive and a little reserved at first.",
+    "libra": "You come across as charming and diplomatic, with an eye for style.",
+    "scorpio": "You come across as intense and self-possessed, with a hint of mystery.",
+    "sagittarius": "You come across as open, friendly and up for an adventure.",
+    "capricorn": "You come across as serious, capable and composed beyond your years.",
+    "aquarius": "You come across as friendly but individual, with a style all your own.",
+    "pisces": "You come across as soft, dreamy and easy to confide in."
+  }
+}

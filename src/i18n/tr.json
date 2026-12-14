@@ -17,7 +17,9 @@
     "chineseZodiac": "Çin burcu",
     "signs": "Burçlar",
     "today": "Bugün",
-    "compatibility": "Burç uyumu"
+    "compatibility": "Burç uyumu",
+    "oracle": "Kartlar",
+    "profile": "Profilim"
   },
   "footer": {
     "about": "Hakkımızda",
@@ -231,7 +233,12 @@
     "chineseCard": "Hayvanın, elementin ve yin/yang'ın; gerçek Çin Yeni Yılı tarihine göre.",
     "elementsHeading": "Dört element",
     "todayCard": "Günlük burç yorumun ve Ay ile gezegenlerin bugün gerçekte nerede olduğu.",
-    "compatCard": "İki burç nasıl uyuşur: açı, element ve nitelik."
+    "compatCard": "İki burç nasıl uyuşur: açı, element ve nitelik.",
+    "oracleCard": "Aşk, iş, arkadaşlık ya da gelişim için bir kart seç; üzerine düşüneceğin bir soruyla ayrıl.",
+    "profileCard": "Güneş, Ay ve yükselen burcun tek bir profilde; ister sakla ister paylaş.",
+    "oracleBandH": "UMAY Kartları",
+    "oracleBandText": "Aklındaki konuyu seç, kapalı beş karttan birini seç ve çevir. Her kart kısa bir mesaj, üzerine düşünebileceğin bir soru ve küçük bir adım sunar.",
+    "oracleBandCta": "Bir kart çek"
   },
   "signFinder": {
     "title": "Burç Hesaplama: Burcum Ne? Doğum Tarihine Göre Burç",
@@ -757,7 +764,19 @@
         "q": "Aynı burçtan biriyle birlikte olmak iyi mi?",
         "a": "Astroloji bunu kolay bir tanışıklık ama az denge olarak anlatır: güçlü yanlarınızı da kör noktalarınızı da paylaşırsınız. İyi olup olmadığı burca değil, kişilere bağlıdır."
       }
-    ]
+    ],
+    "inviteH": "Bir arkadaşınla karşılaştır",
+    "inviteText": "Burcunu seç ve arkadaşına bir bağlantı gönder. O da kendi burcunu seçer ve ikiniz de burç ikilinizin rehberine ulaşırsınız.",
+    "yourSign": "Burcun",
+    "yourName": "Adın",
+    "inviteCreate": "Davet oluştur",
+    "inviteReady": "Davetin hazır. İstediğin yoldan gönder:",
+    "inviteShareName": "{name}: {sign} burcu. Sen hangi burçsun? UMAY'da nasıl uyduğumuza bak:",
+    "inviteShareAnon": "Burcum: {sign}. Sen hangi burçsun? UMAY'da nasıl uyduğumuza bak:",
+    "invitedH": "{name} seni burçlarınızı karşılaştırmaya davet etti",
+    "invitedHAnon": "Bir arkadaşın seni burçlarınızı karşılaştırmaya davet etti",
+    "invitedText": "Arkadaşının burcu: {sign}. Nasıl uyduğunuzu görmek için kendi burcunu seç.",
+    "chooseYours": "Burcunu seç"
   },
   "pairPage": {
     "title": "{a} ve {b} burç uyumu: aşk, arkadaşlık ve iş",
@@ -769,6 +788,113 @@
     "astroH": "Arkasındaki astroloji",
     "rulersLabel": "Yönetici gezegenler",
     "otherPairs": "Diğer ikili rehberleri",
-    "toolCta": "Başka iki burcu karşılaştır"
+    "toolCta": "Başka iki burcu karşılaştır",
+    "withFriend": "Sen ({mine}) ve {name} ({theirs})",
+    "withFriendAnon": "Sen ({mine}) ve arkadaşın ({theirs})",
+    "shareH": "Bu rehberi paylaş",
+    "shareText": "{a} ve {b}: neyin iyi gittiği ve neyin zorlaştığı, UMAY'da.",
+    "inviteCta": "Başka bir arkadaşını davet et"
+  },
+  "share": {
+    "heading": "Paylaş",
+    "native": "Paylaş",
+    "whatsapp": "WhatsApp",
+    "telegram": "Telegram",
+    "copy": "Bağlantıyı kopyala",
+    "copied": "Bağlantı kopyalandı",
+    "saveImage": "Görseli kaydet",
+    "imageHint": "Instagram Hikâyeleri için görseli kaydet ve hikâyene ekle.",
+    "privacy": "Yalnızca burada görünen paylaşılır: doğum tarihin, saatin ya da yerin asla paylaşılmaz."
+  },
+  "oracle": {
+    "title": "UMAY Kartları: Aşk, İş, Arkadaşlık ya da Gelişim İçin Bir Kart Seç",
+    "description": "Bir konu seç, kapalı beş karttan birini çevir: kısa sembolik bir mesaj, üzerine düşünebileceğin bir soru ve küçük bir adım. Ücretsiz.",
+    "h1": "UMAY Kartları",
+    "intro": "Aklındaki konuyu seç, sonra seni çeken kartı seç. Her kart kısa bir mesaj, üzerine düşünebileceğin bir soru ve bugün atabileceğin küçük bir adım taşır.",
+    "themeLabel": "Hangi konu üzerine düşünmek istersin?",
+    "themes": {
+      "love": "Aşk",
+      "career": "İş",
+      "friendship": "Arkadaşlık",
+      "growth": "Kişisel gelişim"
+    },
+    "pickPrompt": "Derin bir nefes al ve seni çeken kartı seç.",
+    "cardBack": "Kapalı kart {n}",
+    "yourCard": "Kartın: {theme}",
+    "reflectH": "Üzerine düşünebileceğin bir soru",
+    "actionH": "Küçük bir adım",
+    "again": "Başka bir kart çek",
+    "changeTheme": "Başka bir konu seç",
+    "sharedNote": "Bu kart seninle paylaşıldı. Kendi kartını çekmek ister misin?",
+    "drawOwn": "Kendi kartını çek",
+    "shareText": "UMAY Kartları'ndan {card} kartını çektim ({theme}). Sen de kendi kartını çek:",
+    "note": "UMAY Kartları düşünmek için sembolik ipuçları sunar. Olayları önceden bildirmez ve her kart birden fazla şekilde okunabilir.",
+    "deckH": "On iki kart",
+    "deckIntro": "UMAY destesinde on iki özgün kart var; her biri basit bir nesne ve bir fikir etrafında kurulu. Hiçbiri iyi ya da kötü değil: her biri farklı bir soru sorar.",
+    "faq": [
+      {
+        "q": "Kartlar geleceği söyler mi?",
+        "a": "Hayır. Kartlar birer tahmin değil, bir düşünme anı başlatmak için semboller. O konuda o kartı çeken herkes aynı mesajı okur; anlam, mesajı kendi durumunla nasıl ilişkilendirdiğinden doğar."
+      },
+      {
+        "q": "Kart nasıl seçiliyor?",
+        "a": "On iki kartlık desteden rastgele beş kart karıştırılır ve kapalı dizilir. Hangisini seçersen o senin kartın olur. Hakkında hiçbir bilgi kullanılmaz ve sunucumuza hiçbir şey gönderilmez."
+      },
+      {
+        "q": "Yeniden kart çekebilir miyim?",
+        "a": "Evet, istediğin kadar. Pek çok kişi gün boyunca tek bir kartla kalıp akşam soruya dönmeyi tercih ediyor, ama karar senin."
+      },
+      {
+        "q": "Bu tarot mu?",
+        "a": "Hayır. UMAY kartları bu site için çizilmiş on iki özgün sembolden oluşur. Tarot kartlarını ya da anlamlarını izlemez."
+      }
+    ]
+  },
+  "profile": {
+    "title": "Büyük Üçlü Hesaplama: Güneş, Ay ve Yükselen Burç Profilin",
+    "description": "Doğum tarihini, saatini ve şehrini gir; Güneş, Ay ve yükselen burcunu, her birinin neyi temsil ettiğini ve paylaşabileceğin bir kartı gör.",
+    "h1": "Kozmik profilim",
+    "intro": "Büyük Üçlü; Güneş, Ay ve yükselen burcundur. Birlikte, yalnızca Güneş burcundan daha bütünlüklü bir tablo çizerler. Kendininkini görmek için doğum bilgilerini gir.",
+    "submit": "Büyük Üçlümü göster",
+    "resultH": "Büyük Üçlün",
+    "sharedH": "Güneş: {sun}, Ay: {moon}, yükselen: {rising}",
+    "sharedHNoRising": "Güneş: {sun}, Ay: {moon}",
+    "sharedIntro": "Biri Büyük Üçlüsünü seninle paylaştı. Kendininkini bulmak için yukarıya doğum bilgilerini gir.",
+    "sunRole": "Güneş: özün",
+    "moonRole": "Ay: iç dünyan",
+    "risingRole": "Yükselen: ilk izlenimin",
+    "noRising": "Yükselen burcunu bulmak için doğum saatini ekle: yaklaşık iki saatte bir değişir.",
+    "moonEither": "Doğduğun gün Ay burç değiştirdi: saate göre {a} ya da {b}.",
+    "remember": "Burçlarımı bu cihazda hatırla",
+    "remembered": "Bu cihaza kaydedildi. Yalnızca üç burcun adı saklanır, doğum bilgilerin asla.",
+    "forget": "Burçlarımı unut",
+    "compareCta": "Bir arkadaşınla karşılaştır",
+    "oracleCta": "UMAY Kartları'ndan bir kart çek",
+    "shareText": "UMAY'daki Büyük Üçlüm: Güneş {sun}, Ay {moon}, yükselen {rising}. Seninkini bul:",
+    "shareTextNoRising": "UMAY'da Güneş ve Ay burcum: Güneş {sun}, Ay {moon}. Büyük Üçlünü bul:",
+    "explain1h": "Büyük Üçlü nedir?",
+    "explain1": "Batı astrolojisinde Güneş, Ay ve yükselen burç doğum haritasının en kişisel üç noktasıdır. Güneş burcu doğum gününe, Ay burcu güne ve kabaca saate, yükselen burç ise tam saate ve yere bağlıdır.",
+    "explain2h": "Her biri neyi anlatır?",
+    "explain2": "Gelenek Güneş'i özünle ve seni harekete geçirenle, Ay'ı duygularınla, ihtiyaçlarınla ve alışkanlıklarınla, yükseleni ise dış tavrınla ve bıraktığın ilk izlenimle ilişkilendirir. Bunlar kendin hakkında düşünmenin bir yolu, bir hüküm değil.",
+    "explain3h": "Verilerin sende kalır",
+    "explain3": "Her şey tarayıcında hesaplanır. Paylaşırken yalnızca üç burcun adı gider; doğum tarihin, saatin ya da yerin asla. Burçlarını hatırlatmayı seçersen cihazında yalnızca bu üç ad kalır.",
+    "faq": [
+      {
+        "q": "Yükselen burcum neden görünmüyor?",
+        "a": "Yükselen burç yaklaşık iki saatte bir değişir, bu yüzden doğum saatin gerekir. Saat olmadan da Güneş burcunu ve çoğu gün Ay burcunu görürsün."
+      },
+      {
+        "q": "Doğduğum gün Ay burç değiştirdiyse?",
+        "a": "Ay her burçta yaklaşık iki buçuk gün kalır. Doğduğun gün burç değiştirdiyse profil iki olasılığı da gösterir; doğum saatin hangisi olduğunu belirler."
+      },
+      {
+        "q": "Bu, yükselen burç hesaplama ile aynı mı?",
+        "a": "Aynı hesaplamayı, geçmiş saat dilimleri ve yaz saatiyle birlikte kullanır. Yükselen burç hesaplama daha fazla teknik ayrıntı gösterir; bu sayfa üç burcu saklayabileceğin ya da paylaşabileceğin bir profilde bir araya getirir."
+      },
+      {
+        "q": "“Burçlarımı hatırla” ne yapar?",
+        "a": "Üç burcun adını tarayıcının yerel depolamasında tutar; böylece uyum gibi diğer UMAY sayfaları senin burcunla başlayabilir. Bize hiçbir şey gönderilmez; “Burçlarımı unut” onları siler."
+      }
+    ]
   }
 }

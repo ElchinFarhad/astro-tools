@@ -10,6 +10,8 @@ How UMAY's five languages are written and checked, and how the daily horoscope i
 | Sign profiles | `src/content/<lang>/signs.json` | same |
 | 78 pair guides | `src/content/<lang>/pairs.json` (edit one by one) | same |
 | Daily horoscope passages | `src/content/<lang>/horoscope.json` | same, plus `tests/horoscope.test.ts` |
+| UMAY Oracle cards (12 cards × name, idea, 4 theme messages, question, step) | `src/content/<lang>/oracle.json` | same, plus `tests/oracle.test.ts` |
+| Big Three passages (Sun, Moon, rising × 12 signs) | `src/content/<lang>/bigthree.json` | same, plus `tests/oracle.test.ts` |
 | Legal and about pages | `src/content/<lang>/*.md` | file must exist and not be empty |
 | Terminology | `src/i18n/glossary.ts` (this page explains it) | `tests/localization.test.ts` |
 
@@ -130,3 +132,16 @@ Edit a passage in place in each language; keep the same keys and the 12/8/7/4/3 
 - A review by fluent native speakers (az, tr, it, ru) is still recommended before calling the copy final: automated checks can't certify natural writing.
 - Russian (`ru`) was added at the owner's request with the whole journey localized (dictionary, sign pages, 78 pair guides, daily passages, legal pages, Russian place names in the city search). It is AI-written and the newest locale, so it most needs a native read-through.
 - Weekly and monthly horoscopes don't exist on the site and weren't added.
+
+## UMAY Oracle and the Big Three profile
+
+**Oracle** (`/oracle/`): the visitor picks a theme (love, work, friendship, personal growth) and one of five face-down cards drawn at random from twelve original cards (`src/lib/oracle.ts`, art drawn for this site; not tarot). Each card has fixed, hand-written text per language: a one-line idea, a message per theme, a question to reflect on and one small step. Rules for this text:
+
+- Reflection, not prophecy: no events, outcomes, timing or certainty ("you will…"). Write invitations ("notice", "you could"), never warnings.
+- No card is good or bad; nothing frightening, no guilt, no medical, legal or financial advice.
+- Concrete, small, safe steps that anyone can take today.
+- Every card reads sensibly for every theme; keep messages short (two sentences).
+
+**Big Three** (`/big-three/` and localized slugs): Sun, Moon and rising computed with the rising-sign code (`src/lib/rising.ts`). One fixed sentence or two per sign and role in `bigthree.json`: Sun = core self, Moon = inner world, rising = first impression. Describe tendencies in plain, warm words; avoid flattering statements so general they fit everyone, and never verdicts.
+
+**Sharing and privacy.** Share links carry only what is shown: sign ids (`#s=leo&m=cancer&r=virgo`), a card and theme (`#love-key`), or an invitation (`#invite=leo&n=Ada`, the first name optional). Birth date, time and place never leave the browser. "Remember my signs" stores only the three sign names in `localStorage` (`umay_signs`); the privacy and cookie pages say so in every language. Sign names in sentences are written as labels ("Sun: Leo", "Солнце — Лев") so no language needs case endings.

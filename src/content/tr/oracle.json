@@ -1,0 +1,122 @@
+{
+  "lantern": {
+    "name": "Fener",
+    "idea": "Bir sonraki adıma yetecek kadar ışık.",
+    "love": "Birlikte bir sonraki adımı atmak için yolun tamamını görmen gerekmez. Küçük ve içten bir jest, büyük bir plandan daha çok şeyi aydınlatabilir.",
+    "career": "Planın tamamı henüz net olmayabilir ve olması da gerekmiyor. Önündeki işi aydınlat, gerisinin yol aldıkça görünmesine izin ver.",
+    "friendship": "Yakınındaki biri hâlâ önemsediğine dair bir işaret bekliyor olabilir. Kısa bir mesaj, aradığı ışık olabilir.",
+    "growth": "Netlik çoğu zaman beklerken değil, hareket ederken gelir. Görebildiğin tek adımı seç ve onun sana bir sonrakini göstereceğine güven.",
+    "prompt": "Şimdiden net olarak görebildiğin bir sonraki adım ne?",
+    "action": "Bir sonraki adımı, gerektiği kadar küçük olarak yaz ve gün bitmeden at."
+  },
+  "hourglass": {
+    "name": "Kum Saati",
+    "idea": "Bazı şeyler kendi zamanında olgunlaşır.",
+    "love": "Aşktaki her sorunun bugün bir cevaba ihtiyacı yok. Duygulara netleşmeleri için gereken zamanı tanı; ne zorla ne de geri çekil.",
+    "career": "Bazı sonuçlar düzenli ve görünmeyen emekten doğar. Yalnızca daha fazla zamana ihtiyacı olan bir şeyi nerede aceleye getirmeye çalıştığını fark et.",
+    "friendship": "Arkadaşlıkların da mevsimleri vardır. Şimdiki mesafe bir son anlamına gelmez; sabır kapıyı açık tutabilir.",
+    "growth": "Değişim çoğu zaman istediğimizden yavaş, fark ettiğimizden derindir. Bir yıl geriye bak ve şimdiden ne kadar yol aldığını gör.",
+    "prompt": "Zamana ihtiyacı olan neyi aceleye getirmeye çalışıyorsun?",
+    "action": "Bir hafta boyunca zorlamayı bırakacağın bir şey seç ve sadece ne olduğunu gözlemle."
+  },
+  "key": {
+    "name": "Anahtar",
+    "idea": "Kendine verebileceğin izin.",
+    "love": "Bazen kapı yalnızca kimse kolu denemediği için kapalıdır. Ne istediğini söylemek çoğu zaman anahtardır.",
+    "career": "Başka kimsenin vermeyeceği bir izni bekliyor olabilirsin. Soruyu sor, fikrini öner, yine de başvur.",
+    "friendship": "Küçük bir davet, sessizleşmiş bir arkadaşlığı yeniden açabilir. Planı öneren sen ol.",
+    "growth": "Anahtar, bırakabileceğin bir inanç olabilir: “Ben öyle biri değilim…”. Bir günlüğüne tersini dene.",
+    "prompt": "Kendine izin verseydin ne yapardın?",
+    "action": "Bugün, ertelediğin bir ricayı dile getir."
+  },
+  "bridge": {
+    "name": "Köprü",
+    "idea": "Yarı yolda buluşmak.",
+    "love": "Yakınlık, iki kişi de mesafenin bir kısmını yürüdüğünde büyür. Kusursuz konum yerine ortadaki noktayı ara.",
+    "career": "İki fikir ya da iki çalışma arkadaşı arasında çoğu zaman işe yarar bir orta yol vardır. Onu kurmak, haklı çıkmaktan daha önemli olabilir.",
+    "friendship": "Bir yanlış anlaşılma iki taraftan da aşılabilir. Yürümeye başlayan sen olabilirsin.",
+    "growth": "Hayatının nadiren buluşan iki yanını birleştir: bir alanda edindiğin beceri başka bir alandaki sorunu çözebilir.",
+    "prompt": "Biriyle nerede yarı yolda buluşabilirsin?",
+    "action": "Sunabileceğin küçük bir ödünü belirle ve sun."
+  },
+  "compass": {
+    "name": "Pusula",
+    "idea": "Senin için neyin önemli olduğunu bilmek.",
+    "love": "Emin olmadığında, bir ilişkide değer verdiğin şeylere dön: saygı, sıcaklık, dürüstlük. Yönünü onlar belirlesin.",
+    "career": "Meşgul olmakla anlamlı bir şey yapmak aynı şey değil. Bugünkü işlerinin gerçekten istediğin yöne işaret edip etmediğine bak.",
+    "friendship": "Yanlarında en çok kendin gibi hissettiğin insanları fark et. Gerçek kuzeyinin nerede olduğunu onlar gösterir.",
+    "growth": "Net bir yön, küçük seçimleri kolaylaştırır. Bu dönemde senin için en önemli olanı adlandır.",
+    "prompt": "Şu anda hangi değerlerine göre yön bulmak istiyorsun?",
+    "action": "Senin için en önemli olanı anlatan üç kelime yaz ve onları göreceğin bir yere koy."
+  },
+  "seed": {
+    "name": "Tohum",
+    "idea": "Büyümeye alanı olan küçük bir başlangıç.",
+    "love": "Büyük duygular çoğu zaman küçük ilgilerle başlar. Bugün bir tane ek: bir soru, nazik bir söz, ortak bir plan.",
+    "career": "Mütevazı bir başlangıç da bir başlangıçtır. Sürekli ertelediğin fikir tek bir sayfayla ya da tek bir telefonla başlayabilir.",
+    "friendship": "Yeni arkadaşlıklar küçük ilgi anlarıyla başlar. Birine cevabını gerçekten merak ettiğin bir soru sor.",
+    "growth": "Her şeyi bir anda değiştirmek zorunda değilsin. Bugün başlayabileceğin kadar küçük bir alışkanlık seç.",
+    "prompt": "Büyüdüğünü görmek istediğin küçük başlangıç hangisi?",
+    "action": "Bugün büyütmek istediğin bir şeye on dakika ayır."
+  },
+  "mirror": {
+    "name": "Ayna",
+    "idea": "Dürüstçe ve şefkatle bakmak.",
+    "love": "Bir başkasında seni rahatsız eden şey bazen sana kendinle ilgili bir şey gösterir. Kimseyi suçlamadan, yumuşakça bak.",
+    "career": "Geri bildirim bir aynadır, bir hüküm değil. İşine yarayanı al, gerisini bırak.",
+    "friendship": "İyi arkadaşlar bize kendimizi yansıtır. Güvendiğin birine güçlü yanının ne olduğunu sor.",
+    "growth": "Dürüst bir öz değerlendirme şefkatle daha iyi işler. Kendinle iyi bir arkadaşınla konuşur gibi konuş.",
+    "prompt": "Durumuna aynı anda hem dürüstlükle hem şefkatle baksaydın ne görürdün?",
+    "action": "Bu hafta iyi yaptığın bir şeyi ve farklı yapacağın bir şeyi yaz."
+  },
+  "feather": {
+    "name": "Tüy",
+    "idea": "Hafiflik ve bırakmak.",
+    "love": "Her şeyin ciddi olması gerekmez. Biraz oyun ve mizah, iki kişiyi uzun bir konuşmadan daha çok yakınlaştırabilir.",
+    "career": "Mükemmellik işin kendisinden daha ağır gelebilir. Bazı işlerin yalnızca yeterince iyi olması yeter.",
+    "friendship": "Küçük bir kırgınlığın uçup gitmesine izin ver. Bazı şeyleri taşımaktansa bırakmak daha hafiftir.",
+    "growth": "Alışkanlıktan dolayı neye tutunduğunu fark et. Bırakmak yeni bir şeye yer açabilir.",
+    "prompt": "Taşıdığın ve bırakabileceğin şey ne?",
+    "action": "Bir endişe seç, bir kâğıda yaz ve bugün onu taşımanın sana düşüp düşmediğine karar ver."
+  },
+  "mountain": {
+    "name": "Dağ",
+    "idea": "Sağlamlık ve uzun soluklu emek.",
+    "love": "Kalıcı ilişkiler zirvelerden çok istikrar üzerine kurulur. Güvenilir biçimde orada olmak da bir tür romantizmdir.",
+    "career": "Büyük bir hedefe parça parça tırmanılır. Gücünü ayarla ve yalnızca zirveye değil, ne kadar yol aldığına da bak.",
+    "friendship": "Birinin yaslanabileceği sağlam bir varlık ol. Güvenilirlik sessiz bir armağandır.",
+    "growth": "Sağlam bir zemin, etrafındaki her şey değişirken sakin durmanı sağlar. Seni ayakları yere basar tutan şeyi bul.",
+    "prompt": "İşler belirsiz göründüğünde sağlam kalmana ne yardım ediyor?",
+    "action": "Bugün rutin bir işi yavaşça ve tamamen yap; kendini toparlamanın bir yolu olarak."
+  },
+  "thread": {
+    "name": "İplik",
+    "idea": "Şeyleri bir arada tutan.",
+    "love": "Gündelik küçük iplikler (bir mesaj, bir ritüel, ortak bir şaka) bir ilişkiyi bir arada tutar. Zaten sahip olduklarınızı fark et.",
+    "career": "Farklı işlerini birbirine bağlayan ipliği ara. Ortak bir amaç dağınık bir işi bütün hissettirebilir.",
+    "friendship": "Bazı arkadaşlıklar ince bir iplikle sürer. Birini hafifçe çek ve öbür uçta hâlâ kimin olduğuna bak.",
+    "growth": "Geçmiş seçimlerin bir iplik oluşturur. Yıllar boyunca sende neyin değişmeden kaldığını gör.",
+    "prompt": "Şu anda hayatının farklı yanlarını ne birbirine bağlıyor?",
+    "action": "Bağını kaybettiğin birine, tek bir satırla bile olsa ulaş."
+  },
+  "well": {
+    "name": "Kuyu",
+    "idea": "Zaten sahip olduğundan beslenmek.",
+    "love": "Daha fazlasını vermeden önce kendi kuyunun kurumadığından emin ol. Kendine bakmak, başkalarına bakmanın bir parçasıdır.",
+    "career": "İhtiyacın olan deneyime zaten sahip olabilirsin. Yeni bir şey aramadan önce öğrendiklerinden yararlan.",
+    "friendship": "Seni dolduran arkadaşlarına yaslan. Dinlenmek ve iyi bir arkadaşlık kuyuyu doldurur.",
+    "growth": "İç kaynaklar özen gösterildikçe büyür. Enerjini neyin geri getirdiğini fark et ve ona yer aç.",
+    "prompt": "Kuyunu ne dolduruyor, ne boşaltıyor?",
+    "action": "Bu hafta için seni yenileyen bir etkinlik planla ve takvimine yaz."
+  },
+  "crescent": {
+    "name": "Hilal",
+    "idea": "Dinlenme ve yenilenme döngüleri.",
+    "love": "İlişkilerin de Ay gibi evreleri vardır. Daha sakin bir evre bir kayıp değil, bir mola olabilir.",
+    "career": "Emek de döngüler hâlinde ilerler. Bir dinlenme dönemi, bir sonraki atılımı mümkün kılan şey olabilir.",
+    "friendship": "Arkadaşlar gelgit gibi yaklaşır ve uzaklaşır. Hesap tutmadan birini yeniden karşıla.",
+    "growth": "Her evrede yeniden başlayabilirsin. Bir şeyin yumuşakça bitmesine izin ver ki başka bir şey başlayabilsin.",
+    "prompt": "Şu anda hangi evredesin: başlangıç, büyüme, dolgunluk ya da bırakma?",
+    "action": "Bitirmeye hazır olduğun bir şeyi ve başlamaya hazır olduğun bir şeyi adlandır."
+  }
+}

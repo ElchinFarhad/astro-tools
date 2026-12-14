@@ -16,6 +16,12 @@ Il titolare del trattamento è {{controllerName}}, {{controllerCountry}}. Email:
 
 Nessuno. Tutti i calcoli avvengono sul tuo dispositivo e noi non vediamo ciò che inserisci.
 
+### Segni salvati e link condivisi
+
+Se spunti “Ricorda i miei segni su questo dispositivo” nella pagina del profilo, il browser conserva nella memoria locale, con il nome `umay_signs`, i nomi dei tuoi segni di Sole, Luna e ascendente (per esempio “leo, cancer, virgo”). La data, l'ora e il luogo di nascita non vengono mai conservati. I nomi restano sul tuo dispositivo, non ci vengono inviati e “Dimentica i miei segni” li cancella.
+
+Quando condividi un risultato (un profilo, una carta dell'Oracolo o un invito all'affinità), il link contiene solo ciò che hai scelto di condividere: i nomi dei segni, una carta e un tema, e il nome che hai scritto, se l'hai aggiunto. Non contiene mai i tuoi dati di nascita. Il link viene inviato dall'app che scegli (per esempio WhatsApp o Telegram), secondo l'informativa sulla privacy di quell'app.
+
 ### Hosting e sicurezza (Cloudflare)
 
 Il sito è distribuito da Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, USA). Quando apri una pagina, Cloudflare tratta il tuo indirizzo IP, la pagina richiesta, data e ora, il tipo di browser (user agent) e la pagina di provenienza. Questo trattamento è necessario per distribuire il sito e proteggerlo da attacchi e abusi. Base giuridica: il nostro legittimo interesse a un sito sicuro e funzionante (art. 6, par. 1, lett. f GDPR). Cloudflare agisce come nostro responsabile del trattamento in base al suo Data Processing Addendum e conserva questi log solo per un breve periodo.

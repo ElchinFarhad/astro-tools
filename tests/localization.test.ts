@@ -19,7 +19,7 @@ function flat(o: Json, p = '', out = new Map<string, string>()) {
 }
 const strings = (l: string) => {
   const m = flat(JSON.parse(read(`src/i18n/${l}.json`)));
-  for (const f of ['signs.json', 'pairs.json', 'horoscope.json']) for (const [k, v] of flat(JSON.parse(read(`src/content/${l}/${f}`)))) m.set(`${f}:${k}`, v);
+  for (const f of ['signs.json', 'pairs.json', 'horoscope.json', 'oracle.json', 'bigthree.json']) for (const [k, v] of flat(JSON.parse(read(`src/content/${l}/${f}`)))) m.set(`${f}:${k}`, v);
   return m;
 };
 const allText = (l: string) => [
@@ -31,6 +31,9 @@ const allText = (l: string) => [
  * Strings that are legitimately the same as in English: names, symbols, loanwords
  * and pure placeholders. Anything else equal to English is an untranslated leftover.
  */
+/** Product names, the same in every language. */
+const BRAND_NAMES = ['share.whatsapp', 'share.telegram'];
+
 const SAME_AS_EN: Record<string, string[]> = {
   it: ['nav.home', 'footer.cookies', 'pages.cookies.title', 'chinese.yin', 'chinese.yang', 'chineseZodiac.yinYang', 'today.ev.eclipse', 'today.dayHeading', 'compat.pairValue'],
   tr: ['zodiac.planets.mars', 'chinese.elements.metal', 'chinese.yin', 'chinese.yang', 'signFinder.element', 'signFinder.colElement',
@@ -45,7 +48,7 @@ describe('localization', () => {
   for (const l of ['it', 'tr', 'az', 'ru'] as const) {
     it(`${l}: no string is left in English`, () => {
       const same = [...strings(l)].filter(([k, v]) => en.get(k) === v && /\p{L}{2}/u.test(v)).map(([k]) => k);
-      expect(same.filter((k) => !SAME_AS_EN[l].includes(k))).toEqual([]);
+      expect(same.filter((k) => !SAME_AS_EN[l].includes(k) && !BRAND_NAMES.includes(k))).toEqual([]);
     });
   }
   for (const l of ['en', 'it', 'tr', 'az', 'ru'] as const) {

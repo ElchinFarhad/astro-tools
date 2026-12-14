@@ -17,7 +17,9 @@
     "rising": "Yüksələn bürc",
     "chineseZodiac": "Şərq təqvimi",
     "today": "Bu gün",
-    "compatibility": "Uyğunluq"
+    "compatibility": "Uyğunluq",
+    "oracle": "Kartlar",
+    "profile": "Profilim"
   },
   "footer": {
     "about": "Haqqımızda",
@@ -231,7 +233,12 @@
     "chineseCard": "Heyvanınız, elementiniz və yin/yan, əsl Çin Yeni ili tarixinə əsasən.",
     "elementsHeading": "Dörd element",
     "todayCard": "Gündəlik ulduz falınız və Ayla planetlərin bu gün həqiqətən harada olduğu.",
-    "compatCard": "İki bürc necə uyuşur: aspekt, elementlər və keyfiyyətlər."
+    "compatCard": "İki bürc necə uyuşur: aspekt, elementlər və keyfiyyətlər.",
+    "oracleCard": "Sevgi, iş, dostluq və ya inkişaf üçün bir kart seçin və üzərində düşünəcəyiniz bir sualla ayrılın.",
+    "profileCard": "Günəş, Ay və yüksələn bürcünüz bir profildə: saxlaya və ya paylaşa bilərsiniz.",
+    "oracleBandH": "UMAY Kartları",
+    "oracleBandText": "Ağlınızdakı mövzunu seçin, üzü aşağı olan beş kartdan birini götürüb çevirin. Hər kart qısa bir mesaj, üzərində düşünmək üçün bir sual və kiçik bir addım təklif edir.",
+    "oracleBandCta": "Kart çəkin"
   },
   "signFinder": {
     "title": "Bürc kalkulyatoru: mənim bürcüm hansıdır?",
@@ -757,7 +764,19 @@
         "q": "Eyni bürcdən olan biri ilə olmaq yaxşıdır?",
         "a": "Astrologiya bunu asan tanışlıq, amma az tarazlıq kimi təsvir edir: həm güclü tərəfləri, həm də kor nöqtələri bölüşürsünüz. Bunun yaxşı olub-olmaması bürcdən yox, insanlardan asılıdır."
       }
-    ]
+    ],
+    "inviteH": "Dostunuzla müqayisə edin",
+    "inviteText": "Bürcünüzü seçin və dostunuza link göndərin. O, öz bürcünü seçir və hər ikiniz bürc cütünüzün bələdçisini görürsünüz.",
+    "yourSign": "Bürcünüz",
+    "yourName": "Adınız",
+    "inviteCreate": "Dəvət yaradın",
+    "inviteReady": "Dəvətiniz hazırdır. İstədiyiniz yolla göndərin:",
+    "inviteShareName": "{name}: {sign} bürcü. Sən hansı bürcsən? UMAY-da necə uyğunlaşdığımıza bax:",
+    "inviteShareAnon": "Bürcüm: {sign}. Sən hansı bürcsən? UMAY-da necə uyğunlaşdığımıza bax:",
+    "invitedH": "{name} sizi bürclərinizi müqayisə etməyə dəvət edir",
+    "invitedHAnon": "Dostunuz sizi bürclərinizi müqayisə etməyə dəvət edir",
+    "invitedText": "Dostunuzun bürcü: {sign}. Necə uyğunlaşdığınızı görmək üçün öz bürcünüzü seçin.",
+    "chooseYours": "Bürcünüzü seçin"
   },
   "pairPage": {
     "title": "{a} və {b} uyğunluğu: sevgi, dostluq və iş",
@@ -769,6 +788,113 @@
     "astroH": "Arxasındakı astrologiya",
     "rulersLabel": "İdarəçi planetlər",
     "otherPairs": "Digər cütlük bələdçiləri",
-    "toolCta": "Başqa iki bürcü müqayisə edin"
+    "toolCta": "Başqa iki bürcü müqayisə edin",
+    "withFriend": "Siz ({mine}) və {name} ({theirs})",
+    "withFriendAnon": "Siz ({mine}) və dostunuz ({theirs})",
+    "shareH": "Bu bələdçini paylaşın",
+    "shareText": "{a} və {b}: nə yaxşı alınır və nə çətinləşir, UMAY-da.",
+    "inviteCta": "Başqa dostunuzu dəvət edin"
+  },
+  "share": {
+    "heading": "Paylaşın",
+    "native": "Paylaşın",
+    "whatsapp": "WhatsApp",
+    "telegram": "Telegram",
+    "copy": "Linki kopyalayın",
+    "copied": "Link kopyalandı",
+    "saveImage": "Şəkli saxlayın",
+    "imageHint": "Instagram Hekayələri üçün şəkli saxlayın və hekayənizə əlavə edin.",
+    "privacy": "Yalnız burada görünən paylaşılır: doğum tarixiniz, saatınız və ya yeriniz heç vaxt paylaşılmır."
+  },
+  "oracle": {
+    "title": "UMAY Kartları: sevgi, iş, dostluq və ya inkişaf üçün bir kart seçin",
+    "description": "Mövzu seçin, üzü aşağı beş kartdan birini çevirin: qısa simvolik mesaj, üzərində düşünmək üçün sual və kiçik bir addım. Pulsuz.",
+    "h1": "UMAY Kartları",
+    "intro": "Ağlınızdakı mövzunu seçin, sonra sizi cəlb edən kartı götürün. Hər kartda qısa bir mesaj, üzərində düşünmək üçün bir sual və bu gün ata biləcəyiniz kiçik bir addım var.",
+    "themeLabel": "Nə barədə düşünmək istərdiniz?",
+    "themes": {
+      "love": "Sevgi",
+      "career": "İş",
+      "friendship": "Dostluq",
+      "growth": "Şəxsi inkişaf"
+    },
+    "pickPrompt": "Dərindən nəfəs alın və sizi cəlb edən kartı seçin.",
+    "cardBack": "Üzü aşağı kart {n}",
+    "yourCard": "Kartınız: {theme}",
+    "reflectH": "Üzərində düşünmək üçün sual",
+    "actionH": "Kiçik bir addım",
+    "again": "Başqa kart çəkin",
+    "changeTheme": "Başqa mövzu seçin",
+    "sharedNote": "Bu kart sizinlə paylaşılıb. Öz kartınızı çəkmək istəyirsiniz?",
+    "drawOwn": "Öz kartınızı çəkin",
+    "shareText": "UMAY Kartlarından «{card}» kartını çəkdim ({theme}). Siz də öz kartınızı çəkin:",
+    "note": "UMAY Kartları düşünmək üçün simvolik ipucları verir. Hadisələri qabaqcadan xəbər vermir və hər kartı birdən çox şəkildə oxumaq olar.",
+    "deckH": "On iki kart",
+    "deckIntro": "UMAY dəstində on iki orijinal kart var; hər biri sadə bir əşya və bir fikir üzərində qurulub. Heç biri yaxşı və ya pis deyil: hər biri fərqli sual verir.",
+    "faq": [
+      {
+        "q": "Kartlar gələcəyi xəbər verir?",
+        "a": "Xeyr. Kartlar proqnoz deyil, düşünmə anı başlatmaq üçün simvollardır. Həmin mövzuda həmin kartı çəkən hər kəs eyni mesajı oxuyur; məna onu öz vəziyyətinizlə necə əlaqələndirdiyinizdən yaranır."
+      },
+      {
+        "q": "Kart necə seçilir?",
+        "a": "On iki kartlıq dəstdən təsadüfi beş kart qarışdırılır və üzü aşağı düzülür. Hansını seçsəniz, o sizin kartınızdır. Sizin haqqınızda heç bir məlumat istifadə olunmur və serverimizə heç nə göndərilmir."
+      },
+      {
+        "q": "Yenidən kart çəkə bilərəm?",
+        "a": "Bəli, istədiyiniz qədər. Çoxları gün ərzində bir kartla qalıb axşam suala qayıtmağı üstün tutur, amma seçim sizindir."
+      },
+      {
+        "q": "Bu taro kartlarıdır?",
+        "a": "Xeyr. UMAY kartları bu sayt üçün çəkilmiş on iki orijinal simvoldan ibarətdir. Taro kartlarına və onların mənalarına əsaslanmır."
+      }
+    ]
+  },
+  "profile": {
+    "title": "Böyük üçlük: Günəş, Ay və yüksələn bürc profiliniz",
+    "description": "Doğum tarixinizi, saatınızı və şəhərinizi daxil edin: Günəş, Ay və yüksələn bürcünüzü, hər birinin mənasını və paylaşa biləcəyiniz kartı görün.",
+    "h1": "Kosmik profilim",
+    "intro": "Böyük üçlük Günəş, Ay və yüksələn bürcünüzdür. Birlikdə onlar təkcə Günəş bürcündən daha dolğun mənzərə yaradır. Özünüzünkünü görmək üçün doğum məlumatlarınızı daxil edin.",
+    "submit": "Böyük üçlüyümü göstərin",
+    "resultH": "Böyük üçlüyünüz",
+    "sharedH": "Günəş: {sun}, Ay: {moon}, yüksələn bürc: {rising}",
+    "sharedHNoRising": "Günəş: {sun}, Ay: {moon}",
+    "sharedIntro": "Kimsə öz böyük üçlüyünü sizinlə paylaşıb. Özünüzünkünü tapmaq üçün yuxarıda doğum məlumatlarınızı daxil edin.",
+    "sunRole": "Günəş: daxili mahiyyətiniz",
+    "moonRole": "Ay: daxili aləminiz",
+    "risingRole": "Yüksələn bürc: ilk təəssürat",
+    "noRising": "Yüksələn bürcünüzü tapmaq üçün doğum saatınızı əlavə edin: o, təxminən iki saatdan bir dəyişir.",
+    "moonEither": "Doğulduğunuz gün Ay bürcünü dəyişib: saatdan asılı olaraq {a} və ya {b}.",
+    "remember": "Bürclərimi bu cihazda yadda saxlayın",
+    "remembered": "Bu cihazda saxlanıldı. Yalnız üç bürcün adı saxlanılır, doğum məlumatlarınız heç vaxt.",
+    "forget": "Bürclərimi unudun",
+    "compareCta": "Dostunuzla müqayisə edin",
+    "oracleCta": "UMAY Kartlarından kart çəkin",
+    "shareText": "UMAY-da böyük üçlüyüm: Günəş {sun}, Ay {moon}, yüksələn bürc {rising}. Özünüzünkünü tapın:",
+    "shareTextNoRising": "UMAY-da Günəş və Ay bürcüm: Günəş {sun}, Ay {moon}. Böyük üçlüyünüzü tapın:",
+    "explain1h": "Böyük üçlük nədir",
+    "explain1": "Qərb astrologiyasında Günəş, Ay və yüksələn bürc (asendent) natal xəritənin ən şəxsi üç nöqtəsidir. Günəş bürcü doğum gününüzdən, Ay bürcü gündən və təxminən saatdan, yüksələn bürc isə dəqiq saatdan və yerdən asılıdır.",
+    "explain2h": "Hər biri nəyi təsvir edir",
+    "explain2": "Ənənə Günəşi daxili mahiyyətinizlə və sizi hərəkətə gətirənlə, Ayı hissləriniz, ehtiyaclarınız və vərdişlərinizlə, yüksələn bürcü isə zahiri davranışınız və yaratdığınız ilk təəssüratla əlaqələndirir. Bunlar özünüz haqqında düşünmək üsuludur, hökm deyil.",
+    "explain3h": "Məlumatlarınız sizdə qalır",
+    "explain3": "Hər şey brauzerinizdə hesablanır. Paylaşanda yalnız üç bürcün adı göndərilir; doğum tarixiniz, saatınız və ya yeriniz heç vaxt. Bürclərinizi yadda saxlamağı seçsəniz, cihazınızda yalnız bu üç ad qalır.",
+    "faq": [
+      {
+        "q": "Yüksələn bürcüm niyə görünmür?",
+        "a": "Yüksələn bürc təxminən iki saatdan bir dəyişir, ona görə doğum saatınız lazımdır. Saat olmadan da Günəş bürcünüzü və əksər günlərdə Ay bürcünüzü görürsünüz."
+      },
+      {
+        "q": "Doğulduğum gün Ay bürcünü dəyişibsə?",
+        "a": "Ay hər bürcdə təxminən iki gün yarım qalır. Doğulduğunuz gün bürcünü dəyişibsə, profil hər iki ehtimalı göstərir; hansının doğru olduğunu doğum saatınız müəyyən edir."
+      },
+      {
+        "q": "Bu, yüksələn bürc hesablama ilə eynidir?",
+        "a": "Eyni hesablamadan, keçmiş saat qurşaqları və yay vaxtı ilə birlikdə istifadə edir. Yüksələn bürc hesablama daha çox texniki təfərrüat göstərir; bu səhifə isə üç bürcü saxlaya və ya paylaşa biləcəyiniz bir profildə birləşdirir."
+      },
+      {
+        "q": "“Bürclərimi yadda saxlayın” nə edir?",
+        "a": "Üç bürcün adını brauzerin yerli yaddaşında saxlayır ki, uyğunluq kimi digər UMAY səhifələri sizin bürcünüzlə başlaya bilsin. Bizə heç nə göndərilmir; “Bürclərimi unudun” onları silir."
+      }
+    ]
   }
 }

@@ -6,6 +6,8 @@ Kukilər saytın brauzerinizdə saxladığı kiçik mətn fayllarıdır. Oxşar 
 
 **Yalnız biri və yalnız ondan istifadə etsəniz.** Dil menyusundan dil seçdiyiniz zaman, saytın əsas ünvanı növbəti dəfə həmin dildə açılsın deyə seçiminizi bir il müddətinə `umay_lang` adlı kukidə saxlayırıq (məsələn, `umay_lang=az`). O, başqa heç nə saxlamır, bu saytdan başqa heç kimə göndərilmir və sizin istədiyiniz funksiya üçün mütləq zəruridir, ona görə razılıq tələb etmir. Onu istənilən vaxt brauzer ayarlarından silə bilərsiniz.
 
+**İstəyə bağlı yerli yaddaş.** “Bürclərimi bu cihazda yadda saxlayın” seçimini etsəniz, profil səhifəsi üç bürcünüzün adını brauzerin yerli yaddaşında `umay_signs` adı ilə saxlayır ki, digər səhifələr sizin bürcünüzlə başlaya bilsin. Orada doğum məlumatı yoxdur, heç kimə göndərilmir və “Bürclərimi unudun” onu silir.
+
 Kalkulyatorlar üçün kuki lazım deyil. Açıq və ya tünd mövzu cihazınızın ayarına uyğunlaşır və saxlanılmır.
 
 ## Cloudflare (hostinq və təhlükəsizlik)

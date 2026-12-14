@@ -16,6 +16,12 @@ The data controller is {{controllerName}}, {{controllerCountry}}. Email: {{conta
 
 None. All calculations happen on your device. We cannot see what you enter.
 
+### Saved signs and share links
+
+If you tick “Remember my signs on this device” on the profile page, your browser keeps the names of your Sun, Moon and rising signs (for example “leo, cancer, virgo”) in its local storage under `umay_signs`. Your birth date, time and place are never stored. The names stay on your device, are not sent to us, and “Forget my signs” deletes them.
+
+When you share a result (a profile, an Oracle card or a compatibility invitation), the link contains only what you chose to share: sign names, a card and a theme, and the first name you typed if you added one. It never contains your birth data. The link is sent by the app you choose (for example WhatsApp or Telegram) under that app's own privacy policy.
+
 ### Hosting and security (Cloudflare)
 
 The website is delivered by Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, USA). When you open a page, Cloudflare processes your IP address, the page requested, date and time, browser type (user agent) and referring page. This is necessary to deliver the website and to protect it against attacks and abuse. Legal basis: our legitimate interest in a secure, working website (Art. 6(1)(f) GDPR). Cloudflare acts as our processor under its Data Processing Addendum and keeps these logs only for a short time.

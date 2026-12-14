@@ -1,8 +1,8 @@
 # UMAY
 
-*Discover Your Cosmic Story.* Multilingual (en / it / tr / az) astrology calculators and sign pages, named after Umay, the mother goddess of old Turkic belief. Static Astro site on Cloudflare Workers static assets, all calculations client-side, no backend.
+*Discover Your Cosmic Story.* Multilingual (en / it / tr / az / ru) astrology calculators and sign pages, named after Umay, the mother goddess of old Turkic belief. Static Astro site on Cloudflare Workers static assets, all calculations client-side, no backend.
 
-> All four phases done: sign finder, Chinese zodiac, 12 sign pages, daily sky page, compatibility tool with written guides for all 78 pairs, rising-sign (ascendant + Moon sign) calculator with city search, all in five languages (en, it, tr, az, ru); sitemap, structured data and share images; ad slots, `ads.txt` and consent hooks, off until configured. **To go live, follow [LAUNCH.md](LAUNCH.md).**
+> All four phases done: sign finder, Chinese zodiac, 12 sign pages, daily sky page, compatibility tool with written guides for all 78 pairs, rising-sign (ascendant + Moon sign) calculator with city search, the UMAY Oracle (12 original reflection cards), a Big Three profile (Sun, Moon, rising) and a friend-invite link for compatibility, with share buttons and story images, all in five languages (en, it, tr, az, ru); sitemap, structured data and share images; ad slots, `ads.txt` and consent hooks, off until configured. **To go live, follow [LAUNCH.md](LAUNCH.md).**
 
 ## Local development
 

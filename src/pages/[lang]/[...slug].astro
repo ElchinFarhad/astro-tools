@@ -10,6 +10,8 @@ import Legal from '../../views/Legal.astro';
 import Today from '../../views/Today.astro';
 import Compatibility from '../../views/Compatibility.astro';
 import PairPage from '../../views/PairPage.astro';
+import Oracle from '../../views/Oracle.astro';
+import Profile from '../../views/Profile.astro';
 import ToolCards from '../../components/ToolCards.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import { isTool } from '../../lib/tools';
@@ -61,6 +63,8 @@ else if (route === 'rising') meta = t.rising;
 else if (route === 'chineseZodiac') meta = t.chineseZodiac;
 else if (route === 'today') meta = t.today;
 else if (route === 'compatibility') meta = t.compat;
+else if (route === 'oracle') meta = t.oracle;
+else if (route === 'profile') meta = t.profile;
 else meta = t.pages[route as Legal];
 ---
 <Base locale={locale} route={route} title={meta.title} description={meta.description}>
@@ -72,6 +76,8 @@ else meta = t.pages[route as Legal];
   {route === 'chineseZodiac' && <ChineseZodiac locale={locale} />}
   {route === 'today' && <Today locale={locale} />}
   {route === 'compatibility' && <Compatibility locale={locale} />}
+  {route === 'oracle' && <Oracle locale={locale} />}
+  {route === 'profile' && <Profile locale={locale} />}
   {pair && <PairPage locale={locale} a={pair[0]} b={pair[1]} />}
   {isLegal(route) && <Legal locale={locale} page={route} />}
   {/* Every tool, sign and pair page ends with links to the other tools. */}

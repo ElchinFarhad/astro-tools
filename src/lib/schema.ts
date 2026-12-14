@@ -21,6 +21,7 @@ export function pageName(route: RouteId, locale: Locale): string {
   const names: Record<string, string> = {
     home: t.nav.home, signs: t.nav.signs, today: t.nav.today, compatibility: t.nav.compatibility,
     signFinder: t.nav.signFinder, rising: t.nav.rising, chineseZodiac: t.nav.chineseZodiac,
+    oracle: t.oracle.h1, profile: t.profile.h1,
     about: t.footer.about, contact: t.footer.contact, privacy: t.footer.privacy, cookies: t.footer.cookies, disclaimer: t.footer.disclaimer,
   };
   return names[route];

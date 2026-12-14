@@ -16,6 +16,12 @@ Veri sorumlusu: {{controllerName}}, {{controllerCountry}}. E-posta: {{contactEma
 
 Hiçbiri. Tüm hesaplamalar cihazınızda yapılır; girdiğiniz bilgileri göremeyiz.
 
+### Kaydedilen burçlar ve paylaşım bağlantıları
+
+Profil sayfasında “Burçlarımı bu cihazda hatırla” kutusunu işaretlerseniz, tarayıcınız Güneş, Ay ve yükselen burcunuzun adlarını (örneğin “leo, cancer, virgo”) yerel depolamada `umay_signs` adıyla saklar. Doğum tarihiniz, saatiniz ve yeriniz asla saklanmaz. Adlar cihazınızda kalır, bize gönderilmez ve “Burçlarımı unut” onları siler.
+
+Bir sonucu (bir profil, bir UMAY kartı ya da bir uyum daveti) paylaştığınızda bağlantı yalnızca paylaşmayı seçtiğiniz bilgiyi içerir: burç adları, bir kart ve bir konu, eklediyseniz yazdığınız ad. Doğum bilgilerinizi asla içermez. Bağlantı seçtiğiniz uygulama (örneğin WhatsApp ya da Telegram) tarafından, o uygulamanın gizlilik politikasına göre gönderilir.
+
 ### Barındırma ve güvenlik (Cloudflare)
 
 Site, Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, ABD) tarafından sunulur. Bir sayfayı açtığınızda Cloudflare IP adresinizi, istenen sayfayı, tarih ve saati, tarayıcı türünü (user agent) ve yönlendiren sayfayı işler. Bu, sitenin sunulması ve saldırılara karşı korunması için gereklidir. Hukuki sebep: güvenli ve çalışan bir siteye ilişkin meşru menfaatimiz (GDPR md. 6/1-f; KVKK md. 5/2-f). Cloudflare, Veri İşleme Ek Sözleşmesi kapsamında veri işleyen olarak hareket eder ve bu kayıtları yalnızca kısa bir süre saklar.

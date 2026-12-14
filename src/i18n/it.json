@@ -17,7 +17,9 @@
     "chineseZodiac": "Oroscopo cinese",
     "signs": "Segni",
     "today": "Oggi",
-    "compatibility": "Compatibilità"
+    "compatibility": "Compatibilità",
+    "oracle": "Oracolo",
+    "profile": "Il mio profilo"
   },
   "footer": {
     "about": "Chi siamo",
@@ -231,7 +233,12 @@
     "chineseCard": "Il tuo animale, elemento e yin/yang, in base alla data reale del Capodanno cinese.",
     "elementsHeading": "I quattro elementi",
     "todayCard": "Il tuo oroscopo del giorno e dove si trovano davvero oggi la Luna e i pianeti.",
-    "compatCard": "Come si combinano due segni: aspetto, elementi e qualità."
+    "compatCard": "Come si combinano due segni: aspetto, elementi e qualità.",
+    "oracleCard": "Scegli una carta per amore, lavoro, amicizia o crescita, e porta con te una domanda su cui riflettere.",
+    "profileCard": "Sole, Luna e ascendente in un unico profilo da conservare o condividere.",
+    "oracleBandH": "L'Oracolo di UMAY",
+    "oracleBandText": "Scegli ciò che hai in mente, prendi una delle cinque carte coperte e girala. Ogni carta offre un breve messaggio, una domanda su cui riflettere e un piccolo passo.",
+    "oracleBandCta": "Pesca una carta"
   },
   "signFinder": {
     "title": "Che segno zodiacale sono? Calcolo segno zodiacale",
@@ -757,7 +764,19 @@
         "q": "Stare con una persona dello stesso segno è una buona idea?",
         "a": "L'astrologia lo descrive come un riconoscersi facile ma con poco equilibrio: si condividono punti di forza e punti ciechi. Che sia un bene dipende dalle persone, non dal segno."
       }
-    ]
+    ],
+    "inviteH": "Confrontati con un'amica o un amico",
+    "inviteText": "Scegli il tuo segno e invia un link. L'altra persona sceglie il suo e ricevete entrambi la guida alla vostra coppia di segni.",
+    "yourSign": "Il tuo segno",
+    "yourName": "Il tuo nome",
+    "inviteCreate": "Crea l'invito",
+    "inviteReady": "Il tuo invito è pronto. Invialo come preferisci:",
+    "inviteShareName": "{name} è del segno: {sign}. E tu di che segno sei? Scopri la nostra affinità su UMAY:",
+    "inviteShareAnon": "Il mio segno: {sign}. E tu di che segno sei? Scopri la nostra affinità su UMAY:",
+    "invitedH": "{name} ti invita a confrontare i vostri segni",
+    "invitedHAnon": "Qualcuno ti invita a confrontare i vostri segni",
+    "invitedText": "Il segno di chi ti invita: {sign}. Scegli il tuo per vedere la vostra affinità.",
+    "chooseYours": "Scegli il tuo segno"
   },
   "pairPage": {
     "title": "Compatibilità {a} e {b}: amore, amicizia e lavoro",
@@ -769,6 +788,113 @@
     "astroH": "L'astrologia della coppia",
     "rulersLabel": "Pianeti governatori",
     "otherPairs": "Altre guide di coppia",
-    "toolCta": "Confronta altri due segni"
+    "toolCta": "Confronta altri due segni",
+    "withFriend": "Tu ({mine}) e {name} ({theirs})",
+    "withFriendAnon": "Tu ({mine}) e chi ti ha invitato ({theirs})",
+    "shareH": "Condividi questa guida",
+    "shareText": "{a} e {b}: cosa funziona e cosa diventa difficile, su UMAY.",
+    "inviteCta": "Invita un'altra persona"
+  },
+  "share": {
+    "heading": "Condividi",
+    "native": "Condividi",
+    "whatsapp": "WhatsApp",
+    "telegram": "Telegram",
+    "copy": "Copia link",
+    "copied": "Link copiato",
+    "saveImage": "Salva immagine",
+    "imageHint": "Per le Storie di Instagram, salva l'immagine e aggiungila alla tua storia.",
+    "privacy": "Si condivide solo ciò che vedi qui: mai la tua data, ora o luogo di nascita."
+  },
+  "oracle": {
+    "title": "L'Oracolo di UMAY: una carta per amore, lavoro, amicizia o crescita",
+    "description": "Scegli un tema, prendi una delle cinque carte coperte e girala: un breve messaggio simbolico, una domanda su cui riflettere e un piccolo passo. Gratis.",
+    "h1": "L'Oracolo di UMAY",
+    "intro": "Scegli ciò che hai in mente, poi prendi la carta che ti attira. Ogni carta porta un breve messaggio, una domanda su cui riflettere e un piccolo passo che potresti fare oggi.",
+    "themeLabel": "Su cosa vorresti riflettere?",
+    "themes": {
+      "love": "Amore",
+      "career": "Lavoro",
+      "friendship": "Amicizia",
+      "growth": "Crescita personale"
+    },
+    "pickPrompt": "Fai un respiro e scegli la carta che ti attira.",
+    "cardBack": "Carta coperta {n}",
+    "yourCard": "La tua carta per il tema: {theme}",
+    "reflectH": "Una domanda su cui riflettere",
+    "actionH": "Un piccolo passo",
+    "again": "Pesca un'altra carta",
+    "changeTheme": "Scegli un altro tema",
+    "sharedNote": "Questa carta ti è stata condivisa. Vuoi pescare la tua?",
+    "drawOwn": "Pesca la tua carta",
+    "shareText": "Ho pescato «{card}» dall'Oracolo di UMAY ({theme}). Pesca anche tu la tua carta:",
+    "note": "L'Oracolo offre spunti simbolici per riflettere. Non prevede eventi, e ogni carta si può leggere in più di un modo.",
+    "deckH": "Le dodici carte",
+    "deckIntro": "Il mazzo di UMAY ha dodici carte originali, ciascuna costruita intorno a un oggetto semplice e a un'idea. Nessuna è buona o cattiva: ognuna pone una domanda diversa.",
+    "faq": [
+      {
+        "q": "L'Oracolo predice il futuro?",
+        "a": "No. Le carte sono simboli pensati per aprire un momento di riflessione, non previsioni. Il messaggio è lo stesso per chiunque peschi quella carta su quel tema: il significato nasce da come lo colleghi alla tua situazione."
+      },
+      {
+        "q": "Come viene scelta la carta?",
+        "a": "Cinque carte vengono estratte a caso dal mazzo di dodici e disposte coperte. Quella che scegli è quella che ricevi. Non usiamo nessun dato su di te e nulla viene inviato al nostro server."
+      },
+      {
+        "q": "Posso pescare di nuovo?",
+        "a": "Sì, tutte le volte che vuoi. Molti preferiscono restare con una sola carta per la giornata e tornare sulla domanda la sera, ma la scelta è tua."
+      },
+      {
+        "q": "Sono carte dei tarocchi?",
+        "a": "No. Le carte di UMAY sono un insieme originale di dodici simboli disegnati per questo sito. Non seguono le carte né i significati dei tarocchi."
+      }
+    ]
+  },
+  "profile": {
+    "title": "Sole, Luna e ascendente: il tuo profilo dei tre segni principali",
+    "description": "Inserisci data, ora e città di nascita per vedere Sole, Luna e ascendente, cosa rappresenta ciascuno e una scheda da condividere.",
+    "h1": "Il mio profilo astrale",
+    "intro": "Sole, Luna e ascendente sono i tre segni più personali del tema natale: insieme danno un quadro più completo del solo segno solare. Inserisci i tuoi dati di nascita per scoprirli.",
+    "submit": "Mostra i miei tre segni",
+    "resultH": "I tuoi tre segni",
+    "sharedH": "Sole: {sun}, Luna: {moon}, ascendente: {rising}",
+    "sharedHNoRising": "Sole: {sun}, Luna: {moon}",
+    "sharedIntro": "Qualcuno ha condiviso con te i suoi tre segni. Inserisci qui sopra i tuoi dati di nascita per scoprire i tuoi.",
+    "sunRole": "Sole: il tuo io profondo",
+    "moonRole": "Luna: il tuo mondo interiore",
+    "risingRole": "Ascendente: la prima impressione",
+    "noRising": "Aggiungi l'ora di nascita per conoscere l'ascendente: cambia circa ogni due ore.",
+    "moonEither": "Nel giorno della tua nascita la Luna ha cambiato segno: {a} o {b}, a seconda dell'ora.",
+    "remember": "Ricorda i miei segni su questo dispositivo",
+    "remembered": "Salvato su questo dispositivo. Conserviamo solo i nomi dei tre segni, mai i tuoi dati di nascita.",
+    "forget": "Dimentica i miei segni",
+    "compareCta": "Confrontati con un'amica o un amico",
+    "oracleCta": "Pesca una carta dell'Oracolo",
+    "shareText": "I miei tre segni su UMAY: Sole {sun}, Luna {moon}, ascendente {rising}. Scopri i tuoi:",
+    "shareTextNoRising": "Il mio Sole e la mia Luna su UMAY: Sole {sun}, Luna {moon}. Scopri i tuoi tre segni:",
+    "explain1h": "Cosa sono i tre segni principali",
+    "explain1": "Nell'astrologia occidentale il Sole, la Luna e l'ascendente sono i tre punti più personali del tema natale. Il segno solare dipende dal giorno di nascita, il segno lunare dal giorno e più o meno dall'ora, l'ascendente dall'ora esatta e dal luogo.",
+    "explain2h": "Cosa descrive ciascuno",
+    "explain2": "La tradizione collega il Sole alla tua identità profonda e a ciò che ti muove, la Luna alle emozioni, ai bisogni e alle abitudini, l'ascendente ai modi esteriori e alla prima impressione che dai. Sono un modo per pensare a te stessa o a te stesso, non un verdetto.",
+    "explain3h": "I tuoi dati restano a te",
+    "explain3": "Tutto viene calcolato nel tuo browser. La condivisione invia solo i nomi dei tre segni, mai data, ora o luogo di nascita. Se scegli di ricordare i tuoi segni, sul dispositivo restano solo quei tre nomi.",
+    "faq": [
+      {
+        "q": "Perché manca l'ascendente?",
+        "a": "L'ascendente cambia circa ogni due ore, quindi serve l'ora di nascita. Senza ottieni comunque il segno solare e, nella maggior parte dei giorni, il segno lunare."
+      },
+      {
+        "q": "E se la Luna ha cambiato segno il giorno della mia nascita?",
+        "a": "La Luna resta circa due giorni e mezzo in ogni segno. Se ha cambiato segno nel giorno della tua nascita, il profilo ti indica entrambe le possibilità: l'ora di nascita le distingue."
+      },
+      {
+        "q": "È lo stesso del calcolo dell'ascendente?",
+        "a": "Usa lo stesso calcolo, con i fusi orari storici e l'ora legale. Il calcolo dell'ascendente mostra più dettagli tecnici; questa pagina riunisce i tre segni in un profilo da conservare o condividere."
+      },
+      {
+        "q": "Cosa fa “Ricorda i miei segni”?",
+        "a": "Conserva i nomi dei tre segni nella memoria locale del browser, così altre pagine di UMAY, come l'affinità di coppia, possono partire dal tuo segno. Non ci viene inviato nulla, e “Dimentica i miei segni” li cancella."
+      }
+    ]
   }
 }

@@ -1,6 +1,8 @@
 import { compare } from '../lib/compat';
 import { SIGNS, type Sign } from '../lib/zodiac';
 import { $, esc, readData } from './dom';
+import { renderShare, type ShareStrings } from './share';
+import { loadSigns } from './saved';
 
 interface Data {
   s: Record<string, string>;
@@ -14,6 +16,8 @@ interface Data {
   modalities: Record<string, string>;
   signs: Record<Sign, { name: string; glyph: string; el: string; slug: string }>;
   pairs: Record<string, string>;
+  invite: Record<string, string>;
+  share: ShareStrings;
 }
 
 const fill = (tpl: string, v: Record<string, string>) => tpl.replace(/\{(\w+)\}/g, (m, k) => v[k] ?? m);
@@ -52,6 +56,8 @@ export function initCompat() {
     out.hidden = false;
   }
 
+  initInvite(data, glyph);
+
   // A link like #ariete-bilancia preselects and shows a pair.
   const bySlug = new Map(SIGNS.map((sg) => [data.signs[sg].slug, sg] as const));
   const [ha, hb] = decodeURIComponent(location.hash.slice(1)).split('-').map((x) => bySlug.get(x));
@@ -63,5 +69,56 @@ export function initCompat() {
     history.replaceState(null, '', `#${data.signs[a].slug}-${data.signs[b].slug}`);
     render(a, b);
     out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+}
+
+const isSign = (x: string | null): x is Sign => !!x && (SIGNS as readonly string[]).includes(x);
+const pairKey = (a: Sign, b: Sign) => (SIGNS.indexOf(a) <= SIGNS.indexOf(b) ? `${a}-${b}` : `${b}-${a}`);
+
+/**
+ * Friend invitations. The link carries only the inviter's sign and, if they typed it, a first name,
+ * in the #fragment (never sent to the server): #invite=leo&n=Ayla.
+ */
+function initInvite(data: Data, glyph: (s: Sign) => string) {
+  const v = data.invite;
+  const q = new URLSearchParams(location.hash.slice(1));
+  const saved = loadSigns();
+  const signEl = $<HTMLSelectElement>('iv-sign');
+  const nameEl = $<HTMLInputElement>('iv-name');
+  const ivOut = $('iv-result');
+  const from = q.get('from');
+  if (isSign(from)) signEl.value = from;
+  else if (saved) signEl.value = saved.sun;
+  if (saved) $<HTMLSelectElement>('cp-a').value = saved.sun;
+
+  // Someone invited this visitor: let them pick their sign and go to the pair guide.
+  const inviter = q.get('invite');
+  if (isSign(inviter)) {
+    const nm = (q.get('n') ?? '').trim().slice(0, 24);
+    const box = $('cp-invited');
+    const hash = (mine: Sign) => `#${new URLSearchParams({ with: inviter, ...(nm ? { n: nm } : {}) })}`;
+    box.innerHTML = `
+      <h2>${esc(nm ? fill(v.invitedH, { name: nm }) : v.invitedHAnon)}</h2>
+      <p>${esc(fill(v.invitedText, { sign: data.signs[inviter].name }))}</p>
+      <p class="invited-label" id="iv-choose">${esc(v.chooseYours)}</p>
+      <ul class="sign-pick invited-signs" aria-labelledby="iv-choose">${SIGNS.map((mine) => `
+        <li><a href="${data.pairs[pairKey(inviter, mine)]}${hash(mine)}">${glyph(mine)}${esc(data.signs[mine].name)}</a></li>`).join('')}
+      </ul>`;
+    box.hidden = false;
+    $<HTMLSelectElement>('cp-b').value = inviter;
+    return;
+  }
+
+  $<HTMLFormElement>('iv-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const sign = signEl.value as Sign;
+    const nm = nameEl.value.trim().slice(0, 24);
+    const url = `${location.origin}${location.pathname}#${new URLSearchParams({ invite: sign, ...(nm ? { n: nm } : {}) })}`;
+    ivOut.innerHTML = `<p>${esc(v.inviteReady)}</p><div class="share" id="iv-share"></div>`;
+    ivOut.hidden = false;
+    renderShare($('iv-share'), {
+      url, title: v.title, strings: data.share,
+      text: nm ? fill(v.inviteShareName, { name: nm, sign: data.signs[sign].name }) : fill(v.inviteShareAnon, { sign: data.signs[sign].name }),
+    });
   });
 }

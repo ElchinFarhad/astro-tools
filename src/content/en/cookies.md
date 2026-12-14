@@ -6,6 +6,8 @@ Cookies are small text files that a website stores in your browser. Similar tech
 
 **One, and only if you use it.** When you pick a language in the language menu, we store your choice in a cookie called `umay_lang` (for example `umay_lang=it`) for one year, so the site's main address opens in that language next time. It holds nothing else, is never sent to anyone but this site, and is strictly necessary for a feature you asked for, so it needs no consent. Delete it any time in your browser settings.
 
+**Optional local storage.** If you choose “Remember my signs on this device”, the profile page keeps the names of your three signs in your browser's local storage under `umay_signs`, so other pages can start from your sign. It holds no birth data, is never sent to anyone, and “Forget my signs” removes it.
+
 The calculators need no cookies. The light or dark theme follows your device setting and is not stored.
 
 ## Cloudflare (hosting and security)

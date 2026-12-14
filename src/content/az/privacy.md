@@ -16,6 +16,12 @@ Məlumatların idarəçisi (controller): {{controllerName}}, {{controllerCountry
 
 Heç nə. Bütün hesablamalar cihazınızda aparılır. Nə daxil etdiyinizi görə bilmirik.
 
+### Saxlanılan bürclər və paylaşma linkləri
+
+Profil səhifəsində “Bürclərimi bu cihazda yadda saxlayın” qutusunu işarələsəniz, brauzeriniz Günəş, Ay və yüksələn bürcünüzün adlarını (məsələn, “leo, cancer, virgo”) yerli yaddaşda `umay_signs` adı ilə saxlayır. Doğum tarixiniz, saatınız və yeriniz heç vaxt saxlanılmır. Adlar cihazınızda qalır, bizə göndərilmir və “Bürclərimi unudun” onları silir.
+
+Nəticəni (profil, UMAY kartı və ya uyğunluq dəvəti) paylaşdığınız zaman link yalnız paylaşmağı seçdiyiniz məlumatı saxlayır: bürc adları, kart və mövzu, əlavə etmisinizsə, yazdığınız ad. Doğum məlumatlarınız heç vaxt linkdə olmur. Linki seçdiyiniz tətbiq (məsələn, WhatsApp və ya Telegram) həmin tətbiqin məxfilik siyasətinə uyğun göndərir.
+
 ### Hostinq və təhlükəsizlik (Cloudflare)
 
 Sayt Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, ABŞ) vasitəsilə çatdırılır. Səhifəni açdığınız zaman Cloudflare IP ünvanınızı, istənilən səhifəni, tarix və vaxtı, brauzerin növünü (user agent) və keçid etdiyiniz səhifəni emal edir. Bu, saytı çatdırmaq və onu hücumlardan və sui-istifadədən qorumaq üçün zəruridir. Hüquqi əsas: təhlükəsiz və işlək sayta olan legitim marağımız (GDPR-ın 6(1)(f) maddəsi). Cloudflare öz Məlumat Emalı Əlavəsinə əsasən bizim adımızdan emal edən tərəf kimi çıxış edir və bu qeydləri yalnız qısa müddət saxlayır.

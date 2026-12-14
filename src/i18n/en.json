@@ -17,7 +17,9 @@
     "rising": "Rising sign",
     "chineseZodiac": "Chinese zodiac",
     "today": "Today",
-    "compatibility": "Compatibility"
+    "compatibility": "Compatibility",
+    "oracle": "Oracle",
+    "profile": "My profile"
   },
   "footer": {
     "about": "About",
@@ -231,7 +233,12 @@
     "chineseCard": "Your animal, element and yin/yang, based on the real Chinese New Year date.",
     "elementsHeading": "The four elements",
     "todayCard": "Your daily horoscope, plus where the Moon and planets really are today.",
-    "compatCard": "How any two signs relate: aspect, elements and qualities."
+    "compatCard": "How any two signs relate: aspect, elements and qualities.",
+    "oracleCard": "Pick a card for love, work, friendship or growth, and take away a question to reflect on.",
+    "profileCard": "Your Sun, Moon and rising sign in one profile you can keep or share.",
+    "oracleBandH": "UMAY Oracle",
+    "oracleBandText": "Choose what's on your mind, pick one of five face-down cards and turn it over. Each card offers a short message, a question to reflect on and one small step.",
+    "oracleBandCta": "Draw a card"
   },
   "signFinder": {
     "title": "Zodiac Sign Calculator: What Is My Star Sign?",
@@ -757,7 +764,19 @@
         "q": "Is it good to be with someone of the same sign?",
         "a": "Astrology describes it as easy recognition with little balance: you share both strengths and blind spots. Whether that's good depends on the two people, not on the sign."
       }
-    ]
+    ],
+    "inviteH": "Compare with a friend",
+    "inviteText": "Pick your sign and send your friend a link. They choose their sign and you both get the guide to your pair.",
+    "yourSign": "Your sign",
+    "yourName": "Your first name",
+    "inviteCreate": "Create invitation",
+    "inviteReady": "Your invitation is ready. Send it however you like:",
+    "inviteShareName": "{name} is {sign}. Which sign are you? See how we match on UMAY:",
+    "inviteShareAnon": "I'm {sign}. Which sign are you? See how we match on UMAY:",
+    "invitedH": "{name} invited you to compare signs",
+    "invitedHAnon": "A friend invited you to compare signs",
+    "invitedText": "Your friend is {sign}. Choose your sign to see how you match.",
+    "chooseYours": "Choose your sign"
   },
   "pairPage": {
     "title": "{a} and {b} Compatibility: Love, Friendship and Work",
@@ -769,6 +788,113 @@
     "astroH": "The astrology behind it",
     "rulersLabel": "Ruling planets",
     "otherPairs": "Other pair guides",
-    "toolCta": "Compare two other signs"
+    "toolCta": "Compare two other signs",
+    "withFriend": "You ({mine}) and {name} ({theirs})",
+    "withFriendAnon": "You ({mine}) and your friend ({theirs})",
+    "shareH": "Share this guide",
+    "shareText": "{a} and {b}: what works and what gets difficult, on UMAY.",
+    "inviteCta": "Invite another friend"
+  },
+  "share": {
+    "heading": "Share",
+    "native": "Share",
+    "whatsapp": "WhatsApp",
+    "telegram": "Telegram",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "saveImage": "Save image",
+    "imageHint": "For Instagram Stories, save the image and add it to your story.",
+    "privacy": "Only what is shown here is shared: never your birth date, time or place."
+  },
+  "oracle": {
+    "title": "UMAY Oracle: Pick a Card for Love, Work, Friendship or Growth",
+    "description": "Choose a theme, pick one of five face-down cards and turn it over: a short symbolic message, a question to reflect on and one small step. Free.",
+    "h1": "UMAY Oracle",
+    "intro": "Choose what's on your mind, then pick the card you feel drawn to. Each card carries a short message, a question to reflect on and one small step you could take today.",
+    "themeLabel": "What would you like to reflect on?",
+    "themes": {
+      "love": "Love",
+      "career": "Work",
+      "friendship": "Friendship",
+      "growth": "Personal growth"
+    },
+    "pickPrompt": "Take a breath and pick the card you feel drawn to.",
+    "cardBack": "Face-down card {n}",
+    "yourCard": "Your card for {theme}",
+    "reflectH": "A question to reflect on",
+    "actionH": "One small step",
+    "again": "Draw another card",
+    "changeTheme": "Choose another theme",
+    "sharedNote": "This card was shared with you. Would you like to draw your own?",
+    "drawOwn": "Draw your own card",
+    "shareText": "I drew {card} from the UMAY Oracle ({theme}). Draw your own card:",
+    "note": "The Oracle offers symbolic prompts for reflection. It doesn't predict events, and every card can be read in more than one way.",
+    "deckH": "The twelve cards",
+    "deckIntro": "The UMAY deck has twelve original cards, each built around a simple object and an idea. None of them is good or bad: each asks a different question.",
+    "faq": [
+      {
+        "q": "Does the Oracle predict the future?",
+        "a": "No. The cards are symbols meant to start a moment of reflection, not forecasts. The message is the same for everyone who draws that card on that theme, so the meaning comes from how you relate it to your own situation."
+      },
+      {
+        "q": "How is the card chosen?",
+        "a": "Five cards are shuffled at random from the deck of twelve and laid face down. The one you pick is the one you get. Nothing about you is used, and nothing is sent to our server."
+      },
+      {
+        "q": "Can I draw again?",
+        "a": "Yes, as often as you like. Many people prefer to stay with one card for the day and come back to the question in the evening, but that is up to you."
+      },
+      {
+        "q": "Is this tarot?",
+        "a": "No. The UMAY cards are an original set of twelve symbols drawn for this site. They don't follow tarot's cards or meanings."
+      }
+    ]
+  },
+  "profile": {
+    "title": "Big Three Calculator: Your Sun, Moon and Rising Sign Profile",
+    "description": "Enter your birth date, time and city to see your Big Three: Sun, Moon and rising sign, what each one stands for, and a card you can share.",
+    "h1": "My cosmic profile",
+    "intro": "Your Big Three are your Sun, Moon and rising signs. Together they give a fuller picture than the Sun sign alone. Enter your birth details to see yours.",
+    "submit": "Show my Big Three",
+    "resultH": "Your Big Three",
+    "sharedH": "A Big Three: {sun} Sun, {moon} Moon, {rising} rising",
+    "sharedHNoRising": "A Big Three in the making: {sun} Sun, {moon} Moon",
+    "sharedIntro": "Someone shared their Big Three with you. Enter your own birth details above to find yours.",
+    "sunRole": "Sun: your core self",
+    "moonRole": "Moon: your inner world",
+    "risingRole": "Rising: your first impression",
+    "noRising": "Add your birth time to find your rising sign: it changes about every two hours.",
+    "moonEither": "The Moon changed sign on your birth day: {a} or {b}, depending on the time.",
+    "remember": "Remember my signs on this device",
+    "remembered": "Saved on this device. Only the three sign names are stored, never your birth details.",
+    "forget": "Forget my signs",
+    "compareCta": "Compare with a friend",
+    "oracleCta": "Draw an Oracle card",
+    "shareText": "My Big Three on UMAY: {sun} Sun, {moon} Moon, {rising} rising. Find yours:",
+    "shareTextNoRising": "My Sun and Moon on UMAY: {sun} Sun, {moon} Moon. Find your Big Three:",
+    "explain1h": "What the Big Three are",
+    "explain1": "In Western astrology the Sun, the Moon and the rising sign (ascendant) are the three most personal points of the birth chart. The Sun sign depends on your birthday, the Moon sign on the day and roughly the hour, and the rising sign on the exact time and place.",
+    "explain2h": "What each one describes",
+    "explain2": "Tradition links the Sun with your core identity and what drives you, the Moon with your emotions, needs and habits, and the rising sign with your outward manner and the first impression you make. They are a way of thinking about yourself, not a verdict.",
+    "explain3h": "Your data stays with you",
+    "explain3": "Everything is calculated in your browser. Sharing sends only the three sign names, never your birth date, time or place. If you choose to remember your signs, only those three names are kept on your device.",
+    "faq": [
+      {
+        "q": "Why is my rising sign missing?",
+        "a": "The rising sign changes about every two hours, so it needs your birth time. Without it you still get your Sun sign and, on most days, your Moon sign."
+      },
+      {
+        "q": "What if the Moon changed sign on my birthday?",
+        "a": "The Moon spends about two and a half days in each sign. If it changed sign on your birth day, the profile tells you both possibilities; your birth time settles it."
+      },
+      {
+        "q": "Is this the same as the rising sign calculator?",
+        "a": "It uses the same calculation, with historical time zones and summer time. The rising sign calculator shows more technical detail; this page puts the three signs together in a profile you can keep or share."
+      },
+      {
+        "q": "What does “remember my signs” do?",
+        "a": "It keeps the three sign names in your browser's local storage, so other UMAY pages, such as compatibility, can start from your sign. Nothing is sent to us, and “Forget my signs” removes them."
+      }
+    ]
   }
 }

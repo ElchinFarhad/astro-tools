@@ -23,6 +23,9 @@ const clientData = {
   elements: z.elements, modalities: z.modalities,
   signs: Object.fromEntries(SIGNS.map((s) => [s, { name: z.signs[s].name, glyph: GLYPHS[s], el: signFacts(s).element, slug: SIGN_SLUGS[s][locale] }])),
   pairs: Object.fromEntries(PAIRS.map(([a, b]) => [`${a}-${b}`, pathFor(pairRoute(a, b)!, locale)])),
+  invite: { yourSign: c.yourSign, inviteReady: c.inviteReady, inviteShareName: c.inviteShareName, inviteShareAnon: c.inviteShareAnon,
+    invitedH: c.invitedH, invitedHAnon: c.invitedHAnon, invitedText: c.invitedText, chooseYours: c.chooseYours, title: c.inviteH },
+  share: t.share,
 };
 ---
 <section class="band"><div class="wrap band-body">
@@ -30,6 +33,7 @@ const clientData = {
 <p class="lede">{c.intro}</p>
 
 <section class="tool">
+  <div id="cp-invited" class="invited" hidden></div>
   <form id="cp-form" novalidate>
     <div class="row">
       <div class="field">
@@ -45,6 +49,25 @@ const clientData = {
   </form>
   <noscript><p class="small">{t.common.noscript}</p></noscript>
   <div id="cp-result" class="result" aria-live="polite" hidden></div>
+</section>
+
+<section class="tool invite" id="invite">
+  <h2>{c.inviteH}</h2>
+  <p>{c.inviteText}</p>
+  <form id="iv-form" novalidate>
+    <div class="row">
+      <div class="field">
+        <label for="iv-sign">{c.yourSign}</label>
+        <select id="iv-sign">{SIGNS.map((s) => <option value={s}>{z.signs[s].name}</option>)}</select>
+      </div>
+      <div class="field">
+        <label for="iv-name">{c.yourName} <span class="hint">({t.common.optional})</span></label>
+        <input id="iv-name" type="text" maxlength="24" autocomplete="given-name" />
+      </div>
+    </div>
+    <button class="btn" type="submit">{c.inviteCreate}</button>
+  </form>
+  <div id="iv-result" class="result" aria-live="polite" hidden></div>
 </section>
 </div></section>
 

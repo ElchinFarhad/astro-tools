@@ -6,6 +6,7 @@ import Logo from '../components/Logo.astro';
 import ToolCards from '../components/ToolCards.astro';
 import { signDates } from '../lib/sign-data';
 import { SIGNS, signFacts, type Element } from '../lib/zodiac';
+import { CARD_ART } from '../lib/oracle';
 import { dict, pathFor, signRoute, type Locale } from '../i18n';
 
 interface Props { locale: Locale }
@@ -46,6 +47,18 @@ const skyData = { names: Object.fromEntries(SIGNS.map((s) => [s, t.zodiac.signs[
 </section>
 
 <div class="wrap wide home-body">
+  <section class="oracle-band">
+    <div class="oracle-fan" aria-hidden="true">
+      {(['lantern', 'crescent', 'key'] as const).map((c) => (
+        <span class="oracle-fan-card"><svg viewBox="0 0 48 48"><path d={CARD_ART[c]} /></svg></span>
+      ))}
+    </div>
+    <div class="oracle-band-text">
+      <h2>{h.oracleBandH}</h2>
+      <p>{h.oracleBandText}</p>
+      <a class="btn" href={pathFor('oracle', locale)}>{h.oracleBandCta}</a>
+    </div>
+  </section>
   <ToolCards locale={locale} heading={h.exploreHeading} />
 
   <h2 class="h-rule">{h.elementsHeading}</h2>

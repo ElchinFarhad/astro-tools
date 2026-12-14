@@ -1,0 +1,44 @@
+{
+  "sun": {
+    "aries": "Özünde bir başlatıcısın: dolaysız, cesur ve başlanacak bir şey olduğunda en mutlu.",
+    "taurus": "Özünde bir kurucusun: istikrarlı, duyularına bağlı ve değer verdiğin şeylere sadık.",
+    "gemini": "Özünde bir bağ kurucusun: meraklı, hızlı ve fikirlerle, sohbetlerle beslenen.",
+    "cancer": "Özünde bir koruyucusun: şefkatli, sezgili ve yuva bildiğin insanlara bağlı.",
+    "leo": "Özünde bir yaratıcısın: sıcak, cömert ve parlayabildiğinde en iyi hâlinde.",
+    "virgo": "Özünde bir zanaatkârsın: dikkatli, yardımsever ve işleri doğru yapmaya istekli.",
+    "libra": "Özünde bir arabulucusun: adil, zarif ve güzelliğe, ortaklığa yönelen.",
+    "scorpio": "Özünde derinlik arayan birisin: yoğun, sadık ve yüzeyin altında olandan korkmayan.",
+    "sagittarius": "Özünde bir kâşifsin: iyimser, açık sözlü ve hep bir anlam arayan.",
+    "capricorn": "Özünde bir tırmanıcısın: sabırlı, sorumlu ve uzun vadeye odaklı.",
+    "aquarius": "Özünde özgün birisin: bağımsız, yaratıcı ve daha geniş topluluğa duyarlı.",
+    "pisces": "Özünde bir hayalperestsin: merhametli, hayal gücü geniş ve başkalarının hissettiklerine duyarlı."
+  },
+  "moon": {
+    "aries": "Duyguların hızlı gelir ve parlak yanar. Çabuk toparlanırsın ve hissettiğine göre davranmak için alana ihtiyaç duyarsın.",
+    "taurus": "Kendini en güvende konfor ve düzen içinde hissedersin. İyi yemek, sakinlik ve tanıdık yüzler seni yatıştırır.",
+    "gemini": "Duygularını konuşarak işlersin. Çeşitlilik ve güzel bir sohbet moralini yükseltir.",
+    "cancer": "Derinden hisseder ve her şeyi hatırlarsın. Sıcak bir yuva ve yakın bağlar duygusal çapandır.",
+    "leo": "Takdir edildiğini hissetmeye ihtiyaç duyar ve sıcaklığını cömertçe verirsin. Oyun ve yaratıcılık seni yeniler.",
+    "virgo": "Bir şeyleri düzene sokarak sakinleşirsin. İşe yaramak kendini rahat hissetmene yardım eder.",
+    "libra": "Uyum olduğunda en iyi hâlindesin. Çatışma seni huzursuz eder, nezaket dengeler.",
+    "scorpio": "Duyguların derin ve mahremdir. Güven yavaş gelir ve bir kez verildiğinde kalıcıdır.",
+    "sagittarius": "İyi hissetmek için özgürlüğe ve biraz maceraya ihtiyaç duyarsın. İyimserlik başa çıkma yoludur.",
+    "capricorn": "Duygularını kontrol altında tutar, sevgini güvenilirliğinle gösterirsin. Başarı seni dengeler.",
+    "aquarius": "Duygularını toparlamak için alana ve biraz mesafeye ihtiyaç duyarsın. Arkadaşlık senin için aşk kadar önemlidir.",
+    "pisces": "Etrafındaki ruh hâllerini sünger gibi emersin. Sessizlik, müzik ve hayal gücü seni yeniden doldurur."
+  },
+  "rising": {
+    "aries": "İnsanlar seni genellikle enerjik ve dolaysız biri olarak görür. Bir odaya harekete geçmeye hazır girersin.",
+    "taurus": "Sakin ve güvenilir görünürsün; sessiz, ayakları yere basan bir duruşun var.",
+    "gemini": "Canlı ve sosyal görünürsün; sözlerde ve sorularda hızlısın.",
+    "cancer": "Nazik ve yaklaşılabilir görünürsün; koruyucu, şefkatli bir tavrın var.",
+    "leo": "Sıcak ve kendinden emin bir ilk izlenim bırakırsın; insanlar seni fark etme eğilimindedir.",
+    "virgo": "Ölçülü, dikkatli ve ilk başta biraz çekingen görünürsün.",
+    "libra": "Çekici ve diplomatik görünürsün; tarza karşı bir gözün var.",
+    "scorpio": "Yoğun ve kendine hâkim görünürsün; biraz da gizemli.",
+    "sagittarius": "Açık, samimi ve maceraya hazır görünürsün.",
+    "capricorn": "Ciddi, yetkin ve yaşından olgun görünürsün.",
+    "aquarius": "Samimi ama kendine özgü görünürsün; tamamen sana ait bir tarzın var.",
+    "pisces": "Yumuşak ve hayalperest görünürsün; insanlar sana kolayca içini açar."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "lantern": {
+    "name": "Fənər",
+    "idea": "Növbəti addım üçün kifayət qədər işıq.",
+    "love": "Birlikdə növbəti addımı atmaq üçün bütün yolu görmək lazım deyil. Kiçik və səmimi bir jest böyük plandan daha çox şeyi işıqlandıra bilər.",
+    "career": "Planın hamısı hələ aydın olmaya bilər və olmalı da deyil. Qarşınızdakı işi işıqlandırın, qalanı yol getdikcə görünəcək.",
+    "friendship": "Yaxınlarınızdan biri hələ də qayğı göstərdiyinizə dair bir işarə gözləyə bilər. Qısa bir mesaj onun axtardığı işıq ola bilər.",
+    "growth": "Aydınlıq çox vaxt gözləyəndə yox, hərəkət edəndə gəlir. Görə bildiyiniz yeganə addımı seçin və onun sizə növbətisini göstərəcəyinə güvənin.",
+    "prompt": "Artıq aydın gördüyünüz növbəti addım hansıdır?",
+    "action": "Növbəti addımı, lazım olduğu qədər kiçik şəkildə yazın və gün bitmədən atın."
+  },
+  "hourglass": {
+    "name": "Qum saatı",
+    "idea": "Bəzi şeylər öz vaxtında yetişir.",
+    "love": "Sevgidəki hər sualın bu gün cavaba ehtiyacı yoxdur. Hisslərə aydınlaşmaq üçün lazım olan vaxtı verin: nə tələsdirin, nə də geri çəkilin.",
+    "career": "Bəzi nəticələr davamlı və görünməyən zəhmətdən doğur. Sadəcə daha çox vaxta ehtiyacı olan nəyi tələsdirməyə çalışdığınıza diqqət edin.",
+    "friendship": "Dostluqların da fəsilləri var. İndiki məsafə son demək deyil; səbir qapını açıq saxlaya bilər.",
+    "growth": "Dəyişiklik çox vaxt istədiyimizdən yavaş, hiss etdiyimizdən dərin olur. Bir il geriyə baxın və artıq nə qədər yol qət etdiyinizi görün.",
+    "prompt": "Vaxta ehtiyacı olan nəyi tələsdirməyə çalışırsınız?",
+    "action": "Bir həftə ərzində zorlamağı dayandıracağınız bir şey seçin və sadəcə nə baş verdiyini müşahidə edin."
+  },
+  "key": {
+    "name": "Açar",
+    "idea": "Özünüzə verə biləcəyiniz icazə.",
+    "love": "Bəzən qapı yalnız ona görə bağlıdır ki, heç kim dəstəyi sınamayıb. Nə istədiyinizi demək çox vaxt açardır.",
+    "career": "Başqa heç kimin verməyəcəyi icazəni gözləyə bilərsiniz. Sualı verin, fikri təklif edin, yenə də müraciət edin.",
+    "friendship": "Kiçik bir dəvət səssizləşmiş dostluğu yenidən aça bilər. Planı təklif edən siz olun.",
+    "growth": "Açar kənara qoya biləcəyiniz bir inanc ola bilər: «Mən elə adam deyiləm ki…». Bir günlüyə əksini sınayın.",
+    "prompt": "Özünüzə icazə versəydiniz, nə edərdiniz?",
+    "action": "Bu gün təxirə saldığınız bir xahişi dilə gətirin."
+  },
+  "bridge": {
+    "name": "Körpü",
+    "idea": "Yarı yolda görüşmək.",
+    "love": "Yaxınlıq iki nəfər də məsafənin bir hissəsini qət edəndə artır. Mükəmməl mövqe əvəzinə ortadakı nöqtəni axtarın.",
+    "career": "İki fikir və ya iki həmkar arasında çox vaxt işlək orta yol olur. Onu qurmaq haqlı çıxmaqdan daha vacib ola bilər.",
+    "friendship": "Anlaşılmazlığı hər iki tərəfdən keçmək olar. Yola ilk çıxan siz ola bilərsiniz.",
+    "growth": "Həyatınızın nadir hallarda görüşən iki tərəfini birləşdirin: bir sahədə qazandığınız bacarıq başqa sahədəki problemi həll edə bilər.",
+    "prompt": "Kiminləsə harada yarı yolda görüşə bilərsiniz?",
+    "action": "Təklif edə biləcəyiniz kiçik bir güzəşti müəyyən edin və onu təklif edin."
+  },
+  "compass": {
+    "name": "Kompas",
+    "idea": "Sizin üçün nəyin vacib olduğunu bilmək.",
+    "love": "Əmin olmayanda münasibətdə dəyər verdiyiniz şeylərə qayıdın: hörmət, istilik, dürüstlük. Qoy istiqaməti onlar göstərsin.",
+    "career": "Məşğul olmaq və mənalı iş görmək eyni şey deyil. Bu günkü işlərinizin həqiqətən istədiyiniz tərəfə yönəlib-yönəlmədiyini yoxlayın.",
+    "friendship": "Yanında özünüzü ən çox özünüz kimi hiss etdiyiniz insanlara diqqət edin. Onlar əsl şimalınızın harada olduğunu göstərir.",
+    "growth": "Aydın istiqamət kiçik seçimləri asanlaşdırır. Bu dövrdə sizin üçün ən vacib olanı adlandırın.",
+    "prompt": "İndi hansı dəyərlərinizə görə yön tapmaq istəyirsiniz?",
+    "action": "Sizin üçün ən vacib olanı təsvir edən üç söz yazın və onları görəcəyiniz yerdə saxlayın."
+  },
+  "seed": {
+    "name": "Toxum",
+    "idea": "Böyümək üçün yeri olan kiçik başlanğıc.",
+    "love": "Böyük hisslər çox vaxt kiçik diqqətlərdən başlayır. Bu gün birini əkin: bir sual, xoş bir söz, ortaq bir plan.",
+    "career": "Təvazökar başlanğıc da başlanğıcdır. Davamlı təxirə saldığınız fikir bir səhifə və ya bir zənglə başlaya bilər.",
+    "friendship": "Yeni dostluqlar kiçik maraq anları ilə başlayır. Kiməsə cavabını həqiqətən bilmək istədiyiniz bir sual verin.",
+    "growth": "Hər şeyi birdən dəyişmək məcburiyyətində deyilsiniz. Bu gün başlaya biləcəyiniz qədər kiçik bir vərdiş seçin.",
+    "prompt": "Böyüdüyünü görmək istədiyiniz kiçik başlanğıc hansıdır?",
+    "action": "Bu gün böyütmək istədiyiniz bir şeyə on dəqiqə ayırın."
+  },
+  "mirror": {
+    "name": "Güzgü",
+    "idea": "Dürüst və mehriban baxmaq.",
+    "love": "Başqasında sizi narahat edən şey bəzən özünüz haqqında nəyisə göstərir. Heç kimi günahlandırmadan, yumşaq baxın.",
+    "career": "Rəy güzgüdür, hökm deyil. Faydalı olanı götürün, qalanını buraxın.",
+    "friendship": "Yaxşı dostlar bizi özümüzə əks etdirir. Güvəndiyiniz birindən güclü tərəfinizin nə olduğunu soruşun.",
+    "growth": "Özünə dürüst baxış mehribanlıqla daha yaxşı işləyir. Özünüzlə yaxşı dostunuzla danışdığınız kimi danışın.",
+    "prompt": "Vəziyyətinizə eyni anda həm dürüst, həm də mehriban baxsaydınız, nə görərdiniz?",
+    "action": "Bu həftə yaxşı etdiyiniz bir şeyi və fərqli edəcəyiniz bir şeyi yazın."
+  },
+  "feather": {
+    "name": "Lələk",
+    "idea": "Yüngüllük və buraxmaq.",
+    "love": "Hər şey ciddi olmalı deyil. Bir az oyun və yumor iki insanı uzun söhbətdən daha çox yaxınlaşdıra bilər.",
+    "career": "Mükəmməllik işin özündən ağır gələ bilər. Bəzi işlərin sadəcə kifayət qədər yaxşı olması bəsdir.",
+    "friendship": "Kiçik bir inciklik uçub getsin. Bəzi şeyləri daşımaqdansa buraxmaq daha yüngüldür.",
+    "growth": "Vərdiş üzündən nədən yapışdığınıza diqqət edin. Buraxmaq yeni bir şeyə yer aça bilər.",
+    "prompt": "Daşıdığınız və yerə qoya biləcəyiniz nədir?",
+    "action": "Bir narahatlıq seçin, onu kağıza yazın və bu gün onu daşımağın sizin işiniz olub-olmadığına qərar verin."
+  },
+  "mountain": {
+    "name": "Dağ",
+    "idea": "Möhkəmlik və uzunmüddətli zəhmət.",
+    "love": "Davamlı münasibətlər zirvələrdən çox sabitlik üzərində qurulur. Etibarlı şəkildə yanında olmaq da romantikanın bir növüdür.",
+    "career": "Böyük hədəfə hissə-hissə qalxılır. Gücünüzü bölüşdürün və yalnız zirvəyə yox, nə qədər yol getdiyinizə də baxın.",
+    "friendship": "Kiminsə söykənə biləcəyi möhkəm bir dayaq olun. Etibarlılıq səssiz hədiyyədir.",
+    "growth": "Möhkəm zəmin ətrafda hər şey dəyişəndə sakit qalmağa imkan verir. Sizi ayaq üstə saxlayan şeyi tapın.",
+    "prompt": "İşlər qeyri-müəyyən görünəndə möhkəm qalmağınıza nə kömək edir?",
+    "action": "Bu gün adi bir işi yavaş-yavaş və tam görün; özünüzü toplamağın bir yolu kimi."
+  },
+  "thread": {
+    "name": "Sap",
+    "idea": "Şeyləri bir yerdə tutan.",
+    "love": "Gündəlik kiçik saplar (bir mesaj, bir adət, ortaq bir zarafat) münasibəti bir yerdə saxlayır. Artıq sahib olduqlarınızı görün.",
+    "career": "Müxtəlif işlərinizi birləşdirən sapı axtarın. Ortaq məqsəd dağınıq işi bütöv hiss etdirə bilər.",
+    "friendship": "Bəzi dostluqlar nazik bir sapla davam edir. Birini yüngülcə çəkin və o biri ucda hələ kimin olduğunu görün.",
+    "growth": "Keçmiş seçimləriniz bir sap əmələ gətirir. İllər boyu sizdə nəyin dəyişmədən qaldığını görün.",
+    "prompt": "İndi həyatınızın müxtəlif tərəflərini nə birləşdirir?",
+    "action": "Əlaqəni itirdiyiniz bir nəfərə, hətta bir cümlə ilə olsa da, yazın."
+  },
+  "well": {
+    "name": "Quyu",
+    "idea": "Artıq sahib olduğunuzdan qidalanmaq.",
+    "love": "Daha çox verməzdən əvvəl öz quyunuzun qurumadığına əmin olun. Özünüzə qayğı başqalarına qayğının bir hissəsidir.",
+    "career": "Lazım olan təcrübə artıq sizdə ola bilər. Yeni bir şey axtarmazdan əvvəl öyrəndiklərinizə arxalanın.",
+    "friendship": "Sizi dolduran dostlara söykənin. İstirahət və xoş ünsiyyət quyunu doldurur.",
+    "growth": "Daxili qaynaqlar qayğı göstərildikcə artır. Enerjinizi nəyin bərpa etdiyinə diqqət edin və ona yer ayırın.",
+    "prompt": "Quyunuzu nə doldurur, nə boşaldır?",
+    "action": "Bu həftə üçün sizi dincəldən bir məşğuliyyət planlaşdırın və təqviminizə yazın."
+  },
+  "crescent": {
+    "name": "Hilal",
+    "idea": "İstirahət və yenilənmə dövrləri.",
+    "love": "Münasibətlərin də Ay kimi fazaları var. Daha sakit faza itki yox, fasilə ola bilər.",
+    "career": "Zəhmət də dövrlərlə irəliləyir. İstirahət dövrü növbəti irəliləyişi mümkün edən şey ola bilər.",
+    "friendship": "Dostlar qabarma və çəkilmə kimi gah yaxınlaşır, gah uzaqlaşır. Hesab aparmadan kimisə yenidən qarşılayın.",
+    "growth": "İstənilən fazada yenidən başlaya bilərsiniz. Qoy bir şey yumşaqlıqla bitsin ki, başqa bir şey başlaya bilsin.",
+    "prompt": "İndi hansı fazadasınız: başlanğıc, böyümə, dolğunluq, yoxsa buraxma?",
+    "action": "Bitirməyə hazır olduğunuz bir şeyi və başlamağa hazır olduğunuz bir şeyi adlandırın."
+  }
+}

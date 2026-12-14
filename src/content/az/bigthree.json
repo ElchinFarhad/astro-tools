@@ -1,0 +1,44 @@
+{
+  "sun": {
+    "aries": "Mahiyyətcə siz başladan insansınız: birbaşa, cəsur və başlamağa bir iş olanda ən xoşbəxt.",
+    "taurus": "Mahiyyətcə siz quran insansınız: sabit, hisslərə bağlı və dəyər verdiyiniz şeylərə sadiq.",
+    "gemini": "Mahiyyətcə siz əlaqə quran insansınız: maraqlı, cəld və fikirlərlə, söhbətlərlə qidalanan.",
+    "cancer": "Mahiyyətcə siz qoruyan insansınız: qayğıkeş, intuitiv və ev bildiyiniz insanlara bağlı.",
+    "leo": "Mahiyyətcə siz yaradan insansınız: səmimi, səxavətli və parlaya biləndə ən yaxşı halınızda.",
+    "virgo": "Mahiyyətcə siz usta insansınız: diqqətli, köməkcil və işləri düzgün görməyə can atan.",
+    "libra": "Mahiyyətcə siz barışdıran insansınız: ədalətli, zərif və gözəlliyə, tərəfdaşlığa meylli.",
+    "scorpio": "Mahiyyətcə siz dərinlik axtaran insansınız: güclü hissli, sadiq və səthin altındakından qorxmayan.",
+    "sagittarius": "Mahiyyətcə siz kəşf edən insansınız: nikbin, açıq sözlü və həmişə məna axtaran.",
+    "capricorn": "Mahiyyətcə siz zirvəyə qalxan insansınız: səbirli, məsuliyyətli və uzunmüddətli hədəflərə yönəlmiş.",
+    "aquarius": "Mahiyyətcə siz orijinal insansınız: müstəqil, ixtiraçı və daha geniş birliyə diqqətli.",
+    "pisces": "Mahiyyətcə siz xəyalpərəst insansınız: mərhəmətli, təxəyyülü zəngin və başqalarının hisslərinə həssas."
+  },
+  "moon": {
+    "aries": "Hissləriniz tez gəlir və parlaq yanır. Tez özünüzə gəlirsiniz və hiss etdiyinizə uyğun hərəkət etmək üçün yerə ehtiyacınız var.",
+    "taurus": "Özünüzü ən təhlükəsiz rahatlıq və nizam içində hiss edirsiniz. Ləzzətli yemək, sakitlik və tanış simalar sizi sakitləşdirir.",
+    "gemini": "Hisslərinizi danışaraq həzm edirsiniz. Müxtəliflik və xoş söhbət əhvalınızı qaldırır.",
+    "cancer": "Dərindən hiss edir və hər şeyi xatırlayırsınız. İsti ev və yaxın bağlar sizin emosional lövbərinizdir.",
+    "leo": "Qiymətləndirildiyinizi hiss etməyə ehtiyacınız var və istiliyinizi səxavətlə verirsiniz. Oyun və yaradıcılıq sizi bərpa edir.",
+    "virgo": "Şeyləri qaydaya salaraq sakitləşirsiniz. Faydalı olmaq rahat hiss etməyinizə kömək edir.",
+    "libra": "Ahəng olanda özünüzü ən yaxşı hiss edirsiniz. Münaqişə sizi narahat edir, mehribanlıq tarazlaşdırır.",
+    "scorpio": "Hissləriniz dərin və gizlidir. Etibar yavaş gəlir, verildikdə isə uzun sürür.",
+    "sagittarius": "Özünüzü yaxşı hiss etmək üçün azadlığa və bir az macəraya ehtiyacınız var. Nikbinlik sizin çətinliklərlə bacarma yolunuzdur.",
+    "capricorn": "Hisslərinizi nəzarətdə saxlayır, qayğınızı etibarlılıqla göstərirsiniz. Nailiyyət sizi tarazlaşdırır.",
+    "aquarius": "Hisslərinizi qaydaya salmaq üçün yerə və bir az məsafəyə ehtiyacınız var. Dostluq sizin üçün sevgi qədər vacibdir.",
+    "pisces": "Ətrafdakı əhval-ruhiyyəni süngər kimi çəkirsiniz. Sakitlik, musiqi və təxəyyül sizə yenidən güc verir."
+  },
+  "rising": {
+    "aries": "İnsanlar sizi adətən enerjili və birbaşa görür. Otağa hərəkətə hazır daxil olursunuz.",
+    "taurus": "Sakit və etibarlı görünürsünüz; sakit, ayağı yerdə olan bir duruşunuz var.",
+    "gemini": "Canlı və ünsiyyətcil görünürsünüz; sözdə də, sualda da cəldsiniz.",
+    "cancer": "Mülayim və yaxın düşmək asan olan biri kimi görünürsünüz; qoruyucu, qayğıkeş davranışınız var.",
+    "leo": "İsti və özünəinamlı ilk təəssürat yaradırsınız; insanlar sizi adətən fərq edir.",
+    "virgo": "Təmkinli, diqqətli və əvvəlcə bir az qapalı görünürsünüz.",
+    "libra": "Cazibədar və diplomatik görünürsünüz; üsluba həssas gözünüz var.",
+    "scorpio": "Güclü və özünə hakim görünürsünüz; bir az da sirli.",
+    "sagittarius": "Açıq, mehriban və macəraya hazır görünürsünüz.",
+    "capricorn": "Ciddi, bacarıqlı və yaşınızdan təmkinli görünürsünüz.",
+    "aquarius": "Mehriban, amma fərqli görünürsünüz; tamamilə özünüzə məxsus üslubunuz var.",
+    "pisces": "Yumşaq və xəyalpərəst görünürsünüz; insanlar sizə asanlıqla ürəyini açır."
+  }
+}

@@ -269,7 +269,26 @@ for (const p of ['/en/signs/leo/', '/tr/burc-uyumu/koc-aslan/', '/it/calcolo-asc
 }
 await page.goto(base + '/en/rising-sign-calculator/');
 const more = await page.locator('.more-tools .explore a').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
-check('tool page links to the five other tools', more.length === 5 && !more.some((h) => h.includes('rising')));
+check('tool page links to the seven other tools', more.length === 7 && !more.some((h) => h.includes('rising')));
+
+// Wave 1: Oracle, Big Three profile, friend invite
+await page.goto(base + '/en/oracle/');
+await page.click('.or-theme >> nth=1'); await page.click('.or-card >> nth=0');
+await page.waitForSelector('.or-reveal', { timeout: 5000 });
+const orHash = await page.evaluate(() => location.hash);
+check('oracle: picking a theme and a card reveals it, with a shareable link', /^#career-[a-z]+$/.test(orHash)
+  && (await page.locator('#or-share a[href^="https://wa.me/"]').count()) === 1);
+await page.goto('about:blank'); await page.goto(base + '/it/oracolo/' + orHash);
+check('oracle: a shared card opens directly', (await page.locator('.or-reveal').count()) === 1 && (await page.locator('#or-shared').isVisible()));
+await page.goto(base + '/en/big-three/#s=leo&m=cancer&r=virgo');
+check('profile: shared link shows three signs and no birth data', (await page.locator('.b3').count()) === 3
+  && !(await page.evaluate(() => location.href)).match(/\d{4}-\d\d/));
+await page.goto(base + '/en/compatibility/');
+await page.selectOption('#iv-sign', 'leo'); await page.click('#iv-form button[type=submit]');
+const inv = await page.locator('#iv-result a[href^="https://t.me/"]').getAttribute('href');
+check('invite: creates a link with only the sign', decodeURIComponent(inv ?? '').includes('#invite=leo'));
+await page.goto('about:blank'); await page.goto(base + '/tr/burc-uyumu/#invite=leo&n=Ada');
+check('invite: recipient sees the invitation and 12 signs', (await page.locator('#cp-invited').isVisible()) && (await page.locator('.invited-signs a').count()) === 12);
 check('no ad code while AdSense is not configured', (await page.locator('ins.adsbygoogle, .ad, script[src*="googlesyndication"]').count()) === 0);
 
 check('no JS errors', errors.length === 0);

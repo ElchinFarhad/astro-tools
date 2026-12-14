@@ -1,0 +1,122 @@
+{
+  "lantern": {
+    "name": "La Lanterna",
+    "idea": "Luce sufficiente per il prossimo passo.",
+    "love": "Non serve vedere tutta la strada per fare insieme il prossimo passo. Un gesto piccolo e sincero può illuminare più di un grande progetto.",
+    "career": "Il piano completo forse non è ancora chiaro, e non deve esserlo. Illumina il compito che hai davanti e lascia che il resto si mostri strada facendo.",
+    "friendship": "Una persona vicina forse aspetta un segno che ci tieni ancora. Un breve messaggio può essere la luce che cercava.",
+    "growth": "La chiarezza arriva spesso muovendosi, non aspettando. Scegli l'unico passo che riesci a vedere e fidati che ti mostrerà il successivo.",
+    "prompt": "Qual è il prossimo passo che vedi già con chiarezza?",
+    "action": "Scrivi il prossimo passo, piccolo quanto serve, e fallo prima che finisca la giornata."
+  },
+  "hourglass": {
+    "name": "La Clessidra",
+    "idea": "Certe cose maturano con i loro tempi.",
+    "love": "Non ogni domanda in amore ha bisogno di una risposta oggi. Dai ai sentimenti il tempo che serve per diventare chiari, senza spingere né trattenere.",
+    "career": "Alcuni risultati nascono da un lavoro costante e invisibile. Nota dove stai cercando di affrettare qualcosa che ha solo bisogno di più tempo.",
+    "friendship": "Le amicizie hanno le loro stagioni. Una distanza adesso non significa una fine: la pazienza può tenere la porta aperta.",
+    "growth": "Il cambiamento è spesso più lento di quanto vorremmo e più profondo di quanto notiamo. Guarda indietro di un anno e vedi quanta strada hai già fatto.",
+    "prompt": "Dove stai cercando di affrettare qualcosa che ha bisogno di tempo?",
+    "action": "Scegli una cosa che smetterai di forzare per una settimana, e osserva semplicemente cosa succede."
+  },
+  "key": {
+    "name": "La Chiave",
+    "idea": "Un permesso che puoi darti da solo.",
+    "love": "A volte la porta è chiusa solo perché nessuno ha provato la maniglia. Dire ciò che desideri è spesso la chiave.",
+    "career": "Forse aspetti un permesso che nessun altro ti darà. Fai la domanda, proponi l'idea, candidati comunque.",
+    "friendship": "Un piccolo invito può riaprire un'amicizia che si è fatta silenziosa. Sii tu a proporre il programma.",
+    "growth": "La chiave può essere una convinzione da posare: «Non sono il tipo di persona che…». Prova il contrario per un giorno.",
+    "prompt": "Cosa faresti se ti dessi il permesso?",
+    "action": "Fai oggi una richiesta che continui a rimandare."
+  },
+  "bridge": {
+    "name": "Il Ponte",
+    "idea": "Venirsi incontro a metà strada.",
+    "love": "La vicinanza cresce quando entrambi percorrono una parte della distanza. Cerca il punto nel mezzo invece della posizione perfetta.",
+    "career": "Tra due idee o due colleghi c'è spesso una via di mezzo praticabile. Costruirla può contare più che avere ragione.",
+    "friendship": "Un malinteso si può attraversare da entrambi i lati. Potresti essere tu a fare il primo passo.",
+    "growth": "Collega due parti della tua vita che si incontrano di rado: un'abilità nata in un ambito potrebbe risolvere un problema in un altro.",
+    "prompt": "Dove potresti venire incontro a qualcuno a metà strada?",
+    "action": "Individua una piccola concessione che potresti fare, e falla."
+  },
+  "compass": {
+    "name": "La Bussola",
+    "idea": "Sapere cosa conta per te.",
+    "love": "Quando sei incerto, torna a ciò che apprezzi in una relazione: rispetto, calore, sincerità. Lascia che siano loro a indicarti la direzione.",
+    "career": "Essere occupati e fare qualcosa che ha senso non sono la stessa cosa. Controlla se i compiti di oggi puntano verso ciò che vuoi davvero.",
+    "friendship": "Nota le persone con cui ti senti più te stesso. Ti mostrano dov'è il tuo vero nord.",
+    "growth": "Una direzione chiara rende più facili le piccole scelte. Dai un nome a ciò che conta di più per te in questo periodo.",
+    "prompt": "Quali dei tuoi valori vuoi seguire come rotta in questo momento?",
+    "action": "Scrivi tre parole che descrivono ciò che conta di più per te, e tienile dove le vedrai."
+  },
+  "seed": {
+    "name": "Il Seme",
+    "idea": "Un piccolo inizio con spazio per crescere.",
+    "love": "I grandi sentimenti nascono spesso da piccole attenzioni. Piantane una oggi: una domanda, una parola gentile, un progetto condiviso.",
+    "career": "Un inizio modesto è pur sempre un inizio. L'idea che continui a rimandare potrebbe cominciare con una sola pagina o una sola telefonata.",
+    "friendship": "Le nuove amicizie cominciano con piccoli momenti di interesse. Fai a qualcuno una domanda di cui vorresti davvero sapere la risposta.",
+    "growth": "Non devi cambiare tutto in una volta. Scegli un'abitudine abbastanza piccola da iniziarla oggi.",
+    "prompt": "Quale piccolo inizio vorresti veder crescere?",
+    "action": "Dedica oggi dieci minuti a qualcosa che vorresti far crescere."
+  },
+  "mirror": {
+    "name": "Lo Specchio",
+    "idea": "Guardare con sincerità, e con gentilezza.",
+    "love": "Ciò che ti infastidisce in un'altra persona a volte ti mostra qualcosa di te. Guarda con delicatezza, senza colpe da nessuna delle due parti.",
+    "career": "Un riscontro è uno specchio, non un verdetto. Prendi ciò che è utile e lascia il resto.",
+    "friendship": "I buoni amici ci restituiscono la nostra immagine. Chiedi a una persona di fiducia quale vede come il tuo punto di forza.",
+    "growth": "Guardarsi con sincerità funziona meglio con la gentilezza. Parla a te stesso come faresti con un buon amico.",
+    "prompt": "Cosa vedresti se guardassi la tua situazione con sincerità e gentilezza insieme?",
+    "action": "Scrivi una cosa che hai fatto bene questa settimana e una che faresti in modo diverso."
+  },
+  "feather": {
+    "name": "La Piuma",
+    "idea": "Leggerezza e lasciar andare.",
+    "love": "Non tutto deve essere serio. Un po' di gioco e di umorismo possono avvicinare due persone più di un lungo discorso.",
+    "career": "La perfezione può pesare più del lavoro stesso. Alcuni compiti devono solo essere fatti abbastanza bene.",
+    "friendship": "Lascia volare via un piccolo rancore. Certe cose è più leggero lasciarle cadere che portarle.",
+    "growth": "Nota ciò a cui ti aggrappi per abitudine. Lasciar andare può fare spazio a qualcosa di nuovo.",
+    "prompt": "Cosa stai portando che potresti posare?",
+    "action": "Scegli una preoccupazione, scrivila su un foglio e decidi se oggi tocca a te portarla."
+  },
+  "mountain": {
+    "name": "La Montagna",
+    "idea": "Stabilità e impegno costante.",
+    "love": "Le relazioni durature si costruiscono sulla costanza più che sui picchi. Esserci in modo affidabile è una forma di romanticismo.",
+    "career": "Un grande obiettivo si scala un tratto alla volta. Dosa le forze e guarda quanta strada hai fatto, non solo la vetta.",
+    "friendship": "Sii la presenza stabile su cui qualcuno può contare. L'affidabilità è un dono silenzioso.",
+    "growth": "Un terreno solido ti permette di restare calmo quando intorno tutto si muove. Trova ciò che ti tiene con i piedi per terra.",
+    "prompt": "Cosa ti aiuta a restare saldo quando le cose sembrano incerte?",
+    "action": "Oggi fai un'attività abituale con calma e fino in fondo, come modo per ritrovare il tuo centro."
+  },
+  "thread": {
+    "name": "Il Filo",
+    "idea": "Ciò che tiene insieme le cose.",
+    "love": "Piccoli fili quotidiani (un messaggio, un rituale, una battuta condivisa) tengono unita una relazione. Nota quelli che avete già.",
+    "career": "Cerca il filo che collega i tuoi diversi compiti. Uno scopo comune può rendere completo un lavoro sparso.",
+    "friendship": "Certe amicizie resistono appese a un filo sottile. Tiralo con delicatezza e guarda chi c'è ancora dall'altra parte.",
+    "growth": "Le tue scelte passate formano un filo. Guarda cosa è rimasto costante in te negli anni.",
+    "prompt": "Cosa collega le diverse parti della tua vita in questo momento?",
+    "action": "Contatta una persona che hai perso di vista, anche con una sola riga."
+  },
+  "well": {
+    "name": "Il Pozzo",
+    "idea": "Attingere a ciò che hai già.",
+    "love": "Prima di dare di più, assicurati che il tuo pozzo non sia asciutto. Prendersi cura di sé fa parte del prendersi cura degli altri.",
+    "career": "Forse hai già l'esperienza che ti serve. Attingi a ciò che hai imparato prima di cercare qualcosa di nuovo.",
+    "friendship": "Appoggiati agli amici che ti ricaricano. Il riposo e la buona compagnia riempiono il pozzo.",
+    "growth": "Le risorse interiori crescono quando vengono curate. Nota cosa ti restituisce energia e fagli spazio.",
+    "prompt": "Cosa riempie il tuo pozzo, e cosa lo svuota?",
+    "action": "Programma un'attività rigenerante per questa settimana e annotala in agenda."
+  },
+  "crescent": {
+    "name": "La Falce di Luna",
+    "idea": "Cicli di riposo e di rinnovamento.",
+    "love": "Le relazioni hanno fasi, come la Luna. Una fase più quieta può essere una pausa, non una perdita.",
+    "career": "Anche l'impegno procede a cicli. Un periodo di riposo può essere ciò che rende possibile lo slancio successivo.",
+    "friendship": "Gli amici si avvicinano e si allontanano come le maree. Accogli chi ritorna senza tenere il conto.",
+    "growth": "Puoi ricominciare in qualsiasi fase. Lascia che qualcosa finisca con dolcezza, perché qualcos'altro possa cominciare.",
+    "prompt": "In quale fase ti trovi adesso: inizio, crescita, pienezza o congedo?",
+    "action": "Dai un nome a una cosa che sei pronto a concludere e a una che sei pronto a cominciare."
+  }
+}

@@ -6,7 +6,9 @@ import { compare } from '../lib/compat';
 import { signDates } from '../lib/sign-data';
 import { SIGNS, signFacts, type Sign } from '../lib/zodiac';
 import { pt, wedge } from '../lib/wheel';
-import { dict, fmt, pathFor, signRoute, type Locale } from '../i18n';
+import { dict, fmt, pairRoute, pathFor, signRoute, type Locale } from '../i18n';
+import { withBase } from '../config/site';
+import { ogName } from '../lib/og';
 import en from '../content/en/pairs.json';
 import it from '../content/it/pairs.json';
 import tr from '../content/tr/pairs.json';
@@ -36,6 +38,12 @@ const segments = SIGNS.map((s, i) => ({ s, d: wedge(30, 48, i * 30, i * 30 + 30)
 const [ax, ay] = pt(26, fa.index * 30 + 15);
 const [bx, by] = pt(26, fb.index * 30 + 15);
 const same = a === b;
+const pairData = {
+  a, b, names: { [a]: z.signs[a].name, [b]: z.signs[b].name },
+  s: { withFriend: p.withFriend, withFriendAnon: p.withFriendAnon, shareText: fmt(p.shareText, { a: z.signs[a].name, b: z.signs[b].name }), title: fmt(c.resultHeading, { a: z.signs[a].name, b: z.signs[b].name }) },
+  share: t.share,
+  image: withBase(`/og/${ogName(pairRoute(a, b)!, locale)}.jpg`),
+};
 ---
 <section class="band pair-hero">
   <div class="wrap wide sign-hero-grid">
@@ -53,6 +61,7 @@ const same = a === b;
         <div><dt>{c.modalitiesLabel}</dt><dd>{both(cmp.modalities, z.modalities)}</dd></div>
         <div><dt>{p.rulersLabel}</dt><dd>{same ? rulers(a) : fmt(c.pairValue, { a: rulers(a), b: rulers(b) })}</dd></div>
       </dl>
+      <p id="pair-friend" class="pair-friend" hidden></p>
     </div>
     <svg class="mini-wheel pair-wheel" viewBox="-50 -50 100 100" aria-hidden="true">
       {segments.map((w) => <path d={w.d} class={w.s === a || w.s === b ? `on el-${signFacts(w.s).element}` : undefined} />)}
@@ -72,6 +81,12 @@ const same = a === b;
   <p>{content.love}</p>
   <h2>{p.togetherH}</h2>
   <p>{content.together}</p>
+
+  <section class="pair-share">
+    <h2>{p.shareH}</h2>
+    <div class="share" id="pair-share"></div>
+    <p><a class="cta-check" href={pathFor('compatibility', locale) + '#invite'}>{p.inviteCta}</a></p>
+  </section>
 
   <AdSlot name="inArticle" locale={locale} />
   <h2>{p.astroH}</h2>
@@ -93,3 +108,9 @@ const same = a === b;
   ))}
   <p><a class="cta-check" href={pathFor('compatibility', locale)}>{p.toolCta}</a></p>
 </div>
+
+<script type="application/json" id="pair-data" set:html={JSON.stringify(pairData).replace(/</g, '\\u003c')} />
+<script>
+  import { initPair } from '../client/pair';
+  initPair();
+</script>

@@ -1,0 +1,75 @@
+---
+import Faq from '../components/Faq.astro';
+import { CARDS, CARD_ART, THEMES, THEME_ICONS } from '../lib/oracle';
+import { withBase } from '../config/site';
+import { dict, fmt, type Locale } from '../i18n';
+import en from '../content/en/oracle.json';
+import it from '../content/it/oracle.json';
+import tr from '../content/tr/oracle.json';
+import az from '../content/az/oracle.json';
+import ru from '../content/ru/oracle.json';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = dict(locale);
+const o = t.oracle;
+const deck = ({ en, it, tr, az, ru } as Record<Locale, typeof en>)[locale];
+
+const clientData = {
+  base: withBase('/'),
+  s: { yourCard: o.yourCard, reflectH: o.reflectH, actionH: o.actionH, again: o.again, changeTheme: o.changeTheme,
+    sharedNote: o.sharedNote, drawOwn: o.drawOwn, shareText: o.shareText, shareH: t.share.heading, title: o.h1 },
+  share: t.share,
+  themes: o.themes,
+  art: CARD_ART,
+  deck,
+};
+const back = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="13"/><circle cx="24" cy="24" r="7.5"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6M10 10l4 4M34 34l4 4M10 38l4-4M34 14l4-4"/></svg>';
+---
+<section class="band"><div class="wrap band-body">
+<h1>{o.h1}</h1>
+<p class="lede">{o.intro}</p>
+
+<section class="tool oracle" id="or">
+  <div id="or-shared" class="note" hidden></div>
+  <div id="or-step-theme">
+    <p class="or-label" id="or-theme-label">{o.themeLabel}</p>
+    <div class="or-themes" role="group" aria-labelledby="or-theme-label">
+      {THEMES.map((th) => (
+        <button type="button" class="or-theme" data-theme={th} aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d={THEME_ICONS[th]} /></svg>{o.themes[th]}</button>
+      ))}
+    </div>
+  </div>
+  <div id="or-table" hidden>
+    <p class="or-label" id="or-pick-label">{o.pickPrompt}</p>
+    <div class="or-cards" role="group" aria-labelledby="or-pick-label">
+      {[1, 2, 3, 4, 5].map((n) => (
+        <button type="button" class="or-card" aria-label={fmt(o.cardBack, { n: String(n) })} style={`--i:${n - 1}`}>
+          <span class="or-inner"><span class="or-back" set:html={back} /><span class="or-front"></span></span>
+        </button>
+      ))}
+    </div>
+  </div>
+  <noscript><p class="small">{t.common.noscript}</p></noscript>
+  <div id="or-result" class="result or-result" aria-live="polite" hidden></div>
+  <p class="small or-disclaimer">{o.note}</p>
+</section>
+</div></section>
+
+<div class="wrap">
+<h2>{o.deckH}</h2>
+<p>{o.deckIntro}</p>
+<ul class="or-deck">
+  {CARDS.map((c) => (
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d={CARD_ART[c]} /></svg><strong>{deck[c].name}</strong><span>{deck[c].idea}</span></li>
+  ))}
+</ul>
+<Faq heading={t.common.faq} items={o.faq} />
+</div>
+
+<script type="application/json" id="or-data" set:html={JSON.stringify(clientData).replace(/</g, '\\u003c')} />
+<script>
+  import { initOracle } from '../client/oracle';
+  initOracle();
+</script>

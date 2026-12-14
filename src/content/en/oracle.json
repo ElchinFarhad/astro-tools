@@ -1,0 +1,122 @@
+{
+  "lantern": {
+    "name": "The Lantern",
+    "idea": "Enough light for the next step.",
+    "love": "You don't need to see the whole road to take the next step together. A small, honest gesture can light more than a grand plan.",
+    "career": "The full plan may not be clear yet, and it doesn't have to be. Light up the next task in front of you and let the rest come into view as you go.",
+    "friendship": "Someone close may be waiting for a sign that you still care. A short message can be the light they were looking for.",
+    "growth": "Clarity often comes from moving, not from waiting. Choose the one step you can see and trust it to show you the following one.",
+    "prompt": "What is the one next step you can already see clearly?",
+    "action": "Write down the next step, as small as it needs to be, and do it before the day ends."
+  },
+  "hourglass": {
+    "name": "The Hourglass",
+    "idea": "Some things ripen in their own time.",
+    "love": "Not every question in love needs an answer today. Give feelings the time they need to become clear, without pushing or holding back.",
+    "career": "Some results come from steady, unseen work. Notice where you are trying to rush something that simply needs more time.",
+    "friendship": "Friendships have seasons. Distance now doesn't mean an ending; patience can keep the door open.",
+    "growth": "Change is often slower than we want and deeper than we notice. Look back a year and see how far you have already come.",
+    "prompt": "Where are you trying to hurry something that needs time?",
+    "action": "Pick one thing you will stop forcing for a week, and simply observe what happens."
+  },
+  "key": {
+    "name": "The Key",
+    "idea": "Permission you can give yourself.",
+    "love": "Sometimes the door is closed only because nobody tried the handle. Saying what you would like is often the key.",
+    "career": "You may be waiting for permission that nobody else is going to give. Ask the question, offer the idea, apply anyway.",
+    "friendship": "A small invitation can open a friendship that has gone quiet. Be the one who suggests the plan.",
+    "growth": "The key may be a belief you can set down: \"I'm not the kind of person who…\". Try the opposite for a day.",
+    "prompt": "What would you do if you gave yourself permission?",
+    "action": "Make one request today that you have been putting off."
+  },
+  "bridge": {
+    "name": "The Bridge",
+    "idea": "Meeting halfway.",
+    "love": "Closeness grows when both people walk part of the distance. Look for the spot in the middle rather than the perfect position.",
+    "career": "Between two ideas or two colleagues there is often a workable middle. Building it may matter more than winning the point.",
+    "friendship": "A misunderstanding can be crossed from either side. You could be the one who starts walking.",
+    "growth": "Connect two parts of your life that rarely meet: a skill from one place could solve a problem in another.",
+    "prompt": "Where could you meet someone halfway?",
+    "action": "Name one small concession you could offer, and offer it."
+  },
+  "compass": {
+    "name": "The Compass",
+    "idea": "Know what matters to you.",
+    "love": "When you're unsure, return to what you value in a relationship: respect, warmth, honesty. Let those be your direction.",
+    "career": "Busy and meaningful are not the same thing. Check whether today's tasks point towards what you actually want.",
+    "friendship": "Notice the people with whom you feel most like yourself. They show you where your true north is.",
+    "growth": "A clear direction makes small choices easier. Name what matters most to you this season.",
+    "prompt": "Which of your values do you want to steer by right now?",
+    "action": "Write three words that describe what matters most to you, and keep them where you will see them."
+  },
+  "seed": {
+    "name": "The Seed",
+    "idea": "A small beginning with room to grow.",
+    "love": "Big feelings often start as small attentions. Plant one today: a question, a kind word, a shared plan.",
+    "career": "A modest start is still a start. The idea you keep postponing could begin as a single page or a single call.",
+    "friendship": "New friendships begin with tiny moments of interest. Ask someone a question you would really like to know the answer to.",
+    "growth": "You don't have to change everything at once. Choose one habit small enough to begin today.",
+    "prompt": "What small beginning would you like to see grow?",
+    "action": "Spend ten minutes today on something you would like to grow."
+  },
+  "mirror": {
+    "name": "The Mirror",
+    "idea": "Look honestly, and kindly.",
+    "love": "What bothers you in another person can sometimes show you something about yourself. Look gently, without blame on either side.",
+    "career": "Feedback is a mirror, not a verdict. Take what is useful and leave the rest.",
+    "friendship": "Good friends reflect us back to ourselves. Ask someone you trust what they see as your strength.",
+    "growth": "Honest self-reflection works best with kindness. Speak to yourself as you would to a good friend.",
+    "prompt": "What would you see if you looked at your situation with honesty and kindness at once?",
+    "action": "Write one thing you did well this week and one thing you would do differently."
+  },
+  "feather": {
+    "name": "The Feather",
+    "idea": "Lightness and letting go.",
+    "love": "Not everything has to be serious. A little play and humour can bring two people closer than a long talk.",
+    "career": "Perfection can weigh more than the work itself. Some tasks only need to be good enough.",
+    "friendship": "Let a small grievance float away. Some things are lighter to drop than to carry.",
+    "growth": "Notice what you are holding on to out of habit. Letting go can make room for something new.",
+    "prompt": "What are you carrying that you could set down?",
+    "action": "Choose one worry, write it on a piece of paper, and decide whether it is yours to carry today."
+  },
+  "mountain": {
+    "name": "The Mountain",
+    "idea": "Steadiness and long effort.",
+    "love": "Lasting relationships are built on steadiness more than on peaks. Showing up reliably is its own kind of romance.",
+    "career": "A big goal is climbed one stretch at a time. Pace yourself and look at how far you've come, not only at the summit.",
+    "friendship": "Be the steady presence someone can lean on. Reliability is a quiet gift.",
+    "growth": "Firm ground lets you stand calmly when things around you shift. Find what keeps you grounded.",
+    "prompt": "What helps you stay steady when things feel uncertain?",
+    "action": "Do one routine task slowly and fully today, as a way of grounding yourself."
+  },
+  "thread": {
+    "name": "The Thread",
+    "idea": "What ties things together.",
+    "love": "Small daily threads (a message, a ritual, a shared joke) hold a relationship together. Notice the ones you already have.",
+    "career": "Look for the thread that links your different tasks. A common purpose can make scattered work feel whole.",
+    "friendship": "Some friendships last on a thin thread. Give one a gentle tug and see who is still on the other end.",
+    "growth": "Your past choices form a thread. See what has stayed constant in you through the years.",
+    "prompt": "What connects the different parts of your life right now?",
+    "action": "Reach out to one person you've lost touch with, even with a single line."
+  },
+  "well": {
+    "name": "The Well",
+    "idea": "Draw on what you already have.",
+    "love": "Before giving more, make sure your own well isn't dry. Caring for yourself is part of caring for others.",
+    "career": "You may already have the experience you need. Draw on what you have learned before looking for something new.",
+    "friendship": "Lean on the friends who replenish you. Rest and good company fill the well.",
+    "growth": "Inner resources grow when they are tended. Notice what restores your energy and make room for it.",
+    "prompt": "What fills your well, and what drains it?",
+    "action": "Plan one restoring activity for this week and put it in your calendar."
+  },
+  "crescent": {
+    "name": "The Crescent",
+    "idea": "Cycles of rest and renewal.",
+    "love": "Relationships have phases, like the Moon. A quieter phase can be a pause, not a loss.",
+    "career": "Effort works in cycles too. A period of rest can be what makes the next push possible.",
+    "friendship": "Friends drift closer and further like the tides. Welcome someone back without keeping score.",
+    "growth": "You can begin again at any phase. Let something end gently, so something else can start.",
+    "prompt": "Which phase are you in right now: beginning, growing, full or letting go?",
+    "action": "Name one thing you are ready to finish, and one you are ready to begin."
+  }
+}
