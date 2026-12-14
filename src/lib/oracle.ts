@@ -3,7 +3,8 @@
  * src/content/<lang>/oracle.json (fixed, hand-written passages: symbolic prompts
  * for reflection, never predictions). Art: line drawings on a 48×48 grid.
  */
-export const THEMES = ['love', 'career', 'friendship', 'growth'] as const;
+/** 'general' is the default reading when no topic is chosen. */
+export const THEMES = ['general', 'love', 'career', 'friendship', 'growth'] as const;
 export type Theme = (typeof THEMES)[number];
 
 export const CARDS = ['lantern', 'hourglass', 'key', 'bridge', 'compass', 'seed', 'mirror', 'feather', 'mountain', 'thread', 'well', 'crescent'] as const;
@@ -26,6 +27,7 @@ export const CARD_ART: Record<Card, string> = {
 
 /** Theme icons for the theme buttons, 24×24 stroke. */
 export const THEME_ICONS: Record<Theme, string> = {
+  general: 'M12 3l2.1 6.4L20.5 12l-6.4 2.1L12 21l-2.1-6.9L3.5 12l6.4-2.6z',
   love: 'M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z',
   career: 'M4 8.5h16v11H4zM9 8.5V6a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 6v2.5M4 13.5h16',
   friendship: 'M8.5 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM15.5 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 19.5c.5-3.5 2.7-5.5 5.5-5.5s5 2 5.5 5.5M11.5 15c.9-.7 2.4-1 4-1 2.8 0 5 2 5.5 5.5',

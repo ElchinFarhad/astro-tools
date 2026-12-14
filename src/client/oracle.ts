@@ -4,7 +4,7 @@ import { renderShare, type ShareStrings } from './share';
 import { oracleImage } from './card-image';
 import { Sparks } from './sparks';
 
-interface CardText { name: string; idea: string; prompt: string; action: string; love: string; career: string; friendship: string; growth: string }
+type CardText = { name: string; idea: string; prompt: string; action: string } & Record<Theme, string>;
 interface Data {
   base: string;
   s: Record<string, string> & { whispers: string[] };
@@ -51,8 +51,10 @@ export function initOracle() {
   const calm = reduced();
   stage.classList.toggle('calm', calm);
   const sparks = new Sparks(stage.querySelector('canvas')!, calm);
-  let theme: Theme | null = null;
-  let dealt: Card[] = [];
+  let theme: Theme = 'general';
+  let dealt: Card[] = deal();
+  let revealed: Card | null = null;
+  let busy = false;
   let run = 0; // bumps on every restart, so an old sequence stops where it is
 
   const art = (c: Card) => `<svg viewBox="0 0 48 48" aria-hidden="true"><path d="${data.art[c]}"/></svg>`;
@@ -112,66 +114,97 @@ export function initOracle() {
     }));
   }
 
-  function resetStage() {
-    run++;
-    out.hidden = true;
-    stage.classList.remove('is-shuffling', 'is-chosen', 'is-revealed', 'is-spread');
-    stage.classList.add('is-focus');
-    pile.hidden = false;
-    pile.getAnimations().forEach((a) => a.cancel());
-    pileCards.forEach((el) => el.getAnimations().forEach((a) => a.cancel()));
+  /** The five cards gather back into the deck (the reverse of spread). */
+  async function gather() {
+    if (!cardsWrap.hidden) {
+      const to = centre(pile.hidden ? cardsWrap : pile);
+      if (calm) await Promise.all(cardBtns.map((b) => b.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 400, fill: 'forwards' }).finished));
+      else await Promise.all(cardBtns.map((b, i) => {
+        const c = centre(b);
+        return b.animate([{ transform: 'none', opacity: 1 }, { transform: `translate(${to.x - c.x}px, ${to.y - c.y}px) rotate(${(i - 2) * 6}deg) scale(.9)`, opacity: 0 }],
+          { duration: 520, delay: (4 - i) * 60, easing: EASE, fill: 'forwards' }).finished;
+      }));
+    }
     cardsWrap.hidden = true;
+    clearCards();
+    pile.getAnimations().forEach((a) => a.cancel());
+    pile.hidden = false;
+  }
+
+  function clearCards() {
     cardBtns.forEach((b) => {
       b.getAnimations().forEach((a) => a.cancel());
       b.classList.remove('is-flipped', 'is-dim', 'is-chosen', 'is-alone');
       b.hidden = false;
-      b.disabled = false;
       b.querySelector('.or-front')!.innerHTML = '';
     });
+  }
+
+  /** Cards are selectable unless a shuffle or a reveal is under way. */
+  function setBusy(on: boolean) {
+    busy = on;
+    cardBtns.forEach((b) => { b.disabled = on; });
+    shuffleBtn.disabled = on;
+  }
+
+  function setTheme(th: Theme) {
+    theme = th;
+    themeBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.theme === th)));
+  }
+
+  /** A fresh spread: new random cards, nothing chosen, the general reading, no result. */
+  function newReading() {
+    run++;
+    setTheme('general');
+    revealed = null;
+    dealt = deal();
+    out.hidden = true;
+    shared.hidden = true;
+    themeStep.hidden = false;
+    stage.hidden = false;
+    history.replaceState(null, '', location.pathname + location.search);
+    stage.classList.remove('is-shuffling', 'is-chosen', 'is-revealed');
+    stage.classList.add('is-spread');
+    pile.hidden = true;
+    cardsWrap.hidden = false;
+    clearCards();
+    setBusy(false);
     shuffleBtn.hidden = false;
-    shuffleBtn.disabled = false;
     whisper(s.focus);
   }
 
-  function openStage(th: Theme) {
-    theme = th;
-    themeBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.theme === th)));
-    stage.hidden = false;
-    resetStage();
-    stage.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'center' });
-  }
-
-  async function startShuffle() {
+  /** Gather, riffle and lay out a new random spread; every card is selectable again afterwards. */
+  async function shuffle() {
+    if (busy) return;
     const my = ++run;
-    dealt = deal();
-    shuffleBtn.disabled = true;
-    shuffleBtn.hidden = true;
-    stage.classList.remove('is-focus');
+    setBusy(true);
+    stage.classList.remove('is-spread');
     stage.classList.add('is-shuffling');
     const [w1, w2, w3] = s.whispers;
     whisper(w1);
+    await gather(); if (my !== run) return;
     const p = local(pile);
-    sparks?.vortex(p.x, p.y, 2600);
-    const shuffle = shuffleDeck(my);
-    await wait(1000); if (my !== run) return;
+    sparks.vortex(p.x, p.y, 2600);
+    const riffle = shuffleDeck(my);
+    await wait(900); if (my !== run) return;
     whisper(w2);
-    await shuffle; if (my !== run) return;
+    await riffle; if (my !== run) return;
+    dealt = deal();
     whisper(w3);
-    await wait(500); if (my !== run) return;
+    await wait(400); if (my !== run) return;
     stage.classList.remove('is-shuffling');
     stage.classList.add('is-spread');
     await spread(); if (my !== run) return;
+    setBusy(false);
     whisper(s.pickPrompt);
-    cardBtns[2].focus({ preventScroll: true });
   }
 
   async function choose(i: number) {
-    if (!theme || stage.classList.contains('is-chosen')) return;
+    if (busy || revealed) return;
     const my = run;
-    const th = theme;
     const c = dealt[i];
     const b = cardBtns[i];
-    cardBtns.forEach((x) => { x.disabled = true; });
+    setBusy(true);
     stage.classList.remove('is-spread');
     stage.classList.add('is-chosen');
     whisper(s.reading);
@@ -199,11 +232,13 @@ export function initOracle() {
     b.classList.add('is-flipped');
     await wait(380); if (my !== run) return;
     const p = local(b);
-    sparks?.burst(p.x, p.y, 120);
+    sparks.burst(p.x, p.y, 120);
     stage.classList.add('is-revealed');
     whisper(data.deck[c].idea);
+    revealed = c;
+    shuffleBtn.hidden = true;
     await wait(900); if (my !== run) return;
-    showResult(th, c);
+    showResult(theme, c);
     out.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
   }
 
@@ -212,7 +247,7 @@ export function initOracle() {
     const url = `${location.origin}${location.pathname}#${th}-${c}`;
     history.replaceState(null, '', `#${th}-${c}`);
     out.innerHTML = `
-      <h2>${esc(s.yourCard.replace('{theme}', data.themes[th].toLocaleLowerCase(document.documentElement.lang)))}</h2>
+      <h2>${esc(th === 'general' ? s.yourCardGeneral : s.yourCard.replace('{theme}', data.themes[th].toLocaleLowerCase(document.documentElement.lang)))}</h2>
       <div class="or-reveal${fromLink ? '' : ' no-face'}">
         ${fromLink ? `<div class="or-face">${art(c)}<span>${esc(d.name)}</span></div>` : ''}
         <div class="or-text">
@@ -224,9 +259,7 @@ export function initOracle() {
         </div>
       </div>
       <div class="or-actions">
-        ${fromLink ? `<button type="button" class="btn" data-act="own">${esc(s.drawOwn)}</button>`
-          : `<button type="button" class="btn" data-act="again">${esc(s.again)}</button>
-             <button type="button" class="btn btn-outline" data-act="theme">${esc(s.changeTheme)}</button>`}
+        <button type="button" class="btn" data-act="new">${esc(fromLink ? s.drawOwn : s.again)}</button>
       </div>
       <h3 class="share-h">${esc(s.shareH)}</h3>
       <div class="share" id="or-share"></div>`;
@@ -237,24 +270,19 @@ export function initOracle() {
       text: s.shareText.replace('{card}', d.name).replace('{theme}', data.themes[th]),
       image: () => oracleImage({ base: data.base, kicker: data.themes[th], name: d.name, art: data.art[c], message: d[th], cta: s.title, url: location.host }),
     });
-    out.querySelector('[data-act="again"]')?.addEventListener('click', () => {
-      history.replaceState(null, '', location.pathname);
-      openStage(th);
-    });
-    out.querySelector('[data-act="theme"]')?.addEventListener('click', () => {
-      run++; out.hidden = true; stage.hidden = true; history.replaceState(null, '', location.pathname);
-      themeBtns.forEach((b) => b.setAttribute('aria-pressed', 'false'));
-      themeStep.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'center' });
-      themeBtns.find((b) => b.dataset.theme === th)?.focus({ preventScroll: true });
-    });
-    out.querySelector('[data-act="own"]')?.addEventListener('click', () => {
-      shared.hidden = true; out.hidden = true; themeStep.hidden = false;
-      history.replaceState(null, '', location.pathname); themeBtns[0].focus();
+    out.querySelector('[data-act="new"]')?.addEventListener('click', () => {
+      newReading();
+      stage.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'center' });
+      shuffleBtn.focus({ preventScroll: true });
     });
   }
 
-  themeBtns.forEach((b) => b.addEventListener('click', () => openStage(b.dataset.theme as Theme)));
-  shuffleBtn.addEventListener('click', () => void startShuffle());
+  // The topic is optional and can change at any moment; after a reveal it re-reads the same card.
+  themeBtns.forEach((b) => b.addEventListener('click', () => {
+    setTheme(b.dataset.theme as Theme);
+    if (revealed && !out.hidden) showResult(theme, revealed);
+  }));
+  shuffleBtn.addEventListener('click', () => void shuffle());
   cardBtns.forEach((b, i) => b.addEventListener('click', () => void choose(i)));
 
   // A trail of light follows the pointer over the stage.
@@ -275,6 +303,8 @@ export function initOracle() {
     shared.textContent = s.sharedNote;
     shared.hidden = false;
     themeStep.hidden = true;
+    stage.hidden = true;
+    setTheme(th);
     showResult(th, c, true);
-  }
+  } else newReading();
 }

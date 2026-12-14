@@ -18,9 +18,10 @@ interface Data {
   countries: Record<string, string>;
   compatUrl: string;
   oracleUrl: string;
+  risingUrl: string;
 }
 /** What the profile shows: one Sun sign, one or two possible Moon signs, maybe a rising sign. */
-interface Big3 { sun: Sign; moon: Sign[]; rising?: Sign }
+interface Big3 { sun: Sign; moon: Sign[]; rising?: Sign; noPlace?: boolean }
 
 let tablePromise: Promise<IngressTable> | null = null;
 const loadTable = () => (tablePromise ??= import('../data/sun-ingress.json').then((m) => decodeIngress(m.default)));
@@ -64,7 +65,7 @@ export function initProfile() {
   }
 
   function render(b: Big3, mode: 'own' | 'shared' | 'saved') {
-    const moonText = b.moon.length === 2 ? fill(s.moonEither, { a: name(b.moon[0]), b: name(b.moon[1]) }) : data.texts.moon[b.moon[0]];
+    const moonText = b.moon.length === 2 ? fill(b.noPlace ? s.moonEitherNoPlace : s.moonEither, { a: name(b.moon[0]), b: name(b.moon[1]) }) : data.texts.moon[b.moon[0]];
     const head = mode === 'shared'
       ? fill(b.rising && b.moon.length === 1 ? s.sharedH : s.sharedHNoRising, { sun: name(b.sun), moon: b.moon.map(name).join(` ${s.or} `), rising: b.rising ? name(b.rising) : '' })
       : s.resultH;
@@ -73,7 +74,8 @@ export function initProfile() {
         ${card(s.sunRole, [b.sun], data.texts.sun[b.sun])}
         ${card(s.moonRole, b.moon, moonText)}
         ${card(s.risingRole, b.rising ? [b.rising] : [], b.rising ? data.texts.rising[b.rising] : s.noRising)}
-      </div>`;
+      </div>
+      <p class="hint b3-summary">${esc(s.summaryNote)}</p>`;
     if (mode !== 'shared') {
       const saved = loadSigns();
       const isSaved = saved?.sun === b.sun && saved.moon === (b.moon.length === 1 ? b.moon[0] : undefined) && saved.rising === b.rising;
@@ -83,6 +85,7 @@ export function initProfile() {
       html += `<div class="or-actions">
         <a class="btn" href="${data.compatUrl}#from=${b.sun}">${esc(s.compareCta)}</a>
         <a class="btn btn-outline" href="${data.oracleUrl}">${esc(s.oracleCta)}</a></div>
+        <p><a href="${data.risingUrl}">${esc(s.detailsCta)}</a></p>
         <h3 class="share-h">${esc(s.shareH)}</h3><div class="share" id="pf-share"></div>`;
     }
     out.innerHTML = html;
@@ -115,19 +118,25 @@ export function initProfile() {
     const time = parseTime(timeEl.value);
     if (!time && !noTimeEl.checked) { showError(errEl, s.needTime); timeEl.focus(); return; }
     const place = picker.chosen();
-    if (!place) { showError(errEl, s.needPlace); $('pf-place').focus(); return; }
+    // The rising sign needs the place; without a birth time the place only narrows the day down.
+    if (!place && time) { showError(errEl, s.needPlace); $('pf-place').focus(); return; }
     showError(errEl, null);
     try {
       const table = await loadTable();
       let b: Big3;
-      if (time) {
+      if (time && place) {
         const r = calcRising(table, date, time, place);
         b = { sun: r.sun.sign, moon: [r.moon.sign], rising: r.rising.sign };
       } else {
-        const r = calcNoTime(table, date, place);
-        // The Sun changed sign that day: only the birth time can settle it.
-        if (r.sunChange) { showError(errEl, s.needTime); timeEl.focus(); return; }
-        b = { sun: r.sun.sign, moon: r.moonChange ? [r.moonChange.from, r.moonChange.to] : [r.moon.sign] };
+        // No place: cover the whole calendar day in every time zone, from UTC+14 to UTC-12.
+        const runs = place ? [calcNoTime(table, date, place)]
+          : ['Etc/GMT-14', 'Etc/GMT+12'].map((tz) => calcNoTime(table, date, { lat: 0, lon: 0, tz }));
+        const suns = new Set(runs.map((r) => r.sun.sign));
+        // The Sun changed sign that day: only the birth time and place can settle it.
+        if (suns.size > 1 || runs.some((r) => r.sunChange)) { showError(errEl, s.sunCusp); timeEl.focus(); return; }
+        const moons = [...new Set(runs.flatMap((r) => r.moonChange ? [r.moonChange.from, r.moonChange.to] : [r.moon.sign]))];
+        if (moons.length > 2) { showError(errEl, s.needPlace); $('pf-place').focus(); return; }
+        b = { sun: runs[0].sun.sign, moon: moons, noPlace: !place };
       }
       sharedEl.hidden = true;
       history.replaceState(null, '', location.pathname);

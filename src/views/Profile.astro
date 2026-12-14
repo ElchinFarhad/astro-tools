@@ -27,6 +27,7 @@ const clientData = {
   texts,
   compatUrl: pathFor('compatibility', locale),
   oracleUrl: pathFor('oracle', locale),
+  risingUrl: pathFor('rising', locale),
   countries: Object.fromEntries(countryCodes.map((cc) => [cc, new Intl.DisplayNames([locale], { type: 'region' }).of(cc) ?? cc])),
   signs: Object.fromEntries(SIGNS.map((sign) => [sign, {
     name: t.zodiac.signs[sign].name, glyph: GLYPHS[sign], el: signFacts(sign).element, url: pathFor(signRoute(sign), locale),
@@ -58,7 +59,7 @@ const clientData = {
           aria-autocomplete="list" aria-expanded="false" aria-controls="pf-list" aria-describedby="pf-place-hint" />
         <ul id="pf-list" role="listbox" aria-label={r.place} hidden></ul>
       </div>
-      <span id="pf-place-hint" class="hint">{r.placeHint}</span>
+      <span id="pf-place-hint" class="hint">{p.placeOptional} {r.placeHint}</span>
       <p id="pf-status" class="hint" role="status"></p>
     </div>
     <button class="btn" type="submit">{p.submit}</button>

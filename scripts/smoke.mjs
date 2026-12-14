@@ -273,7 +273,7 @@ check('tool page links to the seven other tools', more.length === 7 && !more.som
 
 // Wave 1: Oracle, Big Three profile, friend invite
 await page.goto(base + '/en/oracle/');
-await page.click('.or-theme >> nth=1'); await page.click('#or-shuffle');
+await page.click('.or-theme >> nth=2'); await page.click('#or-shuffle');
 await page.waitForSelector('.or-cards:not([hidden])', { timeout: 8000 }); await page.waitForTimeout(1200);
 await page.click('.or-card >> nth=0');
 await page.waitForSelector('.or-reveal', { timeout: 8000 });

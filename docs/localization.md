@@ -144,4 +144,8 @@ Edit a passage in place in each language; keep the same keys and the 12/8/7/4/3 
 
 **Big Three** (`/big-three/` and localized slugs): Sun, Moon and rising computed with the rising-sign code (`src/lib/rising.ts`). One fixed sentence or two per sign and role in `bigthree.json`: Sun = core self, Moon = inner world, rising = first impression. Describe tendencies in plain, warm words; avoid flattering statements so general they fit everyone, and never verdicts.
 
+Without a birth time the birthplace is optional: the client then checks the whole calendar day from UTC+14 to UTC−12 (`Etc/GMT-14`, `Etc/GMT+12`), shows two possible Moon signs if the Moon changed sign anywhere in that span, and asks for time and place if the Sun did. The result always states that it is a summary of three points, not a full natal chart (the site has no full chart).
+
+**Oracle topics.** `general` is the default topic and comes first; choosing a topic is optional, before or after the card is turned. Shuffling only moves the cards and never reveals one; the tapped card is the one that opens.
+
 **Sharing and privacy.** Share links carry only what is shown: sign ids (`#s=leo&m=cancer&r=virgo`), a card and theme (`#love-key`), or an invitation (`#invite=leo&n=Ada`, the first name optional). Birth date, time and place never leave the browser. "Remember my signs" stores only the three sign names in `localStorage` (`umay_signs`); the privacy and cookie pages say so in every language. Sign names in sentences are written as labels ("Sun: Leo", "Солнце — Лев") so no language needs case endings.

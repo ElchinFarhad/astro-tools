@@ -17,7 +17,7 @@ const deck = ({ en, it, tr, az, ru } as Record<Locale, typeof en>)[locale];
 
 const clientData = {
   base: withBase('/'),
-  s: { focus: o.focus, shuffle: o.shuffle, whispers: o.whispers, pickPrompt: o.pickPrompt, reading: o.reading, yourCard: o.yourCard, reflectH: o.reflectH, actionH: o.actionH, again: o.again, changeTheme: o.changeTheme,
+  s: { focus: o.focus, shuffle: o.shuffle, whispers: o.whispers, pickPrompt: o.pickPrompt, reading: o.reading, yourCard: o.yourCard, yourCardGeneral: o.yourCardGeneral, reflectH: o.reflectH, actionH: o.actionH, again: o.again,
     sharedNote: o.sharedNote, drawOwn: o.drawOwn, shareText: o.shareText, shareH: t.share.heading, title: o.h1 },
   share: t.share,
   themes: o.themes,
@@ -44,20 +44,20 @@ const sigil = `<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy
     <p class="or-label" id="or-theme-label">{o.themeLabel}</p>
     <div class="or-themes" role="group" aria-labelledby="or-theme-label">
       {THEMES.map((th) => (
-        <button type="button" class="or-theme" data-theme={th} aria-pressed="false">
+        <button type="button" class="or-theme" data-theme={th} aria-pressed={th === 'general' ? 'true' : 'false'}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d={THEME_ICONS[th]} /></svg>{o.themes[th]}</button>
       ))}
     </div>
   </div>
-  <div id="or-stage" class="or-stage" hidden>
+  <div id="or-stage" class="or-stage is-spread">
     <canvas class="or-sparks" aria-hidden="true"></canvas>
     <div class="or-sigil" aria-hidden="true" set:html={sigil} />
-    <p class="or-whisper" id="or-whisper" aria-live="polite"></p>
+    <p class="or-whisper" id="or-whisper" aria-live="polite">{o.focus}</p>
     <div class="or-center">
-      <div class="or-pile" aria-hidden="true">
+      <div class="or-pile" aria-hidden="true" hidden>
         {Array.from({ length: 12 }, (_, k) => <span class="or-pc or-cardback" style={`--k:${k}`} set:html={back} />)}
       </div>
-      <div class="or-cards" role="group" aria-labelledby="or-whisper" hidden>
+      <div class="or-cards" role="group" aria-labelledby="or-whisper">
         {[1, 2, 3, 4, 5].map((n) => (
           <button type="button" class="or-card" aria-label={fmt(o.cardBack, { n: String(n) })} style={`--i:${n - 1}`}>
             <span class="or-fan"><span class="or-float"><span class="or-inner"><span class="or-back or-cardback" set:html={back} /><span class="or-front"></span></span></span></span>
@@ -67,7 +67,7 @@ const sigil = `<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy
     </div>
     <button type="button" class="btn or-shuffle" id="or-shuffle">{o.shuffle}</button>
   </div>
-  <noscript><p class="small">{t.common.noscript}</p></noscript>
+  <noscript><p class="note">{o.noscript}</p></noscript>
   <div id="or-result" class="result or-result" aria-live="polite" hidden></div>
   <p class="small or-disclaimer">{o.note}</p>
 </section>

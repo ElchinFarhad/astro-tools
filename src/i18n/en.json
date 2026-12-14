@@ -232,12 +232,12 @@
     "risingCard": "Your ascendant and Moon sign from your birth date, time and place.",
     "chineseCard": "Your animal, element and yin/yang, based on the real Chinese New Year date.",
     "elementsHeading": "The four elements",
-    "todayCard": "Your daily horoscope, plus where the Moon and planets really are today.",
+    "todayCard": "Your daily horoscope, plus today's positions of the Moon and planets.",
     "compatCard": "How any two signs relate: aspect, elements and qualities.",
     "oracleCard": "Pick a card for love, work, friendship or growth, and take away a question to reflect on.",
     "profileCard": "Your Sun, Moon and rising sign in one profile you can keep or share.",
     "oracleBandH": "UMAY Oracle",
-    "oracleBandText": "Choose what's on your mind, pick one of five face-down cards and turn it over. Each card offers a short message, a question to reflect on and one small step.",
+    "oracleBandText": "Shuffle the deck, choose a topic if you like, then turn over one of five face-down cards. Each card offers a short message, a question to reflect on and one small step.",
     "oracleBandCta": "Draw a card"
   },
   "signFinder": {
@@ -302,10 +302,10 @@
     "place": "Place of birth",
     "placeHint": "Type at least two letters. The list has every town of 15,000 inhabitants or more; if yours is missing, choose the nearest larger one.",
     "placeLoading": "Searching…",
-    "placeNone": "No place found. Try another spelling, or the nearest larger town.",
+    "placeNone": "No place found. Try another spelling or the nearest larger town, or enter the coordinates under Advanced settings.",
     "placeError": "The list of places could not be loaded. Check your connection, or enter coordinates below.",
     "placeSource": "Place data: GeoNames (CC BY 4.0).",
-    "coords": "Advanced: enter coordinates instead",
+    "coords": "Advanced settings: coordinates and time zone",
     "lat": "Latitude",
     "latHint": "Degrees, north positive (Istanbul: 41.01)",
     "lon": "Longitude",
@@ -459,7 +459,7 @@
   },
   "signPage": {
     "title": "{sign} Zodiac Sign ({dates}): Traits, Element and Myth",
-    "description": "{sign} ({dates}): a {element} sign ruled by {ruler}. Traits, strengths and challenges, its myth, and where the Sun really is on those dates.",
+    "description": "{sign} ({dates}): a {element} sign ruled by {ruler}. Traits, strengths and challenges, its myth, and where the Sun is in the sky on those dates.",
     "dates": "Dates",
     "element": "Element",
     "modality": "Quality",
@@ -490,7 +490,7 @@
     "title": "Daily Horoscope and Today's Sky: Moon, Planets and Retrogrades",
     "description": "Your daily horoscope for love, work, money and mood, read from the real sky, plus today's Moon phase, planet positions and retrogrades.",
     "h1": "Daily horoscope and today's sky",
-    "intro": "Pick your sign for today's horoscope, read from the real positions of the Moon and planets. Below it, the sky itself: calculated facts, no interpretation.",
+    "intro": "Choose your sign to read today's horoscope. Further down, Today's sky lists the actual positions of the Moon and planets.",
     "dateLabel": "Day",
     "prev": "Previous day",
     "next": "Next day",
@@ -562,14 +562,6 @@
       "quincunx": "traditionally awkward, asking for adjustment",
       "opposition": "traditionally a pull between two sides, asking for balance"
     },
-    "explain1h": "Sky and horoscope: what's the difference",
-    "explain1": "This page has two parts. Today's sky shows where the Sun, Moon and planets are on the day you choose, without interpretation. Your daily horoscope is a traditional astrological reading of that sky for your sign, with notes on love, work, money and wellbeing.",
-    "explain2h": "What retrograde means",
-    "explain2": "Seen from Earth, every planet except the Sun and Moon sometimes seems to stop and move backwards against the stars for a while. It's an illusion caused by Earth overtaking a slower planet, or a faster inner planet overtaking Earth. Mercury does this three or four times a year for about three weeks. Astrology traditionally reads a retrograde planet's themes as delayed or turned inward.",
-    "explain3h": "Why the Moon changes so fast",
-    "explain3": "The Moon goes round the zodiac in about 27⅓ days, so it changes sign every two to two and a half days. That's why astrology uses it for day-to-day mood, while the slow outer planets describe longer periods.",
-    "explain4h": "About the data",
-    "explain4": "Positions are worked out for every day from 2020 to 2040 in the tropical zodiac, the one used in Western astrology. Times are shown in your own time zone; for the slow outer planets only the date of a sign change is given.",
     "faq": [
       {
         "q": "Is this a daily horoscope?",
@@ -584,6 +576,14 @@
         "a": "Check the planets table: the Motion column says Retrograde when it is, along with the date it turns direct again. Mercury is retrograde for about three weeks, three or four times a year."
       },
       {
+        "q": "What does retrograde mean?",
+        "a": "Seen from Earth, every planet except the Sun and Moon sometimes seems to stop and move backwards against the stars for a while. It's an illusion caused by Earth overtaking a slower planet, or a faster inner planet overtaking Earth. Mercury does this three or four times a year for about three weeks. Astrology traditionally reads a retrograde planet's themes as delayed or turned inward."
+      },
+      {
+        "q": "Why does the Moon change sign so quickly?",
+        "a": "The Moon goes round the zodiac in about 27⅓ days, so it changes sign every two to two and a half days. That's why astrology uses it for day-to-day mood, while the slow outer planets describe longer periods."
+      },
+      {
         "q": "Which time zone are the times in?",
         "a": "Your device's time zone. The day you pick runs from midnight to midnight in that time zone."
       },
@@ -595,8 +595,8 @@
     "dayHeading": "{weekday} {date}",
     "moodLead": "The Moon is in {moonSign} today.",
     "emphasis": "Most of the action in your sky today is {areaIn}, where you'll find {list}.",
-    "planetsForYouH": "What each planet is doing for you",
-    "planetsForYouIntro": "Every planet has its own job. Here's where each one is at work in your life right now. Fast planets move on within days or weeks; slow ones stay for years.",
+    "planetsForYouH": "What the planets mean for your sign",
+    "planetsForYouIntro": "Each planet is linked to its own themes. Here is the area of life each one highlights for your sign right now. Fast planets move on within days or weeks; slow ones stay for years.",
     "moonTones": {
       "aries": "The mood is bold and full of energy. It's a great day to start something new, make quick decisions and get moving.",
       "taurus": "The mood is calm and cosy. Slow down, enjoy good food and comfort, and take care of practical things.",
@@ -675,7 +675,8 @@
     "skyH": "Today's sky",
     "skyNote": "Calculated positions only: astronomical facts, without interpretation.",
     "calcAt": "Calculated for {when} ({tz}).",
-    "horoscopeH": "Your daily horoscope"
+    "horoscopeH": "Your daily horoscope",
+    "noscript": "Enable JavaScript to see today's horoscope and sky."
   },
   "compat": {
     "title": "Zodiac Compatibility: How Any Two Signs Relate",
@@ -810,15 +811,16 @@
     "title": "UMAY Oracle: Pick a Card for Love, Work, Friendship or Growth",
     "description": "Choose a theme, pick one of five face-down cards and turn it over: a short symbolic message, a question to reflect on and one small step. Free.",
     "h1": "UMAY Oracle",
-    "intro": "Choose what's on your mind, then pick the card you feel drawn to. Each card carries a short message, a question to reflect on and one small step you could take today.",
-    "themeLabel": "What would you like to reflect on?",
+    "intro": "Shuffle the cards, choose a topic if you like, then pick the card you feel drawn to. Each card carries a short message, a question to reflect on and one small step you could take today.",
+    "themeLabel": "Choose a topic if you like (optional)",
     "themes": {
+      "general": "General reading",
       "love": "Love",
       "career": "Work",
       "friendship": "Friendship",
       "growth": "Personal growth"
     },
-    "focus": "Hold your question in mind. Breathe slowly, and shuffle the deck when you feel ready.",
+    "focus": "Hold your question in mind. Shuffle the cards, or choose one when you feel ready.",
     "shuffle": "Shuffle the cards",
     "whispers": [
       "The cards are shuffling…",
@@ -829,14 +831,15 @@
     "reading": "UMAY is reading your card…",
     "cardBack": "Face-down card {n}",
     "yourCard": "Your card for {theme}",
+    "yourCardGeneral": "Your card",
     "reflectH": "A question to reflect on",
     "actionH": "One small step",
-    "again": "Draw another card",
-    "changeTheme": "Choose another theme",
+    "again": "New reading",
     "sharedNote": "This card was shared with you. Would you like to draw your own?",
     "drawOwn": "Draw your own card",
     "shareText": "I drew {card} from the UMAY Oracle ({theme}). Draw your own card:",
     "note": "The Oracle offers symbolic prompts for reflection. It doesn't predict events, and every card can be read in more than one way.",
+    "noscript": "Enable JavaScript to draw your UMAY card.",
     "deckH": "The twelve cards",
     "deckIntro": "The UMAY deck has twelve original cards, each built around a simple object and an idea. None of them is good or bad: each asks a different question.",
     "faq": [
@@ -864,6 +867,8 @@
     "h1": "My cosmic profile",
     "intro": "Your Big Three are your Sun, Moon and rising signs. Together they give a fuller picture than the Sun sign alone. Enter your birth details to see yours.",
     "submit": "Show my Big Three",
+    "placeOptional": "Without a birth time, the place is optional.",
+    "sunCusp": "The Sun changed sign around your birthday. Add your birth time and place to see which sign it was.",
     "resultH": "Your Big Three",
     "sharedH": "A Big Three: {sun} Sun, {moon} Moon, {rising} rising",
     "sharedHNoRising": "A Big Three in the making: {sun} Sun, {moon} Moon",
@@ -873,6 +878,7 @@
     "risingRole": "Rising: your first impression",
     "noRising": "Add your birth time to find your rising sign: it changes about every two hours.",
     "moonEither": "The Moon changed sign on your birth day: {a} or {b}, depending on the time.",
+    "moonEitherNoPlace": "Your Moon was in {a} or {b}: your birth time and place settle it.",
     "remember": "Remember my signs on this device",
     "remembered": "Saved on this device. Only the three sign names are stored, never your birth details.",
     "forget": "Forget my signs",
@@ -880,6 +886,8 @@
     "oracleCta": "Draw an Oracle card",
     "shareText": "My Big Three on UMAY: {sun} Sun, {moon} Moon, {rising} rising. Find yours:",
     "shareTextNoRising": "My Sun and Moon on UMAY: {sun} Sun, {moon} Moon. Find your Big Three:",
+    "summaryNote": "This is a summary of three key points of your birth chart, not a full natal chart. A full chart also includes the other planets, the houses and the angles between them.",
+    "detailsCta": "See degrees and timing in the rising sign calculator",
     "explain1h": "What the Big Three are",
     "explain1": "In Western astrology the Sun, the Moon and the rising sign (ascendant) are the three most personal points of the birth chart. The Sun sign depends on your birthday, the Moon sign on the day and roughly the hour, and the rising sign on the exact time and place.",
     "explain2h": "What each one describes",
@@ -894,6 +902,10 @@
       {
         "q": "What if the Moon changed sign on my birthday?",
         "a": "The Moon spends about two and a half days in each sign. If it changed sign on your birth day, the profile tells you both possibilities; your birth time settles it."
+      },
+      {
+        "q": "Is this my full birth chart?",
+        "a": "No. The Big Three are a short summary: your Sun, Moon and rising signs. A full natal chart also places Mercury, Venus, Mars and the outer planets in signs and houses and looks at the angles between them. For degrees and the time window of your rising sign, use the rising sign calculator."
       },
       {
         "q": "Is this the same as the rising sign calculator?",

@@ -2,6 +2,7 @@
   "lantern": {
     "name": "The Lantern",
     "idea": "Enough light for the next step.",
+    "general": "You don't need the whole map today. Notice what is already lit, and let the next step be enough.",
     "love": "You don't need to see the whole road to take the next step together. A small, honest gesture can light more than a grand plan.",
     "career": "The full plan may not be clear yet, and it doesn't have to be. Light up the next task in front of you and let the rest come into view as you go.",
     "friendship": "Someone close may be waiting for a sign that you still care. A short message can be the light they were looking for.",
@@ -12,6 +13,7 @@
   "hourglass": {
     "name": "The Hourglass",
     "idea": "Some things ripen in their own time.",
+    "general": "Not everything is late; some things are still ripening. Give time to what is taking shape.",
     "love": "Not every question in love needs an answer today. Give feelings the time they need to become clear, without pushing or holding back.",
     "career": "Some results come from steady, unseen work. Notice where you are trying to rush something that simply needs more time.",
     "friendship": "Friendships have seasons. Distance now doesn't mean an ending; patience can keep the door open.",
@@ -22,6 +24,7 @@
   "key": {
     "name": "The Key",
     "idea": "Permission you can give yourself.",
+    "general": "Something may open more easily than you think. Ask, offer or begin: the permission is often yours to give.",
     "love": "Sometimes the door is closed only because nobody tried the handle. Saying what you would like is often the key.",
     "career": "You may be waiting for permission that nobody else is going to give. Ask the question, offer the idea, apply anyway.",
     "friendship": "A small invitation can open a friendship that has gone quiet. Be the one who suggests the plan.",
@@ -32,6 +35,7 @@
   "bridge": {
     "name": "The Bridge",
     "idea": "Meeting halfway.",
+    "general": "Look for the middle ground today: between two people, two plans or two parts of yourself.",
     "love": "Closeness grows when both people walk part of the distance. Look for the spot in the middle rather than the perfect position.",
     "career": "Between two ideas or two colleagues there is often a workable middle. Building it may matter more than winning the point.",
     "friendship": "A misunderstanding can be crossed from either side. You could be the one who starts walking.",
@@ -42,6 +46,7 @@
   "compass": {
     "name": "The Compass",
     "idea": "Know what matters to you.",
+    "general": "When choices pile up, come back to what matters most to you. It makes the next decision simpler.",
     "love": "When you're unsure, return to what you value in a relationship: respect, warmth, honesty. Let those be your direction.",
     "career": "Busy and meaningful are not the same thing. Check whether today's tasks point towards what you actually want.",
     "friendship": "Notice the people with whom you feel most like yourself. They show you where your true north is.",
@@ -52,6 +57,7 @@
   "seed": {
     "name": "The Seed",
     "idea": "A small beginning with room to grow.",
+    "general": "A small beginning counts. Something modest that you start now has room to grow.",
     "love": "Big feelings often start as small attentions. Plant one today: a question, a kind word, a shared plan.",
     "career": "A modest start is still a start. The idea you keep postponing could begin as a single page or a single call.",
     "friendship": "New friendships begin with tiny moments of interest. Ask someone a question you would really like to know the answer to.",
@@ -62,6 +68,7 @@
   "mirror": {
     "name": "The Mirror",
     "idea": "Look honestly, and kindly.",
+    "general": "Look at where you are with honesty and kindness at once. You need both to see clearly.",
     "love": "What bothers you in another person can sometimes show you something about yourself. Look gently, without blame on either side.",
     "career": "Feedback is a mirror, not a verdict. Take what is useful and leave the rest.",
     "friendship": "Good friends reflect us back to ourselves. Ask someone you trust what they see as your strength.",
@@ -72,6 +79,7 @@
   "feather": {
     "name": "The Feather",
     "idea": "Lightness and letting go.",
+    "general": "Travel a little lighter. Not every worry, task or grudge needs to come along today.",
     "love": "Not everything has to be serious. A little play and humour can bring two people closer than a long talk.",
     "career": "Perfection can weigh more than the work itself. Some tasks only need to be good enough.",
     "friendship": "Let a small grievance float away. Some things are lighter to drop than to carry.",
@@ -82,6 +90,7 @@
   "mountain": {
     "name": "The Mountain",
     "idea": "Steadiness and long effort.",
+    "general": "Steady effort is quietly adding up. Stay grounded and keep a pace you can sustain.",
     "love": "Lasting relationships are built on steadiness more than on peaks. Showing up reliably is its own kind of romance.",
     "career": "A big goal is climbed one stretch at a time. Pace yourself and look at how far you've come, not only at the summit.",
     "friendship": "Be the steady presence someone can lean on. Reliability is a quiet gift.",
@@ -92,6 +101,7 @@
   "thread": {
     "name": "The Thread",
     "idea": "What ties things together.",
+    "general": "Notice what connects the different parts of your life right now: people, habits, a purpose.",
     "love": "Small daily threads (a message, a ritual, a shared joke) hold a relationship together. Notice the ones you already have.",
     "career": "Look for the thread that links your different tasks. A common purpose can make scattered work feel whole.",
     "friendship": "Some friendships last on a thin thread. Give one a gentle tug and see who is still on the other end.",
@@ -102,6 +112,7 @@
   "well": {
     "name": "The Well",
     "idea": "Draw on what you already have.",
+    "general": "You have more to draw on than you may feel. Rest and good company refill what has run low.",
     "love": "Before giving more, make sure your own well isn't dry. Caring for yourself is part of caring for others.",
     "career": "You may already have the experience you need. Draw on what you have learned before looking for something new.",
     "friendship": "Lean on the friends who replenish you. Rest and good company fill the well.",
@@ -112,6 +123,7 @@
   "crescent": {
     "name": "The Crescent",
     "idea": "Cycles of rest and renewal.",
+    "general": "Every cycle has a quieter phase. Let something end gently, so that something new can begin.",
     "love": "Relationships have phases, like the Moon. A quieter phase can be a pause, not a loss.",
     "career": "Effort works in cycles too. A period of rest can be what makes the next push possible.",
     "friendship": "Friends drift closer and further like the tides. Welcome someone back without keeping score.",

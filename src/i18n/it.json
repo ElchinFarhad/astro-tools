@@ -232,12 +232,12 @@
     "risingCard": "Ascendente e segno lunare da data, ora e luogo di nascita.",
     "chineseCard": "Il tuo animale, elemento e yin/yang, in base alla data reale del Capodanno cinese.",
     "elementsHeading": "I quattro elementi",
-    "todayCard": "Il tuo oroscopo del giorno e dove si trovano davvero oggi la Luna e i pianeti.",
+    "todayCard": "Il tuo oroscopo del giorno e le posizioni della Luna e dei pianeti oggi.",
     "compatCard": "Come si combinano due segni: aspetto, elementi e qualità.",
     "oracleCard": "Scegli una carta per amore, lavoro, amicizia o crescita, e porta con te una domanda su cui riflettere.",
     "profileCard": "Sole, Luna e ascendente in un unico profilo da conservare o condividere.",
     "oracleBandH": "L'Oracolo di UMAY",
-    "oracleBandText": "Scegli ciò che hai in mente, prendi una delle cinque carte coperte e girala. Ogni carta offre un breve messaggio, una domanda su cui riflettere e un piccolo passo.",
+    "oracleBandText": "Mescola il mazzo, scegli un tema se vuoi, poi gira una delle cinque carte coperte. Ogni carta offre un breve messaggio, una domanda su cui riflettere e un piccolo passo.",
     "oracleBandCta": "Pesca una carta"
   },
   "signFinder": {
@@ -302,10 +302,10 @@
     "place": "Luogo di nascita",
     "placeHint": "Scrivi almeno due lettere. L'elenco comprende tutti i centri con almeno 15.000 abitanti: se il tuo manca, scegli il centro più grande più vicino.",
     "placeLoading": "Ricerca in corso…",
-    "placeNone": "Nessun luogo trovato. Prova un'altra grafia o il centro più grande più vicino.",
+    "placeNone": "Nessun luogo trovato. Prova un'altra grafia o il centro più grande più vicino, oppure inserisci le coordinate nelle impostazioni avanzate.",
     "placeError": "Impossibile caricare l'elenco dei luoghi. Controlla la connessione oppure inserisci le coordinate qui sotto.",
     "placeSource": "Dati dei luoghi: GeoNames (CC BY 4.0).",
-    "coords": "Avanzate: inserisci le coordinate",
+    "coords": "Impostazioni avanzate: coordinate e fuso orario",
     "lat": "Latitudine",
     "latHint": "In gradi, positiva a nord (Roma: 41.90)",
     "lon": "Longitudine",
@@ -459,7 +459,7 @@
   },
   "signPage": {
     "title": "{sign} ({dates}): carattere, elemento e mito del segno",
-    "description": "{sign} ({dates}), segno di {element} governato da {ruler}: carattere, punti di forza e deboli, mito e dove si trova davvero il Sole.",
+    "description": "{sign} ({dates}), segno di {element} governato da {ruler}: carattere, punti di forza e deboli, mito e la posizione reale del Sole in quelle date.",
     "dates": "Date",
     "element": "Elemento",
     "modality": "Qualità",
@@ -490,7 +490,7 @@
     "title": "Oroscopo del giorno e cielo di oggi: Luna, pianeti e retrogradi",
     "description": "Il tuo oroscopo del giorno per amore, lavoro, soldi e umore, letto nel cielo reale. Più fase lunare, pianeti e retrogradi di oggi.",
     "h1": "Oroscopo del giorno e cielo di oggi",
-    "intro": "Scegli il tuo segno per l'oroscopo di oggi, letto nelle posizioni reali della Luna e dei pianeti. Più sotto trovi il cielo vero e proprio: solo dati calcolati, senza interpretazioni.",
+    "intro": "Scegli il tuo segno per leggere l'oroscopo di oggi. Più in basso, nel cielo di oggi, trovi le posizioni astronomiche della giornata: la Luna e i pianeti.",
     "dateLabel": "Giorno",
     "prev": "Giorno precedente",
     "next": "Giorno successivo",
@@ -562,14 +562,6 @@
       "quincunx": "per tradizione scomodo, richiede aggiustamenti",
       "opposition": "per tradizione una tensione tra due poli, che chiede equilibrio"
     },
-    "explain1h": "Cielo e oroscopo: che differenza c'è",
-    "explain1": "Questa pagina ha due parti. Il cielo di oggi mostra dove si trovano il Sole, la Luna e i pianeti nel giorno che scegli, senza interpretazioni. L'oroscopo del giorno è una lettura astrologica tradizionale di quel cielo per il tuo segno, con spunti su amore, lavoro, denaro e benessere.",
-    "explain2h": "Che cosa significa retrogrado",
-    "explain2": "Visto dalla Terra, ogni pianeta tranne il Sole e la Luna a volte sembra fermarsi e tornare indietro rispetto alle stelle per un certo periodo. È un'illusione: succede quando la Terra sorpassa un pianeta più lento, o quando un pianeta interno più veloce sorpassa la Terra. Mercurio lo fa tre o quattro volte l'anno per circa tre settimane. L'astrologia interpreta tradizionalmente i temi di un pianeta retrogrado come rallentati o rivolti verso l'interno.",
-    "explain3h": "Perché la Luna cambia così in fretta",
-    "explain3": "La Luna percorre lo zodiaco in circa 27 giorni e un terzo, quindi cambia segno ogni due giorni o due giorni e mezzo. Per questo l'astrologia la usa per l'umore di tutti i giorni, mentre i lenti pianeti esterni descrivono periodi più lunghi.",
-    "explain4h": "I dati",
-    "explain4": "Le posizioni sono calcolate per ogni giorno dal 2020 al 2040 nello zodiaco tropicale, quello dell'astrologia occidentale. Gli orari sono nel tuo fuso orario; per i pianeti esterni, più lenti, indichiamo solo la data del cambio di segno.",
     "faq": [
       {
         "q": "È un oroscopo del giorno?",
@@ -584,6 +576,14 @@
         "a": "Guarda la tabella dei pianeti: nella colonna Moto compare Retrogrado quando lo è, insieme alla data in cui riprende il moto diretto. Mercurio è retrogrado per circa tre settimane, tre o quattro volte l'anno."
       },
       {
+        "q": "Che cosa significa retrogrado?",
+        "a": "Visto dalla Terra, ogni pianeta tranne il Sole e la Luna a volte sembra fermarsi e tornare indietro rispetto alle stelle per un certo periodo. È un'illusione: succede quando la Terra sorpassa un pianeta più lento, o quando un pianeta interno più veloce sorpassa la Terra. Mercurio lo fa tre o quattro volte l'anno per circa tre settimane. L'astrologia interpreta tradizionalmente i temi di un pianeta retrogrado come rallentati o rivolti verso l'interno."
+      },
+      {
+        "q": "Perché la Luna cambia segno così in fretta?",
+        "a": "La Luna percorre lo zodiaco in circa 27 giorni e un terzo, quindi cambia segno ogni due giorni o due giorni e mezzo. Per questo l'astrologia la usa per l'umore di tutti i giorni, mentre i lenti pianeti esterni descrivono periodi più lunghi."
+      },
+      {
         "q": "In quale fuso orario sono gli orari?",
         "a": "Nel fuso orario del tuo dispositivo. Il giorno scelto va da mezzanotte a mezzanotte in quel fuso."
       },
@@ -595,8 +595,8 @@
     "dayHeading": "{weekday} {date}",
     "moodLead": "Oggi la Luna è in {moonSign}.",
     "emphasis": "Gran parte dell'azione del tuo cielo oggi è {areaIn}, dove si sono riuniti {list}.",
-    "planetsForYouH": "Cosa fa ogni pianeta per te",
-    "planetsForYouIntro": "Ogni pianeta ha il suo compito. Ecco dove sta lavorando ciascuno nella tua vita in questo momento. I pianeti veloci si spostano in pochi giorni o settimane; quelli lenti restano per anni.",
+    "planetsForYouH": "Come influiscono i pianeti sul tuo segno",
+    "planetsForYouIntro": "Ogni pianeta è legato ai suoi temi. Ecco quale ambito della vita mette in luce ciascuno per il tuo segno in questo momento. I pianeti veloci si spostano in pochi giorni o settimane; quelli lenti restano per anni.",
     "moonTones": {
       "aries": "L'atmosfera è audace e piena di energia. È la giornata giusta per iniziare qualcosa di nuovo, decidere in fretta e muoversi.",
       "taurus": "L'atmosfera è calma e accogliente. Rallenta, goditi il buon cibo e le comodità e occupati delle cose pratiche.",
@@ -675,7 +675,8 @@
     "skyH": "Il cielo di oggi",
     "skyNote": "Solo posizioni calcolate: dati astronomici, senza interpretazioni.",
     "calcAt": "Posizioni calcolate: {when} ({tz}).",
-    "horoscopeH": "Il tuo oroscopo del giorno"
+    "horoscopeH": "Il tuo oroscopo del giorno",
+    "noscript": "Attiva JavaScript per vedere l'oroscopo e il cielo di oggi."
   },
   "compat": {
     "title": "Compatibilità tra segni zodiacali: come si combinano due segni",
@@ -810,15 +811,16 @@
     "title": "L'Oracolo di UMAY: una carta per amore, lavoro, amicizia o crescita",
     "description": "Scegli un tema, prendi una delle cinque carte coperte e girala: un breve messaggio simbolico, una domanda su cui riflettere e un piccolo passo. Gratis.",
     "h1": "L'Oracolo di UMAY",
-    "intro": "Scegli ciò che hai in mente, poi prendi la carta che ti attira. Ogni carta porta un breve messaggio, una domanda su cui riflettere e un piccolo passo che potresti fare oggi.",
-    "themeLabel": "Su cosa vorresti riflettere?",
+    "intro": "Mescola le carte, scegli un tema se vuoi, poi prendi la carta che ti attira. Ogni carta porta un breve messaggio, una domanda su cui riflettere e un piccolo passo che potresti fare oggi.",
+    "themeLabel": "Se vuoi, scegli un tema (facoltativo)",
     "themes": {
+      "general": "Lettura generale",
       "love": "Amore",
       "career": "Lavoro",
       "friendship": "Amicizia",
       "growth": "Crescita personale"
     },
-    "focus": "Tieni a mente la tua domanda. Respira con calma e mescola il mazzo quando ti senti pronta o pronto.",
+    "focus": "Tieni a mente la tua domanda. Mescola le carte, oppure scegline una quando ti senti pronta o pronto.",
     "shuffle": "Mescola le carte",
     "whispers": [
       "Le carte si stanno mescolando…",
@@ -829,14 +831,15 @@
     "reading": "UMAY sta leggendo la tua carta…",
     "cardBack": "Carta coperta {n}",
     "yourCard": "La tua carta per il tema: {theme}",
+    "yourCardGeneral": "La tua carta",
     "reflectH": "Una domanda su cui riflettere",
     "actionH": "Un piccolo passo",
-    "again": "Pesca un'altra carta",
-    "changeTheme": "Scegli un altro tema",
+    "again": "Nuova lettura",
     "sharedNote": "Questa carta ti è stata condivisa. Vuoi pescare la tua?",
     "drawOwn": "Pesca la tua carta",
     "shareText": "Ho pescato «{card}» dall'Oracolo di UMAY ({theme}). Pesca anche tu la tua carta:",
     "note": "L'Oracolo offre spunti simbolici per riflettere. Non prevede eventi, e ogni carta si può leggere in più di un modo.",
+    "noscript": "Attiva JavaScript per pescare la tua carta UMAY.",
     "deckH": "Le dodici carte",
     "deckIntro": "Il mazzo di UMAY ha dodici carte originali, ciascuna costruita intorno a un oggetto semplice e a un'idea. Nessuna è buona o cattiva: ognuna pone una domanda diversa.",
     "faq": [
@@ -864,6 +867,8 @@
     "h1": "Il mio profilo astrale",
     "intro": "Sole, Luna e ascendente sono i tre segni più personali del tema natale: insieme danno un quadro più completo del solo segno solare. Inserisci i tuoi dati di nascita per scoprirli.",
     "submit": "Mostra i miei tre segni",
+    "placeOptional": "Senza l'ora di nascita, il luogo è facoltativo.",
+    "sunCusp": "Il Sole ha cambiato segno intorno al tuo compleanno. Aggiungi l'ora e il luogo di nascita per sapere in quale segno era.",
     "resultH": "I tuoi tre segni",
     "sharedH": "Sole: {sun}, Luna: {moon}, ascendente: {rising}",
     "sharedHNoRising": "Sole: {sun}, Luna: {moon}",
@@ -873,6 +878,7 @@
     "risingRole": "Ascendente: la prima impressione",
     "noRising": "Aggiungi l'ora di nascita per conoscere l'ascendente: cambia circa ogni due ore.",
     "moonEither": "Nel giorno della tua nascita la Luna ha cambiato segno: {a} o {b}, a seconda dell'ora.",
+    "moonEitherNoPlace": "La tua Luna era in {a} o in {b}: l'ora e il luogo di nascita lo stabiliscono.",
     "remember": "Ricorda i miei segni su questo dispositivo",
     "remembered": "Salvato su questo dispositivo. Conserviamo solo i nomi dei tre segni, mai i tuoi dati di nascita.",
     "forget": "Dimentica i miei segni",
@@ -880,6 +886,8 @@
     "oracleCta": "Pesca una carta dell'Oracolo",
     "shareText": "I miei tre segni su UMAY: Sole {sun}, Luna {moon}, ascendente {rising}. Scopri i tuoi:",
     "shareTextNoRising": "Il mio Sole e la mia Luna su UMAY: Sole {sun}, Luna {moon}. Scopri i tuoi tre segni:",
+    "summaryNote": "Questo è un riassunto di tre punti chiave del tuo tema natale, non un tema natale completo. Un tema completo comprende anche gli altri pianeti, le case e gli aspetti tra loro.",
+    "detailsCta": "Vedi gradi e orari nel calcolatore dell'ascendente",
     "explain1h": "Cosa sono i tre segni principali",
     "explain1": "Nell'astrologia occidentale il Sole, la Luna e l'ascendente sono i tre punti più personali del tema natale. Il segno solare dipende dal giorno di nascita, il segno lunare dal giorno e più o meno dall'ora, l'ascendente dall'ora esatta e dal luogo.",
     "explain2h": "Cosa descrive ciascuno",
@@ -894,6 +902,10 @@
       {
         "q": "E se la Luna ha cambiato segno il giorno della mia nascita?",
         "a": "La Luna resta circa due giorni e mezzo in ogni segno. Se ha cambiato segno nel giorno della tua nascita, il profilo ti indica entrambe le possibilità: l'ora di nascita le distingue."
+      },
+      {
+        "q": "È il mio tema natale completo?",
+        "a": "No. I tre segni sono un breve riassunto: il segno solare, il segno lunare e l'ascendente. Un tema natale completo colloca anche Mercurio, Venere, Marte e i pianeti lenti nei segni e nelle case e ne considera gli aspetti. Per i gradi e la finestra oraria del tuo ascendente, usa il calcolatore dell'ascendente."
       },
       {
         "q": "È lo stesso del calcolo dell'ascendente?",

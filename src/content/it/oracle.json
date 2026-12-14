@@ -2,6 +2,7 @@
   "lantern": {
     "name": "La Lanterna",
     "idea": "Luce sufficiente per il prossimo passo.",
+    "general": "Oggi non ti serve tutta la mappa. Guarda ciò che è già illuminato e lascia che il prossimo passo basti.",
     "love": "Non serve vedere tutta la strada per fare insieme il prossimo passo. Un gesto piccolo e sincero può illuminare più di un grande progetto.",
     "career": "Il piano completo forse non è ancora chiaro, e non deve esserlo. Illumina il compito che hai davanti e lascia che il resto si mostri strada facendo.",
     "friendship": "Una persona vicina forse aspetta un segno che ci tieni ancora. Un breve messaggio può essere la luce che cercava.",
@@ -12,6 +13,7 @@
   "hourglass": {
     "name": "La Clessidra",
     "idea": "Certe cose maturano con i loro tempi.",
+    "general": "Non tutto è in ritardo: alcune cose stanno ancora maturando. Dai tempo a ciò che sta prendendo forma.",
     "love": "Non ogni domanda in amore ha bisogno di una risposta oggi. Dai ai sentimenti il tempo che serve per diventare chiari, senza spingere né trattenere.",
     "career": "Alcuni risultati nascono da un lavoro costante e invisibile. Nota dove stai cercando di affrettare qualcosa che ha solo bisogno di più tempo.",
     "friendship": "Le amicizie hanno le loro stagioni. Una distanza adesso non significa una fine: la pazienza può tenere la porta aperta.",
@@ -22,6 +24,7 @@
   "key": {
     "name": "La Chiave",
     "idea": "Un permesso che puoi darti da solo.",
+    "general": "Qualcosa potrebbe aprirsi più facilmente di quanto pensi. Chiedi, proponi o comincia: spesso il permesso puoi dartelo da solo.",
     "love": "A volte la porta è chiusa solo perché nessuno ha provato la maniglia. Dire ciò che desideri è spesso la chiave.",
     "career": "Forse aspetti un permesso che nessun altro ti darà. Fai la domanda, proponi l'idea, candidati comunque.",
     "friendship": "Un piccolo invito può riaprire un'amicizia che si è fatta silenziosa. Sii tu a proporre il programma.",
@@ -32,6 +35,7 @@
   "bridge": {
     "name": "Il Ponte",
     "idea": "Venirsi incontro a metà strada.",
+    "general": "Oggi cerca la via di mezzo: tra due persone, due progetti o due parti di te.",
     "love": "La vicinanza cresce quando entrambi percorrono una parte della distanza. Cerca il punto nel mezzo invece della posizione perfetta.",
     "career": "Tra due idee o due colleghi c'è spesso una via di mezzo praticabile. Costruirla può contare più che avere ragione.",
     "friendship": "Un malinteso si può attraversare da entrambi i lati. Potresti essere tu a fare il primo passo.",
@@ -42,6 +46,7 @@
   "compass": {
     "name": "La Bussola",
     "idea": "Sapere cosa conta per te.",
+    "general": "Quando le scelte si accumulano, torna a ciò che conta di più per te. La prossima decisione diventa più semplice.",
     "love": "Quando sei incerto, torna a ciò che apprezzi in una relazione: rispetto, calore, sincerità. Lascia che siano loro a indicarti la direzione.",
     "career": "Essere occupati e fare qualcosa che ha senso non sono la stessa cosa. Controlla se i compiti di oggi puntano verso ciò che vuoi davvero.",
     "friendship": "Nota le persone con cui ti senti più te stesso. Ti mostrano dov'è il tuo vero nord.",
@@ -52,6 +57,7 @@
   "seed": {
     "name": "Il Seme",
     "idea": "Un piccolo inizio con spazio per crescere.",
+    "general": "Anche un piccolo inizio conta. Qualcosa di modesto che cominci adesso ha spazio per crescere.",
     "love": "I grandi sentimenti nascono spesso da piccole attenzioni. Piantane una oggi: una domanda, una parola gentile, un progetto condiviso.",
     "career": "Un inizio modesto è pur sempre un inizio. L'idea che continui a rimandare potrebbe cominciare con una sola pagina o una sola telefonata.",
     "friendship": "Le nuove amicizie cominciano con piccoli momenti di interesse. Fai a qualcuno una domanda di cui vorresti davvero sapere la risposta.",
@@ -62,6 +68,7 @@
   "mirror": {
     "name": "Lo Specchio",
     "idea": "Guardare con sincerità, e con gentilezza.",
+    "general": "Guarda la tua situazione con sincerità e gentilezza insieme. Per vedere chiaro servono entrambe.",
     "love": "Ciò che ti infastidisce in un'altra persona a volte ti mostra qualcosa di te. Guarda con delicatezza, senza colpe da nessuna delle due parti.",
     "career": "Un riscontro è uno specchio, non un verdetto. Prendi ciò che è utile e lascia il resto.",
     "friendship": "I buoni amici ci restituiscono la nostra immagine. Chiedi a una persona di fiducia quale vede come il tuo punto di forza.",
@@ -72,6 +79,7 @@
   "feather": {
     "name": "La Piuma",
     "idea": "Leggerezza e lasciar andare.",
+    "general": "Viaggia un po' più leggero. Non ogni preoccupazione, impegno o rancore deve venire con te oggi.",
     "love": "Non tutto deve essere serio. Un po' di gioco e di umorismo possono avvicinare due persone più di un lungo discorso.",
     "career": "La perfezione può pesare più del lavoro stesso. Alcuni compiti devono solo essere fatti abbastanza bene.",
     "friendship": "Lascia volare via un piccolo rancore. Certe cose è più leggero lasciarle cadere che portarle.",
@@ -82,6 +90,7 @@
   "mountain": {
     "name": "La Montagna",
     "idea": "Stabilità e impegno costante.",
+    "general": "L'impegno costante si sta accumulando in silenzio. Resta con i piedi per terra e mantieni un ritmo sostenibile.",
     "love": "Le relazioni durature si costruiscono sulla costanza più che sui picchi. Esserci in modo affidabile è una forma di romanticismo.",
     "career": "Un grande obiettivo si scala un tratto alla volta. Dosa le forze e guarda quanta strada hai fatto, non solo la vetta.",
     "friendship": "Sii la presenza stabile su cui qualcuno può contare. L'affidabilità è un dono silenzioso.",
@@ -92,6 +101,7 @@
   "thread": {
     "name": "Il Filo",
     "idea": "Ciò che tiene insieme le cose.",
+    "general": "Nota cosa collega in questo momento le diverse parti della tua vita: persone, abitudini, uno scopo.",
     "love": "Piccoli fili quotidiani (un messaggio, un rituale, una battuta condivisa) tengono unita una relazione. Nota quelli che avete già.",
     "career": "Cerca il filo che collega i tuoi diversi compiti. Uno scopo comune può rendere completo un lavoro sparso.",
     "friendship": "Certe amicizie resistono appese a un filo sottile. Tiralo con delicatezza e guarda chi c'è ancora dall'altra parte.",
@@ -102,6 +112,7 @@
   "well": {
     "name": "Il Pozzo",
     "idea": "Attingere a ciò che hai già.",
+    "general": "Hai più risorse di quanto forse senti. Il riposo e la buona compagnia riempiono ciò che si è svuotato.",
     "love": "Prima di dare di più, assicurati che il tuo pozzo non sia asciutto. Prendersi cura di sé fa parte del prendersi cura degli altri.",
     "career": "Forse hai già l'esperienza che ti serve. Attingi a ciò che hai imparato prima di cercare qualcosa di nuovo.",
     "friendship": "Appoggiati agli amici che ti ricaricano. Il riposo e la buona compagnia riempiono il pozzo.",
@@ -112,6 +123,7 @@
   "crescent": {
     "name": "La Falce di Luna",
     "idea": "Cicli di riposo e di rinnovamento.",
+    "general": "Ogni ciclo ha una fase più quieta. Lascia che qualcosa finisca con dolcezza, perché qualcosa di nuovo possa cominciare.",
     "love": "Le relazioni hanno fasi, come la Luna. Una fase più quieta può essere una pausa, non una perdita.",
     "career": "Anche l'impegno procede a cicli. Un periodo di riposo può essere ciò che rende possibile lo slancio successivo.",
     "friendship": "Gli amici si avvicinano e si allontanano come le maree. Accogli chi ritorna senza tenere il conto.",
