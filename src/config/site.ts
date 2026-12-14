@@ -9,7 +9,7 @@ export const site = {
    * served with noindex and robots.txt disallows crawling, so preview
    * deployments (*.workers.dev) never get indexed.
    */
-  domain: '',
+  domain: 'https://umayastro.com',
   /** Used for canonical/hreflang/OG URLs while `domain` is empty (astro.config `site`, set by SITE_ORIGIN at build). */
   previewOrigin: ((import.meta as { env?: { SITE?: string } }).env?.SITE ?? 'https://astro-tools.elchin-farhadov.workers.dev').replace(/\/$/, ''),
   /** Legal pages (GDPR data controller). TODO: fill in before applying for AdSense. */

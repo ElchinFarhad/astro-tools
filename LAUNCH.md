@@ -4,7 +4,7 @@ Work through this top to bottom. `npm run check:launch` checks the settings in `
 
 ## 1. Domain and hosting (Cloudflare)
 
-- [ ] Buy a domain and add it to Cloudflare (Dashboard → Add a domain). A neutral, brandable name works best across five languages.
+- [x] Buy a domain and add it to Cloudflare (Dashboard → Add a domain). A neutral, brandable name works best across five languages.
 - [ ] In `wrangler.jsonc`, add the domain so the Worker serves it:
   ```jsonc
   "routes": [{ "pattern": "example.com", "custom_domain": true }],
