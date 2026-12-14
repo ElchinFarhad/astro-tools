@@ -12,10 +12,11 @@ import en from '../content/en/horoscope.json';
 import it from '../content/it/horoscope.json';
 import tr from '../content/tr/horoscope.json';
 import az from '../content/az/horoscope.json';
+import ru from '../content/ru/horoscope.json';
 
 // Daily horoscope passages written in advance; src/lib/horoscope.ts picks among them by the computed sky
 // (method in docs/localization.md, deliberately not shown on the page).
-const HOROSCOPES: Record<Locale, HoroscopeText> = { en, it, tr, az };
+const HOROSCOPES: Record<Locale, HoroscopeText> = { en, it, tr, az, ru };
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;

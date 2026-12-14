@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { chooseLocale, pickLocale } from '../worker/locale';
 import { LOCALES } from '../src/i18n/locales';
 
-const S = ['en', 'it', 'tr', 'az'];
+const S = ['en', 'it', 'tr', 'az', 'ru'];
 describe('pickLocale', () => {
   it('worker locale list matches the site', async () => {
     expect(S).toEqual([...LOCALES]);
@@ -19,7 +19,8 @@ describe('pickLocale', () => {
     ['fr-FR,fr;q=0.9', 'en'],
     ['*', 'en'],
     ['az-AZ,az;q=0.9,tr;q=0.8', 'az'],
-    ['ru-RU,ru;q=0.9,az;q=0.8', 'az'],
+    ['ru-RU,ru;q=0.9,az;q=0.8', 'ru'],
+    ['uk-UA,uk;q=0.9,ru;q=0.8,en;q=0.5', 'ru'],
     ['it;q=0', 'en'],
   ])('%s → %s', (header, expected) => {
     expect(pickLocale(header, S, 'en')).toBe(expected);
@@ -34,6 +35,8 @@ describe('chooseLocale', () => {
     expect(pick(null, 'TR', null)).toBe('tr');
     expect(pick(null, 'AZ', 'ru-RU,ru;q=0.9')).toBe('az');
     expect(pick(null, 'SM', null)).toBe('it');
+    expect(pick(null, 'RU', 'en-US')).toBe('ru');
+    expect(pick(null, 'KZ', null)).toBe('ru');
   });
   it('falls back to the browser languages elsewhere, then English', () => {
     expect(pick(null, 'DE', 'de-DE,de;q=0.9,tr;q=0.8')).toBe('tr');

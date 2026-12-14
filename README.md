@@ -2,7 +2,7 @@
 
 *Discover Your Cosmic Story.* Multilingual (en / it / tr / az) astrology calculators and sign pages, named after Umay, the mother goddess of old Turkic belief. Static Astro site on Cloudflare Workers static assets, all calculations client-side, no backend.
 
-> All four phases done: sign finder, Chinese zodiac, 12 sign pages, daily sky page, compatibility tool with written guides for all 78 pairs, rising-sign (ascendant + Moon sign) calculator with city search, all in four languages; sitemap, structured data and share images; ad slots, `ads.txt` and consent hooks, off until configured. **To go live, follow [LAUNCH.md](LAUNCH.md).**
+> All four phases done: sign finder, Chinese zodiac, 12 sign pages, daily sky page, compatibility tool with written guides for all 78 pairs, rising-sign (ascendant + Moon sign) calculator with city search, all in five languages (en, it, tr, az, ru); sitemap, structured data and share images; ad slots, `ads.txt` and consent hooks, off until configured. **To go live, follow [LAUNCH.md](LAUNCH.md).**
 
 ## Local development
 
@@ -48,7 +48,7 @@ The site was first published on GitHub Pages under `/astro-tools/`. That code pa
 | `src/i18n/` | `en.json` / `it.json` / `tr.json` / `az.json` UI strings, `routes.ts` (localized slugs), `locales.ts` |
 | `src/content/<lang>/` | Long-form pages (about, contact, privacy, cookies, disclaimer), Markdown with `{{placeholders}}`; `signs.json` holds the text of the 12 sign pages, `pairs.json` the written pair guides |
 | `src/components/` | `Dial.astro` (the home-page zodiac wheel, pure SVG), `Glyph.astro` (sign symbols as SVG paths: Android renders the Unicode symbols as emoji) |
-| `public/fonts/` | Cormorant Garamond (SIL OFL), subset to Latin + Turkish/Azerbaijani letters by `scripts/subset-font.sh`, display headings only; body text uses the system font |
+| `public/fonts/` | Cormorant Garamond (SIL OFL), subset to Latin + Turkish/Azerbaijani letters, plus a Cyrillic file for Russian, by `scripts/subset-font.sh`, display headings only; body text uses the system font |
 | `src/components/Logo.astro`, `public/img/umay-mark*.webp`, `public/favicon-32.png`, `public/apple-touch-icon.png` | The UMAY mark (the goddess in a cradle moon with an eight-pointed star), built by `npm run gen:images` from `design/umay-mark-4x.webp` (the mark cropped from `design/umay-logo.png` and upscaled 4× with the EDSR super-resolution model), in widths up to 960 px for 3× screens |
 | `public/stars.svg`, `public/constellation.svg` | Star-field tile and Big Dipper ornament for the night bands |
 | Brand colours | `--navy` #0F1433, `--purple` #6A4FC0, `--gold` #D9C08E, `--ivory` #F8F4EA at the top of `src/styles/global.css`; element colours (fire, earth, air, water) carry meaning and stay separate |

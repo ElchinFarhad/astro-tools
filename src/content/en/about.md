@@ -1,4 +1,4 @@
-{{siteName}} is a small, independent website with free astrology calculators in English, Italian, Turkish and Azerbaijani. It is run by {{controllerName}}.
+{{siteName}} is a small, independent website with free astrology calculators in English, Italian, Turkish, Azerbaijani and Russian. It is run by {{controllerName}}.
 
 ## What we do differently
 

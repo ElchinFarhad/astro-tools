@@ -53,7 +53,7 @@ describe('daily horoscope', () => {
   });
 
   it('every passage exists in every language for every sky in 2026', () => {
-    for (const l of ['en', 'it', 'tr', 'az']) {
+    for (const l of ['en', 'it', 'tr', 'az', 'ru']) {
       for (let d = 0; d < 365; d += 3) for (const s of SIGNS) {
         for (const ps of Object.values(reading(s, Date.UTC(2026, 0, 1) + d * DAY, l))) {
           for (const p of ps) expect(typeof p === 'string' && p.length > 20, `${l} ${s} day ${d}`).toBe(true);

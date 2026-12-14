@@ -1,6 +1,6 @@
 # Localization and daily horoscope
 
-How UMAY's four languages are written and checked, and how the daily horoscope is put together.
+How UMAY's five languages are written and checked, and how the daily horoscope is put together.
 
 ## Where text lives
 
@@ -17,7 +17,7 @@ Calculation code (`src/lib/`) never contains wording. Components and client scri
 
 **Fallback.** There is none at runtime: every locale must have every key. A missing or empty key, a changed placeholder, or a string still identical to English (outside a short allowlist of names and loanwords) fails the build and the tests. A mixed-language page can't ship silently.
 
-**Locale selection.** The URL decides the language (`/en/`, `/it/`, `/tr/`, `/az/`). Only `/` picks one for you: first a language chosen earlier in the menu (the `umay_lang` cookie), then the visitor's country (Italy, San Marino and the Vatican: `it`; Turkey: `tr`; Azerbaijan: `az`), then the browser's languages, otherwise English. See `worker/locale.ts`.
+**Locale selection.** The URL decides the language (`/en/`, `/it/`, `/tr/`, `/az/`, `/ru/`). Only `/` picks one for you: first a language chosen earlier in the menu (the `umay_lang` cookie), then the visitor's country (Italy, San Marino and the Vatican: `it`; Turkey: `tr`; Azerbaijan: `az`; Russia, Belarus, Kazakhstan and Kyrgyzstan: `ru`), then the browser's languages, otherwise English. See `worker/locale.ts`.
 
 **Dates and times.** Month and weekday names come from each dictionary. Times are shown in the visitor's own time zone; on the daily page the calculation moment is shown with the IANA zone and UTC offset (for example "Europe/Rome, UTC+1"). The underlying instant is never shifted.
 
@@ -25,10 +25,11 @@ Calculation code (`src/lib/`) never contains wording. Components and client scri
 
 ## Voice per language
 
+- **ru**: contemporary Russian, the reader is addressed politely as *вы* (lower case). Sign and planet names are inserted in the nominative, so templates are built around them (*в знаке {sign}*, *{a} и {b}*). No Latin letters inside Cyrillic words.
 - **az**: contemporary Azerbaijani, the reader is addressed as *siz*. Watch for Turkish leaking in (*burç*, *için*, *değil*, *yükselen*, *-iyor*): the tests reject these.
 - **tr**: contemporary Turkish, friendly *sen*. No Azerbaijani letters or spellings (*ə*, *bürc*).
 - **it**: natural Italian with *tu*, short sentences, established astrological terms; masculine generic agreement where unavoidable (*sei nato*).
-- **en**: plain international English. English is one of four locales, not the source text to translate from.
+- **en**: plain international English. English is one of five locales, not the source text to translate from.
 
 Brand name **UMAY** stays the same everywhere.
 
@@ -36,31 +37,32 @@ Brand name **UMAY** stays the same everywhere.
 
 Preferred terms; use them in navigation, headings, metadata, labels and help text alike.
 
-| Concept | en | it | tr | az |
-|---|---|---|---|---|
-| zodiac sign | zodiac sign, sign | segno zodiacale, segno | burç | bürc |
-| horoscope | horoscope | oroscopo | burç yorumu | ulduz falı |
-| daily horoscope | daily horoscope | oroscopo del giorno | günlük burç yorumu | gündəlik ulduz falı |
-| weekly / monthly horoscope | not offered | non offerto | sunulmuyor | təqdim olunmur |
-| birth / natal chart | birth chart | tema natale | doğum haritası | doğum xəritəsi |
-| rising sign / ascendant | rising sign (ascendant) | ascendente | yükselen burç | yüksələn bürc |
-| ruling planet | ruling planet | pianeta governatore | yönetici gezegen | idarəçi planet |
-| planetary position | position | posizione | konum | mövqe |
-| planetary transit (sign change) | enters (sign) | entra in (segno) | (burcuna) geçiş | (bürcünə) keçid |
-| retrograde motion | retrograde | moto retrogrado, retrogrado | retro, geri hareket | retroqrad hərəkət |
-| astrological house | house, solar house | casa, casa solare | ev, güneş evi | ev, günəş evi |
-| Moon phase | Moon phase | fase lunare | Ay evresi | Ay fazası |
-| new moon / full moon | new moon / full moon | luna nuova / luna piena | yeni ay / dolunay | yeni ay / bədirlənmiş ay |
-| zodiac compatibility | compatibility | compatibilità | burç uyumu | bürclərin uyğunluğu |
-| elements | Fire, Earth, Air, Water | Fuoco, Terra, Aria, Acqua | Ateş, Toprak, Hava, Su | Od, Torpaq, Hava, Su |
-| qualities | cardinal, fixed, mutable | cardinale, fisso, mobile | öncü, sabit, değişken | kardinal, sabit, dəyişkən |
-| aspects | sextile, square, trine, quincunx, opposition | sestile, quadratura, trigono, quinconce, opposizione | sekstil, kare, üçgen, quincunx, karşıtlık | sekstil, kvadrat, trin, kvinkunks, oppozisiya |
+| Concept | en | it | tr | az | ru |
+|---|---|---|---|---|---|
+| zodiac sign | zodiac sign, sign | segno zodiacale, segno | burç | bürc | знак зодиака, знак |
+| horoscope | horoscope | oroscopo | burç yorumu | ulduz falı | гороскоп |
+| daily horoscope | daily horoscope | oroscopo del giorno | günlük burç yorumu | gündəlik ulduz falı | гороскоп на сегодня |
+| weekly / monthly horoscope | not offered | non offerto | sunulmuyor | təqdim olunmur | не предлагается |
+| birth / natal chart | birth chart | tema natale | doğum haritası | doğum xəritəsi | натальная карта |
+| rising sign / ascendant | rising sign (ascendant) | ascendente | yükselen burç | yüksələn bürc | асцендент (восходящий знак) |
+| ruling planet | ruling planet | pianeta governatore | yönetici gezegen | idarəçi planet | планета-управитель |
+| planetary position | position | posizione | konum | mövqe | положение |
+| planetary transit (sign change) | enters (sign) | entra in (segno) | (burcuna) geçiş | (bürcünə) keçid | входит в знак (из знака в знак) |
+| retrograde motion | retrograde | moto retrogrado, retrogrado | retro, geri hareket | retroqrad hərəkət | ретроградное движение, ретроградный |
+| astrological house | house, solar house | casa, casa solare | ev, güneş evi | ev, günəş evi | дом, солнечный дом |
+| Moon phase | Moon phase | fase lunare | Ay evresi | Ay fazası | фаза Луны |
+| new moon / full moon | new moon / full moon | luna nuova / luna piena | yeni ay / dolunay | yeni ay / bədirlənmiş ay | новолуние / полнолуние |
+| zodiac compatibility | compatibility | compatibilità | burç uyumu | bürclərin uyğunluğu | совместимость |
+| elements | Fire, Earth, Air, Water | Fuoco, Terra, Aria, Acqua | Ateş, Toprak, Hava, Su | Od, Torpaq, Hava, Su | Огонь, Земля, Воздух, Вода |
+| qualities | cardinal, fixed, mutable | cardinale, fisso, mobile | öncü, sabit, değişken | kardinal, sabit, dəyişkən | кардинальный, фиксированный, мутабельный |
+| aspects | sextile, square, trine, quincunx, opposition | sestile, quadratura, trigono, quinconce, opposizione | sekstil, kare, üçgen, quincunx, karşıtlık | sekstil, kvadrat, trin, kvinkunks, oppozisiya | секстиль, квадрат, трин, квинкунс, оппозиция |
 
 **Avoid** (enforced by `tests/localization.test.ts` from `src/i18n/glossary.ts`):
 
 - **it**: *pianeta dominante* or *pianeta guida* (use *pianeta governatore*); *oroscopo giornaliero* (use *oroscopo del giorno*); Turkish or Azerbaijani letters.
 - **tr**: *fal* (it means fortune-telling; use *burç yorumu*); Azerbaijani *ə*, *bürc*, *ulduz*.
 - **az**: Turkish forms *burç*, *yükselen*, *gezegen*, *yorum*, *için*, *değil*, *çok*, *şimdi*, *gibi*, *bugün*, *haritası*, present tense *-iyor*; *tam Ay* for the full moon (it's *bədirlənmiş ay*; *tam Ay tutulması* means a total lunar eclipse and is correct).
+- **ru**: *планета-правитель*, *правящая планета* (use *планета-управитель*); *ежедневный гороскоп* (use *гороскоп на сегодня*); *гадание*; Turkish or Azerbaijani letters; Latin letters mixed into a Cyrillic word.
 - **all**: presenting the horoscope as a prediction, certainty ("will happen"), fear, or medical, legal or financial advice.
 
 Accepted loanwords that equal English: *Mars*, *Saturn* (az), *Metal*, *Element*, *yin/yang*, *quincunx* (tr, as used by Turkish astrologers), *Home* and *Cookie policy* (it).
@@ -124,7 +126,7 @@ Edit a passage in place in each language; keep the same keys and the 12/8/7/4/3 
 
 ## Review status and what's still open
 
-- All four languages were reviewed across navigation, home, sign pages, calculators, compatibility, the daily page, legal pages, metadata and accessibility labels, by an AI editor (Claude).
-- A review by fluent native speakers (az, tr, it) is still recommended before calling the copy final: automated checks can't certify natural writing.
-- Russian (`ru`) isn't included. Add it only with owner confirmation, and only with the whole journey localized before it appears in the language menu.
+- All five languages were reviewed across navigation, home, sign pages, calculators, compatibility, the daily page, legal pages, metadata and accessibility labels, by an AI editor (Claude).
+- A review by fluent native speakers (az, tr, it, ru) is still recommended before calling the copy final: automated checks can't certify natural writing.
+- Russian (`ru`) was added at the owner's request with the whole journey localized (dictionary, sign pages, 78 pair guides, daily passages, legal pages, Russian place names in the city search). It is AI-written and the newest locale, so it most needs a native read-through.
 - Weekly and monthly horoscopes don't exist on the site and weren't added.

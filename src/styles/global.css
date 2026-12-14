@@ -19,6 +19,13 @@
   font-display: optional;
   unicode-range: U+011E-011F, U+0130, U+015E-015F, U+018F, U+0259;
 }
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("/fonts/cormorant-cyrillic.woff2") format("woff2");
+  font-weight: 500 700;
+  font-display: optional;
+  unicode-range: U+0401, U+0410-044F, U+0451, U+2116;
+}
 
 :root {
   color-scheme: light dark;

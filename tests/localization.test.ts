@@ -37,17 +37,18 @@ const SAME_AS_EN: Record<string, string[]> = {
     'chineseZodiac.resultLine', 'chineseZodiac.yinYang', 'chineseZodiac.element', 'signPage.element', 'today.aspects.quincunx', 'compat.pairValue'],
   az: ['zodiac.planets.mars', 'zodiac.planets.saturn', 'chinese.elements.metal', 'chinese.yin', 'signFinder.element', 'signFinder.colElement',
     'chineseZodiac.element', 'signPage.element', 'today.colPlanet', 'compat.pairValue'],
+  ru: ['compat.pairValue'],
 };
 
 describe('localization', () => {
   const en = strings('en');
-  for (const l of ['it', 'tr', 'az'] as const) {
+  for (const l of ['it', 'tr', 'az', 'ru'] as const) {
     it(`${l}: no string is left in English`, () => {
       const same = [...strings(l)].filter(([k, v]) => en.get(k) === v && /\p{L}{2}/u.test(v)).map(([k]) => k);
       expect(same.filter((k) => !SAME_AS_EN[l].includes(k))).toEqual([]);
     });
   }
-  for (const l of ['en', 'it', 'tr', 'az'] as const) {
+  for (const l of ['en', 'it', 'tr', 'az', 'ru'] as const) {
     it(`${l}: no wording the glossary rules out`, () => {
       const hits: string[] = [];
       for (const text of allText(l)) for (const { re, why } of AVOID[l]) {
@@ -58,7 +59,7 @@ describe('localization', () => {
     });
   }
   it('the daily horoscope never repeats a passage within a section', () => {
-    for (const l of ['en', 'it', 'tr', 'az']) {
+    for (const l of ['en', 'it', 'tr', 'az', 'ru']) {
       const h = JSON.parse(read(`src/content/${l}/horoscope.json`)) as Record<string, string[] | Record<string, string> | string>;
       for (const v of Object.values(h)) {
         const list = typeof v === 'string' ? [v] : Object.values(v);

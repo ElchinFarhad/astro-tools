@@ -18,6 +18,7 @@ export const COUNTRY_LOCALE: Record<string, string> = {
   IT: 'it', SM: 'it', VA: 'it', // Italy, San Marino, Vatican City
   TR: 'tr', // Türkiye
   AZ: 'az', // Azerbaijan
+  RU: 'ru', BY: 'ru', KZ: 'ru', KG: 'ru', // Russia, Belarus, Kazakhstan, Kyrgyzstan
 };
 
 /** Name of the cookie the language menu sets when a visitor picks a language. */

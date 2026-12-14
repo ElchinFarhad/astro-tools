@@ -11,6 +11,7 @@ import en from '../content/en/pairs.json';
 import it from '../content/it/pairs.json';
 import tr from '../content/tr/pairs.json';
 import az from '../content/az/pairs.json';
+import ru from '../content/ru/pairs.json';
 
 interface Props { locale: Locale; a: Sign; b: Sign }
 const { locale, a, b } = Astro.props;
@@ -18,7 +19,7 @@ const t = dict(locale);
 const p = t.pairPage;
 const c = t.compat;
 const z = t.zodiac;
-const content = ({ en, it, tr, az } as Record<Locale, typeof en>)[locale][`${a}-${b}` as keyof typeof en];
+const content = ({ en, it, tr, az, ru } as Record<Locale, typeof en>)[locale][`${a}-${b}` as keyof typeof en];
 const cmp = compare(a, b);
 const dates = signDates(locale);
 const both = (pair: string, names: Record<string, string>) => {

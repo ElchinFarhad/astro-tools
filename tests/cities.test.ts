@@ -16,6 +16,11 @@ describe('place search folding', () => {
     expect(shardKey('İstanbul')).toBe('is');
     expect(shardKey('Ö')).toBe('_');
   });
+  it('transliterates Cyrillic so Russian names share the Latin shards', () => {
+    expect(fold('Москва')).toBe('moskva');
+    expect(fold('Санкт-Петербург')).toBe('sankt-peterburg');
+    expect(shardKey('Новосибирск')).toBe('no');
+  });
 });
 
 describe('place data (public/cities, from GeoNames cities15000)', () => {
@@ -24,6 +29,7 @@ describe('place data (public/cities, from GeoNames cities15000)', () => {
     ['İstanbul', 'TR', 'Europe/Istanbul'], ['İzmir', 'TR', 'Europe/Istanbul'], ['Şanlıurfa', 'TR', 'Europe/Istanbul'],
     ['Roma', 'IT', 'Europe/Rome'], ['Rome', 'IT', 'Europe/Rome'], ['Milano', 'IT', 'Europe/Rome'], ['Napoli', 'IT', 'Europe/Rome'],
     ['London', 'GB', 'Europe/London'], ['Londra', 'GB', 'Europe/London'],
+    ['Москва', 'RU', 'Europe/Moscow'], ['Новосибирск', 'RU', 'Asia/Novosibirsk'], ['Лондон', 'GB', 'Europe/London'],
   ])('%s: first suggestion is in %s, %s', (q, cc, tz) => {
     const r = first(q);
     expect(r, q).toBeDefined();
@@ -52,6 +58,8 @@ describe('place data (public/cities, from GeoNames cities15000)', () => {
     expect(cityName(milan, 'en')).toBe('Milan');
     expect(cityName(first('London'), 'tr')).toBe('Londra');
     expect(cityName(first('Baku'), 'az')).toBe('Bakı');
+    expect(cityName(first('Moscow'), 'ru')).toBe('Москва');
+    expect(cityName(first('Рим'), 'ru')).toBe('Рим');
     expect(cityName(first('Gəncə'), 'az')).toBe('Gəncə');
     // No historical Italian exonyms for Turkish places
     expect(cityName(first('İzmir'), 'it')).toBe('İzmir');

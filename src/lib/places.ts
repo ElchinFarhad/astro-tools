@@ -15,7 +15,7 @@ export const cityName = (r: CityRow, lang: string) => r[7]?.[lang]?.[0] || r[0];
 export const regionName = (r: CityRow, lang: string) => r[7]?.[lang]?.[1] || r[3];
 
 /** The country whose places a page's visitors most often mean (none for English). */
-export const HOME_COUNTRY: Record<string, string | undefined> = { it: 'IT', tr: 'TR', az: 'AZ' };
+export const HOME_COUNTRY: Record<string, string | undefined> = { it: 'IT', tr: 'TR', az: 'AZ', ru: 'RU' };
 
 /**
  * Places whose name, or one of its other names, starts with the typed text.

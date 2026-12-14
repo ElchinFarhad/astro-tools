@@ -7,34 +7,34 @@ import { base } from '../config/site';
  * Slugs use the terms people actually search for in each language.
  */
 const STATIC_ROUTES = {
-  home: { en: '', it: '', tr: '', az: '' },
-  signs: { en: 'signs', it: 'segni', tr: 'burclar', az: 'burclar' },
-  today: { en: 'sky-today', it: 'cielo-di-oggi', tr: 'gunluk-gokyuzu', az: 'gunun-semasi' },
-  compatibility: { en: 'compatibility', it: 'compatibilita', tr: 'burc-uyumu', az: 'burc-uygunlugu' },
-  signFinder: { en: 'zodiac-sign-calculator', it: 'calcolo-segno-zodiacale', tr: 'burc-hesaplama', az: 'burc-hesablama' },
-  rising: { en: 'rising-sign-calculator', it: 'calcolo-ascendente', tr: 'yukselen-burc-hesaplama', az: 'yukselen-burc-hesablama' },
-  chineseZodiac: { en: 'chinese-zodiac-calculator', it: 'oroscopo-cinese', tr: 'cin-burcu-hesaplama', az: 'serq-teqvimi' },
-  about: { en: 'about', it: 'chi-siamo', tr: 'hakkimizda', az: 'haqqimizda' },
-  contact: { en: 'contact', it: 'contatti', tr: 'iletisim', az: 'elaqe' },
-  privacy: { en: 'privacy-policy', it: 'informativa-privacy', tr: 'gizlilik-politikasi', az: 'mexfilik-siyaseti' },
-  cookies: { en: 'cookie-policy', it: 'cookie-policy', tr: 'cerez-politikasi', az: 'kuki-siyaseti' },
-  disclaimer: { en: 'disclaimer', it: 'note-legali', tr: 'sorumluluk-reddi', az: 'mesuliyyetden-imtina' },
+  home: { en: '', it: '', tr: '', az: '', ru: '' },
+  signs: { en: 'signs', it: 'segni', tr: 'burclar', az: 'burclar', ru: 'znaki-zodiaka' },
+  today: { en: 'sky-today', it: 'cielo-di-oggi', tr: 'gunluk-gokyuzu', az: 'gunun-semasi', ru: 'goroskop-na-segodnya' },
+  compatibility: { en: 'compatibility', it: 'compatibilita', tr: 'burc-uyumu', az: 'burc-uygunlugu', ru: 'sovmestimost' },
+  signFinder: { en: 'zodiac-sign-calculator', it: 'calcolo-segno-zodiacale', tr: 'burc-hesaplama', az: 'burc-hesablama', ru: 'kalkulyator-znaka-zodiaka' },
+  rising: { en: 'rising-sign-calculator', it: 'calcolo-ascendente', tr: 'yukselen-burc-hesaplama', az: 'yukselen-burc-hesablama', ru: 'raschet-astsendenta' },
+  chineseZodiac: { en: 'chinese-zodiac-calculator', it: 'oroscopo-cinese', tr: 'cin-burcu-hesaplama', az: 'serq-teqvimi', ru: 'vostochnyj-goroskop' },
+  about: { en: 'about', it: 'chi-siamo', tr: 'hakkimizda', az: 'haqqimizda', ru: 'o-nas' },
+  contact: { en: 'contact', it: 'contatti', tr: 'iletisim', az: 'elaqe', ru: 'kontakty' },
+  privacy: { en: 'privacy-policy', it: 'informativa-privacy', tr: 'gizlilik-politikasi', az: 'mexfilik-siyaseti', ru: 'politika-konfidentsialnosti' },
+  cookies: { en: 'cookie-policy', it: 'cookie-policy', tr: 'cerez-politikasi', az: 'kuki-siyaseti', ru: 'politika-cookie' },
+  disclaimer: { en: 'disclaimer', it: 'note-legali', tr: 'sorumluluk-reddi', az: 'mesuliyyetden-imtina', ru: 'otkaz-ot-otvetstvennosti' },
 } as const satisfies Record<string, Record<Locale, string>>;
 
 /** Sign page slugs, nested under the "signs" slug: /it/segni/ariete/ */
 export const SIGN_SLUGS: Record<Sign, Record<Locale, string>> = {
-  aries: { en: 'aries', it: 'ariete', tr: 'koc', az: 'qoc' },
-  taurus: { en: 'taurus', it: 'toro', tr: 'boga', az: 'buga' },
-  gemini: { en: 'gemini', it: 'gemelli', tr: 'ikizler', az: 'ekizler' },
-  cancer: { en: 'cancer', it: 'cancro', tr: 'yengec', az: 'xerceng' },
-  leo: { en: 'leo', it: 'leone', tr: 'aslan', az: 'sir' },
-  virgo: { en: 'virgo', it: 'vergine', tr: 'basak', az: 'qiz' },
-  libra: { en: 'libra', it: 'bilancia', tr: 'terazi', az: 'terezi' },
-  scorpio: { en: 'scorpio', it: 'scorpione', tr: 'akrep', az: 'eqreb' },
-  sagittarius: { en: 'sagittarius', it: 'sagittario', tr: 'yay', az: 'oxatan' },
-  capricorn: { en: 'capricorn', it: 'capricorno', tr: 'oglak', az: 'oglaq' },
-  aquarius: { en: 'aquarius', it: 'acquario', tr: 'kova', az: 'dolca' },
-  pisces: { en: 'pisces', it: 'pesci', tr: 'balik', az: 'baliqlar' },
+  aries: { en: 'aries', it: 'ariete', tr: 'koc', az: 'qoc', ru: 'oven' },
+  taurus: { en: 'taurus', it: 'toro', tr: 'boga', az: 'buga', ru: 'telets' },
+  gemini: { en: 'gemini', it: 'gemelli', tr: 'ikizler', az: 'ekizler', ru: 'bliznetsy' },
+  cancer: { en: 'cancer', it: 'cancro', tr: 'yengec', az: 'xerceng', ru: 'rak' },
+  leo: { en: 'leo', it: 'leone', tr: 'aslan', az: 'sir', ru: 'lev' },
+  virgo: { en: 'virgo', it: 'vergine', tr: 'basak', az: 'qiz', ru: 'deva' },
+  libra: { en: 'libra', it: 'bilancia', tr: 'terazi', az: 'terezi', ru: 'vesy' },
+  scorpio: { en: 'scorpio', it: 'scorpione', tr: 'akrep', az: 'eqreb', ru: 'skorpion' },
+  sagittarius: { en: 'sagittarius', it: 'sagittario', tr: 'yay', az: 'oxatan', ru: 'strelets' },
+  capricorn: { en: 'capricorn', it: 'capricorno', tr: 'oglak', az: 'oglaq', ru: 'kozerog' },
+  aquarius: { en: 'aquarius', it: 'acquario', tr: 'kova', az: 'dolca', ru: 'vodolei' },
+  pisces: { en: 'pisces', it: 'pesci', tr: 'balik', az: 'baliqlar', ru: 'ryby' },
 };
 
 /** Every pair of signs (78, same-sign pairs included), each in zodiac order. Each has a written guide in src/content/<lang>/pairs.json. */

@@ -1,4 +1,4 @@
-{{siteName}} pulsuz astrologiya kalkulyatorları təqdim edən kiçik, müstəqil saytdır. Sayt azərbaycan, ingilis, italyan və türk dillərində işləyir və {{controllerName}} tərəfindən idarə olunur.
+{{siteName}} pulsuz astrologiya kalkulyatorları təqdim edən kiçik, müstəqil saytdır. Sayt azərbaycan, ingilis, italyan, türk və rus dillərində işləyir və {{controllerName}} tərəfindən idarə olunur.
 
 ## Bizi fərqləndirən nədir
 

@@ -13,13 +13,14 @@ import en from '../content/en/signs.json';
 import it from '../content/it/signs.json';
 import tr from '../content/tr/signs.json';
 import az from '../content/az/signs.json';
+import ru from '../content/ru/signs.json';
 
 interface Props { locale: Locale; sign: Sign }
 const { locale, sign } = Astro.props;
 const t = dict(locale);
 const p = t.signPage;
 const z = t.zodiac;
-const content = ({ en, it, tr, az } as Record<Locale, typeof en>)[locale][sign];
+const content = ({ en, it, tr, az, ru } as Record<Locale, typeof en>)[locale][sign];
 const f = signFacts(sign);
 const name = z.signs[sign].name;
 const dates = signDates(locale);

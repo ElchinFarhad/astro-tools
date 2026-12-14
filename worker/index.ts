@@ -4,7 +4,7 @@
  */
 import { chooseLocale } from './locale';
 
-const SUPPORTED = ['en', 'it', 'tr', 'az'] as const; // keep in sync with src/i18n/locales.ts
+const SUPPORTED = ['en', 'it', 'tr', 'az', 'ru'] as const; // keep in sync with src/i18n/locales.ts
 const FALLBACK = 'en';
 
 interface Env { ASSETS: Fetcher }

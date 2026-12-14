@@ -1,4 +1,4 @@
-{{siteName}}, Türkçe, İngilizce, İtalyanca ve Azerbaycan Türkçesiyle ücretsiz astroloji hesaplayıcıları sunan küçük ve bağımsız bir sitedir. Site {{controllerName}} tarafından yürütülmektedir.
+{{siteName}}, Türkçe, İngilizce, İtalyanca, Azerbaycan Türkçesi ve Rusçayla ücretsiz astroloji hesaplayıcıları sunan küçük ve bağımsız bir sitedir. Site {{controllerName}} tarafından yürütülmektedir.
 
 ## Bizi farklı kılan ne?
 

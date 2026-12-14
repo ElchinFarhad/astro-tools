@@ -75,6 +75,11 @@ check('sign finder: unknown city says so in Italian', /nessun|non trov/i.test((a
   await azPage.goto(base + '/');
   check('/ redirects to /az/ for an Azerbaijani browser', azPage.url().endsWith('/az/'));
   await azCtx.close();
+  const ruCtx = await browser.newContext({ locale: 'ru-RU' });
+  const ruPage = await ruCtx.newPage();
+  await ruPage.goto(base + '/');
+  check('/ redirects to /ru/ for a Russian browser', ruPage.url().endsWith('/ru/'));
+  await ruCtx.close();
 }
 
 // Home: the dial animates to today's sign and the sky panel is filled
@@ -87,7 +92,7 @@ check('home (phone): both buttons on the first screen, inside its width', await 
   .every((b) => { const r = b.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth && r.bottom <= innerHeight; })
   && document.documentElement.scrollWidth <= innerWidth));
 await page.click('details.langs summary');
-check('language dropdown lists 4 languages', await page.locator('.langs-menu a').evaluateAll((as) => as.length === 4 && as.every((a) => a.offsetParent !== null)));
+check('language dropdown lists 5 languages', await page.locator('.langs-menu a').evaluateAll((as) => as.length === 5 && as.every((a) => a.offsetParent !== null)));
 await page.keyboard.press('Escape');
 check('language dropdown closes on Escape', !(await page.locator('details.langs').evaluate((d) => d.open)));
 check('home shows the UMAY logo and hero art', (await page.locator('.brand img.logo-mark').count()) === 1 && (await page.locator('img.hero-art').count()) === 1);
@@ -103,7 +108,7 @@ check('clicking a sign shows no browser focus box', await page.locator('.sector[
 // Desktop hero: the logo never overlaps the headline, in any language
 {
   const desk = await browser.newPage({ viewport: { width: 1440, height: 900 } });
-  for (const l of ['en', 'it', 'tr', 'az']) {
+  for (const l of ['en', 'it', 'tr', 'az', 'ru']) {
     await desk.goto(`${base}/${l}/`);
     const clear = await desk.evaluate(() => {
       const a = document.querySelector('img.hero-art').getBoundingClientRect();
@@ -225,7 +230,7 @@ await page.locator('#rs-notime').check();
 await page.locator('#rs-form button').click();
 check('rising: no time → Sun and Moon only', (await page.locator('#rs-result .point-rising').count()) === 0 && (await page.locator('#rs-result .points .point').count()) === 2);
 
-// Every page in every language returns 200 and has hreflang (4 languages + x-default)
+// Every page in every language returns 200 and has hreflang (5 languages + x-default)
 for (const p of [
   '/en/', '/it/', '/tr/', '/az/', '/en/about/', '/it/informativa-privacy/', '/tr/cerez-politikasi/', '/it/note-legali/',
   '/tr/iletisim/', '/az/mexfilik-siyaseti/', '/en/signs/', '/it/segni/', '/tr/burclar/', '/az/burclar/',
@@ -235,10 +240,12 @@ for (const p of [
   '/en/compatibility/aries-libra/', '/it/compatibilita/toro-cancro/', '/tr/burc-uyumu/aslan-akrep/', '/az/burc-uygunlugu/qoc-terezi/',
   '/en/rising-sign-calculator/', '/it/calcolo-ascendente/', '/tr/yukselen-burc-hesaplama/', '/az/yukselen-burc-hesablama/',
   '/en/compatibility/aries-aries/', '/it/compatibilita/capricorno-pesci/', '/tr/burc-uyumu/basak-yay/', '/az/burc-uygunlugu/baliqlar-baliqlar/',
+  '/ru/', '/ru/znaki-zodiaka/', '/ru/znaki-zodiaka/skorpion/', '/ru/goroskop-na-segodnya/', '/ru/sovmestimost/', '/ru/sovmestimost/oven-vesy/',
+  '/ru/sovmestimost/ryby-ryby/', '/ru/raschet-astsendenta/', '/ru/kalkulyator-znaka-zodiaka/', '/ru/vostochnyj-goroskop/', '/ru/o-nas/', '/ru/politika-konfidentsialnosti/',
 ]) {
   const r = await page.goto(base + p);
   const hreflangs = await page.locator('link[rel=alternate][hreflang]').count();
-  check(`${p} 200, ${hreflangs} hreflang links`, r?.status() === 200 && hreflangs === 5);
+  check(`${p} 200, ${hreflangs} hreflang links`, r?.status() === 200 && hreflangs === 6);
 }
 // SEO files, structured data, share images, related links, ads off by default
 const host = new URL(base).origin;

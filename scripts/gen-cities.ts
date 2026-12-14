@@ -14,7 +14,7 @@
  *
  * Row format: [name, alternate names (folded, "|"-joined), country code,
  *              region, latitude, longitude, IANA time zone, localized names?]
- * Localized names: { lang: [city, region] } for it/tr/az, only where they differ
+ * Localized names: { lang: [city, region] } for it/tr/az/ru, only where they differ
  * from the default name ("" = same as the default), so the Italian page shows
  * "Milano, Lombardia" and the Turkish page "İzmir, İzmir" rather than GeoNames' English.
  * Rows are sorted by population, largest first. A place appears in every shard
@@ -41,12 +41,13 @@ for (const line of readFileSync(`${RAW}/admin1CodesASCII.txt`, 'utf8').split('\n
 }
 
 // English pages use GeoNames' default names, which are already English.
-const LANGS = ['it', 'tr', 'az'] as const;
+const LANGS = ['it', 'tr', 'az', 'ru'] as const;
 /** Each language's own alphabet: a name in another script or transliteration ("Gäncä" in Italian) is skipped. */
 const ALPHABET: Record<(typeof LANGS)[number], RegExp> = {
   it: /^[A-Za-zÀÈÉÌÍÒÓÙÚàèéìíòóùú' .\-’]+$/,
   tr: /^[A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû' .\-’]+$/,
   az: /^[A-Za-zÇĞİÖŞÜƏçğıöşüə' .\-’]+$/,
+  ru: /^[А-ЯЁа-яё' .\-’]+$/,
 };
 type Lang = (typeof LANGS)[number];
 /** Best name per place and language: preferred names first, never historic or colloquial ones. */
@@ -93,9 +94,13 @@ for (const line of cityLines) {
     // ("Smirne", "Cesarea in Cappadocia"); Italian pages use the places' own names there.
     const src = lang === 'it' && (cc === 'TR' || cc === 'AZ') ? (cc === 'TR' ? 'tr' : 'az') : lang;
     const c = localName(f[0], src);
-    const r = region && localName(region.id, src);
+    let r = region && localName(region.id, src);
+    // GeoNames capitalises Russian region types ("Новосибирская Область"); Russian writes them in lower case.
+    if (lang === 'ru' && r) r = r.replace(/ (Область|Край|Автономный Округ|Округ|Район)(?=$|[ ,])/g, (m) => m.toLowerCase());
     const city = c && c !== name ? c : '';
     const reg = r && r !== region!.name ? r : '';
+    // The Russian name is also searchable: fold() transliterates it ("Москва" → "moskva").
+    if (lang === 'ru' && c) add(c);
     if (city || reg) local[lang] = [city, reg];
   }
   const base = [name, names.slice(1).map(fold).join('|'), cc, region?.name ?? '',

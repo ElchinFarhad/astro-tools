@@ -70,6 +70,8 @@ function load() {
         { name: 'CormorantExt', data: font('cormorant-garamond', 'cormorant-garamond-latin-ext-600-normal.woff'), weight: 600, style: 'normal' },
         { name: 'Inter', data: font('inter', 'inter-latin-500-normal.woff'), weight: 500, style: 'normal' },
         { name: 'InterExt', data: font('inter', 'inter-latin-ext-500-normal.woff'), weight: 500, style: 'normal' },
+        { name: 'CormorantCyr', data: font('cormorant-garamond', 'cormorant-garamond-cyrillic-600-normal.woff'), weight: 600, style: 'normal' },
+        { name: 'InterCyr', data: font('inter', 'inter-cyrillic-500-normal.woff'), weight: 500, style: 'normal' },
       ],
     };
   })();
@@ -107,10 +109,10 @@ export async function renderOg(card: OgCard): Promise<Buffer> {
   const tree = h('div', { style: { width: OG_W, height: OG_H, display: 'flex', position: 'relative', color: '#f6f1e6' } },
     h('div', { style: { position: 'absolute', left: 72, top: 56, display: 'flex', alignItems: 'center', gap: 18 } },
       h('img', { src: mark, width: 70, height: 68 }),
-      h('div', { style: { fontFamily: 'Cormorant, CormorantExt', fontSize: 44, letterSpacing: 9, color: '#e2c892' } }, 'UMAY')),
+      h('div', { style: { fontFamily: 'Cormorant, CormorantExt, CormorantCyr', fontSize: 44, letterSpacing: 9, color: '#e2c892' } }, 'UMAY')),
     h('div', { style: { position: 'absolute', left: 72, bottom: 66, width: 640, display: 'flex', flexDirection: 'column' } },
-      h('div', { style: { fontFamily: 'Cormorant, CormorantExt', fontSize: long ? 68 : 86, lineHeight: 1.02 } }, card.title),
-      h('div', { style: { fontFamily: 'Inter, InterExt', fontSize: 28, lineHeight: 1.35, marginTop: 22, color: '#d6cfe6' } }, card.sub)),
+      h('div', { style: { fontFamily: 'Cormorant, CormorantExt, CormorantCyr', fontSize: long ? 68 : 86, lineHeight: 1.02 } }, card.title),
+      h('div', { style: { fontFamily: 'Inter, InterExt, InterCyr', fontSize: 28, lineHeight: 1.35, marginTop: 22, color: '#d6cfe6' } }, card.sub)),
     artNode(card.art, markBig));
   const svg = await satori(tree as Parameters<typeof satori>[0], { width: OG_W, height: OG_H, fonts });
   return sharp(bg).composite([{ input: Buffer.from(svg) }]).jpeg({ quality: 82, mozjpeg: true }).toBuffer();

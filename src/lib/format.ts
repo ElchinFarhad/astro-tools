@@ -29,5 +29,6 @@ export const weekdayNames = (locale: Locale) =>
 export const fullDate = (locale: Locale, y: number, m: number, d: number) => {
   const dt = new Date(Date.UTC(2000, m - 1, d));
   dt.setUTCFullYear(y);
-  return f(locale, { day: 'numeric', month: 'long', year: 'numeric' }).format(dt);
+  // Intl adds a year abbreviation in Russian ("1990 г."); drop it so build-time and browser dates match.
+  return f(locale, { day: 'numeric', month: 'long', year: 'numeric' }).format(dt).replace(/\s*г\.$/, '');
 };
