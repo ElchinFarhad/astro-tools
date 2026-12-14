@@ -1,0 +1,23 @@
+---
+/**
+ * Google tag for the Tag Manager container in site.gtmId, first thing in <head> on every page.
+ * Consent Mode defaults come first: in the EU/EEA, the UK and Switzerland, storage stays denied
+ * (the site has no consent banner yet, so nobody there can agree); elsewhere it is granted.
+ * Keep the privacy and cookie pages in step with what the container loads.
+ */
+import { site } from '../config/site';
+const id = site.gtmId;
+// EU/EEA + UK + Switzerland (ISO 3166-1 alpha-2).
+const CONSENT_REGIONS = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'];
+const consent = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:${JSON.stringify(CONSENT_REGIONS)}});
+gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});`;
+const init = `window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());`;
+---
+{id && <>
+  <script is:inline set:html={consent} />
+  <script is:inline async src={`https://www.googletagmanager.com/gtm.js?id=${id}`}></script>
+  <script is:inline set:html={init} />
+</>}

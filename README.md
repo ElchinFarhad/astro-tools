@@ -44,7 +44,7 @@ The site was first published on GitHub Pages under `/astro-tools/`. That code pa
 
 | Path | What |
 |---|---|
-| `src/config/site.ts` | Brand name, domain, legal placeholders (TODO before launch), analytics token, AdSense IDs |
+| `src/config/site.ts` | Brand name, domain, legal placeholders (TODO before launch), analytics token, Google Tag Manager ID, AdSense IDs |
 | `src/i18n/` | `en.json` / `it.json` / `tr.json` / `az.json` UI strings, `routes.ts` (localized slugs), `locales.ts` |
 | `src/content/<lang>/` | Long-form pages (about, contact, privacy, cookies, disclaimer), Markdown with `{{placeholders}}`; `signs.json` holds the text of the 12 sign pages, `pairs.json` the written pair guides |
 | `src/components/` | `Dial.astro` (the home-page zodiac wheel, pure SVG), `Glyph.astro` (sign symbols as SVG paths: Android renders the Unicode symbols as emoji) |

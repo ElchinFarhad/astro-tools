@@ -4,6 +4,7 @@
 - There are no accounts, sign-up forms or newsletters.
 - The site is hosted by Cloudflare, which processes technical data such as your IP address to deliver pages and protect the site.
 - We measure visits with Cloudflare Web Analytics, which does not use cookies.
+- We also use Google Tag Manager and Google Analytics for visitor statistics. In the EU/EEA, the UK and Switzerland they set no cookies.
 - Once advertising is active, ads are provided by Google AdSense. In the EU/EEA, the UK and Switzerland, advertising cookies are only used with your consent.
 
 ## Who is responsible
@@ -31,6 +32,12 @@ Cloudflare also tells us which country your IP address belongs to. We use it onl
 ### Visitor statistics (Cloudflare Web Analytics)
 
 We count page views with Cloudflare Web Analytics. It sets no cookies, does not use local storage and does not follow you across websites. We only see aggregated figures (pages viewed, referring sites, country, device type, loading speed). Legal basis: legitimate interest in understanding how the site is used (Art. 6(1)(f) GDPR).
+
+### Visitor statistics (Google Tag Manager and Google Analytics)
+
+We also use Google Tag Manager, a service of Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Ireland), to load Google's measurement tags, such as Google Analytics. They show us, in aggregated form, which pages are visited, how visitors find the site and on what kind of device. Nothing you enter in the calculators is ever sent.
+
+In the EU/EEA, the UK and Switzerland these tags run with storage denied: they set no cookies and store no identifiers on your device, and Google receives only basic signals without identifiers (for example, that a page was opened). Elsewhere, Google Analytics may set the cookies listed in the cookie policy. You can block it with [Google's opt-out browser add-on](https://tools.google.com/dlpage/gaoptout) or in your browser settings. See [Google's privacy policy](https://policies.google.com/privacy).
 
 ### Advertising (Google AdSense)
 

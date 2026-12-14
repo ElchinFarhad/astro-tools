@@ -16,6 +16,10 @@ Siteyi botlara ve saldırılara karşı korumak için Cloudflare zorunlu güvenl
 
 Ziyaret istatistikleri için kullandığımız Cloudflare Web Analytics **çerez kullanmaz**.
 
+## Google Tag Manager ve Google Analytics (istatistik)
+
+Google Tag Manager'ın kendisi çerez kullanmaz. Yüklediği ölçüm etiketleri (örneğin Google Analytics), ziyaretleri birbirinden ayırmak için en fazla 2 yıl süreyle `_ga` ve `_ga_<ID>` çerezlerini kullanabilir. AB/AEA, Birleşik Krallık ve İsviçre'de bu çerezler kullanılmaz, çünkü onay istemiyoruz ve depolama reddedilmiş olarak kalır. Diğer ülkelerde bunları [Google'ın devre dışı bırakma tarayıcı eklentisiyle](https://tools.google.com/dlpage/gaoptout) ya da tarayıcı ayarlarınızdan engelleyebilirsiniz.
+
 ## Google AdSense (reklam)
 
 Reklamlar etkinleştirildiğinde Google ve iş ortakları; reklamları göstermek ve ölçmek, bir reklamı kaç kez gördüğünüzü sınırlamak, dolandırıcılığı önlemek ve onayınızla reklamları kişiselleştirmek için çerez saklayabilir. Tipik örnekler bu sitede `__gads`, `__gpi` ve `__eoi`, Google alan adlarında (doubleclick.net) ise `IDE` veya `DSID` çerezleridir; süreleri 13 aya kadar çıkabilir. Onay platformu tercihlerinizi de saklar (örneğin `FCCDCF` ve `FCNEC` içinde). Google güncel ve tam listeyi [business.safety.google/adscookies](https://business.safety.google/adscookies/) adresinde yayımlar.

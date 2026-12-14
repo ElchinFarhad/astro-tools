@@ -4,6 +4,7 @@
 - Üyelik, kayıt formu veya bülten yoktur.
 - Site Cloudflare üzerinde barındırılır; Cloudflare sayfaları iletmek ve siteyi korumak için IP adresiniz gibi teknik verileri işler.
 - Ziyaretleri çerez kullanmayan Cloudflare Web Analytics ile ölçüyoruz.
+- Ziyaret istatistikleri için ayrıca Google Tag Manager ve Google Analytics kullanıyoruz. AB/AEA, Birleşik Krallık ve İsviçre'de bunlar çerez kullanmaz.
 - Reklamlar etkinleştirildiğinde Google AdSense tarafından sunulur. AB/AEA, Birleşik Krallık ve İsviçre'de reklam çerezleri yalnızca onayınızla kullanılır.
 
 ## Veri sorumlusu
@@ -31,6 +32,12 @@ Cloudflare ayrıca IP adresinizin hangi ülkeye ait olduğunu bize bildirir. Bun
 ### Ziyaret istatistikleri (Cloudflare Web Analytics)
 
 Sayfa görüntülemelerini Cloudflare Web Analytics ile sayıyoruz. Bu hizmet çerez kullanmaz, yerel depolama (local storage) kullanmaz ve sizi başka sitelerde takip etmez. Yalnızca toplu verileri görürüz (görüntülenen sayfalar, yönlendiren siteler, ülke, cihaz türü, yüklenme hızı). Hukuki sebep: sitenin nasıl kullanıldığını anlamaya yönelik meşru menfaat (GDPR md. 6/1-f; KVKK md. 5/2-f).
+
+### Ziyaret istatistikleri (Google Tag Manager ve Google Analytics)
+
+Google'ın ölçüm etiketlerini (örneğin Google Analytics) yüklemek için Google Ireland Limited'in (Gordon House, Barrow Street, Dublin 4, İrlanda) bir hizmeti olan Google Tag Manager'ı da kullanıyoruz. Bu etiketler bize hangi sayfaların ziyaret edildiğini, ziyaretçilerin siteye nasıl ulaştığını ve hangi tür cihaz kullandığını toplu olarak gösterir. Hesaplayıcılara girdiğiniz bilgiler hiçbir zaman gönderilmez.
+
+AB/AEA, Birleşik Krallık ve İsviçre'de bu etiketler depolama reddedilmiş olarak çalışır: çerez kullanmaz, cihazınıza tanımlayıcı kaydetmez ve Google yalnızca tanımlayıcı içermeyen temel sinyaller alır (örneğin bir sayfanın açıldığı). Diğer ülkelerde Google Analytics, çerez politikasında listelenen çerezleri kullanabilir. Bunu [Google'ın devre dışı bırakma tarayıcı eklentisiyle](https://tools.google.com/dlpage/gaoptout) ya da tarayıcı ayarlarınızdan engelleyebilirsiniz. Ayrıntılar için [Google Gizlilik Politikası](https://policies.google.com/privacy).
 
 ### Reklam (Google AdSense)
 

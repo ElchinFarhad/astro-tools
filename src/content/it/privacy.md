@@ -4,6 +4,7 @@
 - Non ci sono account, moduli di registrazione o newsletter.
 - Il sito è ospitato da Cloudflare, che tratta dati tecnici come l'indirizzo IP per distribuire le pagine e proteggere il sito.
 - Misuriamo le visite con Cloudflare Web Analytics, che non usa cookie.
+- Per le statistiche usiamo anche Google Tag Manager e Google Analytics. Nell'UE/SEE, nel Regno Unito e in Svizzera non impostano cookie.
 - Quando la pubblicità sarà attiva, gli annunci saranno forniti da Google AdSense. Nell'UE/SEE, nel Regno Unito e in Svizzera i cookie pubblicitari vengono usati solo con il tuo consenso.
 
 ## Titolare del trattamento
@@ -31,6 +32,12 @@ Cloudflare ci indica anche a quale paese appartiene il tuo indirizzo IP. Lo usia
 ### Statistiche sulle visite (Cloudflare Web Analytics)
 
 Contiamo le pagine visitate con Cloudflare Web Analytics, che non imposta cookie, non usa il local storage e non ti segue su altri siti. Vediamo solo dati aggregati (pagine viste, siti di provenienza, paese, tipo di dispositivo, velocità di caricamento). Base giuridica: legittimo interesse a capire come viene usato il sito (art. 6, par. 1, lett. f GDPR).
+
+### Statistiche sulle visite (Google Tag Manager e Google Analytics)
+
+Usiamo anche Google Tag Manager, un servizio di Google Ireland Limited (Gordon House, Barrow Street, Dublino 4, Irlanda), per caricare i tag di misurazione di Google, come Google Analytics. Ci mostrano, in forma aggregata, quali pagine vengono visitate, come i visitatori arrivano al sito e con quale tipo di dispositivo. Ciò che inserisci nei calcolatori non viene mai inviato.
+
+Nell'UE/SEE, nel Regno Unito e in Svizzera questi tag funzionano con l'archiviazione negata: non impostano cookie, non salvano identificatori sul tuo dispositivo e Google riceve solo segnali di base senza identificatori (ad esempio che una pagina è stata aperta). Altrove Google Analytics può impostare i cookie elencati nella cookie policy. Puoi bloccarlo con il [componente aggiuntivo di Google per la disattivazione](https://tools.google.com/dlpage/gaoptout) o nelle impostazioni del browser. Vedi l'[informativa sulla privacy di Google](https://policies.google.com/privacy).
 
 ### Pubblicità (Google AdSense)
 

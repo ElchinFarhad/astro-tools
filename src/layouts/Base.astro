@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
+import GoogleTag from '../components/GoogleTag.astro';
 import MoonPhases from '../components/MoonPhases.astro';
 import { site, isIndexable, origin, withBase, adsEnabled } from '../config/site';
 import { schemaFor } from '../lib/schema';
@@ -43,6 +44,7 @@ const jsonLd = schemaFor(route, locale, origin, { title, description });
 <html lang={meta.htmlLang}>
   <head>
     <meta charset="utf-8" />
+    <GoogleTag />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />

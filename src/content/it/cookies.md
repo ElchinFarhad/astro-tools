@@ -16,6 +16,10 @@ Per proteggere il sito da bot e attacchi, Cloudflare può impostare cookie di si
 
 Cloudflare Web Analytics, che usiamo per le statistiche sulle visite, **non imposta cookie**.
 
+## Google Tag Manager e Google Analytics (statistiche)
+
+Google Tag Manager di per sé non imposta cookie. I tag di misurazione che carica, come Google Analytics, possono impostare `_ga` e `_ga_<ID>` per distinguere le visite, per un massimo di 2 anni. Nell'UE/SEE, nel Regno Unito e in Svizzera non vengono impostati, perché non chiediamo il consenso e l'archiviazione resta negata. Altrove puoi bloccarli con il [componente aggiuntivo di Google per la disattivazione](https://tools.google.com/dlpage/gaoptout) o nelle impostazioni del browser.
+
 ## Google AdSense (pubblicità)
 
 Quando la pubblicità sarà attiva, Google e i suoi partner potranno memorizzare cookie per mostrare e misurare gli annunci, limitare quante volte vedi un annuncio, prevenire frodi e, con il tuo consenso, personalizzare gli annunci. Esempi tipici sono `__gads`, `__gpi` e `__eoi` su questo sito e `IDE` o `DSID` sui domini di Google (doubleclick.net), con una durata fino a 13 mesi. La piattaforma di consenso memorizza anche le tue scelte (ad esempio in `FCCDCF` e `FCNEC`). Google pubblica l'elenco completo e aggiornato su [business.safety.google/adscookies](https://business.safety.google/adscookies/).

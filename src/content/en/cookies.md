@@ -16,6 +16,10 @@ To protect the site against bots and attacks, Cloudflare may set strictly necess
 
 Cloudflare Web Analytics, which we use for visitor statistics, **sets no cookies**.
 
+## Google Tag Manager and Google Analytics (statistics)
+
+Google Tag Manager itself sets no cookies. The measurement tags it loads, such as Google Analytics, may set `_ga` and `_ga_<ID>` to tell visits apart, for up to 2 years. In the EU/EEA, the UK and Switzerland they are not set, because we do not ask for consent and storage stays denied. Elsewhere you can block them with [Google's opt-out browser add-on](https://tools.google.com/dlpage/gaoptout) or in your browser settings.
+
 ## Google AdSense (advertising)
 
 When advertising is active, Google and its partners may store cookies to show and measure ads, cap how often you see an ad, prevent fraud and, with your consent, personalise ads. Typical examples are `__gads`, `__gpi` and `__eoi` on this site, and `IDE` or `DSID` on Google domains (doubleclick.net), with lifetimes of up to 13 months. The consent platform also stores your choices (for example in `FCCDCF` and `FCNEC`). Google keeps a full, current list at [business.safety.google/adscookies](https://business.safety.google/adscookies/).

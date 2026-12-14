@@ -16,6 +16,10 @@ Saytı botlardan və hücumlardan qorumaq üçün Cloudflare ciddi zəruri təhl
 
 Ziyarət statistikası üçün istifadə etdiyimiz Cloudflare Web Analytics **kuki yerləşdirmir**.
 
+## Google Tag Manager və Google Analytics (statistika)
+
+Google Tag Manager-in özü kuki yerləşdirmir. Onun yüklədiyi ölçmə teqləri (məsələn, Google Analytics) ziyarətləri bir-birindən ayırmaq üçün 2 ilədək müddətə `_ga` və `_ga_<ID>` kukilərini yerləşdirə bilər. Aİ/AİZ, Birləşmiş Krallıq və İsveçrədə onlar yerləşdirilmir, çünki razılıq istəmirik və yaddaşa yazma qadağan olaraq qalır. Digər ölkələrdə onları [Google-un imtina brauzer əlavəsi](https://tools.google.com/dlpage/gaoptout) ilə və ya brauzer ayarlarında bloklaya bilərsiniz.
+
 ## Google AdSense (reklam)
 
 Reklam aktiv olduqda Google və onun tərəfdaşları reklamları göstərmək və ölçmək, bir reklamı nə qədər tez-tez gördüyünüzü məhdudlaşdırmaq, fırıldaqçılığın qarşısını almaq və razılığınızla reklamları fərdiləşdirmək üçün kukilər saxlaya bilər. Tipik nümunələr bu saytda `__gads`, `__gpi` və `__eoi`, Google domenlərində (doubleclick.net) isə `IDE` və ya `DSID` kukiləridir; onların müddəti 13 aya qədərdir. Razılıq platforması da seçimlərinizi saxlayır (məsələn, `FCCDCF` və `FCNEC` kukilərində). Google tam və aktual siyahını [business.safety.google/adscookies](https://business.safety.google/adscookies/) səhifəsində saxlayır.

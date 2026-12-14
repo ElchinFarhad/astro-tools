@@ -4,6 +4,7 @@
 - Hesab, qeydiyyat forması və ya xəbər bülleteni yoxdur.
 - Sayt Cloudflare-də yerləşir; Cloudflare səhifələri çatdırmaq və saytı qorumaq üçün IP ünvanınız kimi texniki məlumatları emal edir.
 - Ziyarətləri kuki istifadə etməyən Cloudflare Web Analytics ilə ölçürük.
+- Ziyarət statistikası üçün həmçinin Google Tag Manager və Google Analytics-dən istifadə edirik. Aİ/AİZ, Birləşmiş Krallıq və İsveçrədə onlar kuki yerləşdirmir.
 - Reklam aktivləşdirildikdən sonra reklamlar Google AdSense tərəfindən təqdim olunur. AB/AİZ, Birləşmiş Krallıq və İsveçrədə reklam kukiləri yalnız razılığınızla istifadə olunur.
 
 ## Məsul şəxs
@@ -31,6 +32,12 @@ Cloudflare həmçinin IP ünvanınızın hansı ölkəyə aid olduğunu bizə bi
 ### Ziyarət statistikası (Cloudflare Web Analytics)
 
 Səhifə baxışlarını Cloudflare Web Analytics ilə sayırıq. O, kuki yerləşdirmir, yerli yaddaşdan istifadə etmir və sizi saytlar arasında izləmir. Biz yalnız ümumiləşdirilmiş rəqəmləri görürük (baxılan səhifələr, keçid edilən saytlar, ölkə, cihaz növü, yüklənmə sürəti). Hüquqi əsas: saytdan necə istifadə olunduğunu anlamaqda legitim maraq (GDPR-ın 6(1)(f) maddəsi).
+
+### Ziyarət statistikası (Google Tag Manager və Google Analytics)
+
+Google-un ölçmə teqlərini (məsələn, Google Analytics) yükləmək üçün Google Ireland Limited-in (Gordon House, Barrow Street, Dublin 4, İrlandiya) xidməti olan Google Tag Manager-dən də istifadə edirik. Onlar bizə ümumiləşdirilmiş şəkildə hansı səhifələrə baxıldığını, ziyarətçilərin sayta necə gəldiyini və hansı növ cihazdan istifadə etdiyini göstərir. Kalkulyatorlara daxil etdiyiniz məlumatlar heç vaxt göndərilmir.
+
+Aİ/AİZ, Birləşmiş Krallıq və İsveçrədə bu teqlər yaddaşa yazma qadağan olunmuş rejimdə işləyir: kuki yerləşdirmir, cihazınızda identifikator saxlamır və Google yalnız identifikatorsuz əsas siqnallar alır (məsələn, səhifənin açıldığı). Digər ölkələrdə Google Analytics kuki siyasətində sadalanan kukiləri yerləşdirə bilər. Onu [Google-un imtina brauzer əlavəsi](https://tools.google.com/dlpage/gaoptout) ilə və ya brauzer ayarlarında bloklaya bilərsiniz. Ətraflı: [Google-un məxfilik siyasəti](https://policies.google.com/privacy).
 
 ### Reklam (Google AdSense)
 

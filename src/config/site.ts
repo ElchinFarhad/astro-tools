@@ -17,9 +17,11 @@ export const site = {
   controllerCountry: '[TODO: country of residence]',
   contactEmail: '[TODO: contact email]',
   /** Date shown on the legal pages; bump when you change them. */
-  legalUpdated: '2026-12-11',
+  legalUpdated: '2026-12-14',
   /** Cloudflare Web Analytics token (Dashboard → Web Analytics → Add site). Empty = disabled. */
   cfAnalyticsToken: '',
+  /** Google Tag Manager container (tagmanager.google.com). Empty = no Google tag on any page. */
+  gtmId: 'GTM-M5J7SQQZ',
   /**
    * Google AdSense. While `client` is empty there is no ad code at all: no script,
    * no ad slots, no "Privacy settings" link, and ads.txt lists no sellers.

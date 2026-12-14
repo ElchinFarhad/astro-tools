@@ -19,6 +19,7 @@ Work through this top to bottom. `npm run check:launch` checks the settings in `
 - [ ] `domain: 'https://example.com'`. This switches on indexing: pages lose `noindex`, `robots.txt` allows crawling and points to the sitemap, and canonical, hreflang, share-image and sitemap URLs all use the domain.
 - [ ] `controllerName`, `controllerCountry`, `contactEmail`: these fill the privacy policy (GDPR data controller), the contact page and the about page. Use an address you read; AdSense reviewers and visitors use it.
 - [ ] `cfAnalyticsToken` (optional): Cloudflare Dashboard → Web Analytics → Add a site → copy the token from the snippet. Cookie-free, so it needs no consent.
+- [x] `gtmId: 'GTM-M5J7SQQZ'`: Google Tag Manager, loaded first in every page's `<head>` by `src/components/GoogleTag.astro`, with Consent Mode storage denied in the EU/EEA, the UK and Switzerland (no consent banner yet). If the container gets new kinds of tags (ads, remarketing), update the privacy and cookie pages, and add a consent banner before granting anything in those regions.
 - [ ] `npm run check:launch` shows no ✗, then `npm test && npm run build && npm run typecheck` and `npm run deploy`.
 
 ## 3. Search engines
