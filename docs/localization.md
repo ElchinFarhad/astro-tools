@@ -126,6 +126,10 @@ The passages are fixed text, written in advance for each language rather than tr
 
 Edit a passage in place in each language; keep the same keys and the 12/8/7/4/3 counts. Write the meaning naturally in each language rather than translating the English. Run `npm test` (structure, coverage, no duplicates, glossary) and `npm run check:i18n`.
 
+## Longer pair guides
+
+`src/content/<lang>/pairs-more.json` adds three sections to a pair page: how the two signs talk (`talk`), practical tips (`tips`) and a short FAQ (`faq`, with FAQPage markup). Written one pair at a time, in all five languages together (`npm run check:i18n` requires the same keys everywhere); pairs not in the file show the short guide only. Answers never promise an outcome: they say what tradition describes and that the two people and their full charts matter more than Sun signs.
+
 ## Per-sign daily pages
 
 Each sign has its own daily page (`daily-<sign>` routes, e.g. `/en/daily-horoscope/aries/`), rendered by `src/views/Today.astro` with a `sign` prop: same reading, same rules (today and past days only). The sign links carry a chosen past day as `#yyyy-mm-dd`; old `#<sign>` links on the picker page redirect to the sign's page. Strings: `today.sign*`, `today.otherSigns`, `today.allSigns`, `today.aboutSign`.

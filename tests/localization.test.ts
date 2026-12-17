@@ -19,7 +19,7 @@ function flat(o: Json, p = '', out = new Map<string, string>()) {
 }
 const strings = (l: string) => {
   const m = flat(JSON.parse(read(`src/i18n/${l}.json`)));
-  for (const f of ['signs.json', 'pairs.json', 'horoscope.json', 'oracle.json', 'bigthree.json']) for (const [k, v] of flat(JSON.parse(read(`src/content/${l}/${f}`)))) m.set(`${f}:${k}`, v);
+  for (const f of ['signs.json', 'pairs.json', 'pairs-more.json', 'horoscope.json', 'oracle.json', 'bigthree.json']) for (const [k, v] of flat(JSON.parse(read(`src/content/${l}/${f}`)))) m.set(`${f}:${k}`, v);
   return m;
 };
 const allText = (l: string) => [
