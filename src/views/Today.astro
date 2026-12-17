@@ -6,7 +6,7 @@ import { monthNames, weekdayNames } from '../lib/format';
 import { BODIES } from '../lib/sky-events';
 import { SIGNS, signFacts } from '../lib/zodiac';
 import { SIGN_SLUGS } from '../i18n/routes';
-import { dict, pathFor, signRoute, type Locale } from '../i18n';
+import { dict, fmt, pathFor, signRoute, calendarRoute, type Locale } from '../i18n';
 import type { HoroscopeText } from '../lib/horoscope';
 import en from '../content/en/horoscope.json';
 import it from '../content/it/horoscope.json';
@@ -122,7 +122,8 @@ const clientData = {
 
 <div class="two-col events-cols">
   <section><h3 class="sky-sub">{s.eventsH}</h3><ul id="td-events" class="events"></ul></section>
-  <section><h3 class="sky-sub">{s.upcomingH}</h3><ul id="td-upcoming" class="events"></ul></section>
+  <section><h3 class="sky-sub">{s.upcomingH}</h3><ul id="td-upcoming" class="events"></ul>
+    <p><a href={pathFor(calendarRoute(2027), locale)}>{fmt(t.calendar.h1, { year: 2027 })}</a></p></section>
 </div>
 <p id="td-tz" class="small">&nbsp;</p>
 </div>

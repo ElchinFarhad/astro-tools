@@ -12,13 +12,14 @@ import Compatibility from '../../views/Compatibility.astro';
 import PairPage from '../../views/PairPage.astro';
 import Oracle from '../../views/Oracle.astro';
 import Profile from '../../views/Profile.astro';
+import CalendarPage from '../../views/CalendarPage.astro';
 import ToolCards from '../../components/ToolCards.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import { isTool } from '../../lib/tools';
 import { compare } from '../../lib/compat';
 import { signDates } from '../../lib/sign-data';
 import { signFacts, type Sign } from '../../lib/zodiac';
-import { dict, fmt, isSignRoute, isPairRoute, pairOf, LOCALES, ROUTES, ROUTE_IDS, type Locale, type RouteId } from '../../i18n';
+import { dict, fmt, isSignRoute, isPairRoute, isCalendarRoute, calendarYear, pairOf, LOCALES, ROUTES, ROUTE_IDS, type Locale, type RouteId } from '../../i18n';
 
 export function getStaticPaths() {
   return LOCALES.flatMap((locale) =>
@@ -33,6 +34,7 @@ const { locale, route } = Astro.props as { locale: Locale; route: RouteId };
 const t = dict(locale);
 const sign = isSignRoute(route) ? (route.slice(5) as Sign) : null;
 const pair = isPairRoute(route) ? pairOf(route) : null;
+const calYear = isCalendarRoute(route) ? calendarYear(route) : null;
 const LEGAL = ['about', 'contact', 'privacy', 'cookies', 'disclaimer'] as const;
 type Legal = (typeof LEGAL)[number];
 const isLegal = (r: RouteId): r is Legal => (LEGAL as readonly string[]).includes(r);
@@ -56,6 +58,8 @@ if (sign) {
     elements: fmt(t.compat.pairValue, { a: t.zodiac.elements[x], b: t.zodiac.elements[y] }),
   };
   meta = { title: fmt(t.pairPage.title, vars), description: fmt(t.pairPage.description, vars) };
+} else if (calYear) {
+  meta = { title: fmt(t.calendar.title, { year: calYear }), description: fmt(t.calendar.description, { year: calYear }) };
 } else if (route === 'home') meta = t.home;
 else if (route === 'signs') meta = t.signsIndex;
 else if (route === 'signFinder') meta = t.signFinder;
@@ -79,6 +83,7 @@ else meta = t.pages[route as Legal];
   {route === 'oracle' && <Oracle locale={locale} />}
   {route === 'profile' && <Profile locale={locale} />}
   {pair && <PairPage locale={locale} a={pair[0]} b={pair[1]} />}
+  {calYear && <CalendarPage locale={locale} year={calYear} />}
   {isLegal(route) && <Legal locale={locale} page={route} />}
   {/* Every tool, sign and pair page ends with links to the other tools. */}
   {(isTool(route) || sign || pair) && (

@@ -126,6 +126,10 @@ The passages are fixed text, written in advance for each language rather than tr
 
 Edit a passage in place in each language; keep the same keys and the 12/8/7/4/3 counts. Write the meaning naturally in each language rather than translating the English. Run `npm test` (structure, coverage, no duplicates, glossary) and `npm run check:i18n`.
 
+## Astrology calendar (one page per year)
+
+`src/views/CalendarPage.astro` lists only computed facts from `src/data/sky/` via `src/lib/calendar.ts`: retrograde periods, eclipses, new and full moons, Sun ingresses and planet sign changes. No interpretation, no predictions. Dates are rendered in UTC at build time and re-rendered in the visitor's local time zone by `src/client/calendar.ts`. Years are listed in `CALENDAR_YEARS` in `src/i18n/routes.ts`; the strings live under `calendar.*` in `src/i18n/*.json`.
+
 ## Review status and what's still open
 
 - All five languages were reviewed across navigation, home, sign pages, calculators, compatibility, the daily page, legal pages, metadata and accessibility labels, by an AI editor (Claude).

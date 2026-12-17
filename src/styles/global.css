@@ -317,6 +317,8 @@ main { padding-bottom: 3rem; }
 @media (max-width: 22rem) { .explore { grid-template-columns: 1fr; } }
 @media (min-width: 48rem) { .explore { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; } }
 @media (min-width: 72rem) { .explore { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; } }
+/* Nine cards (the home page) read better as 3 × 3 than 4 + 4 + 1. */
+@media (min-width: 72rem) { .explore:has(> li:nth-child(9):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .more-tools { padding-top: 1rem; }
 /* Ad slots (src/components/AdSlot.astro): height reserved up front so a loading ad does not shift the page. */
 .ad { margin: 2rem auto; max-width: 52rem; min-height: 300px; text-align: center; }
@@ -838,3 +840,26 @@ table.data td svg { width: 1.1rem; height: 1.1rem; vertical-align: -.2rem; margi
 .band .invited-signs a { color: var(--star); }
 .invited-signs a:hover { border-color: var(--gold); }
 .invited-signs svg { width: 1.2rem; height: 1.2rem; flex: none; }
+
+/* ---------- Yearly astrology calendar ---------- */
+.cal-jump ul { list-style: none; padding: 0; margin: 1rem 0 .5rem; display: flex; flex-wrap: wrap; gap: .4rem .5rem; }
+.cal-jump a { display: inline-block; padding: .35rem .8rem; border: 1px solid var(--card-line); border-radius: 999px; font-size: .9rem; text-decoration: none; }
+.cal-jump a:hover, .cal-jump a:focus-visible { border-color: var(--gold-ink); }
+.cal section { scroll-margin-top: calc(var(--hdr-h) + 1rem); margin-bottom: 2.5rem; }
+.cal .cal-sign a { display: inline-flex; align-items: center; font-weight: 600; text-decoration: none; }
+.cal .cal-sign a:hover { text-decoration: underline; }
+.cal .cal-sign svg { width: 1.1rem; height: 1.1rem; margin-right: .35rem; flex: none; }
+.cal-moon { display: inline-block; width: .8rem; height: .8rem; border-radius: 50%; margin-right: .5rem; vertical-align: -.05rem; border: 1.5px solid var(--gold-ink); }
+.cal-full .cal-moon { background: var(--gold-ink); }
+.cal-full td { font-weight: 600; }
+.cal-planets { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
+.cal-planet { border: 1px solid var(--card-line); border-radius: var(--r-md); padding: .9rem 1rem; background: var(--surface); }
+.cal-planet h3 { margin: 0 0 .5rem; }
+.cal-planet ul { list-style: none; margin: 0; padding: 0; }
+.cal-planet li { display: flex; justify-content: space-between; gap: .75rem; padding: .3rem 0; border-bottom: 1px solid var(--line); font-size: .95rem; }
+.cal-planet li:last-child { border-bottom: 0; }
+.cal-planet p { margin: 0; }
+.cal-planet a { display: inline-flex; align-items: center; gap: .3rem; font-weight: 600; text-decoration: none; }
+.cal-planet a:hover { text-decoration: underline; }
+.cal-planet svg { width: 1rem; height: 1rem; flex: none; }
+.cal .cal-to { white-space: nowrap; margin-left: .25rem; }

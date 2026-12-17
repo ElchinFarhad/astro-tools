@@ -1,0 +1,188 @@
+---
+/**
+ * Yearly astrology calendar: computed sky events only (retrogrades, eclipses,
+ * new and full moons, sign changes), no interpretation. Rendered in UTC at build
+ * time so every date is in the HTML; src/client/calendar.ts then shows them in the
+ * visitor's own time zone.
+ */
+import Faq from '../components/Faq.astro';
+import Glyph from '../components/Glyph.astro';
+import { RETRO_BODIES, formatWhen, utcParts, yearCalendar } from '../lib/calendar';
+import type { YearJSON } from '../lib/sky-events';
+import { signFacts, type Sign } from '../lib/zodiac';
+import { monthNames } from '../lib/format';
+import { dict, fmt, pathFor, signRoute, type Locale } from '../i18n';
+
+interface Props { locale: Locale; year: number }
+const { locale, year } = Astro.props;
+const t = dict(locale);
+const c = t.calendar;
+const z = t.zodiac;
+const months = monthNames(locale);
+
+const files = import.meta.glob<YearJSON>('../data/sky/*.json', { eager: true, import: 'default' });
+const json = (y: number) => {
+  const f = files[`../data/sky/${y}.json`];
+  if (!f) throw new Error(`missing src/data/sky/${y}.json`);
+  return f;
+};
+const cal = yearCalendar(year, [json(year - 1), json(year), json(year + 1)]);
+
+const v = { year: String(year) };
+const when = (ms: number, withTime = false) => formatWhen(utcParts(ms), months, year, withTime ? t.today.dateTime : undefined);
+const list = (xs: string[]) => (xs.length > 1 ? `${xs.slice(0, -1).join(', ')} ${c.and} ${xs[xs.length - 1]}` : xs[0] ?? '');
+/** Italian elides "dal"/"al" before 8 and 11 (otto, undici): "dall'8 maggio all'11 giugno". */
+const rangeTpl = (from: string, to: string) => {
+  let tpl = c.range;
+  if (locale === 'it') {
+    if (/^(8|11) /.test(from)) tpl = tpl.replace('dal {from}', "dall'{from}");
+    if (/^(8|11) /.test(to)) tpl = tpl.replace('al {to}', "all'{to}");
+  }
+  return tpl;
+};
+const range = (a: number, b: number) => {
+  const from = when(a), to = when(b);
+  return fmt(rangeTpl(from, to), { from, to });
+};
+/** An eclipse name inside a sentence: lower-case first letter ("annular solar eclipse"). */
+const inSentence = (x: string) => x.charAt(0).toLocaleLowerCase(locale) + x.slice(1);
+const signName = (s: Sign) => z.signs[s].name;
+
+const PLANETS = ['mercury', 'venus', 'mars', 'jupiter', 'saturn', 'uranus', 'neptune', 'pluto'] as const;
+
+const sections = [
+  { id: 'retrogrades', h: fmt(c.retroH, v) },
+  { id: 'eclipses', h: fmt(c.eclipsesH, v) },
+  { id: 'moons', h: fmt(c.moonsH, v) },
+  { id: 'sun', h: fmt(c.sunH, v) },
+  { id: 'planets', h: fmt(c.planetsH, v) },
+];
+
+const faq = [
+  { q: fmt(c.faqMercuryQ, v), a: fmt(c.faqMercuryA, { ...v, list: list(cal.retrogrades.filter((r) => r.body === 'mercury').map((r) => range(r.start, r.end))) }) },
+  { q: fmt(c.faqRetroQ, v), a: fmt(c.faqRetroA, { ...v, list: RETRO_BODIES.filter((b) => cal.retrogrades.some((r) => r.body === b))
+      .map((b) => `${z.planets[b]}: ${list(cal.retrogrades.filter((r) => r.body === b).map((r) => range(r.start, r.end)))}`).join('; ') }) },
+  { q: fmt(c.faqEclipsesQ, v), a: fmt(c.faqEclipsesA, { ...v, list: list(cal.eclipses.map((e) => `${when(e.t)} (${inSentence(t.today.eclipseKinds[e.kind])})`)) }) },
+  { q: fmt(c.faqFullQ, v), a: fmt(c.faqFullA, { ...v, list: list(cal.lunations.filter((l) => l.full).map((l) => when(l.t))) }) },
+  { q: c.faqTzQ, a: c.faqTzA },
+];
+const clientData = { year, months, dateTime: t.today.dateTime, timesNote: c.timesNote };
+---
+<section class="band"><div class="wrap band-body">
+<h1>{fmt(c.h1, v)}</h1>
+<p class="lede">{c.intro}</p>
+<nav class="cal-jump" aria-label={c.jumpLabel}>
+  <ul>{sections.map((s) => <li><a href={`#${s.id}`}>{s.h}</a></li>)}</ul>
+</nav>
+<p id="cal-tz" class="hint">{c.utcNote}</p>
+</div></section>
+
+<div class="wrap cal">
+<section id="retrogrades">
+  <h2>{sections[0].h}</h2>
+  <p>{c.retroIntro}</p>
+  <div class="table-wrap">
+    <table class="data">
+      <thead><tr><th>{c.colPlanet}</th><th>{c.colFrom}</th><th>{c.colTo}</th><th>{c.colSign}</th></tr></thead>
+      <tbody>
+        {cal.retrogrades.map((r) => (
+          <tr>
+            <th scope="row">{z.planets[r.body]}</th>
+            <td><time datetime={new Date(r.start).toISOString()} data-t={r.start}>{when(r.start)}</time></td>
+            <td><time datetime={new Date(r.end).toISOString()} data-t={r.end}>{when(r.end)}</time></td>
+            <td class="cal-sign">
+              <a href={pathFor(signRoute(r.startSign), locale)}><Glyph sign={r.startSign} size={18} class={`glyph-${signFacts(r.startSign).element}`} />{signName(r.startSign)}</a>
+              {r.endSign !== r.startSign && <span class="cal-to">→ <a href={pathFor(signRoute(r.endSign), locale)}><Glyph sign={r.endSign} size={18} class={`glyph-${signFacts(r.endSign).element}`} />{signName(r.endSign)}</a></span>}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="eclipses">
+  <h2>{sections[1].h}</h2>
+  <p>{c.eclipsesIntro}</p>
+  <div class="table-wrap">
+    <table class="data">
+      <thead><tr><th>{c.colDate}</th><th>{c.colEclipse}</th><th>{c.colSign}</th></tr></thead>
+      <tbody>
+        {cal.eclipses.map((e) => (
+          <tr>
+            <td><time datetime={new Date(e.t).toISOString()} data-t={e.t} data-time="1">{when(e.t, true)}</time></td>
+            <th scope="row">{t.today.eclipseKinds[e.kind]}</th>
+            <td class="cal-sign"><a href={pathFor(signRoute(e.sign), locale)}><Glyph sign={e.sign} size={18} class={`glyph-${signFacts(e.sign).element}`} />{signName(e.sign)}</a></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="moons">
+  <h2>{sections[2].h}</h2>
+  <div class="table-wrap">
+    <table class="data">
+      <thead><tr><th>{c.colDate}</th><th>{c.colPhase}</th><th>{c.colSign}</th></tr></thead>
+      <tbody>
+        {cal.lunations.map((l) => (
+          <tr class={l.full ? 'cal-full' : 'cal-new'}>
+            <td><time datetime={new Date(l.t).toISOString()} data-t={l.t} data-time="1">{when(l.t, true)}</time></td>
+            <td><span class="cal-moon" aria-hidden="true"></span>{l.full ? c.fullMoon : c.newMoon}</td>
+            <td class="cal-sign"><a href={pathFor(signRoute(l.sign), locale)}><Glyph sign={l.sign} size={18} class={`glyph-${signFacts(l.sign).element}`} />{signName(l.sign)}</a></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="sun">
+  <h2>{sections[3].h}</h2>
+  <p>{c.sunIntro}</p>
+  <div class="table-wrap">
+    <table class="data">
+      <thead><tr><th>{c.colSign}</th><th>{c.colEnters}</th></tr></thead>
+      <tbody>
+        {cal.ingresses.sun.map((i) => (
+          <tr>
+            <th scope="row" class="cal-sign"><a href={pathFor(signRoute(i.sign), locale)}><Glyph sign={i.sign} size={18} class={`glyph-${signFacts(i.sign).element}`} />{signName(i.sign)}</a></th>
+            <td><time datetime={new Date(i.t).toISOString()} data-t={i.t} data-time="1">{when(i.t, true)}</time></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="planets">
+  <h2>{sections[4].h}</h2>
+  <div class="cal-planets">
+    {PLANETS.map((b) => (
+      <div class="cal-planet">
+        <h3>{z.planets[b]}</h3>
+        {cal.ingresses[b].length ? (
+          <ul>
+            {cal.ingresses[b].map((i) => (
+              <li>
+                <time datetime={new Date(i.t).toISOString()} data-t={i.t}>{when(i.t)}</time>
+                <a href={pathFor(signRoute(i.sign), locale)}><Glyph sign={i.sign} size={16} class={`glyph-${signFacts(i.sign).element}`} />{signName(i.sign)}</a>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p><a href={pathFor(signRoute(cal.startSigns[b]), locale)}><Glyph sign={cal.startSigns[b]} size={16} class={`glyph-${signFacts(cal.startSigns[b]).element}`} />{fmt(c.stays, { sign: signName(cal.startSigns[b]) })}</a></p>
+        )}
+      </div>
+    ))}
+  </div>
+</section>
+
+<Faq heading={t.common.faq} items={faq} />
+</div>
+<script type="application/json" id="cal-data" set:html={JSON.stringify(clientData).replace(/</g, '\\u003c')} />
+<script>
+  import { initCalendar } from '../client/calendar';
+  initCalendar();
+</script>

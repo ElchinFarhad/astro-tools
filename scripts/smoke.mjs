@@ -271,7 +271,7 @@ for (const p of ['/en/signs/leo/', '/tr/burc-uyumu/koc-aslan/', '/it/calcolo-asc
 }
 await page.goto(base + '/en/rising-sign-calculator/');
 const more = await page.locator('.more-tools .explore a').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
-check('tool page links to the seven other tools', more.length === 7 && !more.some((h) => h.includes('rising')));
+check('tool page links to the eight other tools', more.length === 8 && !more.some((h) => h.includes('rising')));
 
 // Wave 1: Oracle, Big Three profile, friend invite
 await page.goto(base + '/en/oracle/');

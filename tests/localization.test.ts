@@ -39,7 +39,7 @@ const SAME_AS_EN: Record<string, string[]> = {
   tr: ['zodiac.planets.mars', 'chinese.elements.metal', 'chinese.yin', 'chinese.yang', 'signFinder.element', 'signFinder.colElement',
     'chineseZodiac.resultLine', 'chineseZodiac.yinYang', 'chineseZodiac.element', 'signPage.element', 'today.aspects.quincunx', 'compat.pairValue'],
   az: ['zodiac.planets.mars', 'zodiac.planets.saturn', 'chinese.elements.metal', 'chinese.yin', 'signFinder.element', 'signFinder.colElement',
-    'chineseZodiac.element', 'signPage.element', 'today.colPlanet', 'compat.pairValue'],
+    'chineseZodiac.element', 'signPage.element', 'today.colPlanet', 'calendar.colPlanet', 'compat.pairValue'],
   ru: ['compat.pairValue'],
 };
 

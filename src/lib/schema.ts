@@ -4,7 +4,7 @@
  * The FAQ blocks carry their own FAQPage markup (src/components/Faq.astro).
  */
 import { site, withBase } from '../config/site';
-import { dict, LOCALE_META, pathFor, isSignRoute, isPairRoute, pairOf, type Locale, type RouteId } from '../i18n';
+import { dict, fmt, LOCALE_META, pathFor, isSignRoute, isPairRoute, isCalendarRoute, calendarYear, pairOf, type Locale, type RouteId } from '../i18n';
 import { isTool } from './tools';
 import type { Sign } from './zodiac';
 
@@ -18,6 +18,7 @@ export function pageName(route: RouteId, locale: Locale): string {
     const [a, b] = pairOf(route);
     return `${t.zodiac.signs[a].name} ${t.common.and} ${t.zodiac.signs[b].name}`;
   }
+  if (isCalendarRoute(route)) return fmt(t.calendar.h1, { year: calendarYear(route) });
   const names: Record<string, string> = {
     home: t.nav.home, signs: t.nav.signs, today: t.nav.today, compatibility: t.nav.compatibility,
     signFinder: t.nav.signFinder, rising: t.nav.rising, chineseZodiac: t.nav.chineseZodiac,
@@ -51,7 +52,7 @@ export function schemaFor(route: RouteId, locale: Locale, origin: string, page: 
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: trail(route).map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: pageName(r, locale), item: url(r) })),
   });
-  if (isTool(route) && route !== 'signs') {
+  if (isTool(route) && route !== 'signs' && !isCalendarRoute(route)) {
     out.push({
       '@context': 'https://schema.org', '@type': 'WebApplication', name: page.title, url: url(route), inLanguage: lang,
       description: page.description, applicationCategory: 'LifestyleApplication', operatingSystem: 'Any',

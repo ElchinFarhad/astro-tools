@@ -1,4 +1,4 @@
-import type { Dict } from '../i18n';
+import { fmt, type Dict } from '../i18n';
 
 /** The site's tools/sections, in home-page order, with their line icons (24×24, stroke). */
 export const TOOLS = [
@@ -6,6 +6,11 @@ export const TOOLS = [
     route: 'today',
     icon: '<path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/><path d="M17 3.5v3M15.5 5h3M20.5 8.5v2M19.5 9.5h2"/>',
     title: (t: Dict) => t.today.h1, card: (t: Dict) => t.home.todayCard,
+  },
+  {
+    route: 'calendar-2027',
+    icon: '<circle cx="12" cy="12" r="3.2"/><ellipse cx="12" cy="12" rx="10" ry="4.6" transform="rotate(-28 12 12)"/><circle cx="20" cy="7.6" r="1.4" fill="currentColor"/><path d="M4.5 19.5h4M6.5 17.5v4"/>',
+    title: (t: Dict) => fmt(t.calendar.h1, { year: 2027 }), card: (t: Dict) => t.calendar.card,
   },
   {
     route: 'oracle',
