@@ -4,7 +4,7 @@
  * The FAQ blocks carry their own FAQPage markup (src/components/Faq.astro).
  */
 import { site, withBase } from '../config/site';
-import { dict, fmt, LOCALE_META, pathFor, isSignRoute, isPairRoute, isCalendarRoute, calendarYear, pairOf, type Locale, type RouteId } from '../i18n';
+import { dict, fmt, LOCALE_META, pathFor, isSignRoute, isPairRoute, isCalendarRoute, calendarYear, isDailyRoute, dailySign, pairOf, type Locale, type RouteId } from '../i18n';
 import { isTool } from './tools';
 import type { Sign } from './zodiac';
 
@@ -19,6 +19,7 @@ export function pageName(route: RouteId, locale: Locale): string {
     return `${t.zodiac.signs[a].name} ${t.common.and} ${t.zodiac.signs[b].name}`;
   }
   if (isCalendarRoute(route)) return fmt(t.calendar.h1, { year: calendarYear(route) });
+  if (isDailyRoute(route)) return t.zodiac.signs[dailySign(route)].name;
   const names: Record<string, string> = {
     home: t.nav.home, signs: t.nav.signs, today: t.nav.today, compatibility: t.nav.compatibility,
     signFinder: t.nav.signFinder, rising: t.nav.rising, chineseZodiac: t.nav.chineseZodiac,
@@ -33,6 +34,7 @@ export function trail(route: RouteId): RouteId[] {
   if (route === 'home') return ['home'];
   if (isSignRoute(route)) return ['home', 'signs', route];
   if (isPairRoute(route)) return ['home', 'compatibility', route];
+  if (isDailyRoute(route)) return ['home', 'today', route];
   return ['home', route];
 }
 

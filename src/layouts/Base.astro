@@ -6,7 +6,7 @@ import MoonPhases from '../components/MoonPhases.astro';
 import { site, isIndexable, origin, withBase, adsEnabled } from '../config/site';
 import { schemaFor } from '../lib/schema';
 import { ogName, OG_W, OG_H } from '../lib/og';
-import { dict, LOCALES, LOCALE_META, alternates, hreflangLinks, pathFor, isSignRoute, isPairRoute, type Locale, type RouteId } from '../i18n';
+import { dict, LOCALES, LOCALE_META, alternates, hreflangLinks, pathFor, isSignRoute, isPairRoute, isDailyRoute, type Locale, type RouteId } from '../i18n';
 
 interface Props {
   locale: Locale;
@@ -22,7 +22,7 @@ const alts = alternates(route);
 const fullTitle = `${title} | ${site.name}`;
 const navItems: { route: RouteId; label: string; current: boolean }[] = [
   { route: 'signs', label: t.nav.signs, current: route === 'signs' || isSignRoute(route) },
-  { route: 'today', label: t.nav.today, current: route === 'today' },
+  { route: 'today', label: t.nav.today, current: route === 'today' || isDailyRoute(route) },
   { route: 'oracle', label: t.nav.oracle, current: route === 'oracle' },
   { route: 'compatibility', label: t.nav.compatibility, current: route === 'compatibility' || isPairRoute(route) },
   { route: 'profile', label: t.nav.profile, current: route === 'profile' || route === 'rising' || route === 'signFinder' },

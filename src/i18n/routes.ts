@@ -47,6 +47,11 @@ const CALENDAR_SLUG: Record<Locale, string> = {
   en: 'astrology-calendar', it: 'calendario-astrologico', tr: 'astroloji-takvimi', az: 'astroloji-teqvimi', ru: 'astrologicheskij-kalendar',
 };
 
+/** Daily horoscope per sign: /en/daily-horoscope/aries/. Russian nests under its daily page, whose slug already says it. */
+const DAILY_SLUG: Record<Locale, string> = {
+  en: 'daily-horoscope', it: 'oroscopo-oggi', tr: 'gunluk-burc-yorumu', az: 'gundelik-ulduz-fali', ru: 'goroskop-na-segodnya',
+};
+
 /** Every pair of signs (78, same-sign pairs included), each in zodiac order. Each has a written guide in src/content/<lang>/pairs.json. */
 export const PAIRS: readonly (readonly [Sign, Sign])[] = SIGNS.flatMap((a, i) => SIGNS.slice(i).map((b) => [a, b] as const));
 
@@ -54,7 +59,8 @@ export type StaticRouteId = keyof typeof STATIC_ROUTES;
 export type SignRouteId = `sign-${Sign}`;
 export type PairRouteId = `pair-${Sign}-${Sign}`;
 export type CalendarRouteId = `calendar-${CalendarYear}`;
-export type RouteId = StaticRouteId | SignRouteId | PairRouteId | CalendarRouteId;
+export type DailyRouteId = `daily-${Sign}`;
+export type RouteId = StaticRouteId | SignRouteId | PairRouteId | CalendarRouteId | DailyRouteId;
 
 export const ROUTES: Record<RouteId, Record<Locale, string>> = {
   ...STATIC_ROUTES,
@@ -73,6 +79,9 @@ export const ROUTES: Record<RouteId, Record<Locale, string>> = {
   ...(Object.fromEntries(
     CALENDAR_YEARS.map((y) => [`calendar-${y}`, Object.fromEntries(LOCALES.map((l) => [l, `${CALENDAR_SLUG[l]}-${y}`]))]),
   ) as Record<CalendarRouteId, Record<Locale, string>>),
+  ...(Object.fromEntries(
+    SIGNS.map((s) => [`daily-${s}`, Object.fromEntries(LOCALES.map((l) => [l, `${DAILY_SLUG[l]}/${SIGN_SLUGS[s][l]}`]))]),
+  ) as Record<DailyRouteId, Record<Locale, string>>),
 };
 
 export const ROUTE_IDS = Object.keys(ROUTES) as RouteId[];
@@ -82,6 +91,9 @@ export const isPairRoute = (r: RouteId): r is PairRouteId => r.startsWith('pair-
 export const isCalendarRoute = (r: RouteId): r is CalendarRouteId => r.startsWith('calendar-');
 export const calendarYear = (r: CalendarRouteId) => Number(r.slice(9)) as CalendarYear;
 export const calendarRoute = (y: CalendarYear): CalendarRouteId => `calendar-${y}`;
+export const isDailyRoute = (r: RouteId): r is DailyRouteId => r.startsWith('daily-');
+export const dailyRoute = (s: Sign): DailyRouteId => `daily-${s}`;
+export const dailySign = (r: DailyRouteId) => r.slice(6) as Sign;
 /** Signs of a pair route, in zodiac order. */
 export const pairOf = (r: PairRouteId) => r.slice(5).split('-') as [Sign, Sign];
 /** The pair page for two signs (either order), if it has been written. */

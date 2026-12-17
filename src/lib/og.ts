@@ -13,7 +13,7 @@ import { compare } from './compat';
 import { signDates } from './sign-data';
 import { signFacts, type Sign } from './zodiac';
 import { TOOLS, isTool } from './tools';
-import { dict, isSignRoute, isPairRoute, pairOf, ROUTE_IDS, type Locale, type RouteId } from '../i18n';
+import { dict, fmt, isSignRoute, isPairRoute, isDailyRoute, dailySign, pairOf, ROUTE_IDS, type Locale, type RouteId } from '../i18n';
 
 export const OG_W = 1200, OG_H = 630;
 const EL_COLOR = { fire: '#ee7859', earth: '#a9ba6a', air: '#8bcfdc', water: '#8299f4' } as const;
@@ -43,6 +43,10 @@ export function ogCard(route: RouteId, locale: Locale): OgCard {
       sub: `${t.compat.h1} · ${cap(t.today.aspects[compare(a, b).aspect], locale)}`,
       art: { kind: 'glyphs', items: a === b ? [glyph(a)] : [glyph(a), glyph(b)] },
     };
+  }
+  if (isDailyRoute(route)) {
+    const s = dailySign(route);
+    return { title: fmt(t.today.signH1, { sign: t.zodiac.signs[s].name }), sub: `${signDates(locale)[s]} · ${t.today.horoscopeH}`, art: { kind: 'glyphs', items: [glyph(s)] } };
   }
   const tool = TOOLS.find((x) => x.route === route);
   if (tool && isTool(route)) return { title: tool.title(t), sub: tool.card(t), art: { kind: 'icon', svg: tool.icon } };

@@ -126,6 +126,10 @@ The passages are fixed text, written in advance for each language rather than tr
 
 Edit a passage in place in each language; keep the same keys and the 12/8/7/4/3 counts. Write the meaning naturally in each language rather than translating the English. Run `npm test` (structure, coverage, no duplicates, glossary) and `npm run check:i18n`.
 
+## Per-sign daily pages
+
+Each sign has its own daily page (`daily-<sign>` routes, e.g. `/en/daily-horoscope/aries/`), rendered by `src/views/Today.astro` with a `sign` prop: same reading, same rules (today and past days only). The sign links carry a chosen past day as `#yyyy-mm-dd`; old `#<sign>` links on the picker page redirect to the sign's page. Strings: `today.sign*`, `today.otherSigns`, `today.allSigns`, `today.aboutSign`.
+
 ## Astrology calendar (one page per year)
 
 `src/views/CalendarPage.astro` lists only computed facts from `src/data/sky/` via `src/lib/calendar.ts`: retrograde periods, eclipses, new and full moons, Sun ingresses and planet sign changes. No interpretation, no predictions. Dates are rendered in UTC at build time and re-rendered in the visitor's local time zone by `src/client/calendar.ts`. Years are listed in `CALENDAR_YEARS` in `src/i18n/routes.ts`; the strings live under `calendar.*` in `src/i18n/*.json`.

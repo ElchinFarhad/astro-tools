@@ -19,7 +19,7 @@ import { isTool } from '../../lib/tools';
 import { compare } from '../../lib/compat';
 import { signDates } from '../../lib/sign-data';
 import { signFacts, type Sign } from '../../lib/zodiac';
-import { dict, fmt, isSignRoute, isPairRoute, isCalendarRoute, calendarYear, pairOf, LOCALES, ROUTES, ROUTE_IDS, type Locale, type RouteId } from '../../i18n';
+import { dict, fmt, isSignRoute, isPairRoute, isCalendarRoute, calendarYear, isDailyRoute, dailySign, pairOf, LOCALES, ROUTES, ROUTE_IDS, type Locale, type RouteId } from '../../i18n';
 
 export function getStaticPaths() {
   return LOCALES.flatMap((locale) =>
@@ -35,6 +35,7 @@ const t = dict(locale);
 const sign = isSignRoute(route) ? (route.slice(5) as Sign) : null;
 const pair = isPairRoute(route) ? pairOf(route) : null;
 const calYear = isCalendarRoute(route) ? calendarYear(route) : null;
+const daily = isDailyRoute(route) ? dailySign(route) : null;
 const LEGAL = ['about', 'contact', 'privacy', 'cookies', 'disclaimer'] as const;
 type Legal = (typeof LEGAL)[number];
 const isLegal = (r: RouteId): r is Legal => (LEGAL as readonly string[]).includes(r);
@@ -58,6 +59,9 @@ if (sign) {
     elements: fmt(t.compat.pairValue, { a: t.zodiac.elements[x], b: t.zodiac.elements[y] }),
   };
   meta = { title: fmt(t.pairPage.title, vars), description: fmt(t.pairPage.description, vars) };
+} else if (daily) {
+  const vars = { sign: t.zodiac.signs[daily].name, dates: signDates(locale)[daily] };
+  meta = { title: fmt(t.today.signTitle, vars), description: fmt(t.today.signDescription, vars) };
 } else if (calYear) {
   meta = { title: fmt(t.calendar.title, { year: calYear }), description: fmt(t.calendar.description, { year: calYear }) };
 } else if (route === 'home') meta = t.home;
@@ -79,6 +83,7 @@ else meta = t.pages[route as Legal];
   {route === 'rising' && <Rising locale={locale} />}
   {route === 'chineseZodiac' && <ChineseZodiac locale={locale} />}
   {route === 'today' && <Today locale={locale} />}
+  {daily && <Today locale={locale} sign={daily} />}
   {route === 'compatibility' && <Compatibility locale={locale} />}
   {route === 'oracle' && <Oracle locale={locale} />}
   {route === 'profile' && <Profile locale={locale} />}
@@ -86,10 +91,10 @@ else meta = t.pages[route as Legal];
   {calYear && <CalendarPage locale={locale} year={calYear} />}
   {isLegal(route) && <Legal locale={locale} page={route} />}
   {/* Every tool, sign and pair page ends with links to the other tools. */}
-  {(isTool(route) || sign || pair) && (
+  {(isTool(route) || sign || pair || daily) && (
     <div class="wrap wide more-tools">
       <AdSlot name="endOfPage" locale={locale} />
-      <ToolCards locale={locale} heading={t.common.moreTools} exclude={sign ? 'signs' : pair ? 'compatibility' : route} />
+      <ToolCards locale={locale} heading={t.common.moreTools} exclude={sign ? 'signs' : pair ? 'compatibility' : daily ? 'today' : route} />
     </div>
   )}
 </Base>

@@ -124,10 +124,15 @@ check('clicking a sign shows no browser focus box', await page.locator('.sector[
   await desk.close();
 }
 
-// Today's sky: picking a sign by hash fills the per-sign box, the planets table and the event lists
+// Daily horoscope: an old #sign link on the picker page opens that sign's own page, which fills the reading, the planets table and the event lists
 await page.goto(base + '/it/cielo-di-oggi/#ariete');
+await page.waitForURL('**/it/oroscopo-oggi/ariete/', { timeout: 5000 }).catch(() => {});
 await page.locator('#td-for :is(p, li)').first().waitFor({ timeout: 5000 }).catch(() => {});
-check('today: Aries preselected from #ariete', (await page.locator('.sign-pick [aria-pressed=true]').count()) === 1);
+check('today: #ariete opens the Aries daily page', page.url().endsWith('/it/oroscopo-oggi/ariete/'));
+check('today: Aries marked in the sign links', (await page.locator('.sign-pick a[aria-current=page]').getAttribute('data-sign')) === 'aries');
+check('today: sign page h1 names the sign', ((await page.locator('h1').textContent()) ?? '').includes('Ariete'));
+check('today: sign page has no FAQ, links to the sign guide', (await page.locator('.faq').count()) === 0
+  && (await page.locator('.horo-more a[href="/it/segni/ariete/"]').count()) === 1);
 check('today: per-sign box filled', ((await page.locator('#td-for').textContent()) ?? '').length > 400);
 check('today: planets table filled', !((await page.locator('#td-planets').textContent()) ?? '').includes('–\n') && (await page.locator('#td-planets a').count()) === 10);
 check('today: upcoming events listed', (await page.locator('#td-upcoming li').count()) > 0);
@@ -146,11 +151,13 @@ check('today: horoscope heading names the sign', ((await page.locator('#td-horo-
 check('today: sky section shows calculation time and zone', /UTC[+-]\d/.test((await page.locator('#td-calc').textContent()) ?? ''));
 check('today: moon card holds facts only', (await page.locator('#td-moon .phase-note').count()) === 0);
 const ariesOverall = await page.locator('#td-for .horo-sec').first().textContent();
-await page.locator('.sign-pick button[data-sign="libra"]').click();
-await page.waitForTimeout(200);
+await page.locator('.sign-pick a[data-sign="libra"]').click();
+await page.waitForURL('**/it/oroscopo-oggi/bilancia/');
+await page.locator('#td-for .horo-sec').first().waitFor({ timeout: 5000 });
 check('today: another sign gets a different reading', (await page.locator('#td-for .horo-sec').first().textContent()) !== ariesOverall);
-await page.locator('.sign-pick button[data-sign="aries"]').click();
-await page.waitForTimeout(200);
+await page.locator('.sign-pick a[data-sign="aries"]').click();
+await page.waitForURL('**/it/oroscopo-oggi/ariete/');
+await page.locator('#td-for .horo-sec').first().waitFor({ timeout: 5000 });
 check('today: planet cards read as sentences', ((await page.locator('#td-pf-list .pf-line').first().textContent()) ?? '').startsWith('Il Sole'));
 check('today: nine planet cards for the sign', !(await page.locator('#td-pf').isHidden()) && (await page.locator('#td-pf-list .pf-item').count()) === 9
   && (await page.locator('#td-pf-list .pf-item.is-ruler').count()) === 1);
@@ -158,6 +165,16 @@ await page.locator('#td-date').fill('2024-04-08');
 await page.locator('#td-date').dispatchEvent('change');
 await page.waitForTimeout(300);
 check('today: 8 Apr 2024 shows the total solar eclipse', ((await page.locator('#td-events').textContent()) ?? '').toLowerCase().includes('eclissi'));
+check('today: a past day travels in the sign links', (await page.locator('.sign-pick a[data-sign="leo"]').getAttribute('href'))?.endsWith('/it/oroscopo-oggi/leone/#2024-04-08'));
+await page.locator('.sign-pick a[data-sign="leo"]').click();
+await page.waitForURL('**/leone/#2024-04-08');
+await page.locator('#td-for .horo-sec').first().waitFor({ timeout: 5000 });
+check('today: the linked sign page opens on that day', (await page.locator('#td-date').inputValue()) === '2024-04-08');
+await page.goto(base + '/it/oroscopo-oggi/ariete/#2099-01-01');
+await page.waitForTimeout(500);
+check('today: a future day in the link shows no reading', (await page.locator('#td-for .horo-sec').count()) === 0);
+await page.goto(base + '/it/oroscopo-oggi/ariete/');
+await page.locator('#td-for .horo-sec').first().waitFor({ timeout: 5000 });
 if (shots) await page.screenshot({ path: `${shots}/today_it.png`, fullPage: true });
 {
   const t = new Date(); t.setDate(t.getDate() + 1);

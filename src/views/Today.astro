@@ -4,9 +4,10 @@ import Glyph from '../components/Glyph.astro';
 import { GLYPHS } from '../lib/glyphs';
 import { monthNames, weekdayNames } from '../lib/format';
 import { BODIES } from '../lib/sky-events';
-import { SIGNS, signFacts } from '../lib/zodiac';
+import { SIGNS, signFacts, type Sign } from '../lib/zodiac';
+import { signDates } from '../lib/sign-data';
 import { SIGN_SLUGS } from '../i18n/routes';
-import { dict, fmt, pathFor, signRoute, calendarRoute, type Locale } from '../i18n';
+import { dict, fmt, pathFor, signRoute, calendarRoute, dailyRoute, type Locale } from '../i18n';
 import type { HoroscopeText } from '../lib/horoscope';
 import en from '../content/en/horoscope.json';
 import it from '../content/it/horoscope.json';
@@ -18,15 +19,18 @@ import ru from '../content/ru/horoscope.json';
 // (method in docs/localization.md, deliberately not shown on the page).
 const HOROSCOPES: Record<Locale, HoroscopeText> = { en, it, tr, az, ru };
 
-interface Props { locale: Locale }
-const { locale } = Astro.props;
+/** Without `sign`: the daily page with a sign picker. With it: that sign's own daily horoscope page. */
+interface Props { locale: Locale; sign?: Sign }
+const { locale, sign } = Astro.props;
 const t = dict(locale);
 const s = t.today;
 const z = t.zodiac;
 const horoscope = HOROSCOPES[locale];
+const signVars = sign ? { sign: z.signs[sign].name, dates: signDates(locale)[sign] } : null;
 
 // Everything the client script needs, in this page's language only.
 const clientData = {
+  sign: sign ?? null,
   months: monthNames(locale),
   weekdays: weekdayNames(locale),
   s: {
@@ -54,13 +58,13 @@ const clientData = {
   planets: z.planets,
   signs: Object.fromEntries(SIGNS.map((sign) => [sign, {
     name: z.signs[sign].name, glyph: GLYPHS[sign], el: signFacts(sign).element,
-    path: pathFor(signRoute(sign), locale), slug: SIGN_SLUGS[sign][locale], ruler: signFacts(sign).ruler,
+    path: pathFor(signRoute(sign), locale), daily: pathFor(dailyRoute(sign), locale), slug: SIGN_SLUGS[sign][locale], ruler: signFacts(sign).ruler,
   }])),
 };
 ---
 <section class="band"><div class="wrap mid band-body">
-<h1>{s.h1}</h1>
-<p class="lede">{s.intro}</p>
+<h1>{signVars ? fmt(s.signH1, signVars) : s.h1}</h1>
+<p class="lede">{signVars ? fmt(s.signIntro, signVars) : s.intro}</p>
 
 <section class="tool today-tool">
   <div class="day-nav">
@@ -75,10 +79,10 @@ const clientData = {
   <fieldset class="sign-pick">
     <legend>{s.yourSign}</legend>
     <div class="sign-pick-list">
-      {SIGNS.map((sign) => (
-        <button type="button" data-sign={sign} aria-pressed="false">
-          <Glyph sign={sign} class={`glyph-${signFacts(sign).element}`} /><span>{z.signs[sign].name}</span>
-        </button>
+      {SIGNS.map((sg) => (
+        <a href={pathFor(dailyRoute(sg), locale)} data-sign={sg} aria-current={sg === sign ? 'page' : undefined}>
+          <Glyph sign={sg} class={`glyph-${signFacts(sg).element}`} /><span>{z.signs[sg].name}</span>
+        </a>
       ))}
     </div>
   </fieldset>
@@ -94,6 +98,12 @@ const clientData = {
       <p class="small">{s.planetsForYouIntro}</p>
       <ul id="td-pf-list" class="pf-list"></ul>
     </section>
+    {sign && signVars && (
+      <p class="horo-more">
+        <a href={pathFor(signRoute(sign), locale)}>{fmt(s.aboutSign, signVars)}</a><br />
+        <a href={pathFor('today', locale)}>{s.allSigns}</a>
+      </p>
+    )}
   </section>
   <noscript><p class="note">{s.noscript}</p></noscript>
 </section>
@@ -130,7 +140,7 @@ const clientData = {
 
 <div class="wrap">
 
-<Faq heading={t.common.faq} items={s.faq} />
+{!sign && <Faq heading={t.common.faq} items={s.faq} />}
 </div>
 
 <script type="application/json" id="td-data" set:html={JSON.stringify(clientData).replace(/</g, "\\u003c")} />

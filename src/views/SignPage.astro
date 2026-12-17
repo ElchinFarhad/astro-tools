@@ -7,7 +7,7 @@ import { signDates, signAt } from '../lib/sign-data';
 import { dayMonth } from '../lib/format';
 import { SIGNS, signFacts, type Element, type Sign } from '../lib/zodiac';
 import { wedge } from '../lib/wheel';
-import { dict, fmt, pathFor, signRoute, type Locale } from '../i18n';
+import { dict, fmt, pathFor, signRoute, dailyRoute, type Locale } from '../i18n';
 import { SIGN_SLUGS } from '../i18n/routes';
 import en from '../content/en/signs.json';
 import it from '../content/it/signs.json';
@@ -56,7 +56,7 @@ const wheelSegments = SIGNS.map((s, i) => ({ s, d: wedge(30, 48, i * 30, i * 30 
         <div><dt>{p.polarity}</dt><dd>{z.polarity[f.polarity]}</dd></div>
         <div><dt>{p.longitude}</dt><dd>{fmt(p.longitudeValue, { from: f.index * 30, to: f.index * 30 + 30 })}</dd></div>
       </dl>
-      <p class="hero-link"><a href={pathFor('today', locale) + '#' + SIGN_SLUGS[sign][locale]}>{fmt(p.todayLink, { sign: name })}</a></p>
+      <p class="hero-link"><a href={pathFor(dailyRoute(sign), locale)}>{fmt(p.todayLink, { sign: name })}</a></p>
     </div>
     <svg class="mini-wheel" viewBox="-50 -50 100 100" aria-hidden="true">
       {wheelSegments.map((w) => <path d={w.d} class={w.s === sign ? 'on' : undefined} />)}

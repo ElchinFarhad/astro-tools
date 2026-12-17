@@ -7,8 +7,10 @@ import { moonPhase, type MoonPhase } from '../lib/sky';
 import { SIGNS, type Planet, type Sign } from '../lib/zodiac';
 import { $, esc, readData, showError } from './dom';
 
-interface SignInfo { name: string; glyph: string; el: string; path: string; slug: string; ruler: Planet }
+interface SignInfo { name: string; glyph: string; el: string; path: string; daily: string; slug: string; ruler: Planet }
 interface Data {
+  /** Set on a sign's own daily page; null on the page with the sign picker. */
+  sign: Sign | null;
   months: string[];
   weekdays: string[];
   s: Record<string, string>;
@@ -70,13 +72,19 @@ export function initToday() {
   const errEl = $('td-error');
   const nextEl = $<HTMLButtonElement>('td-next');
   const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
-  const bySlug = new Map(SIGNS.map((sg) => [data.signs[sg].slug, sg] as const));
-  let sign: Sign | null = bySlug.get(decodeURIComponent(location.hash.slice(1))) ?? null;
   /** The visitor's own calendar day (local midnight), read fresh each time so the page survives midnight. */
   const today = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
   /** yyyy-mm-dd from local date parts; toISOString() would shift to UTC and can give the wrong day. */
   const isoDay = (d: Date) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
-  let day = today();
+  const hash = decodeURIComponent(location.hash.slice(1));
+  // Old links to the picker page (#ariete) open that sign's own daily page.
+  const bySlug = new Map(SIGNS.map((sg) => [data.signs[sg].slug, sg] as const));
+  const legacy = bySlug.get(hash);
+  if (!data.sign && legacy) { location.replace(data.signs[legacy].daily); return; }
+  const sign: Sign | null = data.sign;
+  // A past day travels between sign pages as #yyyy-mm-dd (never a future one: render() refuses those).
+  const m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(hash);
+  let day = m ? new Date(+m[1], +m[2] - 1, +m[3]) : today();
 
   const glyph = (sg: Sign) =>
     `<svg class="glyph-${data.signs[sg].el}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${data.signs[sg].glyph}"/></svg>`;
@@ -255,6 +263,11 @@ export function initToday() {
     showError(errEl, null);
     dateEl.value = isoDay(day);
     const isToday = day.getTime() === now.getTime();
+    const dayHash = isToday ? '' : `#${isoDay(day)}`;
+    history.replaceState(null, '', location.pathname + location.search + dayHash);
+    document.querySelectorAll<HTMLAnchorElement>('.sign-pick a').forEach((a) => {
+      a.href = data.signs[a.dataset.sign as Sign].daily + dayHash;
+    });
     // Today: this moment. Any other day: local noon, a fair "typical" moment for that day.
     const at = isToday ? Date.now() : day.getTime() + DAY / 2;
     $('td-day').textContent = fill(s.dayHeading, {
@@ -287,14 +300,5 @@ export function initToday() {
     void render();
   });
 
-  const buttons = [...document.querySelectorAll<HTMLButtonElement>('.sign-pick button')];
-  const markSign = () => buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.sign === sign)));
-  buttons.forEach((b) => b.addEventListener('click', () => {
-    sign = b.dataset.sign as Sign;
-    history.replaceState(null, '', `#${data.signs[sign].slug}`);
-    markSign();
-    void render();
-  }));
-  markSign();
   void render();
 }
