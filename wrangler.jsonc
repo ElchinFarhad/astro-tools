@@ -6,9 +6,10 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    // Only "/" invokes the Worker (language redirect). All other requests are
-    // plain static-asset hits, which are free and don't count as Worker requests.
-    "run_worker_first": ["/"],
+    // Only "/" (language redirect) and search-engine verification files invoke the
+    // Worker. All other requests are plain static-asset hits, which are free and
+    // don't count as Worker requests.
+    "run_worker_first": ["/", "/yandex_*.html"],
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   },
