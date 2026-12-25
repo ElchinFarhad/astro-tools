@@ -1,9 +1,9 @@
 ## Qısaca
 
-- Kalkulyatorlar tamamilə brauzerinizdə işləyir. Daxil etdiyiniz tarixlər, vaxtlar və yerlər **bizə heç vaxt göndərilmir** və saxlanılmır.
-- Hesab, qeydiyyat forması və ya xəbər bülleteni yoxdur.
-- Sayt Cloudflare-də yerləşir; Cloudflare səhifələri çatdırmaq və saytı qorumaq üçün IP ünvanınız kimi texniki məlumatları emal edir.
-- Ziyarətləri kuki istifadə etməyən Cloudflare Web Analytics ilə ölçürük.
+- Kalkulyatorlar tamamilə brauzerinizdə işləyir. Yazdığınız tarix, saat və yer **bizə heç vaxt göndərilmir** və saxlanılmır.
+- Saytda qeydiyyat, hesab açmaq və ya xəbər bülleteni yoxdur.
+- Sayt Cloudflare-də yerləşir. Cloudflare səhifəni sizə göndərmək və saytı qorumaq üçün IP ünvanınız kimi texniki məlumatları emal edir.
+- Ziyarətləri Cloudflare Web Analytics ilə sayırıq, o, kuki işlətmir.
 - Ziyarət statistikası üçün həmçinin Google Tag Manager və Google Analytics-dən istifadə edirik. Aİ/AİZ, Birləşmiş Krallıq və İsveçrədə onlar kuki yerləşdirmir.
 - Reklam aktivləşdirildikdən sonra reklamlar Google AdSense tərəfindən təqdim olunur. AB/AİZ, Birləşmiş Krallıq və İsveçrədə reklam kukiləri yalnız razılığınızla istifadə olunur.
 
@@ -15,19 +15,19 @@ Məlumatların idarəçisi (controller): {{controllerName}}, {{controllerCountry
 
 ### Kalkulyatora daxil edilən məlumatlar
 
-Heç nə. Bütün hesablamalar cihazınızda aparılır. Nə daxil etdiyinizi görə bilmirik.
+Heç birini. Bütün hesablamalar cihazınızda aparılır, nə yazdığınızı görə bilmirik.
 
 ### Saxlanılan bürclər və paylaşma linkləri
 
-Profil səhifəsində “Bürclərimi bu cihazda yadda saxlayın” qutusunu işarələsəniz, brauzeriniz Günəş, Ay və yüksələn bürcünüzün adlarını (məsələn, “leo, cancer, virgo”) yerli yaddaşda `umay_signs` adı ilə saxlayır. Doğum tarixiniz, saatınız və yeriniz heç vaxt saxlanılmır. Adlar cihazınızda qalır, bizə göndərilmir və “Bürclərimi unudun” onları silir.
+Profil səhifəsində “Bürclərimi bu cihazda yadda saxla” seçimini işarələsəniz, brauzeriniz Günəş, Ay və yüksələn bürcünüzün adlarını (məsələn, “leo, cancer, virgo”) yerli yaddaşda `umay_signs` adı ilə saxlayır. Doğum tarixiniz, saatınız və yeriniz heç vaxt saxlanılmır. Adlar yalnız cihazınızda qalır, bizə göndərilmir. “Bürclərimi unut” düyməsi onları silir.
 
-Nəticəni (profil, UMAY kartı və ya uyğunluq dəvəti) paylaşdığınız zaman link yalnız paylaşmağı seçdiyiniz məlumatı saxlayır: bürc adları, kart və mövzu, əlavə etmisinizsə, yazdığınız ad. Doğum məlumatlarınız heç vaxt linkdə olmur. Linki seçdiyiniz tətbiq (məsələn, WhatsApp və ya Telegram) həmin tətbiqin məxfilik siyasətinə uyğun göndərir.
+Nəticəni (profil, UMAY kartı və ya uyğunluq dəvəti) paylaşanda linkdə yalnız paylaşdığınız məlumat olur: bürclərin adı, kart və mövzu, bir də yazmısınızsa, adınız. Doğum məlumatlarınız heç vaxt linkə düşmür. Linki göndərdiyiniz tətbiq (məsələn, WhatsApp və ya Telegram) öz məxfilik siyasəti ilə işləyir.
 
 ### Hostinq və təhlükəsizlik (Cloudflare)
 
-Sayt Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, ABŞ) vasitəsilə çatdırılır. Səhifəni açdığınız zaman Cloudflare IP ünvanınızı, istənilən səhifəni, tarix və vaxtı, brauzerin növünü (user agent) və keçid etdiyiniz səhifəni emal edir. Bu, saytı çatdırmaq və onu hücumlardan və sui-istifadədən qorumaq üçün zəruridir. Hüquqi əsas: təhlükəsiz və işlək sayta olan legitim marağımız (GDPR-ın 6(1)(f) maddəsi). Cloudflare öz Məlumat Emalı Əlavəsinə əsasən bizim adımızdan emal edən tərəf kimi çıxış edir və bu qeydləri yalnız qısa müddət saxlayır.
+Sayt Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, ABŞ) vasitəsilə çatdırılır. Səhifəni açanda Cloudflare IP ünvanınızı, istənilən səhifəni, tarix və vaxtı, brauzerin növünü (user agent) və hansı səhifədən gəldiyinizi emal edir. Bu, saytı çatdırmaq və onu hücumlardan və sui-istifadədən qorumaq üçün zəruridir. Hüquqi əsas: təhlükəsiz və işlək sayta olan legitim marağımız (GDPR-ın 6(1)(f) maddəsi). Cloudflare öz Məlumat Emalı Əlavəsinə əsasən bizim adımızdan emal edən tərəf kimi çıxış edir və bu qeydləri yalnız qısa müddət saxlayır.
 
-Cloudflare həmçinin IP ünvanınızın hansı ölkəyə aid olduğunu bizə bildirir. Biz bundan yalnız bir dəfə, saytın əsas ünvanını açdığınız zaman başlanğıc dili seçmək üçün istifadə edirik (məsələn, Azərbaycanda Azərbaycan dili) və onu saxlamırıq.
+Cloudflare həmçinin IP ünvanınızın hansı ölkəyə aid olduğunu bizə bildirir. Bundan yalnız bir dəfə, saytın əsas ünvanını açanda dili seçmək üçün istifadə edirik (məsələn, Azərbaycanda azərbaycanca) və onu saxlamırıq.
 
 ### Ziyarət statistikası (Cloudflare Web Analytics)
 
@@ -47,7 +47,7 @@ AB/AİZ, Birləşmiş Krallıq və İsveçrədən olan ziyarətçilər IAB Trans
 
 Fərdiləşdirilmiş reklam üçün Google müstəqil idarəçi kimi çıxış edir. Ətraflı: [Google xidmətlərindən istifadə edən saytların məlumatlarından necə istifadə edir](https://policies.google.com/technologies/partner-sites) və [Google-un məxfilik siyasəti](https://policies.google.com/privacy).
 
-### Bizə e-poçt yazdığınız zaman
+### Bizə məktub yazanda
 
 Bizə yazsanız, e-poçt ünvanınızdan və mesajınızdan yalnız cavab vermək üçün istifadə edirik (GDPR-ın 6(1)(f) maddəsi). Yazışma artıq lazım olmadıqda, ən geci yazışma bitdikdən 12 ay sonra onu silirik, qanunla saxlamağımız tələb olunan hallar istisna olmaqla.
 
@@ -71,4 +71,4 @@ Bu sayt 16 yaşdan kiçik uşaqlar üçün nəzərdə tutulmayıb. Uşaqların �
 
 ## Dəyişikliklər
 
-Saytın iş qaydası dəyişərsə, bu siyasəti yeniləyəcəyik. Yuxarıdakı tarix ən son versiyanı göstərir.
+Saytın işində nəsə dəyişsə, bu siyasəti də yeniləyəcəyik. Yuxarıdakı tarix ən son versiyanı göstərir.

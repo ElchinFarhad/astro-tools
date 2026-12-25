@@ -1,20 +1,20 @@
-{{siteName}} pulsuz astrologiya kalkulyatorları təqdim edən kiçik, müstəqil saytdır. Sayt azərbaycan, ingilis, italyan, türk və rus dillərində işləyir və {{controllerName}} tərəfindən idarə olunur.
+{{siteName}} kiçik, müstəqil bir saytdır. Burada bürcünüzü öyrənə, ulduz falınızı oxuya və pulsuz astrologiya kalkulyatorlarından istifadə edə bilərsiniz. Sayt azərbaycan, ingilis, italyan, türk və rus dillərindədir, onu {{controllerName}} hazırlayır.
 
-## Bizi fərqləndirən nədir
+## Başqa saytlardan nə ilə fərqlənirik
 
-- **Dəqiq məlumat.** Saytların çoxundakı yuvarlaqlaşdırılmış tarix cədvəlləri əvəzinə, 1900–2100-cü illərin hər biri üçün Günəşin bürcə daxil olduğu real astronomik andan istifadə edirik. Şərq təqvimi nəticələri hər ilin əsl Çin Yeni ili tarixinə əsaslanır.
-- **Aydın nəticələr.** Nəticə doğum vaxtınızdan və ya doğum yerinizdən asılıdırsa, bunu bildirir və yalnız lazım olanı soruşur.
-- **Məxfilik əvvəldən düşünülüb.** Bütün hesablamalar brauzerinizdə aparılır. Adınızı və ya e-poçtunuzu soruşmuruq, daxil etdikləriniz serverimizə çatmır.
-- **Boş mətn yoxdur.** Kütləvi istehsal olunan ulduz falı yazıları dərc etmirik. Hər səhifə ya nəyisə hesablayır, ya da bir mövzunu diqqətlə izah edir. Gündəlik ulduz falı hər günün real səmasını izləyir.
+- **Tarixlər dəqiqdir.** Saytların çoxu bürclər üçün yuvarlaq tarixlər yazır. Biz isə 1900–2100-cü illərin hər biri üçün Günəşin yeni bürcə keçdiyi həqiqi anı götürürük. Şərq təqvimində də hər ilin əsl Çin Yeni ili tarixi əsas götürülür.
+- **Nəticə aydındır.** Cavab doğum saatınızdan və ya yerinizdən asılıdırsa, bunu açıq deyirik və yalnız lazım olanı soruşuruq.
+- **Məlumatlarınız sizdə qalır.** Bütün hesablamalar brauzerinizdə aparılır. Adınızı və e-poçtunuzu soruşmuruq, yazdıqlarınız serverimizə gəlib çatmır.
+- **Boş söz yoxdur.** Bir qəlibdən çıxmış ulduz falı yazıları dərc etmirik. Hər səhifə ya nəsə hesablayır, ya da bir mövzunu diqqətlə izah edir. Gündəlik ulduz falı isə həmin günün həqiqi səmasına əsaslanır.
 
-## Məlumatlar haradan gəlir
+## Məlumatları haradan götürürük
 
-- **Bürclər:** tropik sistem (Qərb astrologiyasında olduğu kimi); bürc dəyişiklikləri Don Cross-un [astronomy-engine](https://github.com/cosinekitty/astronomy) kitabxanası (MIT lisenziyası) ilə hesablanır. Dəqiqlik bir dəqiqədən yaxşıdır.
-- **Bu günün səması:** 2020–2040-cı illərdəki bürc dəyişiklikləri, retroqrad dövrlər, Ay fazaları və tutulmalar eyni kitabxana ilə hesablanır. Gündəlik ulduz falı düşünmək üçün yozumdur, zəmanətli proqnoz deyil.
-- **Şərq təqvimi:** Yeni il tarixləri Çin təqviminin qaydalarına uyğun olaraq yeni aylardan və günəş dövrlərindən hesablanır və dərc olunmuş cədvəllərlə yoxlanılır. Heyvan, element və yin/yan ənənəvi 60 illik dövrə əsaslanır.
+- **Bürclər:** Qərb astrologiyasında qəbul olunan tropik sistem. Bürclərin dəyişdiyi vaxt Don Crossun [astronomy-engine](https://github.com/cosinekitty/astronomy) kitabxanası (MIT lisenziyası) ilə hesablanır. Səhv bir dəqiqədən azdır.
+- **Bugünkü səma:** 2020–2040-cı illərin bürc dəyişmələri, retroqrad dövrləri, Ay fazaları və tutulmaları həmin kitabxana ilə hesablanır. Gündəlik ulduz falı isə yozumdur, düşünmək üçündür, dəqiq proqnoz deyil.
+- **Şərq təqvimi:** Yeni il tarixləri Çin təqviminin öz qaydaları ilə hesablanıb və dərc olunmuş cədvəllərlə yoxlanılıb. Heyvan, element və yin/yan ənənəvi 60 illik dövrə əsaslanır.
 
-Astrologiyanın özü elm deyil, mədəni ənənədir: [məsuliyyətdən imtina]({{path:disclaimer}}) səhifəsinə baxın.
+Astrologiya elm deyil, mədəni ənənədir. Ətraflı: [məsuliyyətdən imtina]({{path:disclaimer}}).
 
-## Əlaqə
+## Bizə yazın
 
-Səhv və ya qəribə səslənən tərcümə tapdınız? Bizə yazın: [əlaqə]({{path:contact}}).
+Səhv gördünüz, ya da bir cümlə qulağınıza qəribə gəldi? [Bizə yazın]({{path:contact}}), düzəldək.

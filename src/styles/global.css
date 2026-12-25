@@ -280,6 +280,7 @@ main { padding-bottom: 3rem; }
   .home-head { align-self: start; }
 }
 .home-head h1 { font-size: clamp(2.7rem, 8.5vw, 5rem); line-height: 1.02; margin-bottom: .45em; }
+:lang(az) .home-head h1 { font-size: clamp(2.7rem, 8.5vw, 4.75rem); }
 .home-head h1 span { display: block; }
 .t-lead { color: var(--star); }
 .t-accent { background: linear-gradient(180deg, #f6e3b4 15%, var(--gold) 60%, #c49a5c); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .08em; }

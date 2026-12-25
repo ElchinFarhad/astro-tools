@@ -28,7 +28,9 @@ Calculation code (`src/lib/`) never contains wording. Components and client scri
 ## Voice per language
 
 - **ru**: contemporary Russian, the reader is addressed politely as *вы* (lower case). Sign and planet names are inserted in the nominative, so templates are built around them (*в знаке {sign}*, *{a} и {b}*). No Latin letters inside Cyrillic words.
-- **az**: contemporary Azerbaijani, the reader is addressed as *siz*. Watch for Turkish leaking in (*burç*, *için*, *değil*, *yükselen*, *-iyor*): the tests reject these.
+- **az**: contemporary Azerbaijani, the reader is addressed as *siz*. Watch for Turkish leaking in (*burç*, *için*, *değil*, *yükselen*, *-iyor*): the tests reject these. Write short, spoken sentences and say who does what. Avoid calques from English:
+  - *X-in himayəsində* for a ruler (write *Marsın idarə etdiyi Qoç*, *idarəçi planeti Veneradır*); *bürcü paylaşır* (*eyni bürcdəndir*); *bir uyğunluq görür* (*bu sevgi … dır*); *ilə əlaqələndirilir, kimi təsvir edilir* (*… bürcüdür*, *deyirlər ki …*); *məkan vermək* (*sıxmamaq*); *intensiv*, *harmoniya*, *rutin* (*güclü*, *ahəng*, *hər gün eyni iş*).
+  - *əfsanə*, not *mif*; *xasiyyət*, not *xüsusiyyətlər*, for a person; *doğum saatı*, not *doğum vaxtı*; *yazın*, not *daxil edin*; *aralarında dörd addım var* for the distance between signs; *bugünkü* before a noun, *bu gün* on its own.
 - **tr**: contemporary Turkish, friendly *sen*. No Azerbaijani letters or spellings (*ə*, *bürc*).
 - **it**: natural Italian with *tu*, short sentences, established astrological terms; masculine generic agreement where unavoidable (*sei nato*).
 - **en**: plain international English. English is one of five locales, not the source text to translate from.

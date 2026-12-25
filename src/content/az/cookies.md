@@ -1,20 +1,20 @@
 ## Kukilər nədir
 
-Kukilər saytın brauzerinizdə saxladığı kiçik mətn fayllarıdır. Oxşar texnologiyalar (məsələn, yerli yaddaş və ya pikseller) da bənzər şəkildə işləyir. Bu siyasətdə “kukilər” dedikdə onların hamısı nəzərdə tutulur.
+Kuki saytın brauzerinizdə saxladığı kiçik mətn faylıdır. Yerli yaddaş və piksellər kimi texnologiyalar da buna bənzər işləyir. Burada “kuki” deyəndə onların hamısını nəzərdə tuturuq.
 
-## Bu saytın yerləşdirdiyi kukilər
+## Bu sayt hansı kukini saxlayır
 
-**Yalnız biri və yalnız ondan istifadə etsəniz.** Dil menyusundan dil seçdiyiniz zaman, saytın əsas ünvanı növbəti dəfə həmin dildə açılsın deyə seçiminizi bir il müddətinə `umay_lang` adlı kukidə saxlayırıq (məsələn, `umay_lang=az`). O, başqa heç nə saxlamır, bu saytdan başqa heç kimə göndərilmir və sizin istədiyiniz funksiya üçün mütləq zəruridir, ona görə razılıq tələb etmir. Onu istənilən vaxt brauzer ayarlarından silə bilərsiniz.
+**Yalnız birini, o da dil seçəndə.** Menyudan dil seçəndə seçiminizi bir il müddətinə `umay_lang` adlı kukidə saxlayırıq (məsələn, `umay_lang=az`) ki, sayt növbəti dəfə həmin dildə açılsın. Bu kukidə başqa heç nə yoxdur və o, bu saytdan başqa heç yerə göndərilmir. Özünüz istədiyiniz funksiya üçün zəruri olduğuna görə ayrıca razılıq tələb etmir. Onu istənilən vaxt brauzerin ayarlarından silə bilərsiniz.
 
-**İstəyə bağlı yerli yaddaş.** “Bürclərimi bu cihazda yadda saxlayın” seçimini etsəniz, profil səhifəsi üç bürcünüzün adını brauzerin yerli yaddaşında `umay_signs` adı ilə saxlayır ki, digər səhifələr sizin bürcünüzlə başlaya bilsin. Orada doğum məlumatı yoxdur, heç kimə göndərilmir və “Bürclərimi unudun” onu silir.
+**İstəyə bağlı yerli yaddaş.** “Bürclərimi bu cihazda yadda saxla” seçimini işarələsəniz, üç bürcünüzün adı brauzerin yerli yaddaşında `umay_signs` adı ilə qalır ki, başqa səhifələr dərhal sizin bürcünüzlə açılsın. Orada doğum məlumatınız olmur və heç kimə göndərilmir. “Bürclərimi unut” düyməsi onu silir.
 
-Kalkulyatorlar üçün kuki lazım deyil. Açıq və ya tünd mövzu cihazınızın ayarına uyğunlaşır və saxlanılmır.
+Kalkulyatorlara kuki lazım deyil. Açıq və ya tünd görünüş cihazınızın ayarından götürülür, yadda saxlanılmır.
 
 ## Cloudflare (hostinq və təhlükəsizlik)
 
-Saytı botlardan və hücumlardan qorumaq üçün Cloudflare ciddi zəruri təhlükəsizlik kukiləri yerləşdirə bilər (məsələn, `__cf_bm` və ya `cf_clearance`). Onlarda kim olduğunuz barədə heç bir məlumat yoxdur, növündən asılı olaraq bir neçə saatdan bir ilədək qüvvədə qalır və xidmət onlarsız təhlükəsiz işləyə bilmədiyi üçün razılıq tələb etmir.
+Cloudflare saytı botlardan və hücumlardan qorumaq üçün zəruri təhlükəsizlik kukiləri yerləşdirə bilər (məsələn, `__cf_bm` və ya `cf_clearance`). Onlarda kim olduğunuz barədə heç bir məlumat yoxdur. Növündən asılı olaraq bir neçə saatdan bir ilədək qalırlar. Sayt onlarsız təhlükəsiz işləyə bilmədiyi üçün razılıq tələb olunmur.
 
-Ziyarət statistikası üçün istifadə etdiyimiz Cloudflare Web Analytics **kuki yerləşdirmir**.
+Ziyarətləri saymaq üçün istifadə etdiyimiz Cloudflare Web Analytics isə **kuki yerləşdirmir**.
 
 ## Google Tag Manager və Google Analytics (statistika)
 

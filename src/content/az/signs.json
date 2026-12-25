@@ -1,74 +1,182 @@
 {
   "aries": {
-    "intro": "Qoç bürc çarxını açır: Günəş bu bürcə mart gecə-gündüz bərabərliyində, yəni şimal yarımkürəsində baharın başlanğıcında daxil olur. İlk od bürcü və kardinal bürc kimi astrologiyada başlanğıclar, təşəbbüs və ilk addımı atmaq cəsarəti ilə əlaqələndirilir. Ənənəvi təsvirlərdə Qoç açıqsözlü və rəqabətcil, işə tez başlayıb tez də başqa şeyə keçən, bəzən sərtliyə qədər dürüst biri kimi təqdim olunur.",
-    "strengths": ["Cəsarət və təşəbbüskarlıq", "Enerji və həvəs", "Açıqsözlülük və dürüstlük", "Uğursuzluqdan sonra tez özünə gəlmək"],
-    "challenges": ["Səbirsizlik", "Düşünmədən hərəkət etmək", "Mübarizə bitəndə marağı itirmək"],
-    "myth": "Yunan mifologiyasında Qoç Friksi belində Kolxidaya qədər aparıb xilas edən qızıl yunlu qoçdur. Onun qızıl yunu sonradan Yasonun və arqonavtların axtardığı xəzinə olur."
+    "intro": "Bürclər çarxı Qoçla açılır. Günəş bu bürcə yaz gecə-gündüz bərabərliyində, Novruz günlərində daxil olur. İlk od bürcüdür, kardinaldır, ona görə də başlanğıcın, təşəbbüsün və ilk addımı atmaq cəsarətinin bürcü sayılır. Deyirlər ki, Qoç düşündüyünü üzə deyir, yarışmağı sevir, işə tez girişir, amma tez də həvəsdən düşə bilir. Dürüstlüyü bəzən sərtliyə qədər gedib çıxır.",
+    "strengths": [
+      "Cəsarət və təşəbbüskarlıq",
+      "Enerji və həvəs",
+      "Açıqsözlülük və dürüstlük",
+      "Uğursuzluqdan sonra tez özünə gəlmək"
+    ],
+    "challenges": [
+      "Səbirsizlik",
+      "Düşünmədən hərəkət etmək",
+      "Yarış bitən kimi həvəsdən düşmək"
+    ],
+    "myth": "Yunan əfsanəsində Qoç, Friksi belinə alıb Kolxidaya uçuran qızıl yunlu qoçdur. Sonralar Yason və arqonavtlar uzaq səfərə məhz onun qızıl yununun ardınca çıxırlar."
   },
   "taurus": {
-    "intro": "Buğa ilk torpaq bürcü və sabit bürcdür; baharın ortasına düşür. İdarəçi planeti Veneradır və o, hisslər, rahatlıq, gözəllik və davamlı olan şeylərlə əlaqələndirilir. Astroloqlar Buğanı səbirli və etibarlı kimi təsvir edir: yavaş, amma möhkəm addımlarla irəliləyən, ləzzətli yeməkdən və gözəl mühitdən zövq alan, tələsdirilməyi sevməyən biri.",
-    "strengths": ["Etibarlılıq", "Səbir", "Praktik sağlam düşüncə", "Gözəlliyə və rahatlığa sevgi"],
-    "challenges": ["İnadkarlıq", "Dəyişikliyə müqavimət", "Sahiblənmə hissi"],
-    "myth": "Yunan mifologiyasında Zevs şahzadə Avropanı dənizdən Kritə qaçırmaq üçün ağ buğa cildinə girir. Ulduz toplusu buğanın dalğalardan qalxan ön hissəsini təsvir edir."
+    "intro": "Buğa yazın tən ortasına düşür: ilk torpaq bürcüdür və sabitdir. İdarəçi planeti Veneradır, ona görə gözəllik, rahatlıq, dad və toxunuş onun aləmidir. Deyirlər ki, Buğa səbirli və etibarlıdır, yavaş, amma möhkəm addımlayır. Dadlı yeməyi, gözəl mühiti sevir, tələsdirilməyi isə heç xoşlamır.",
+    "strengths": [
+      "Etibarlılıq",
+      "Səbir",
+      "Sağlam düşüncə",
+      "Gözəlliyin və rahatlığın qədrini bilmək"
+    ],
+    "challenges": [
+      "İnadkarlıq",
+      "Dəyişikliyi çətin qəbul etmək",
+      "Sahiblənmək istəyi"
+    ],
+    "myth": "Yunan əfsanəsində Zevs ağ buğa cildinə girir və şahzadə Avropanı dənizin üstü ilə Krit adasına qaçırır. Ulduz toplusunda da buğanın yalnız dalğalardan çıxan ön hissəsi görünür."
   },
   "gemini": {
-    "intro": "Əkizlər ilk hava bürcü və dəyişkən bürcdür; baharı bağlayır. İdarəçi planeti xəbərlərin və ticarətin planeti Merkuridir; maraq, dil və hərəkəti təmsil edir. Ənənəvi olaraq Əkizlər ağıllı, danışqan və çevik, eyni anda bir çox şeylə maraqlanan, söhbətdə rahat, amma bir az da narahat biri kimi təsvir edilir.",
-    "strengths": ["Maraq", "Hazırcavablıq və ünsiyyət", "Uyğunlaşma bacarığı", "Ünsiyyətcillik"],
-    "challenges": ["Narahatlıq", "Enerjini çox şeyə səpələmək", "Ardıcıl olmamaq"],
-    "myth": "Əkizlər Troyalı Yelenanın qardaşları Kastor və Polluksdur. Fani Kastor öləndə Polluks ölümsüzlüyünü qardaşı ilə bölüşmək üçün Zevsə yalvarır və ikisi səmada yan-yana yerləşdirilir."
+    "intro": "Əkizlər yazı yola salır: ilk hava bürcüdür və dəyişkəndir. İdarəçi planeti xəbərin, sözün və ticarətin planeti Merkuridir. Deyirlər ki, Əkizlər ağıllı, söhbətcil və cəlddir, eyni anda on şeylə maraqlanır, hər kəslə ortaq dil tapır. Bir yerdə çox qalanda isə darıxır.",
+    "strengths": [
+      "Hər şeyə maraq",
+      "Hazırcavablıq",
+      "Tez uyğunlaşmaq",
+      "Ünsiyyətcillik"
+    ],
+    "challenges": [
+      "Bir yerdə qərar tutmamaq",
+      "Gücünü çox işə paylamaq",
+      "Başladığını yarımçıq qoymaq"
+    ],
+    "myth": "Əkizlər gözəl Yelenanın qardaşları Kastor və Polluksdur. Kastor adi insan idi və həlak oldu. Polluks isə Zevsə yalvardı ki, ölümsüzlüyünü qardaşı ilə bölüşsün. O vaxtdan ikisi səmada yan-yanadır."
   },
   "cancer": {
-    "intro": "Xərçəng şimal yarımkürəsində ilin ən uzun günü olan iyun gündönümündə başlayır. İlk su bürcü və kardinal bürcdür, idarəçi planeti Aydır. Astrologiyada ev, ailə, xatirələr və emosional təhlükəsizliklə əlaqələndirilir; qayğıkeş və qoruyucu, ətrafdakı əhval-ruhiyyəyə həssas, gec güvənən, amma dərindən sadiq biri kimi təsvir edilir.",
-    "strengths": ["Başqalarına qayğı", "Emosional zəka", "Sədaqət", "Vacib olanı unutmayan yaddaş"],
-    "challenges": ["Əhvalın tez dəyişməsi", "Keçmişdə ilişib qalmaq", "Özünümüdafiəyə meyl"],
-    "myth": "Xərçəng Karkinosu ilahə Hera Heraklın Lernaya hidrası ilə döyüşü zamanı diqqətini yayındırmaq üçün göndərir. Herakl xərçəngi əzir, Hera isə onu ulduzların arasına yerləşdirir."
+    "intro": "Xərçəng iyun gündönümündə, ilin ən uzun günündə başlayır. İlk su bürcüdür, kardinaldır, onu Ay idarə edir. Ev, ailə, xatirələr və arxayınlıq onun aləmidir. Deyirlər ki, Xərçəng qayğıkeşdir, ətrafdakıların halını dərhal duyur, insana gec isinişir, isinişəndən sonra isə ona ürəkdən bağlanır.",
+    "strengths": [
+      "Başqalarının qayğısına qalmaq",
+      "Duyğuları yaxşı anlamaq",
+      "Sədaqət",
+      "Vacib olanı unutmamaq"
+    ],
+    "challenges": [
+      "Əhvalın tez-tez dəyişməsi",
+      "Keçmişdən ayrıla bilməmək",
+      "İnciyəndə çanağına çəkilmək"
+    ],
+    "myth": "Herakl Lerna hidrası ilə vuruşanda ilahə Hera onun diqqətini yayındırmaq üçün nəhəng bir xərçəng göndərir. Herakl xərçəngi əzir, Hera isə sədaqətinə görə onu ulduzların arasına qaldırır."
   },
   "leo": {
-    "intro": "Şir yayın tam ortasındakı sabit od bürcüdür və birbaşa Günəşin himayəsində olan yeganə bürcdür. Yaradıcılıq, qürur, oyun və səxavətlə əlaqələndirilir. Ənənəvi təsvirlərdə Şir səmimi və açıq, təbii xarizması və böyük ürəyi olan, olduğu kimi qiymətləndirilmək istəyən biri kimi təqdim olunur.",
-    "strengths": ["Səxavət", "Yaradıcılıq", "Özünəinam", "Sədaqət və səmimiyyət"],
-    "challenges": ["Qürur", "Diqqətə ehtiyac", "Tənqidi qəbul etməkdə çətinlik"],
-    "myth": "Şir dərisini heç bir silahın deşə bilmədiyi Nemey aslanıdır. Onu öldürmək Heraklın on iki şücaətindən birincisi idi; Herakl sonra onun dərisini zireh kimi geyinir."
+    "intro": "Şir yayın qızmar çağına düşür: sabit od bürcüdür və Günəşin idarə etdiyi yeganə bürcdür. Yaradıcılıq, qürur, oyun və səxavət onun aləmidir. Deyirlər ki, Şir səmimidir, böyük ürəyi və təbii cazibəsi var. Ən çox istədiyi isə olduğu kimi sevilmək və qiymətinin bilinməsidir.",
+    "strengths": [
+      "Səxavət",
+      "Yaradıcılıq",
+      "Özünə inam",
+      "Sədaqət və səmimiyyət"
+    ],
+    "challenges": [
+      "Qürur",
+      "Daim diqqət istəmək",
+      "Tənqidi ağır qəbul etmək"
+    ],
+    "myth": "Bu, dərisinə heç bir silah batmayan Nemeya şiridir. Onu məğlub etmək Heraklın on iki qəhrəmanlığından birincisi olur. Sonra Herakl həmin dərini zireh kimi əyninə geyir."
   },
   "virgo": {
-    "intro": "Qız məhsul yığımı vaxtında yayı bağlayan dəyişkən torpaq bürcüdür. İdarəçi planeti Merkuridir; təhlil, ustalıq, sağlamlıq və faydalı işlə əlaqələndirilir. Astroloqlar Qızı müşahidəçi və səliqəli, təvazökar və köməksevər, yüksək tələblərini ilk növbədə özünə tətbiq edən biri kimi təsvir edir.",
-    "strengths": ["Detallara diqqət", "Praktik zəka", "Köməksevərlik", "Etibarlılıq"],
-    "challenges": ["Mükəmməlliyətçilik", "Narahatlıq", "Həddindən artıq tənqidçilik"],
-    "myth": "Qız adətən ədalət ilahəsi və dünyanı tərk edən sonuncu ölümsüz olan Astreya, ya da məhsul ilahəsi Demetra ilə eyniləşdirilir. Çox vaxt əlində parlaq Spika ulduzu ilə işarələnmiş buğda sünbülü ilə təsvir olunur."
+    "intro": "Qız yayı yola salır, məhsul yığımı vaxtına düşür. Dəyişkən torpaq bürcüdür, idarəçi planeti Merkuridir. Zəka, ustalıq və faydalı iş onun aləmidir. Deyirlər ki, Qız diqqətli və səliqəlidir, özünü öymür, köməyə həmişə hazırdır. Tələbkarlığı böyükdür, amma ən çox özünədir.",
+    "strengths": [
+      "Təfərrüata diqqət",
+      "İti və əməli ağıl",
+      "Köməksevərlik",
+      "Etibarlılıq"
+    ],
+    "challenges": [
+      "Hər şeyin qüsursuz olmasını istəmək",
+      "Tez narahat olmaq",
+      "Həddindən artıq tənqid etmək"
+    ],
+    "myth": "Bu bürcü çox vaxt ədalət ilahəsi, insanları ən son tərk edən Astreya ilə, bəzən də məhsul ilahəsi Demetra ilə bağlayırlar. Adətən əlində buğda sünbülü ilə təsvir olunur, sünbülün yerində isə parlaq Spika ulduzu yanır."
   },
   "libra": {
-    "intro": "Tərəzi gecə ilə gündüzün bərabərləşdiyi sentyabr gecə-gündüz bərabərliyində başlayır. İdarəçi planeti Venera olan kardinal hava bürcüdür və canlı varlıqla deyil, əşya ilə, yəni tərəzi ilə təmsil olunan yeganə bürcdür. Astrologiyada tarazlığı, ədaləti, tərəfdaşlığı və ahəngi simvolizə edir; diplomatik, ünsiyyətcil və başqalarına diqqətli biri kimi təsvir edilir.",
-    "strengths": ["Ədalət hissi", "Diplomatiya", "Cazibə və nəzakət", "Gözəllik və ahəng duyğusu"],
-    "challenges": ["Qərarsızlıq", "Münaqişədən qaçmaq", "Başqalarının razılığından asılılıq"],
-    "myth": "Qədim yunanlar bu ulduzları Əqrəbin qısqacları kimi görürdü; ən parlaq iki ulduzunun ərəbcə adları bu gün də “cənub qısqacı” və “şimal qısqacı” deməkdir. Romalılar onları qonşu Qız ulduz toplusundakı Astreya ilə əlaqələndirilən ədalət tərəzisinə çevirdilər."
+    "intro": "Tərəzi gecə ilə gündüzün bərabərləşdiyi sentyabr günlərində başlayır. Kardinal hava bürcüdür, idarəçi planeti Veneradır. Bürclər arasında canlı yox, əşya olan təkcə odur. Tarazlıq, ədalət, gözəllik və ikilikdə yaşamaq onun aləmidir. Deyirlər ki, Tərəzi nəzakətlidir, insanlarla dil tapır, qarşısındakını həmişə nəzərə alır.",
+    "strengths": [
+      "Ədalət hissi",
+      "İnsanları barışdırmaq bacarığı",
+      "Cazibə və nəzakət",
+      "Gözəllik duyğusu"
+    ],
+    "challenges": [
+      "Qərar verə bilməmək",
+      "Münaqişədən qaçmaq",
+      "Başqalarının fikrindən asılı olmaq"
+    ],
+    "myth": "Qədim yunanlar bu ulduzları Əqrəbin qısqacları sayırdı. Ən parlaq iki ulduzun ərəbcə adı indi də “cənub qısqacı” və “şimal qısqacı” deməkdir. Romalılar isə onları qonşuluqdakı Qızın, yəni ədalət ilahəsi Astreyanın tərəzisinə çevirdilər."
   },
   "scorpio": {
-    "intro": "Əqrəb payızın ortasındakı sabit su bürcüdür. Ənənəvi idarəçi planeti Marsdır, müasir astrologiya buna Plutonu əlavə edir. Dərinlik, ehtiras, dəyişim və gizli olanla əlaqələndirilir. Əqrəb qapalı, qətiyyətli və güclü intuisiyaya malik, asanlıqla açılmayan, amma etibar qazanıldıqda son dərəcə sadiq biri kimi təsvir edilir.",
-    "strengths": ["Qətiyyət", "Güclü intuisiya", "Sədaqət", "Emosional dərinlik"],
-    "challenges": ["Həddindən artıq qapalılıq", "Qısqanclıq", "Kin saxlamaq"],
-    "myth": "Əqrəb yer üzündəki hər heyvanı öldürə biləcəyi ilə öyünən ovçu Orionu öldürmək üçün göndərilir. İkisi səmanın əks tərəflərinə yerləşdirilib; buna görə Əqrəb doğanda Orion batır."
+    "intro": "Əqrəb payızın tən ortasına düşür, sabit su bürcüdür. Ənənəvi idarəçi planeti Marsdır, müasir astrologiya Plutonu da əlavə edir. Dərin hisslər, ehtiras, dəyişmək və gizli qalanlar onun aləmidir. Deyirlər ki, Əqrəb qətiyyətlidir, hər şeyi duyur, ürəyini isə hər adama açmır. Bir dəfə etibar etdisə, axıra qədər yanınızdadır.",
+    "strengths": [
+      "Qətiyyət",
+      "Güclü duyum",
+      "Sədaqət",
+      "Hisslərin dərinliyi"
+    ],
+    "challenges": [
+      "Həddindən artıq qapalı olmaq",
+      "Qısqanclıq",
+      "Kin saxlamaq"
+    ],
+    "myth": "Ovçu Orion yer üzündəki bütün heyvanları öldürə biləcəyi ilə öyünür, buna görə üstünə Əqrəb göndərilir. Onları səmanın iki əks tərəfinə yerləşdirirlər: Əqrəb çıxanda Orion batır."
   },
   "sagittarius": {
-    "intro": "Oxatan payızı bağlayan dəyişkən od bürcüdür, idarəçi planeti Yupiterdir. Səyahət, öyrənmə, fəlsəfə və məna axtarışı ilə əlaqələndirilir. Astroloqlar Oxatanı nikbin, müstəqil və açıqsözlü, yeni yerlər və ya yeni ideyalar kəşf edərkən ən xoşbəxt olan və gündəlik rutini pək sevməyən biri kimi təsvir edir.",
-    "strengths": ["Nikbinlik", "Azadlıq və öyrənmə sevgisi", "Dürüstlük", "Yumor hissi"],
-    "challenges": ["Ehtiyatsız açıqsözlülük", "Detallara səbirsizlik", "Edə biləcəyindən çoxunu vəd etmək"],
-    "myth": "Oxatan çox vaxt Axilles və Asklepi kimi qəhrəmanların müdrik müəllimi Xiron ilə eyniləşdirilən kentavrdır. Onun oxu Əqrəbin qırmızı ürəyi olan Antaresə tuşlanıb."
+    "intro": "Oxatan payızı yola salır: dəyişkən od bürcüdür, idarəçi planeti Yupiterdir. Yol, bilik, fəlsəfə və məna axtarışı onun aləmidir. Deyirlər ki, Oxatan nikbin, azad və açıqsözlüdür. Yeni yer və ya yeni fikir kəşf edəndə ondan xoşbəxti olmur, hər gün eyni işi görməyi isə sevmir.",
+    "strengths": [
+      "Nikbinlik",
+      "Azadlıq və bilik həvəsi",
+      "Dürüstlük",
+      "Yumor hissi"
+    ],
+    "challenges": [
+      "Sözünü ölçüb-biçməmək",
+      "Xırda işlərə səbri çatmamaq",
+      "Edə biləcəyindən çox söz vermək"
+    ],
+    "myth": "Oxatan yarı insan, yarı atdır. Onu çox vaxt Axillesin və Asklepinin müdrik müəllimi Xironla eyniləşdirirlər. Oxu isə Əqrəbin ürəyində yanan qırmızı ulduza, Antaresə tuşlanıb."
   },
   "capricorn": {
-    "intro": "Oğlaq şimal yarımkürəsində ilin ən qısa günü olan dekabr gündönümündə başlayır. İdarəçi planeti Saturn olan kardinal torpaq bürcüdür; quruluş, məsuliyyət, zaman və uğurla əlaqələndirilir. Oğlaq intizamlı və səbirli, məqsədlərinə ciddi yanaşan, incə yumor hissinə malik biri kimi təsvir edilir.",
-    "strengths": ["İntizam", "Səbir", "Məsuliyyət hissi", "Uzunmüddətli planlaşdırma"],
-    "challenges": ["Sərtlik", "Bədbinlik", "İşi hər şeydən üstün tutmaq"],
-    "myth": "Oğlaq dəniz keçisidir: balıq quyruqlu keçi. O, Tifon adlı əjdahadan qaçmaq üçün Nil çayına atılan və bədəninin aşağı hissəsini balığa çevirən tanrı Pan ilə əlaqələndirilir."
+    "intro": "Oğlaq dekabr gündönümündə, ilin ən qısa günündə başlayır. Kardinal torpaq bürcüdür, idarəçi planeti Saturndur. Zəhmət, məsuliyyət, vaxt və nailiyyət onun aləmidir. Deyirlər ki, Oğlaq intizamlı və səbirlidir, hədəfinə ciddi yanaşır. Ciddiliyinin altında isə incə bir yumor gizlənir.",
+    "strengths": [
+      "İntizam",
+      "Səbir",
+      "Məsuliyyət hissi",
+      "Uzağı görmək"
+    ],
+    "challenges": [
+      "Sərtlik",
+      "Bədbinlik",
+      "İşi hər şeydən üstün tutmaq"
+    ],
+    "myth": "Səmadakı Oğlaq yarı keçi, yarı balıqdır. Əfsanəyə görə tanrı Pan Tifon adlı əjdahadan qaçıb Nil çayına atılır və bədəninin suda qalan hissəsi balığa çevrilir."
   },
   "aquarius": {
-    "intro": "Dolça qışın ortasındakı sabit hava bürcüdür. Ənənəvi idarəçi planeti Saturndur, müasir astrologiya buna Uranı əlavə edir. İdeyalar, müstəqillik, dostluq və gələcəklə əlaqələndirilir. Dolça orijinal və prinsipial, insanlarla və ümumi işlərlə maraqlanan, azadlığını çox dəyərləndirən biri kimi təsvir edilir.",
-    "strengths": ["Orijinallıq", "Müstəqillik", "Açıq fikirlilik", "Dostlarına və ideallarına sədaqət"],
-    "challenges": ["Emosional məsafə", "Fikirlərində inadkarlıq", "Gözlənilməzlik"],
-    "myth": "Su daşıyan adətən Zevsin tanrılara saqilik etmək üçün Olimpə apardığı troyalı gənc Qanimedlə eyniləşdirilir. Ondan çox əvvəl babillilər burada küpdən su tökən bir tanrı görürdülər."
+    "intro": "Dolça qışın tən ortasına düşür, sabit hava bürcüdür. Ənənəvi idarəçi planeti Saturndur, müasir astrologiya Uranı da əlavə edir. İdeyalar, azadlıq, dostluq və gələcək onun aləmidir. Deyirlər ki, Dolça özünəməxsus və prinsipialdır, insanları və ümumi işi düşünür, azadlığına isə toxunulmasını sevmir.",
+    "strengths": [
+      "Özünəməxsusluq",
+      "Müstəqillik",
+      "Yeniliyə açıq olmaq",
+      "Dostlarına və əqidəsinə sədaqət"
+    ],
+    "challenges": [
+      "Soyuq görünmək",
+      "Fikrindən dönməmək",
+      "Gözlənilməz hərəkətlər"
+    ],
+    "myth": "Su tökən gənci adətən troyalı Qanimed sayırlar: Zevs onu tanrılara şərbət paylamaq üçün Olimpə aparır. Babillilər isə ondan çox-çox əvvəl burada küpdən su axıdan bir tanrı görürdülər."
   },
   "pisces": {
-    "intro": "Balıqlar qışı və bütün bürc çarxını bağlayan dəyişkən su bürcüdür. Ənənəvi idarəçi planeti Yupiterdir, müasir astrologiya buna Neptunu əlavə edir. Təxəyyül, mərhəmət, yuxular və mənəviyyatla əlaqələndirilir. Balıqlar mülayim və empatik, yaradıcı və intuitiv, başqalarının hisslərindən asanlıqla təsirlənən biri kimi təsvir edilir.",
-    "strengths": ["Mərhəmət", "Təxəyyül", "İntuisiya", "Uyğunlaşma bacarığı"],
-    "challenges": ["Reallıqdan qaçmaq", "Sərhəd qoymaqda çətinlik", "Qərarsızlıq"],
-    "myth": "İki balıq Tifondan qaçarkən bir-birini itirməmək üçün balığa çevrilib özlərini iplə bir-birinə bağlayan Afrodita və oğlu Erosdur."
+    "intro": "Balıqlar həm qışı, həm də bütün çarxı yekunlaşdırır: dəyişkən su bürcüdür. Ənənəvi idarəçi planeti Yupiterdir, müasir astrologiya Neptunu da əlavə edir. Xəyal, mərhəmət, yuxular və mənəvi dünya onun aləmidir. Deyirlər ki, Balıqlar mülayim, yaradıcı və həssasdır, başqasının sevincini də, dərdini də özününkü kimi yaşayır.",
+    "strengths": [
+      "Mərhəmət",
+      "Zəngin təxəyyül",
+      "Güclü duyum",
+      "Uyğunlaşmaq bacarığı"
+    ],
+    "challenges": [
+      "Reallıqdan qaçmaq",
+      "“Yox” deyə bilməmək",
+      "Qərarsızlıq"
+    ],
+    "myth": "Bu iki balıq Tifondan qaçan Afrodita ilə oğlu Erosdur. Onlar suya atılıb balığa çevrilir və bir-birini itirməmək üçün iplə bağlanırlar."
   }
 }

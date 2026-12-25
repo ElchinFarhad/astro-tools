@@ -2,13 +2,13 @@ Bizimlə əlaqə saxlamağın ən asan yolu e-poçtdur:
 
 **{{contactEmail}}**
 
-Bizə bu mövzularda yaza bilərsiniz:
+Məsələn, bunları yaza bilərsiniz:
 
-- nəticədə və ya mətndə səhvlər,
-- qeyri-təbii səslənən tərcümələr,
-- məxfiliklə bağlı sorğular (məlumatlara çıxış, silinmə və s.),
-- sayt haqqında istənilən digər məsələ.
+- nəticədə və ya mətndə səhv var,
+- hansısa cümlə azərbaycanca yaxşı səslənmir,
+- məxfiliklə bağlı sualınız və ya xahişiniz var (məsələn, məlumatın silinməsi),
+- sayt haqqında başqa bir fikriniz var.
 
-Hər mesajı oxuyuruq və adətən bir neçə gün ərzində cavab veririk. Xahiş edirik, e-poçtla həssas şəxsi məlumat göndərməyin. Nəticəni yoxlamaq üçün daxil etdiyiniz tarix (lazım olsa, vaxt və yer) kifayətdir.
+Bütün məktubları oxuyuruq və adətən bir neçə günə cavab veririk. Xahiş edirik, məktubda həssas şəxsi məlumat yazmayın. Nəticəni yoxlamağımız üçün daxil etdiyiniz tarix, lazım gələrsə, saat və yer kifayətdir.
 
-Bu saytın telefon xətti, əlaqə forması və ya sosial şəbəkə hesabları yoxdur.
+Saytın telefon nömrəsi, əlaqə forması və sosial şəbəkə hesabları yoxdur.
