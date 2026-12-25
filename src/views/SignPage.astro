@@ -56,7 +56,10 @@ const wheelSegments = SIGNS.map((s, i) => ({ s, d: wedge(30, 48, i * 30, i * 30 
         <div><dt>{p.polarity}</dt><dd>{z.polarity[f.polarity]}</dd></div>
         <div><dt>{p.longitude}</dt><dd>{fmt(p.longitudeValue, { from: f.index * 30, to: f.index * 30 + 30 })}</dd></div>
       </dl>
-      <p class="hero-link"><a href={pathFor(dailyRoute(sign), locale)}>{fmt(p.todayLink, { sign: name })}</a></p>
+      <p class="hero-actions">
+        <a class="btn" href={pathFor(dailyRoute(sign), locale)}>{fmt(p.todayLink, { sign: name })}</a>
+        <a class="btn btn-outline" href="#compatibility">{fmt(p.compatH, { sign: name })}</a>
+      </p>
     </div>
     <svg class="mini-wheel" viewBox="-50 -50 100 100" aria-hidden="true">
       {wheelSegments.map((w) => <path d={w.d} class={w.s === sign ? 'on' : undefined} />)}
@@ -99,7 +102,7 @@ const wheelSegments = SIGNS.map((s, i) => ({ s, d: wedge(30, 48, i * 30, i * 30 
   </ul>
   <p class="small">{p.relationsNote}</p>
 
-  <h2>{fmt(p.compatH, { sign: name })}</h2>
+  <h2 id="compatibility">{fmt(p.compatH, { sign: name })}</h2>
   <PartnerGrid locale={locale} sign={sign} />
   <p><a class="cta-check" href={pathFor('compatibility', locale) + '#' + SIGN_SLUGS[sign][locale] + '-' + SIGN_SLUGS[opposite][locale]}>{t.pairPage.toolCta}</a></p>
 

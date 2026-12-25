@@ -4,6 +4,7 @@ import Glyph from '../components/Glyph.astro';
 import MoonPhases from '../components/MoonPhases.astro';
 import Logo from '../components/Logo.astro';
 import ToolCards from '../components/ToolCards.astro';
+import SiteSearch from '../components/SiteSearch.astro';
 import { signDates } from '../lib/sign-data';
 import { SIGNS, signFacts, type Element } from '../lib/zodiac';
 import { CARD_ART } from '../lib/oracle';
@@ -47,6 +48,10 @@ const skyData = { names: Object.fromEntries(SIGNS.map((s) => [s, t.zodiac.signs[
 </section>
 
 <div class="wrap wide home-body">
+  <h2 class="h-rule">{h.findHeading}</h2>
+  <SiteSearch locale={locale} id="search-home" />
+  <ToolCards locale={locale} />
+
   <section class="oracle-band">
     <div class="oracle-fan" aria-hidden="true">
       {(['lantern', 'crescent', 'key'] as const).map((c) => (
@@ -59,7 +64,6 @@ const skyData = { names: Object.fromEntries(SIGNS.map((s) => [s, t.zodiac.signs[
       <a class="btn" href={pathFor('oracle', locale)}>{h.oracleBandCta}</a>
     </div>
   </section>
-  <ToolCards locale={locale} heading={h.exploreHeading} />
 
   <h2 class="h-rule">{h.elementsHeading}</h2>
   <div class="elements">

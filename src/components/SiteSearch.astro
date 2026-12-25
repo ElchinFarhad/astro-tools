@@ -1,0 +1,19 @@
+---
+/** Site search box (src/client/search.ts). Hidden without JavaScript; the menu and footer list every section anyway. */
+import { dict, type Locale } from '../i18n';
+import { base } from '../config/site';
+
+interface Props { locale: Locale; id: string }
+const { locale, id } = Astro.props;
+const s = dict(locale).search;
+---
+<form class="site-search" role="search" hidden data-index={`${base}/${locale}/search.json`} data-none={s.none} data-count={s.count}>
+  <label class="visually-hidden" for={id}>{s.label}</label>
+  <div class="search-box">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg>
+    <input id={id} type="search" placeholder={s.placeholder} autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" />
+    <button type="submit">{s.submit}</button>
+  </div>
+  <ul class="search-results" hidden></ul>
+  <p class="search-status" role="status"></p>
+</form>

@@ -19,7 +19,37 @@
     "today": "Bu gün",
     "compatibility": "Uyğunluq",
     "oracle": "Kartlar",
-    "profile": "Profilim"
+    "profile": "Profilim",
+    "menu": "Menyu",
+    "groupDaily": "Ulduz falı və səma",
+    "groupFind": "Bürcünüzü hesablayın",
+    "groupSigns": "Bürclər və uyğunluq",
+    "groupSite": "UMAY haqqında",
+    "allTools": "Bütün bölmələr"
+  },
+  "search": {
+    "label": "Saytda axtarış",
+    "placeholder": "Şir Qoç və ya 30 aprel",
+    "submit": "Axtar",
+    "none": "Heç nə tapılmadı. Bürcün adını, iki bürcü (Şir Qoç) və ya doğum gününü (30 aprel) yazın.",
+    "count": "Nəticə: {n}",
+    "cusp": "Bürclərin dəyişdiyi günlərdə doğulmusunuz? Doğum ilinizə görə dəqiq bürcünüzü öyrənin.",
+    "keywords": {
+      "today": "ulduz falı qoroskop bu günün gündəlik ay fazası planetlər retroqrad səma",
+      "calendar": "merkuri retroqrad nə vaxt tutulma bədirlənmiş ay yeni ay 2027 təqvim il",
+      "oracle": "kart çəkmək kartlar sual taro",
+      "profile": "günəş ay yüksələn üç əsas bürc doğum xəritəsi natal profil",
+      "compatibility": "bürclərin uyğunluğu sevgi cütlük münasibət dostluq uyğun",
+      "signs": "bürclər tarixləri siyahısı elementlər hamısı",
+      "signFinder": "bürcüm nədir hansı bürcəm bürc hesablama doğum tarixi bürcümü tap",
+      "rising": "yüksələn bürc hesablama asendent ay bürcü doğum saatı",
+      "chineseZodiac": "şərq təqvimi çin bürcü heyvan il siçan öküz pələng dovşan əjdaha ilan at keçi meymun xoruz it donuz",
+      "sign": "bürcü xüsusiyyətləri xarakteri tarixləri",
+      "daily": "ulduz falı qoroskop bu gün gündəlik sevgi iş pul",
+      "pair": "uyğunluğu sevgi cütlük münasibət dostluq",
+      "contact": "e-poçt əlaqə",
+      "about": "haqqımızda"
+    }
   },
   "footer": {
     "about": "Haqqımızda",
@@ -226,7 +256,6 @@
     "ctaFind": "Bürcünüzü kəşf edin",
     "ctaToday": "Gündəlik ulduz falı",
     "sunLabel": "Bu gün Günəş",
-    "exploreHeading": "Kəşf edin",
     "signsCard": "On iki bürcün hamısı, element və keyfiyyətə görə düzülüb.",
     "signFinderCard": "Doğum tarixinizə görə Günəş bürcünüz, bürc keçidi günlərində belə dəqiq.",
     "risingCard": "Doğum tarixi, saatı və yerinə görə yüksələn və Ay bürcünüz.",
@@ -238,7 +267,8 @@
     "profileCard": "Günəş, Ay və yüksələn bürcünüz bir profildə: saxlaya və ya paylaşa bilərsiniz.",
     "oracleBandH": "UMAY Kartları",
     "oracleBandText": "Kartları qarışdırın, istəsəniz hansı mövzu haqqında düşünmək istədiyinizi seçin, sonra üzü aşağı beş kartdan birini çevirin. Hər kart qısa bir mesaj, üzərində düşünmək üçün bir sual və kiçik bir addım təklif edir.",
-    "oracleBandCta": "Kart çəkin"
+    "oracleBandCta": "Kart çəkin",
+    "findHeading": "Nə axtarırsınız?"
   },
   "signFinder": {
     "title": "Bürc kalkulyatoru: mənim bürcüm hansıdır?",

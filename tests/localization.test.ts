@@ -35,7 +35,7 @@ const allText = (l: string) => [
 const BRAND_NAMES = ['share.whatsapp', 'share.telegram'];
 
 const SAME_AS_EN: Record<string, string[]> = {
-  it: ['nav.home', 'footer.cookies', 'pages.cookies.title', 'chinese.yin', 'chinese.yang', 'chineseZodiac.yinYang', 'today.ev.eclipse', 'today.dayHeading', 'compat.pairValue'],
+  it: ['nav.home', 'nav.menu', 'footer.cookies', 'pages.cookies.title', 'chinese.yin', 'chinese.yang', 'chineseZodiac.yinYang', 'today.ev.eclipse', 'today.dayHeading', 'compat.pairValue'],
   tr: ['zodiac.planets.mars', 'chinese.elements.metal', 'chinese.yin', 'chinese.yang', 'signFinder.element', 'signFinder.colElement',
     'chineseZodiac.resultLine', 'chineseZodiac.yinYang', 'chineseZodiac.element', 'signPage.element', 'today.aspects.quincunx', 'compat.pairValue'],
   az: ['zodiac.planets.mars', 'zodiac.planets.saturn', 'chinese.elements.metal', 'chinese.yin', 'signFinder.element', 'signFinder.colElement',

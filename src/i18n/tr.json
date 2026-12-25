@@ -19,7 +19,37 @@
     "today": "Bugün",
     "compatibility": "Burç uyumu",
     "oracle": "Kartlar",
-    "profile": "Profilim"
+    "profile": "Profilim",
+    "menu": "Menü",
+    "groupDaily": "Burç yorumu ve gökyüzü",
+    "groupFind": "Burcunu hesapla",
+    "groupSigns": "Burçlar ve uyum",
+    "groupSite": "UMAY hakkında",
+    "allTools": "Tüm bölümler"
+  },
+  "search": {
+    "label": "Sitede ara",
+    "placeholder": "Aslan Koç veya 30 Nisan",
+    "submit": "Ara",
+    "none": "Sonuç bulunamadı. Bir burç adı, iki burç (Aslan Koç) veya doğum günü (30 Nisan) yaz.",
+    "count": "Sonuç: {n}",
+    "cusp": "Burç geçişine yakın mı doğdun? Doğum yılına göre kesin burcunu öğren.",
+    "keywords": {
+      "today": "burç yorumu bugün günlük ay evresi gezegenler retro gökyüzü",
+      "calendar": "merkür retrosu ne zaman tutulma dolunay yeni ay 2027 takvim yıl",
+      "oracle": "kart çek kartlar soru tarot",
+      "profile": "güneş ay yükselen büyük üçlü doğum haritası profil",
+      "compatibility": "burç uyumu aşk çift ilişki arkadaşlık uyumlu",
+      "signs": "burçlar tarihleri listesi elementler hepsi",
+      "signFinder": "burcum ne burcumu hesapla burç hesaplama doğum tarihi hangi burç",
+      "rising": "yükselen burç hesaplama yükselenim ay burcu doğum saati",
+      "chineseZodiac": "çin burcu hayvan yıl fare öküz kaplan tavşan ejderha yılan at keçi maymun horoz köpek domuz",
+      "sign": "burcu özellikleri kişilik tarihleri anlamı",
+      "daily": "burç yorumu bugün günlük aşk iş para",
+      "pair": "burç uyumu aşk çift ilişki arkadaşlık",
+      "contact": "e-posta iletişim",
+      "about": "hakkımızda"
+    }
   },
   "footer": {
     "about": "Hakkımızda",
@@ -226,7 +256,6 @@
     "ctaFind": "Burcunu bul",
     "ctaToday": "Günlük burç yorumu",
     "sunLabel": "Bugün Güneş",
-    "exploreHeading": "Keşfet",
     "signsCard": "On iki burcun tamamı, element ve niteliğe göre.",
     "signFinderCard": "Doğum tarihinden Güneş burcun; burç geçiş günlerinde bile kesin.",
     "risingCard": "Doğum tarihin, saatin ve yerinden yükselen burcun ve Ay burcun.",
@@ -238,7 +267,8 @@
     "profileCard": "Güneş, Ay ve yükselen burcun tek bir profilde; ister sakla ister paylaş.",
     "oracleBandH": "UMAY Kartları",
     "oracleBandText": "Kartları karıştır, istersen bir konu seç, sonra kapalı beş karttan birini çevir. Her kart kısa bir mesaj, üzerine düşünebileceğin bir soru ve küçük bir adım sunar.",
-    "oracleBandCta": "Bir kart çek"
+    "oracleBandCta": "Bir kart çek",
+    "findHeading": "Ne arıyorsun?"
   },
   "signFinder": {
     "title": "Burç Hesaplama: Burcum Ne? Doğum Tarihine Göre Burç",

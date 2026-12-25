@@ -63,6 +63,7 @@ const clientData = {
 };
 ---
 <section class="band"><div class="wrap mid band-body">
+{sign && <p class="crumb"><a href={pathFor('today', locale)}>{s.h1}</a></p>}
 <h1>{signVars ? fmt(s.signH1, signVars) : s.h1}</h1>
 <p class="lede">{signVars ? fmt(s.signIntro, signVars) : s.intro}</p>
 

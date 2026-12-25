@@ -2,7 +2,9 @@
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
 import GoogleTag from '../components/GoogleTag.astro';
-import { site, withBase } from '../config/site';
+import SiteSearch from '../components/SiteSearch.astro';
+import { TOOLS } from '../lib/tools';
+import { base, site, withBase } from '../config/site';
 import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
 ---
 <!doctype html>
@@ -19,12 +21,30 @@ import { LOCALES, LOCALE_META, pathFor, dict } from '../i18n';
   <body>
     <main class="wrap">
       <p class="brand-404"><Logo /> {site.name}</p>
-      {LOCALES.map((l) => (
-        <section lang={LOCALE_META[l].htmlLang}>
-          <h2>{dict(l).notFound.title}</h2>
-          <p>{dict(l).notFound.text} <a href={pathFor('home', l)}>{dict(l).notFound.back}</a></p>
-        </section>
-      ))}
+      {LOCALES.map((l) => {
+        const t = dict(l);
+        return (
+          <section class="lost" lang={LOCALE_META[l].htmlLang} data-lang={l}>
+            <h2>{t.notFound.title}</h2>
+            <p>{t.notFound.text} <a href={pathFor('home', l)}>{t.notFound.back}</a></p>
+            <SiteSearch locale={l} id={`search-${l}`} />
+            <ul>{TOOLS.map((x) => <li><a href={pathFor(x.route, l)}>{x.title(t)}</a></li>)}</ul>
+          </section>
+        );
+      })}
     </main>
+    {/* One page serves every language: when the address says which one, show only that. */}
+    <script is:inline define:vars={{ base }}>
+      const lang = location.pathname.slice(base.length).split('/')[1];
+      const mine = document.querySelector(`.lost[data-lang="${CSS.escape(lang)}"]`);
+      if (mine) {
+        document.documentElement.lang = mine.lang;
+        document.querySelectorAll('.lost').forEach((s) => { s.hidden = s !== mine; });
+      }
+    </script>
+    <script>
+      import { initSearch } from '../client/search';
+      initSearch();
+    </script>
   </body>
 </html>

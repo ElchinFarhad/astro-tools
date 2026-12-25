@@ -1,14 +1,14 @@
 ---
-/** The tool cards from the home page; on a tool page, the other five (`exclude` = the current page). */
+/** The tool cards from the home page; on a tool page, the others (`exclude` = the current page). */
 import { TOOLS } from '../lib/tools';
 import { dict, pathFor, type Locale, type RouteId } from '../i18n';
 
-interface Props { locale: Locale; exclude?: RouteId; heading: string }
+interface Props { locale: Locale; exclude?: RouteId; heading?: string }
 const { locale, exclude, heading } = Astro.props;
 const t = dict(locale);
 const items = TOOLS.filter((x) => x.route !== exclude);
 ---
-<h2 class="h-rule">{heading}</h2>
+{heading && <h2 class="h-rule">{heading}</h2>}
 <ul class="explore">
   {items.map((x) => (
     <li><a href={pathFor(x.route, locale)}>

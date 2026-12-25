@@ -19,7 +19,37 @@
     "today": "Today",
     "compatibility": "Compatibility",
     "oracle": "Oracle",
-    "profile": "My profile"
+    "profile": "My profile",
+    "menu": "Menu",
+    "groupDaily": "Horoscopes and sky",
+    "groupFind": "Find your signs",
+    "groupSigns": "Signs and compatibility",
+    "groupSite": "About UMAY",
+    "allTools": "All sections"
+  },
+  "search": {
+    "label": "Search the site",
+    "placeholder": "Leo Aries or 30 April",
+    "submit": "Search",
+    "none": "Nothing found. Try a sign name, two signs (Leo Aries) or a birthday (30 April).",
+    "count": "Results: {n}",
+    "cusp": "Born close to a sign change? Check the exact sign for your year.",
+    "keywords": {
+      "today": "horoscope today daily moon phase planets retrograde now sky",
+      "calendar": "mercury retrograde dates eclipse full moon new moon 2027 calendar year",
+      "oracle": "oracle cards draw card question tarot",
+      "profile": "big three sun moon rising birth chart natal profile",
+      "compatibility": "compatibility match love couple partner relationship friendship",
+      "signs": "zodiac signs list dates star signs elements all",
+      "signFinder": "what is my zodiac sign star sign calculator birthday birth date sun sign cusp",
+      "rising": "rising sign ascendant calculator moon sign birth time",
+      "chineseZodiac": "chinese zodiac animal year lunar rat ox tiger rabbit dragon snake horse goat monkey rooster dog pig",
+      "sign": "zodiac star sign traits personality dates meaning",
+      "daily": "horoscope today daily love work money",
+      "pair": "compatibility match love couple relationship friendship",
+      "contact": "email contact",
+      "about": "about"
+    }
   },
   "footer": {
     "about": "About",
@@ -226,7 +256,6 @@
     "ctaFind": "Find your sign",
     "ctaToday": "Daily horoscope",
     "sunLabel": "Sun today",
-    "exploreHeading": "Explore",
     "signsCard": "All twelve signs, arranged by element and quality.",
     "signFinderCard": "Your sun sign from your birth date, exact even on cusp days.",
     "risingCard": "Your ascendant and Moon sign from your birth date, time and place.",
@@ -238,7 +267,8 @@
     "profileCard": "Your Sun, Moon and rising sign in one profile you can keep or share.",
     "oracleBandH": "UMAY Oracle",
     "oracleBandText": "Shuffle the deck, choose a topic if you like, then turn over one of five face-down cards. Each card offers a short message, a question to reflect on and one small step.",
-    "oracleBandCta": "Draw a card"
+    "oracleBandCta": "Draw a card",
+    "findHeading": "What are you looking for?"
   },
   "signFinder": {
     "title": "Zodiac Sign Calculator: What Is My Star Sign?",

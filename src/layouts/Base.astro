@@ -3,10 +3,14 @@ import '../styles/global.css';
 import Logo from '../components/Logo.astro';
 import GoogleTag from '../components/GoogleTag.astro';
 import MoonPhases from '../components/MoonPhases.astro';
+import Glyph from '../components/Glyph.astro';
+import SiteSearch from '../components/SiteSearch.astro';
+import { TOOL_GROUPS, toolsIn } from '../lib/tools';
+import { SIGNS } from '../lib/zodiac';
 import { site, isIndexable, origin, withBase, adsEnabled } from '../config/site';
 import { schemaFor } from '../lib/schema';
 import { ogName, OG_W, OG_H } from '../lib/og';
-import { dict, LOCALES, LOCALE_META, alternates, hreflangLinks, pathFor, isSignRoute, isPairRoute, isDailyRoute, type Locale, type RouteId } from '../i18n';
+import { dict, LOCALES, LOCALE_META, alternates, hreflangLinks, pathFor, isSignRoute, isPairRoute, isDailyRoute, signRoute, type Locale, type RouteId } from '../i18n';
 
 interface Props {
   locale: Locale;
@@ -20,13 +24,12 @@ const meta = LOCALE_META[locale];
 const canonical = origin + pathFor(route, locale);
 const alts = alternates(route);
 const fullTitle = `${title} | ${site.name}`;
+// The four most used sections stay in view at every screen size; the menu button next to them lists everything.
 const navItems: { route: RouteId; label: string; current: boolean }[] = [
   { route: 'signs', label: t.nav.signs, current: route === 'signs' || isSignRoute(route) },
   { route: 'today', label: t.nav.today, current: route === 'today' || isDailyRoute(route) },
-  { route: 'oracle', label: t.nav.oracle, current: route === 'oracle' },
   { route: 'compatibility', label: t.nav.compatibility, current: route === 'compatibility' || isPairRoute(route) },
-  { route: 'profile', label: t.nav.profile, current: route === 'profile' || route === 'rising' || route === 'signFinder' },
-  { route: 'chineseZodiac', label: t.nav.chineseZodiac, current: route === 'chineseZodiac' },
+  { route: 'oracle', label: t.nav.oracle, current: route === 'oracle' },
 ];
 const footerItems: { route: RouteId; label: string }[] = [
   { route: 'about', label: t.footer.about },
@@ -82,6 +85,11 @@ const jsonLd = schemaFor(route, locale, origin, { title, description });
           <Logo />
           <span aria-hidden="true">{site.name}</span>
         </a>
+        <nav class="nav" aria-label={t.nav.tools}>
+          {navItems.map((n) => (
+            <a href={pathFor(n.route, locale)} aria-current={n.current ? 'page' : undefined}>{n.label}</a>
+          ))}
+        </nav>
         <details class="langs">
           <summary>
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9s1.3-6.5 3.9-9z" /></svg>
@@ -98,11 +106,35 @@ const jsonLd = schemaFor(route, locale, origin, { title, description });
             </ul>
           </nav>
         </details>
-        <nav class="nav" aria-label={t.nav.tools}>
-          {navItems.map((n) => (
-            <a href={pathFor(n.route, locale)} aria-current={n.current ? 'page' : undefined}>{n.label}</a>
-          ))}
-        </nav>
+        <details class="menu">
+          <summary>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16" /><path class="cross" d="M6 6l12 12M18 6 6 18" /></svg>
+            {t.nav.menu}
+          </summary>
+          <nav class="menu-panel" aria-label={t.nav.allTools}>
+            <div class="wrap wide">
+              <SiteSearch locale={locale} id="search-menu" />
+              <div class="menu-cols">
+                {TOOL_GROUPS.map((g) => (
+                  <section>
+                    <h2>{g.label(t)}</h2>
+                    <ul>
+                      {toolsIn(g.id).map((x) => (
+                        <li><a href={pathFor(x.route, locale)} aria-current={x.route === route ? 'page' : undefined}>
+                          <svg viewBox="0 0 24 24" aria-hidden="true" set:html={x.icon} />{x.title(t)}</a></li>
+                      ))}
+                    </ul>
+                  </section>
+                ))}
+              </div>
+              <ul class="menu-signs">
+                {SIGNS.map((s) => (
+                  <li><a href={pathFor(signRoute(s), locale)} aria-current={route === signRoute(s) ? 'page' : undefined}><Glyph sign={s} />{t.zodiac.signs[s].name}</a></li>
+                ))}
+              </ul>
+            </div>
+          </nav>
+        </details>
       </div>
     </header>
     <main id="main">
@@ -121,9 +153,22 @@ const jsonLd = schemaFor(route, locale, origin, { title, description });
           <p class="footer-story">{t.brand.story}</p>
           <MoonPhases class="footer-moons" />
         </div>
-        <ul>
-          {footerItems.map((f) => <li><a href={pathFor(f.route, locale)}>{f.label}</a></li>)}
-        </ul>
+        <nav class="footer-nav" aria-label={t.nav.allTools}>
+          {TOOL_GROUPS.map((g) => (
+            <section>
+              <h2>{g.label(t)}</h2>
+              <ul>{toolsIn(g.id).map((x) => <li><a href={pathFor(x.route, locale)}>{x.title(t)}</a></li>)}</ul>
+            </section>
+          ))}
+          <section>
+            <h2>{t.nav.groupSite}</h2>
+            <ul>{footerItems.map((f) => <li><a href={pathFor(f.route, locale)}>{f.label}</a></li>)}</ul>
+          </section>
+          <section class="footer-signs">
+            <h2>{t.signsIndex.h1}</h2>
+            <ul>{SIGNS.map((s) => <li><a href={pathFor(signRoute(s), locale)}>{t.zodiac.signs[s].name}</a></li>)}</ul>
+          </section>
+        </nav>
         {adsEnabled && <p><button type="button" class="link-button" id="privacy-settings">{t.footer.privacySettings}</button></p>}
         <p>{t.footer.note}</p>
         <p>{t.footer.credits}</p>
@@ -147,17 +192,21 @@ const jsonLd = schemaFor(route, locale, origin, { title, description });
       <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: site.cfAnalyticsToken })}></script>
     )}
     <script>
-      // Language dropdown: close it on a click outside or on Escape (it opens and closes natively otherwise).
+      import { initSearch } from '../client/search';
+      initSearch();
+      // Language and main menus: close on a click outside or on Escape (they open and close natively otherwise).
+      document.querySelectorAll<HTMLDetailsElement>('details.langs, details.menu').forEach((box) => {
+        document.addEventListener('click', (e) => { if (box.open && !box.contains(e.target as Node)) box.open = false; });
+        box.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && box.open) { box.open = false; box.querySelector('summary')?.focus(); }
+        });
+      });
       const langs = document.querySelector<HTMLDetailsElement>('details.langs');
       if (langs) {
         // Remember a language picked here, so the bare address (/) opens in it next time.
         langs.querySelectorAll<HTMLAnchorElement>('.langs-menu a[lang]').forEach((a) => a.addEventListener('click', () => {
           document.cookie = `umay_lang=${a.lang}; Path=/; Max-Age=31536000; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`;
         }));
-        document.addEventListener('click', (e) => { if (langs.open && !langs.contains(e.target as Node)) langs.open = false; });
-        langs.addEventListener('keydown', (e) => {
-          if (e.key === 'Escape' && langs.open) { langs.open = false; langs.querySelector('summary')?.focus(); }
-        });
       }
     </script>
   </body>

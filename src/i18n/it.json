@@ -19,7 +19,37 @@
     "today": "Oggi",
     "compatibility": "Compatibilità",
     "oracle": "Oracolo",
-    "profile": "Il mio profilo"
+    "profile": "Il mio profilo",
+    "menu": "Menu",
+    "groupDaily": "Oroscopo e cielo",
+    "groupFind": "Calcola i tuoi segni",
+    "groupSigns": "Segni e compatibilità",
+    "groupSite": "Informazioni",
+    "allTools": "Tutte le sezioni"
+  },
+  "search": {
+    "label": "Cerca nel sito",
+    "placeholder": "Leone Ariete o 30 aprile",
+    "submit": "Cerca",
+    "none": "Nessun risultato. Prova con un segno, due segni (Leone Ariete) o un compleanno (30 aprile).",
+    "count": "Risultati: {n}",
+    "cusp": "Compleanno vicino al cambio di segno? Controlla il segno esatto per il tuo anno.",
+    "keywords": {
+      "today": "oroscopo oggi del giorno luna fasi pianeti retrogrado cielo",
+      "calendar": "mercurio retrogrado date eclissi luna piena luna nuova 2027 calendario anno",
+      "oracle": "oracolo carte carta domanda tarocchi",
+      "profile": "sole luna ascendente tema natale profilo",
+      "compatibility": "compatibilità affinità amore coppia amicizia",
+      "signs": "segni zodiacali elenco date elementi tutti",
+      "signFinder": "che segno zodiacale è sono calcolo calcolare data di nascita compleanno cuspide",
+      "rising": "ascendente calcolo segno lunare ora di nascita",
+      "chineseZodiac": "oroscopo cinese animale anno topo bue tigre coniglio drago serpente cavallo capra scimmia gallo cane maiale",
+      "sign": "segno zodiacale caratteristiche carattere date significato",
+      "daily": "oroscopo oggi giorno amore lavoro denaro",
+      "pair": "compatibilità affinità amore coppia amicizia",
+      "contact": "email contatti",
+      "about": "chi siamo"
+    }
   },
   "footer": {
     "about": "Chi siamo",
@@ -226,7 +256,6 @@
     "ctaFind": "Trova il tuo segno",
     "ctaToday": "Oroscopo del giorno",
     "sunLabel": "Il Sole oggi",
-    "exploreHeading": "Esplora",
     "signsCard": "Tutti e dodici i segni, ordinati per elemento e qualità.",
     "signFinderCard": "Il tuo segno solare dalla data di nascita, preciso anche nei giorni di cuspide.",
     "risingCard": "Ascendente e segno lunare da data, ora e luogo di nascita.",
@@ -238,7 +267,8 @@
     "profileCard": "Sole, Luna e ascendente in un unico profilo da conservare o condividere.",
     "oracleBandH": "L'Oracolo di UMAY",
     "oracleBandText": "Mescola il mazzo, scegli un tema se vuoi, poi gira una delle cinque carte coperte. Ogni carta offre un breve messaggio, una domanda su cui riflettere e un piccolo passo.",
-    "oracleBandCta": "Pesca una carta"
+    "oracleBandCta": "Pesca una carta",
+    "findHeading": "Che cosa cerchi?"
   },
   "signFinder": {
     "title": "Che segno zodiacale sono? Calcolo segno zodiacale",
