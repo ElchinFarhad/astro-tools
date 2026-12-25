@@ -19,7 +19,7 @@ Heç birini. Bütün hesablamalar cihazınızda aparılır, nə yazdığınızı
 
 ### Saxlanılan bürclər və paylaşma linkləri
 
-Profil səhifəsində “Bürclərimi bu cihazda yadda saxla” seçimini işarələsəniz, brauzeriniz Günəş, Ay və yüksələn bürcünüzün adlarını (məsələn, “leo, cancer, virgo”) yerli yaddaşda `umay_signs` adı ilə saxlayır. Doğum tarixiniz, saatınız və yeriniz heç vaxt saxlanılmır. Adlar yalnız cihazınızda qalır, bizə göndərilmir. “Bürclərimi unut” düyməsi onları silir.
+Ana səhifədə “Bürcünüzü yadda saxlayın” bölməsində bürcünüzü seçsəniz, gündəlik ulduz falı səhifəsində “Bu mənim bürcümdür, yadda saxla” düyməsinə bassanız və ya profil səhifəsində “Bürclərimi bu cihazda yadda saxla” seçimini işarələsəniz, brauzeriniz bürclərin adlarını (məsələn, “leo” və ya “leo, cancer, virgo”) yerli yaddaşda `umay_signs` adı ilə saxlayır. Bundan sonra ana səhifə gündəlik ulduz falınızı göstərir. Doğum tarixiniz, saatınız və yeriniz heç vaxt saxlanılmır. Adlar yalnız cihazınızda qalır, bizə göndərilmir. “Bürclərimi unut” düyməsi onları silir.
 
 Nəticəni (profil, UMAY kartı və ya uyğunluq dəvəti) paylaşanda linkdə yalnız paylaşdığınız məlumat olur: bürclərin adı, kart və mövzu, bir də yazmısınızsa, adınız. Doğum məlumatlarınız heç vaxt linkə düşmür. Linki göndərdiyiniz tətbiq (məsələn, WhatsApp və ya Telegram) öz məxfilik siyasəti ilə işləyir.
 
@@ -35,9 +35,9 @@ Səhifə baxışlarını Cloudflare Web Analytics ilə sayırıq. O, kuki yerlə
 
 ### Ziyarət statistikası (Google Tag Manager və Google Analytics)
 
-Google-un ölçmə teqlərini (məsələn, Google Analytics) yükləmək üçün Google Ireland Limited-in (Gordon House, Barrow Street, Dublin 4, İrlandiya) xidməti olan Google Tag Manager-dən də istifadə edirik. Onlar bizə ümumiləşdirilmiş şəkildə hansı səhifələrə baxıldığını, ziyarətçilərin sayta necə gəldiyini və hansı növ cihazdan istifadə etdiyini göstərir. Kalkulyatorlara daxil etdiyiniz məlumatlar heç vaxt göndərilmir.
+Google-un ölçmə teqlərini (məsələn, Google Analytics) yükləmək üçün Google Ireland Limited-in (Gordon House, Barrow Street, Dublin 4, İrlandiya) xidməti olan Google Tag Manager-dən də istifadə edirik. Onlar bizə ümumiləşdirilmiş şəkildə hansı səhifələrə baxıldığını, ziyarətçilərin sayta necə gəldiyini və hansı növ cihazdan istifadə etdiyini göstərir. Kalkulyatordan istifadə edildiyini, kart çəkildiyini, bürcün yadda saxlanıldığını, dəvət yaradıldığını və ya paylaşma düyməsinə basıldığını da sayırıq. Yazdığınız məlumatlar və nəticələriniz heç vaxt göndərilmir: nə tarix, nə yer, nə ad, nə bürc, nə də kart.
 
-Aİ/AİZ, Birləşmiş Krallıq və İsveçrədə bu teqlər yaddaşa yazma qadağan olunmuş rejimdə işləyir: kuki yerləşdirmir, cihazınızda identifikator saxlamır və Google yalnız identifikatorsuz əsas siqnallar alır (məsələn, səhifənin açıldığı). Digər ölkələrdə Google Analytics kuki siyasətində sadalanan kukiləri yerləşdirə bilər. Onu [Google-un imtina brauzer əlavəsi](https://tools.google.com/dlpage/gaoptout) ilə və ya brauzer ayarlarında bloklaya bilərsiniz. Ətraflı: [Google-un məxfilik siyasəti](https://policies.google.com/privacy).
+Aİ/AİZ, Birləşmiş Krallıq və İsveçrədə bu teqlər yaddaşa yazma qadağan olunmuş rejimdə işləyir: kuki yerləşdirmir, cihazınızda identifikator saxlamır və Google yalnız identifikatorsuz əsas siqnallar alır (məsələn, səhifənin açıldığı və ya kalkulyatordan istifadə edildiyi). Digər ölkələrdə Google Analytics kuki siyasətində sadalanan kukiləri yerləşdirə bilər. Onu [Google-un imtina brauzer əlavəsi](https://tools.google.com/dlpage/gaoptout) ilə və ya brauzer ayarlarında bloklaya bilərsiniz. Ətraflı: [Google-un məxfilik siyasəti](https://policies.google.com/privacy).
 
 ### Reklam (Google AdSense)
 

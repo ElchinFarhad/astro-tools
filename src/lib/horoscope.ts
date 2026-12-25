@@ -101,6 +101,11 @@ export interface HoroscopeSections {
   reflection: string[];
 }
 
+/** The home page's short version: how the full reading's overall outlook opens, and its reflection. */
+export function shortReading(p: HoroscopePick, h: Pick<HoroscopeText, 'overall' | 'moonStage' | 'reflection'>) {
+  return { overall: [h.overall[p.moonHouse - 1], h.moonStage[p.stage]], reflection: h.reflection[p.moonHouse - 1] };
+}
+
 /** The passages for each section, in reading order. */
 export function horoscopeText(p: HoroscopePick, h: HoroscopeText): HoroscopeSections {
   return {

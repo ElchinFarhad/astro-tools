@@ -6,7 +6,7 @@ Kuki saytın brauzerinizdə saxladığı kiçik mətn faylıdır. Yerli yaddaş 
 
 **Yalnız birini, o da dil seçəndə.** Menyudan dil seçəndə seçiminizi bir il müddətinə `umay_lang` adlı kukidə saxlayırıq (məsələn, `umay_lang=az`) ki, sayt növbəti dəfə həmin dildə açılsın. Bu kukidə başqa heç nə yoxdur və o, bu saytdan başqa heç yerə göndərilmir. Özünüz istədiyiniz funksiya üçün zəruri olduğuna görə ayrıca razılıq tələb etmir. Onu istənilən vaxt brauzerin ayarlarından silə bilərsiniz.
 
-**İstəyə bağlı yerli yaddaş.** “Bürclərimi bu cihazda yadda saxla” seçimini işarələsəniz, üç bürcünüzün adı brauzerin yerli yaddaşında `umay_signs` adı ilə qalır ki, başqa səhifələr dərhal sizin bürcünüzlə açılsın. Orada doğum məlumatınız olmur və heç kimə göndərilmir. “Bürclərimi unut” düyməsi onu silir.
+**İstəyə bağlı yerli yaddaş.** “Bürcünüzü yadda saxlayın”, “Bu mənim bürcümdür, yadda saxla” və ya “Bürclərimi bu cihazda yadda saxla” seçimindən istifadə etsəniz, bürclərinizin adı brauzerin yerli yaddaşında `umay_signs` adı ilə qalır ki, ana səhifə gündəlik ulduz falınızı göstərsin, başqa səhifələr də dərhal sizin bürcünüzlə açılsın. Orada doğum məlumatınız olmur və heç kimə göndərilmir. “Bürclərimi unut” düyməsi onu silir.
 
 Kalkulyatorlara kuki lazım deyil. Açıq və ya tünd görünüş cihazınızın ayarından götürülür, yadda saxlanılmır.
 

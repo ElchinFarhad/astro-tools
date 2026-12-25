@@ -1,11 +1,14 @@
 import {
-  BODIES, EARLIEST_YEAR, FAST_BODIES, LATEST_YEAR, nextEvent, eventsBetween, signAspect, solarHouse, stateAt, timeline,
-  type Body, type SignAspect, type SkyEvent, type Timeline, type YearJSON,
+  BODIES, EARLIEST_YEAR, FAST_BODIES, LATEST_YEAR, nextEvent, eventsBetween, solarHouse, stateAt,
+  type Body, type SignAspect, type SkyEvent, type Timeline,
 } from '../lib/sky-events';
 import { horoscopeText, moonStageAt, pickHoroscope, type HoroscopeText } from '../lib/horoscope';
 import { moonPhase, type MoonPhase } from '../lib/sky';
 import { SIGNS, type Planet, type Sign } from '../lib/zodiac';
 import { $, esc, readData, showError } from './dom';
+import { forgetSigns, loadSigns, saveSun } from './saved';
+import { loadTimeline } from './sky-years';
+import { track } from './track';
 
 interface SignInfo { name: string; glyph: string; el: string; path: string; daily: string; slug: string; ruler: Planet }
 interface Data {
@@ -29,19 +32,6 @@ interface Data {
 }
 
 const DAY = 86400000;
-// One lazily loaded chunk per year (~1.5 KB gzipped each).
-const loaders = import.meta.glob<YearJSON>('../data/sky/*.json', { import: 'default' });
-const yearCache = new Map<number, Promise<YearJSON>>();
-const loadYear = (y: number) => {
-  if (!yearCache.has(y)) yearCache.set(y, loaders[`../data/sky/${y}.json`]());
-  return yearCache.get(y)!;
-};
-/** The selected year plus the next one, so "next change" works in late December. */
-async function loadTimeline(y: number): Promise<Timeline> {
-  const ys = [y, y + 1].filter((v) => v >= EARLIEST_YEAR && v <= LATEST_YEAR);
-  return timeline(await Promise.all(ys.map(loadYear)));
-}
-
 const fill = (tpl: string, v: Record<string, string>) => tpl.replace(/\{(\w+)\}/g, (m, k) => v[k] ?? m);
 /** Like fill, but values are escaped and emphasised; the template comes from our own dictionary. */
 const fillHtml = (tpl: string, v: Record<string, string>) =>
@@ -300,5 +290,28 @@ export function initToday() {
     void render();
   });
 
+  if (sign) initSave(sign);
   void render();
+}
+
+/** "Save as my sign" on a sign's own daily page: the home page then opens with this reading. */
+function initSave(sign: Sign) {
+  const box = $('td-save');
+  const btn = $<HTMLButtonElement>('td-save-btn');
+  const done = $('td-saved');
+  const show = () => {
+    const mine = loadSigns()?.sun === sign;
+    btn.parentElement!.hidden = mine;
+    done.hidden = !mine;
+  };
+  btn.addEventListener('click', () => {
+    saveSun(sign);
+    show();
+    if (done.hidden) return; // storage is switched off in this browser
+    track('umay_sign_saved', 'daily');
+    done.focus();
+  });
+  $('td-forget').addEventListener('click', () => { forgetSigns(); show(); btn.focus(); });
+  show();
+  box.hidden = false;
 }

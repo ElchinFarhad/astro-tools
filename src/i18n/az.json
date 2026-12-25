@@ -270,6 +270,15 @@
     "oracleBandCta": "Kart çəkin",
     "findHeading": "Nə axtarırsınız?"
   },
+  "mySign": {
+    "h": "Bürcünüzü yadda saxlayın",
+    "text": "Bir dəfə seçin, sayta hər qayıdanda günün ulduz falı elə bu səhifənin başında sizi gözləsin. Bürcünüz yalnız bu cihazda qalır.",
+    "more": "Ulduz falını tam oxuyun",
+    "change": "Başqa bürc seçin",
+    "saveBtn": "Bu mənim bürcümdür, yadda saxla",
+    "saveNote": "Gündəlik ulduz falınız ana səhifənin başında görünəcək. Bürcünüz yalnız bu cihazda qalır.",
+    "saved": "Yadda saxlanıldı. Gündəlik ulduz falınız artıq ana səhifənin başındadır."
+  },
   "signFinder": {
     "title": "Bürcüm nədir? Doğum tarixinə görə bürc hesablama",
     "description": "Doğum tarixinizi yazın, bürcünüzü, elementinizi və idarəçi planetinizi öyrənin. Bürclərin dəyişdiyi gün doğulanlar üçün Günəşin yeni bürcə keçdiyi dəqiq saatı da göstəririk.",
@@ -958,6 +967,7 @@
     "moonRole": "Ay: nə hiss edirsiniz",
     "risingRole": "Yüksələn bürc: sizi necə görürlər",
     "noRising": "Yüksələn bürcünüzü tapmaq üçün doğum saatınız lazımdır, çünki o, təxminən iki saatdan bir dəyişir.",
+    "noMoon": "Ay bürcünüzü tapmaq üçün doğum tarixinizi yazın. Ay təxminən iki gün yarımdan bir bürcünü dəyişir.",
     "moonEither": "Siz doğulan gün Ay bürcünü dəyişib. Doğum saatınıza görə Ay bürcünüz ya {a}, ya da {b} ola bilər.",
     "moonEitherNoPlace": "Ay bürcünüz ya {a}, ya da {b} bürcüdür. Dəqiq bilmək üçün doğum saatınızı və yerinizi yazın.",
     "remember": "Bürclərimi bu cihazda yadda saxla",

@@ -317,7 +317,7 @@ await page.click('.or-card >> nth=0');
 await page.waitForSelector('.or-reveal', { timeout: 8000 });
 const orHash = await page.evaluate(() => location.hash);
 check('oracle: picking a theme and a card reveals it, with a shareable link', /^#career-[a-z]+$/.test(orHash)
-  && (await page.locator('#or-share a[href^="https://wa.me/"]').count()) === 1);
+  && (await page.locator('#or-share [data-act="whatsapp"]').count()) === 1);
 await page.goto('about:blank'); await page.goto(base + '/it/oracolo/' + orHash);
 check('oracle: a shared card opens directly', (await page.locator('.or-reveal').count()) === 1 && (await page.locator('#or-shared').isVisible()));
 await page.goto(base + '/en/big-three/#s=leo&m=cancer&r=virgo');
@@ -325,10 +325,58 @@ check('profile: shared link shows three signs and no birth data', (await page.lo
   && !(await page.evaluate(() => location.href)).match(/\d{4}-\d\d/));
 await page.goto(base + '/en/compatibility/');
 await page.selectOption('#iv-sign', 'leo'); await page.click('#iv-form button[type=submit]');
-const inv = await page.locator('#iv-result a[href^="https://t.me/"]').getAttribute('href');
+// The app's address is caught instead of opened.
+await page.evaluate(() => { window.open = (u) => { window.opened = u; return null; }; });
+await page.click('#iv-result [data-act="telegram"]');
+const inv = await page.evaluate(() => window.opened);
 check('invite: creates a link with only the sign', decodeURIComponent(inv ?? '').includes('#invite=leo'));
 await page.goto('about:blank'); await page.goto(base + '/tr/burc-uyumu/#invite=leo&n=Ada');
 check('invite: recipient sees the invitation and 12 signs', (await page.locator('#cp-invited').isVisible()) && (await page.locator('.invited-signs a').count()) === 12);
+// Action counts: fixed names only, never what was entered (see src/client/track.ts)
+const counted = () => page.evaluate(() => window.dataLayer.filter((e) => /^umay_/.test(e.event ?? '')));
+await page.goto('about:blank'); await page.goto(base + '/en/compatibility/');
+await page.selectOption('#iv-sign', 'leo'); await page.fill('#iv-name', 'Ada'); await page.click('#iv-form button[type=submit]');
+await page.evaluate(() => { window.open = () => null; });
+await page.click('#iv-result [data-act="whatsapp"]');
+const acts = JSON.stringify(await counted());
+check('counts: invitation and share are counted without the name or sign', acts === JSON.stringify([
+  { event: 'umay_invite', tool: 'compatibility' }, { event: 'umay_share', tool: 'invite', method: 'whatsapp' }]));
+await page.goto(base + '/en/zodiac-sign-calculator/');
+await page.locator('#sf-date').fill('1990-07-15'); await page.locator('#sf-form button[type=submit]').click();
+await page.locator('#sf-result:not([hidden])').waitFor();
+check('counts: calculator use is counted once, by name only', JSON.stringify(await counted()) === JSON.stringify([{ event: 'umay_tool', tool: 'sign_finder' }]));
+
+// Saved sign: the home page opens with that sign's reading, matching the full page
+await page.goto(base + '/en/');
+check('home: first visit shows the headline and the sign picker', await page.locator('.home-head h1').isVisible()
+  && await page.locator('#my-sign').isVisible() && await page.locator('#my-day').isHidden());
+await page.click('#my-sign button[data-sign="virgo"]');
+await page.locator('#my-day.is-ready').waitFor({ timeout: 5000 });
+check('home: picking a sign shows its reading and stores only the sign',
+  ((await page.locator('#my-day-h').textContent()) ?? '').includes('Virgo')
+  && (await page.evaluate(() => localStorage.getItem('umay_signs'))) === '{"sun":"virgo"}');
+await page.reload();
+await page.locator('#my-day.is-ready').waitFor({ timeout: 5000 });
+const [homeRead, homeThought] = [await page.locator('#my-day-text p').allTextContents(), await page.locator('#my-day-thought').textContent()];
+check('home: the saved sign is still there on the next visit, headline and picker away', homeRead.length === 2
+  && await page.locator('.home-cta').isHidden() && await page.locator('#my-sign').isHidden());
+await page.click('#my-day-more');
+await page.locator('.horo-grid').waitFor();
+const full = (await page.locator('.horo-grid').textContent()) ?? '';
+check('home: the short reading matches the full page', page.url().includes('virgo') && homeRead.concat(homeThought).every((p) => p && full.includes(p)));
+check('daily page: says this sign is saved', await page.locator('#td-saved').isVisible() && await page.locator('#td-save-btn').isHidden());
+await page.goto(base + '/az/');
+await page.locator('#my-day.is-ready').waitFor({ timeout: 5000 });
+await page.click('#my-day-change'); await page.click('#my-sign button[data-sign="leo"]');
+check('home: the sign can be changed, in every language', ((await page.locator('#my-day-h').textContent()) ?? '').includes('Şir')
+  && (await page.evaluate(() => localStorage.getItem('umay_signs'))) === '{"sun":"leo"}');
+await page.goto(base + '/en/big-three/');
+check('profile: opens with a sign saved on its own', (await page.locator('.b3').count()) === 3);
+await page.goto(base + '/en/');
+await page.click('#my-day-forget');
+check('home: forgetting brings the first page back', await page.locator('.home-head h1').isVisible() && await page.locator('#my-sign').isVisible()
+  && (await page.evaluate(() => localStorage.getItem('umay_signs'))) === null);
+
 check('no ad code while AdSense is not configured', (await page.locator('ins.adsbygoogle, .ad, script[src*="googlesyndication"]').count()) === 0);
 
 check('no JS errors', errors.length === 0);

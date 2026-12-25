@@ -270,6 +270,15 @@
     "oracleBandCta": "Draw a card",
     "findHeading": "What are you looking for?"
   },
+  "mySign": {
+    "h": "Save your sign",
+    "text": "Choose it once, and your daily horoscope will be at the top of this page every time you come back. Your sign stays on this device only.",
+    "more": "Read the full horoscope",
+    "change": "Change sign",
+    "saveBtn": "Save as my sign",
+    "saveNote": "Your daily horoscope will then be at the top of the home page. Your sign stays on this device only.",
+    "saved": "Saved. Your daily horoscope is now at the top of the home page."
+  },
   "signFinder": {
     "title": "Zodiac Sign Calculator: What Is My Star Sign?",
     "description": "Enter your date of birth to find your zodiac sign, element and ruling planet. Born on a cusp? We show the exact time the Sun changed sign.",
@@ -958,6 +967,7 @@
     "moonRole": "Moon: your inner world",
     "risingRole": "Rising: your first impression",
     "noRising": "Add your birth time to find your rising sign: it changes about every two hours.",
+    "noMoon": "Add your birth date to find your Moon sign: it changes about every two and a half days.",
     "moonEither": "The Moon changed sign on your birth day: {a} or {b}, depending on the time.",
     "moonEitherNoPlace": "Your Moon was in {a} or {b}: your birth time and place settle it.",
     "remember": "Remember my signs on this device",

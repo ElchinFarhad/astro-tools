@@ -1,5 +1,6 @@
 import { CARDS, isCard, isTheme, type Card, type Theme } from '../lib/oracle';
 import { $, esc, readData } from './dom';
+import { track } from './track';
 import { renderShare, type ShareStrings } from './share';
 import { oracleImage } from './card-image';
 import { Sparks } from './sparks';
@@ -239,6 +240,7 @@ export function initOracle() {
     shuffleBtn.hidden = true;
     await wait(900); if (my !== run) return;
     showResult(theme, c);
+    track('umay_card', 'oracle');
     out.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
   }
 
@@ -266,6 +268,7 @@ export function initOracle() {
     out.hidden = false;
     out.classList.remove('is-in'); void out.offsetWidth; out.classList.add('is-in');
     renderShare($('or-share'), {
+      from: 'oracle',
       url, title: s.title, strings: data.share, fileName: `umay-${c}.png`,
       text: s.shareText.replace('{card}', d.name).replace('{theme}', data.themes[th]),
       image: () => oracleImage({ base: data.base, kicker: data.themes[th], name: d.name, art: data.art[c], message: d[th], cta: s.title, url: location.host }),

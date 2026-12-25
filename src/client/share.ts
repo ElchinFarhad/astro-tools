@@ -4,12 +4,15 @@
  * that never contains a birth date, time or place. Nothing is posted automatically.
  */
 import { esc } from './dom';
+import { track, type ShareMethod, type Tool } from './track';
 
 export interface ShareStrings {
   native: string; whatsapp: string; telegram: string; copy: string; copied: string;
   saveImage: string; imageHint: string; privacy: string;
 }
 export interface ShareOptions {
+  /** Where the share row is, for the action counts. */
+  from: Tool;
   url: string;
   text: string;
   title: string;
@@ -35,14 +38,24 @@ export function renderShare(container: HTMLElement, o: ShareOptions) {
   container.innerHTML = `
     <div class="share-row">
       ${canNative ? `<button type="button" class="share-btn" data-act="native">${icon(ICONS.native)}${esc(s.native)}</button>` : ''}
-      <a class="share-btn" href="https://wa.me/?text=${encodeURIComponent(message)}" target="_blank" rel="noopener">${icon(ICONS.whatsapp)}${esc(s.whatsapp)}</a>
-      <a class="share-btn" href="https://t.me/share/url?url=${encodeURIComponent(o.url)}&amp;text=${encodeURIComponent(o.text)}" target="_blank" rel="noopener">${icon(ICONS.telegram)}${esc(s.telegram)}</a>
+      <button type="button" class="share-btn" data-act="whatsapp">${icon(ICONS.whatsapp)}${esc(s.whatsapp)}</button>
+      <button type="button" class="share-btn" data-act="telegram">${icon(ICONS.telegram)}${esc(s.telegram)}</button>
       <button type="button" class="share-btn" data-act="copy">${icon(ICONS.copy)}<span>${esc(s.copy)}</span></button>
       ${o.image ? `<button type="button" class="share-btn" data-act="image">${icon(ICONS.image)}${esc(s.saveImage)}</button>` : ''}
     </div>
     <p class="share-note">${esc(s.privacy)}${o.image ? ' ' + esc(s.imageHint) : ''}</p>
     <p class="share-status visually-hidden" role="status"></p>`;
   const status = container.querySelector<HTMLElement>('.share-status')!;
+  const count = (method: ShareMethod) => track('umay_share', o.from, method);
+  // Buttons, not links: Google Analytics records the address of every outside link that is clicked,
+  // and these addresses hold the message (signs, and a first name in invitations).
+  const app = (method: 'whatsapp' | 'telegram', url: string) =>
+    container.querySelector(`[data-act="${method}"]`)!.addEventListener('click', () => {
+      count(method);
+      window.open(url, '_blank', 'noopener');
+    });
+  app('whatsapp', `https://wa.me/?text=${encodeURIComponent(message)}`);
+  app('telegram', `https://t.me/share/url?url=${encodeURIComponent(o.url)}&text=${encodeURIComponent(o.text)}`);
   let imageBlob: Promise<Blob> | null = null;
   const getImage = () => (imageBlob ??= o.image!());
 
@@ -52,6 +65,7 @@ export function renderShare(container: HTMLElement, o: ShareOptions) {
       const ta = Object.assign(document.createElement('textarea'), { value: o.url });
       document.body.append(ta); ta.select(); document.execCommand('copy'); ta.remove();
     }
+    count('copy');
     label.textContent = s.copied; status.textContent = s.copied;
     setTimeout(() => { label.textContent = s.copy; }, 2200);
   });
@@ -60,6 +74,7 @@ export function renderShare(container: HTMLElement, o: ShareOptions) {
     const blob = await getImage();
     const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: o.fileName ?? 'umay.png' });
     document.body.append(a); a.click(); a.remove();
+    count('image');
     setTimeout(() => URL.revokeObjectURL(a.href), 10000);
   });
 
@@ -70,10 +85,12 @@ export function renderShare(container: HTMLElement, o: ShareOptions) {
         const file = new File([blob], o.fileName ?? 'umay.png', { type: blob.type });
         if (navigator.canShare?.({ files: [file] })) {
           await navigator.share({ files: [file], title: o.title, text: message });
+          count('native');
           return;
         }
       }
       await navigator.share({ title: o.title, text: o.text, url: o.url });
+      count('native');
     } catch { /* cancelled */ }
   });
 }

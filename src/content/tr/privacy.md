@@ -19,7 +19,7 @@ Hiçbiri. Tüm hesaplamalar cihazınızda yapılır; girdiğiniz bilgileri göre
 
 ### Kaydedilen burçlar ve paylaşım bağlantıları
 
-Profil sayfasında “Burçlarımı bu cihazda hatırla” kutusunu işaretlerseniz, tarayıcınız Güneş, Ay ve yükselen burcunuzun adlarını (örneğin “leo, cancer, virgo”) yerel depolamada `umay_signs` adıyla saklar. Doğum tarihiniz, saatiniz ve yeriniz asla saklanmaz. Adlar cihazınızda kalır, bize gönderilmez ve “Burçlarımı unut” onları siler.
+Ana sayfada “Burcunu kaydet” bölümünden burcunuzu seçerseniz, günlük burç yorumu sayfasında “Burcum olarak kaydet” düğmesine basarsanız ya da profil sayfasında “Burçlarımı bu cihazda hatırla” kutusunu işaretlerseniz, tarayıcınız burç adlarını (örneğin “leo” ya da “leo, cancer, virgo”) yerel depolamada `umay_signs` adıyla saklar. Ana sayfa böylece günlük burç yorumunuzu gösterir. Doğum tarihiniz, saatiniz ve yeriniz asla saklanmaz. Adlar cihazınızda kalır, bize gönderilmez ve “Burçlarımı unut” onları siler.
 
 Bir sonucu (bir profil, bir UMAY kartı ya da bir uyum daveti) paylaştığınızda bağlantı yalnızca paylaşmayı seçtiğiniz bilgiyi içerir: burç adları, bir kart ve bir konu, eklediyseniz yazdığınız ad. Doğum bilgilerinizi asla içermez. Bağlantı seçtiğiniz uygulama (örneğin WhatsApp ya da Telegram) tarafından, o uygulamanın gizlilik politikasına göre gönderilir.
 
@@ -35,9 +35,9 @@ Sayfa görüntülemelerini Cloudflare Web Analytics ile sayıyoruz. Bu hizmet ç
 
 ### Ziyaret istatistikleri (Google Tag Manager ve Google Analytics)
 
-Google'ın ölçüm etiketlerini (örneğin Google Analytics) yüklemek için Google Ireland Limited'in (Gordon House, Barrow Street, Dublin 4, İrlanda) bir hizmeti olan Google Tag Manager'ı da kullanıyoruz. Bu etiketler bize hangi sayfaların ziyaret edildiğini, ziyaretçilerin siteye nasıl ulaştığını ve hangi tür cihaz kullandığını toplu olarak gösterir. Hesaplayıcılara girdiğiniz bilgiler hiçbir zaman gönderilmez.
+Google'ın ölçüm etiketlerini (örneğin Google Analytics) yüklemek için Google Ireland Limited'in (Gordon House, Barrow Street, Dublin 4, İrlanda) bir hizmeti olan Google Tag Manager'ı da kullanıyoruz. Bu etiketler bize hangi sayfaların ziyaret edildiğini, ziyaretçilerin siteye nasıl ulaştığını ve hangi tür cihaz kullandığını toplu olarak gösterir. Ayrıca bir hesaplayıcının kullanıldığını, bir kart çekildiğini, bir burcun kaydedildiğini, bir davet oluşturulduğunu veya bir paylaşım düğmesine basıldığını sayarız. Girdiğiniz bilgiler ve sonuçlarınız hiçbir zaman gönderilmez: tarih, yer, ad, burç veya kart yoktur.
 
-AB/AEA, Birleşik Krallık ve İsviçre'de bu etiketler depolama reddedilmiş olarak çalışır: çerez kullanmaz, cihazınıza tanımlayıcı kaydetmez ve Google yalnızca tanımlayıcı içermeyen temel sinyaller alır (örneğin bir sayfanın açıldığı). Diğer ülkelerde Google Analytics, çerez politikasında listelenen çerezleri kullanabilir. Bunu [Google'ın devre dışı bırakma tarayıcı eklentisiyle](https://tools.google.com/dlpage/gaoptout) ya da tarayıcı ayarlarınızdan engelleyebilirsiniz. Ayrıntılar için [Google Gizlilik Politikası](https://policies.google.com/privacy).
+AB/AEA, Birleşik Krallık ve İsviçre'de bu etiketler depolama reddedilmiş olarak çalışır: çerez kullanmaz, cihazınıza tanımlayıcı kaydetmez ve Google yalnızca tanımlayıcı içermeyen temel sinyaller alır (örneğin bir sayfanın açıldığı veya bir hesaplayıcının kullanıldığı). Diğer ülkelerde Google Analytics, çerez politikasında listelenen çerezleri kullanabilir. Bunu [Google'ın devre dışı bırakma tarayıcı eklentisiyle](https://tools.google.com/dlpage/gaoptout) ya da tarayıcı ayarlarınızdan engelleyebilirsiniz. Ayrıntılar için [Google Gizlilik Politikası](https://policies.google.com/privacy).
 
 ### Reklam (Google AdSense)
 

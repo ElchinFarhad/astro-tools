@@ -2,6 +2,7 @@ import { parseISODate, parseTime } from '../lib/dates';
 import { decodeIngress, findSunSign, type IngressTable, type SunSignResult } from '../lib/sun-sign';
 import type { Sign } from '../lib/zodiac';
 import { $, dateFormatter, esc, fmtHtml, readData, showError } from './dom';
+import { track } from './track';
 import { placePicker } from './place-picker';
 
 interface SignInfo {
@@ -61,6 +62,7 @@ export function initSignFinder() {
   const note = (html: string) => `<div class="note"><span class="note-title">${esc(s.cuspTitle)}</span>${html}</div>`;
   const show = (html: string) => {
     out.innerHTML = `<h2>${esc(s.resultHeading)}</h2>${html}`;
+    track('umay_tool', 'sign_finder');
     out.hidden = false;
     out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   };

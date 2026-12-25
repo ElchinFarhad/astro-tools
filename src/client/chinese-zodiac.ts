@@ -1,6 +1,7 @@
 import { parseISODate } from '../lib/dates';
 import { chineseZodiac, yearProperties, type Animal, type CnElement, type CnyTable } from '../lib/chinese-zodiac';
 import { $, dateFormatter, esc, fmtHtml, readData, showError } from './dom';
+import { track } from './track';
 
 interface Data {
   months: string[];
@@ -52,6 +53,7 @@ export function initChineseZodiac() {
         html += `<p class="small">${fmtHtml(s.lichunNote, { date: fmtDate(lc.y, lc.m, lc.d), animal: lcAnimal })}</p>`;
       }
       out.innerHTML = html;
+      track('umay_tool', 'chinese_zodiac');
       out.hidden = false;
       out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     } catch (err) {

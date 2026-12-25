@@ -19,7 +19,7 @@ None. All calculations happen on your device. We cannot see what you enter.
 
 ### Saved signs and share links
 
-If you tick “Remember my signs on this device” on the profile page, your browser keeps the names of your Sun, Moon and rising signs (for example “leo, cancer, virgo”) in its local storage under `umay_signs`. Your birth date, time and place are never stored. The names stay on your device, are not sent to us, and “Forget my signs” deletes them.
+If you choose your sign under “Save your sign” on the home page, press “Save as my sign” on a daily horoscope page, or tick “Remember my signs on this device” on the profile page, your browser keeps the sign names (for example “leo” or “leo, cancer, virgo”) in its local storage under `umay_signs`. The home page then shows your daily horoscope. Your birth date, time and place are never stored. The names stay on your device, are not sent to us, and “Forget my signs” deletes them.
 
 When you share a result (a profile, an Oracle card or a compatibility invitation), the link contains only what you chose to share: sign names, a card and a theme, and the first name you typed if you added one. It never contains your birth data. The link is sent by the app you choose (for example WhatsApp or Telegram) under that app's own privacy policy.
 
@@ -35,9 +35,9 @@ We count page views with Cloudflare Web Analytics. It sets no cookies, does not 
 
 ### Visitor statistics (Google Tag Manager and Google Analytics)
 
-We also use Google Tag Manager, a service of Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Ireland), to load Google's measurement tags, such as Google Analytics. They show us, in aggregated form, which pages are visited, how visitors find the site and on what kind of device. Nothing you enter in the calculators is ever sent.
+We also use Google Tag Manager, a service of Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Ireland), to load Google's measurement tags, such as Google Analytics. They show us, in aggregated form, which pages are visited, how visitors find the site and on what kind of device. We also count that a calculator was used, a card was drawn, a sign was saved, an invitation was created or a share button was pressed. We never send what you entered or got: no dates, places, names, signs or cards.
 
-In the EU/EEA, the UK and Switzerland these tags run with storage denied: they set no cookies and store no identifiers on your device, and Google receives only basic signals without identifiers (for example, that a page was opened). Elsewhere, Google Analytics may set the cookies listed in the cookie policy. You can block it with [Google's opt-out browser add-on](https://tools.google.com/dlpage/gaoptout) or in your browser settings. See [Google's privacy policy](https://policies.google.com/privacy).
+In the EU/EEA, the UK and Switzerland these tags run with storage denied: they set no cookies and store no identifiers on your device, and Google receives only basic signals without identifiers (for example, that a page was opened or a calculator was used). Elsewhere, Google Analytics may set the cookies listed in the cookie policy. You can block it with [Google's opt-out browser add-on](https://tools.google.com/dlpage/gaoptout) or in your browser settings. See [Google's privacy policy](https://policies.google.com/privacy).
 
 ### Advertising (Google AdSense)
 

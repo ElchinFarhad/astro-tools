@@ -22,6 +22,7 @@ export function initPair() {
     el.hidden = false;
   }
   renderShare($('pair-share'), {
+    from: 'pair_guide',
     url: location.origin + location.pathname, title: d.s.title, text: d.s.shareText, strings: d.share,
     fileName: `umay-${d.a}-${d.b}.jpg`,
     image: () => fetch(d.image).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.blob(); }),

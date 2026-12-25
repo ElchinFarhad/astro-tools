@@ -270,6 +270,15 @@
     "oracleBandCta": "Bir kart çek",
     "findHeading": "Ne arıyorsun?"
   },
+  "mySign": {
+    "h": "Burcunu kaydet",
+    "text": "Bir kez seç; her gelişinde günlük burç yorumun bu sayfanın en üstünde olsun. Burcun yalnızca bu cihazda kalır.",
+    "more": "Yorumun tamamını oku",
+    "change": "Burcu değiştir",
+    "saveBtn": "Burcum olarak kaydet",
+    "saveNote": "Günlük burç yorumun ana sayfanın en üstünde olacak. Burcun yalnızca bu cihazda kalır.",
+    "saved": "Kaydedildi. Günlük burç yorumun artık ana sayfanın en üstünde."
+  },
   "signFinder": {
     "title": "Burç Hesaplama: Burcum Ne? Doğum Tarihine Göre Burç",
     "description": "Doğum tarihini gir; burcunu, elementini ve yönetici gezegenini öğren. Burç geçiş gününde mi doğdun? Güneş'in burç değiştirdiği tam saati gösteriyoruz.",
@@ -958,6 +967,7 @@
     "moonRole": "Ay: iç dünyan",
     "risingRole": "Yükselen: ilk izlenimin",
     "noRising": "Yükselen burcunu bulmak için doğum saatini ekle: yaklaşık iki saatte bir değişir.",
+    "noMoon": "Ay burcunu bulmak için doğum tarihini ekle: yaklaşık iki buçuk günde bir değişir.",
     "moonEither": "Doğduğun gün Ay burç değiştirdi: saate göre {a} ya da {b}.",
     "moonEitherNoPlace": "Ay'ın {a} ya da {b} burcundaydı: doğum saatin ve yerin bunu netleştirir.",
     "remember": "Burçlarımı bu cihazda hatırla",

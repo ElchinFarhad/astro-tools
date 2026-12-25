@@ -94,6 +94,12 @@ const clientData = {
     <h2 id="td-horo-h">{s.horoscopeH}</h2>
     <p class="horo-note">{s.horoscopeNote}</p>
     <div id="td-for" class="for-sign"><p class="muted">{s.chooseSign}</p></div>
+    {sign && (
+      <div id="td-save" class="save-sign" hidden>
+        <div><button type="button" id="td-save-btn" class="btn btn-outline">{t.mySign.saveBtn}</button><p class="small">{t.mySign.saveNote}</p></div>
+        <p id="td-saved" tabindex="-1" hidden>{t.mySign.saved} <a href={pathFor('home', locale)}>{t.nav.home}</a> <button type="button" id="td-forget" class="link-button">{t.profile.forget}</button></p>
+      </div>
+    )}
     <section id="td-pf" class="pf-section" aria-labelledby="td-pf-h" hidden>
       <h3 id="td-pf-h">{s.planetsForYouH}</h3>
       <p class="small">{s.planetsForYouIntro}</p>

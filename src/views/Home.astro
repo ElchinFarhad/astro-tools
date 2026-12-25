@@ -8,12 +8,14 @@ import SiteSearch from '../components/SiteSearch.astro';
 import { signDates } from '../lib/sign-data';
 import { SIGNS, signFacts, type Element } from '../lib/zodiac';
 import { CARD_ART } from '../lib/oracle';
-import { dict, pathFor, signRoute, type Locale } from '../i18n';
+import { base } from '../config/site';
+import { dict, pathFor, dailyRoute, signRoute, type Locale } from '../i18n';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = dict(locale);
 const h = t.home;
+const my = t.mySign;
 const dates = signDates(locale);
 const elements: Element[] = ['fire', 'earth', 'air', 'water'];
 // Line icons: flame, leaf, wind, drop.
@@ -33,6 +35,30 @@ const skyData = { names: Object.fromEntries(SIGNS.map((s) => [s, t.zodiac.signs[
       <p class="lede"><strong class="lede-ask">{h.h1}</strong> {h.lede}</p>
       <MoonPhases class="home-moons" />
     </div>
+    {/* Shown instead of the headline once a sign is saved on this device (src/client/my-day.ts). */}
+    <section id="my-day" class="my-day" aria-labelledby="my-day-h" hidden
+      data-url={`${base}/${locale}/my-day.json`} data-for-sign={t.today.forSign} data-day-heading={t.today.dayHeading}>
+      <p id="my-day-date" class="my-day-date">&nbsp;</p>
+      <h2 id="my-day-h" tabindex="-1">&nbsp;</h2>
+      <div class="my-day-body">
+        <div id="my-day-text"></div>
+        <div class="my-day-thought"><h3>{t.today.secReflection}</h3><p id="my-day-thought"></p></div>
+      </div>
+      <p class="my-day-go"><a id="my-day-more" class="btn" href={pathFor('today', locale)}>{my.more}</a></p>
+      <p class="my-day-tools">
+        <button type="button" id="my-day-change" class="link-button" aria-expanded="false" aria-controls="my-sign">{my.change}</button>
+        <button type="button" id="my-day-forget" class="link-button">{t.profile.forget}</button>
+      </p>
+    </section>
+    <script is:inline>
+      // Before the first paint: a saved sign takes the headline's place, so nothing jumps.
+      try {
+        if (JSON.parse(localStorage.getItem('umay_signs')).sun) {
+          document.querySelector('.home-grid').classList.add('has-sign');
+          document.getElementById('my-day').hidden = false;
+        }
+      } catch (e) { /* nothing saved, or storage is switched off */ }
+    </script>
     <Logo class="hero-art" size="lg" />
     <Dial locale={locale} dates={dates} />
     <div class="home-cta">
@@ -48,6 +74,30 @@ const skyData = { names: Object.fromEntries(SIGNS.map((s) => [s, t.zodiac.signs[
 </section>
 
 <div class="wrap wide home-body">
+  <div>
+    <section id="my-sign" class="my-sign" aria-labelledby="my-sign-h" hidden>
+      <h2 id="my-sign-h" class="h-rule">{my.h}</h2>
+      <p class="my-sign-text">{my.text}</p>
+      <div class="sign-pick sign-pick-list">
+        {SIGNS.map((s) => (
+          <button type="button" data-sign={s} data-daily={pathFor(dailyRoute(s), locale)} aria-pressed="false">
+            <Glyph sign={s} class={`glyph-${signFacts(s).element}`} /><span>{t.zodiac.signs[s].name}</span>
+          </button>
+        ))}
+      </div>
+    </section>
+    <script is:inline>
+      (() => {
+        const picker = document.getElementById('my-sign');
+        if (!document.querySelector('.has-sign')) { picker.hidden = false; return; }
+        // The saved sign's name goes in at once; src/client/my-day.ts adds the reading.
+        const btn = picker.querySelector(`[data-sign="${JSON.parse(localStorage.getItem('umay_signs')).sun}"]`);
+        const name = document.createElement('span');
+        name.textContent = document.getElementById('my-day').dataset.forSign.replace('{sign}', btn?.textContent.trim() ?? '');
+        if (btn) document.getElementById('my-day-h').replaceChildren(btn.querySelector('svg').cloneNode(true), name);
+      })();
+    </script>
+  </div>
   <h2 class="h-rule">{h.findHeading}</h2>
   <SiteSearch locale={locale} id="search-home" />
   <ToolCards locale={locale} />
@@ -85,5 +135,7 @@ const skyData = { names: Object.fromEntries(SIGNS.map((s) => [s, t.zodiac.signs[
 <script type="application/json" id="sky-data" set:html={JSON.stringify(skyData).replace(/</g, '\\u003c')} />
 <script>
   import { initSky } from '../client/sky';
+  import { initMyDay } from '../client/my-day';
   initSky();
+  initMyDay();
 </script>

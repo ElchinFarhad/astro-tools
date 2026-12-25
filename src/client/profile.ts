@@ -3,6 +3,7 @@ import { decodeIngress, type IngressTable } from '../lib/sun-sign';
 import { calcNoTime, calcRising } from '../lib/rising';
 import { SIGNS, type Sign } from '../lib/zodiac';
 import { $, esc, readData, showError } from './dom';
+import { track } from './track';
 import { placePicker } from './place-picker';
 import { renderShare, type ShareStrings } from './share';
 import { profileImage, EL_COLOR } from './card-image';
@@ -65,8 +66,8 @@ export function initProfile() {
   }
 
   function render(b: Big3, mode: 'own' | 'shared' | 'saved') {
-    const moonText = b.moon.length === 2 ? fill(b.noPlace ? s.moonEitherNoPlace : s.moonEither, { a: name(b.moon[0]), b: name(b.moon[1]) }) : data.texts.moon[b.moon[0]];
-    const head = mode === 'shared'
+    const moonText = b.moon.length === 2 ? fill(b.noPlace ? s.moonEitherNoPlace : s.moonEither, { a: name(b.moon[0]), b: name(b.moon[1]) }) : b.moon.length ? data.texts.moon[b.moon[0]] : s.noMoon;
+    const head = mode === 'shared' && !b.moon.length ? `${s.sunRole}: ${name(b.sun)}` : mode === 'shared'
       ? fill(b.rising && b.moon.length === 1 ? s.sharedH : s.sharedHNoRising, { sun: name(b.sun), moon: b.moon.map(name).join(` ${s.or} `), rising: b.rising ? name(b.rising) : '' })
       : s.resultH;
     let html = `<h2>${esc(head)}</h2>
@@ -94,6 +95,7 @@ export function initProfile() {
     out.querySelector<HTMLInputElement>('[data-act="remember"]')?.addEventListener('change', (e) => {
       if (!(e.target as HTMLInputElement).checked) return;
       saveSigns({ sun: b.sun, moon: b.moon.length === 1 ? b.moon[0] : undefined, rising: b.rising });
+      track('umay_sign_saved', 'big_three');
       render(b, mode);
     });
     out.querySelector('[data-act="forget"]')?.addEventListener('click', () => { forgetSigns(); render(b, mode); });
@@ -104,6 +106,7 @@ export function initProfile() {
       ...(b.rising ? [{ role: s.risingRole, sign: name(b.rising), glyph: data.signs[b.rising].glyph, color: EL_COLOR[data.signs[b.rising].el] }] : []),
     ];
     renderShare($('pf-share'), {
+      from: 'big_three',
       url: shareLink(b), title: s.title, strings: data.share, fileName: 'umay-big-three.png',
       text: fill(b.rising ? s.shareText : s.shareTextNoRising, { sun: name(b.sun), moon, rising: b.rising ? name(b.rising) : '' }),
       image: () => profileImage({ base: data.base, heading: s.resultH, rows, cta: s.title, url: location.host }),
@@ -141,6 +144,7 @@ export function initProfile() {
       sharedEl.hidden = true;
       history.replaceState(null, '', location.pathname);
       render(b, 'own');
+      track('umay_tool', 'big_three');
       out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     } catch (err) {
       console.error(err);

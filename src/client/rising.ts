@@ -3,6 +3,7 @@ import { decodeIngress, type IngressTable } from '../lib/sun-sign';
 import { calcNoTime, calcRising, type Place, type Position } from '../lib/rising';
 import type { Sign } from '../lib/zodiac';
 import { $, dateFormatter, esc, fmtHtml, readData, showError } from './dom';
+import { track } from './track';
 import { placePicker } from './place-picker';
 
 interface SignInfo { name: string; glyph: string; el: string; url: string }
@@ -178,6 +179,7 @@ export function initRising() {
     try {
       const table = await loadTable();
       out.innerHTML = time ? renderTimed(table, date, time, place) : renderNoTime(table, date, place);
+      track('umay_tool', 'rising_sign');
       out.hidden = false;
       out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     } catch (err) {

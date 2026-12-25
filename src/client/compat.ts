@@ -1,6 +1,7 @@
 import { compare } from '../lib/compat';
 import { SIGNS, type Sign } from '../lib/zodiac';
 import { $, esc, readData } from './dom';
+import { track } from './track';
 import { renderShare, type ShareStrings } from './share';
 import { loadSigns } from './saved';
 
@@ -68,6 +69,7 @@ export function initCompat() {
     const a = aEl.value as Sign, b = bEl.value as Sign;
     history.replaceState(null, '', `#${data.signs[a].slug}-${data.signs[b].slug}`);
     render(a, b);
+    track('umay_tool', 'compatibility');
     out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   });
 }
@@ -116,8 +118,9 @@ function initInvite(data: Data, glyph: (s: Sign) => string) {
     const url = `${location.origin}${location.pathname}#${new URLSearchParams({ invite: sign, ...(nm ? { n: nm } : {}) })}`;
     ivOut.innerHTML = `<p>${esc(v.inviteReady)}</p><div class="share" id="iv-share"></div>`;
     ivOut.hidden = false;
+    track('umay_invite', 'compatibility');
     renderShare($('iv-share'), {
-      url, title: v.title, strings: data.share,
+      from: 'invite', url, title: v.title, strings: data.share,
       text: nm ? fill(v.inviteShareName, { name: nm, sign: data.signs[sign].name }) : fill(v.inviteShareAnon, { sign: data.signs[sign].name }),
     });
   });

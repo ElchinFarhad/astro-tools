@@ -19,7 +19,7 @@ Nessuno. Tutti i calcoli avvengono sul tuo dispositivo e noi non vediamo ciò ch
 
 ### Segni salvati e link condivisi
 
-Se spunti “Ricorda i miei segni su questo dispositivo” nella pagina del profilo, il browser conserva nella memoria locale, con il nome `umay_signs`, i nomi dei tuoi segni di Sole, Luna e ascendente (per esempio “leo, cancer, virgo”). La data, l'ora e il luogo di nascita non vengono mai conservati. I nomi restano sul tuo dispositivo, non ci vengono inviati e “Dimentica i miei segni” li cancella.
+Se scegli il tuo segno in “Salva il tuo segno” nella home page, premi “Salva come mio segno” in una pagina dell'oroscopo del giorno o spunti “Ricorda i miei segni su questo dispositivo” nella pagina del profilo, il browser conserva nella memoria locale, con il nome `umay_signs`, i nomi dei segni (per esempio “leo” oppure “leo, cancer, virgo”). La home page mostra così il tuo oroscopo del giorno. La data, l'ora e il luogo di nascita non vengono mai conservati. I nomi restano sul tuo dispositivo, non ci vengono inviati e “Dimentica i miei segni” li cancella.
 
 Quando condividi un risultato (un profilo, una carta dell'Oracolo o un invito all'affinità), il link contiene solo ciò che hai scelto di condividere: i nomi dei segni, una carta e un tema, e il nome che hai scritto, se l'hai aggiunto. Non contiene mai i tuoi dati di nascita. Il link viene inviato dall'app che scegli (per esempio WhatsApp o Telegram), secondo l'informativa sulla privacy di quell'app.
 
@@ -35,9 +35,9 @@ Contiamo le pagine visitate con Cloudflare Web Analytics, che non imposta cookie
 
 ### Statistiche sulle visite (Google Tag Manager e Google Analytics)
 
-Usiamo anche Google Tag Manager, un servizio di Google Ireland Limited (Gordon House, Barrow Street, Dublino 4, Irlanda), per caricare i tag di misurazione di Google, come Google Analytics. Ci mostrano, in forma aggregata, quali pagine vengono visitate, come i visitatori arrivano al sito e con quale tipo di dispositivo. Ciò che inserisci nei calcolatori non viene mai inviato.
+Usiamo anche Google Tag Manager, un servizio di Google Ireland Limited (Gordon House, Barrow Street, Dublino 4, Irlanda), per caricare i tag di misurazione di Google, come Google Analytics. Ci mostrano, in forma aggregata, quali pagine vengono visitate, come i visitatori arrivano al sito e con quale tipo di dispositivo. Contiamo anche quando un calcolatore viene usato, una carta viene pescata, un segno viene salvato, un invito viene creato o un pulsante di condivisione viene premuto. Non inviamo mai ciò che hai inserito o ottenuto: niente date, luoghi, nomi, segni o carte.
 
-Nell'UE/SEE, nel Regno Unito e in Svizzera questi tag funzionano con l'archiviazione negata: non impostano cookie, non salvano identificatori sul tuo dispositivo e Google riceve solo segnali di base senza identificatori (ad esempio che una pagina è stata aperta). Altrove Google Analytics può impostare i cookie elencati nella cookie policy. Puoi bloccarlo con il [componente aggiuntivo di Google per la disattivazione](https://tools.google.com/dlpage/gaoptout) o nelle impostazioni del browser. Vedi l'[informativa sulla privacy di Google](https://policies.google.com/privacy).
+Nell'UE/SEE, nel Regno Unito e in Svizzera questi tag funzionano con l'archiviazione negata: non impostano cookie, non salvano identificatori sul tuo dispositivo e Google riceve solo segnali di base senza identificatori (ad esempio che una pagina è stata aperta o un calcolatore è stato usato). Altrove Google Analytics può impostare i cookie elencati nella cookie policy. Puoi bloccarlo con il [componente aggiuntivo di Google per la disattivazione](https://tools.google.com/dlpage/gaoptout) o nelle impostazioni del browser. Vedi l'[informativa sulla privacy di Google](https://policies.google.com/privacy).
 
 ### Pubblicità (Google AdSense)
 

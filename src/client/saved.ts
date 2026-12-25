@@ -1,6 +1,6 @@
 /**
- * "Remember my signs": the three sign names only, in localStorage, and only
- * after the visitor asks for it. Never birth dates, times or places.
+ * "Remember my signs" (Big Three page) and "Save your sign" (home and daily pages): sign names only,
+ * in localStorage, and only after the visitor asks for it. Never birth dates, times or places.
  */
 import { SIGNS, type Sign } from '../lib/zodiac';
 
@@ -16,4 +16,6 @@ export function loadSigns(): SavedSigns | null {
   } catch { return null; }
 }
 export function saveSigns(v: SavedSigns) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch { /* private mode */ } }
+/** Saves a Sun sign on its own. The Moon and rising signs saved with the same Sun sign stay; with another one they would no longer belong together. */
+export function saveSun(sun: Sign) { if (loadSigns()?.sun !== sun) saveSigns({ sun }); }
 export function forgetSigns() { try { localStorage.removeItem(KEY); } catch { /* ignore */ } }

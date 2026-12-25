@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { horoscopeText, moonStage, moonStageAt, pickHoroscope, type HoroscopeText } from '../src/lib/horoscope';
+import { horoscopeText, moonStage, moonStageAt, pickHoroscope, shortReading, type HoroscopeText } from '../src/lib/horoscope';
 import { stateAt, timeline, type YearJSON } from '../src/lib/sky-events';
 import { moonPhase } from '../src/lib/sky';
 import { SIGNS } from '../src/lib/zodiac';
@@ -27,6 +27,15 @@ describe('daily horoscope', () => {
     expect(p.moonElement).toBe('earth');
     expect(p.moonModality).toBe('cardinal');
     expect(p.weekday).toBe(5); // Friday
+  });
+
+  it('the home page shows a shortened version of the same reading, never different words', () => {
+    for (const l of ['en', 'it', 'tr', 'az', 'ru']) for (const sign of SIGNS) {
+      const short = shortReading(pick(sign, t0), text(l));
+      const full = reading(sign, t0, l);
+      expect(short.overall).toEqual(full.overall.slice(0, 2));
+      expect(full.reflection).toEqual([short.reflection]);
+    }
   });
 
   it("splits the Moon's stay in a sign into thirds", () => {

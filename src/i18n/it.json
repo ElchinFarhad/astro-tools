@@ -270,6 +270,15 @@
     "oracleBandCta": "Pesca una carta",
     "findHeading": "Che cosa cerchi?"
   },
+  "mySign": {
+    "h": "Salva il tuo segno",
+    "text": "Sceglilo una volta: a ogni visita troverai il tuo oroscopo del giorno in cima a questa pagina. Il segno resta solo su questo dispositivo.",
+    "more": "Leggi l'oroscopo completo",
+    "change": "Cambia segno",
+    "saveBtn": "Salva come mio segno",
+    "saveNote": "Troverai il tuo oroscopo del giorno in cima alla home page. Il segno resta solo su questo dispositivo.",
+    "saved": "Salvato. Ora il tuo oroscopo del giorno è in cima alla home page."
+  },
   "signFinder": {
     "title": "Che segno zodiacale sono? Calcolo segno zodiacale",
     "description": "Inserisci la data di nascita e scopri segno zodiacale, elemento e pianeta governatore. Nato in cuspide? Ti mostriamo l'ora esatta del cambio di segno.",
@@ -958,6 +967,7 @@
     "moonRole": "Luna: il tuo mondo interiore",
     "risingRole": "Ascendente: la prima impressione",
     "noRising": "Aggiungi l'ora di nascita per conoscere l'ascendente: cambia circa ogni due ore.",
+    "noMoon": "Aggiungi la data di nascita per conoscere il segno lunare: cambia circa ogni due giorni e mezzo.",
     "moonEither": "Nel giorno della tua nascita la Luna ha cambiato segno: {a} o {b}, a seconda dell'ora.",
     "moonEitherNoPlace": "La tua Luna era in {a} o in {b}: l'ora e il luogo di nascita lo stabiliscono.",
     "remember": "Ricorda i miei segni su questo dispositivo",

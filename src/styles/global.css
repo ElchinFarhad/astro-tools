@@ -279,6 +279,41 @@ main { padding-bottom: 3rem; }
   .hero-art { display: block; }
   .home-head { align-self: start; }
 }
+.home-grid.has-sign .home-head > :not(h1), .home-grid.has-sign .home-cta, .home-grid.has-sign .hero-art { display: none; }
+.home-grid.has-sign .home-head { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+/* A returning visitor's own reading, in the headline's place. */
+.my-day { grid-area: head; position: relative; z-index: 1; max-width: 36rem; text-shadow: 0 1px 12px rgb(10 6 30 / .8); }
+.home-grid.has-sign { grid-template-areas: "head" "dial"; }
+.my-day-date { margin: 0 0 .3rem; color: var(--gold); font-weight: 600; }
+.my-day-date::first-letter { text-transform: uppercase; }
+.my-day h2 { display: flex; align-items: center; gap: .6rem; margin: 0 0 1rem; color: var(--star); font-size: clamp(2.1rem, 6.5vw, 2.6rem); line-height: 1.08; text-wrap: balance; outline: none; }
+.my-day h2 svg { width: 1.05em; height: 1.05em; flex: none; }
+/* Holds the reading's usual height while it loads, so the button below doesn't move. */
+.my-day-body { min-height: 19rem; font-size: 1.12rem; line-height: 1.6; color: rgb(246 241 230 / .92); }
+.my-day-body > div { opacity: 0; transition: opacity .4s; }
+.my-day.is-ready .my-day-body > div { opacity: 1; }
+.my-day-body p { margin: 0 0 .7rem; }
+.my-day-thought { margin-top: 1rem; padding-left: 1rem; border-left: 2px solid var(--gold); }
+.my-day-thought h3 { margin: 0 0 .2rem; font-size: 1.15rem; color: var(--sun); }
+.my-day-thought p { margin: 0; font-style: italic; }
+.my-day-go { margin: 1.3rem 0 0; text-shadow: none; }
+.my-day-tools { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: .5rem 0 0; }
+.my-day-tools .link-button { min-height: 2.75rem; color: var(--star-muted); text-underline-offset: .2em; }
+.my-day-tools .link-button:hover { color: var(--star); }
+.my-day .my-sign h2, .my-day .my-sign-text { display: none; }
+.my-sign-text { max-width: 44rem; margin: 0 0 1rem; }
+.my-sign { margin-bottom: 2.25rem; }
+.my-day .my-sign { margin: .5rem 0 0; }
+.my-sign .sign-pick { margin: 0; }
+.my-day .sign-pick-list { grid-template-columns: repeat(auto-fill, minmax(min(7.4rem, 100%), 1fr)); }
+@media (min-width: 56rem) {
+  .home-grid.has-sign { grid-template-areas: "head dial"; min-height: 34rem; }
+  .my-day-body { min-height: 15.5rem; }
+}
+.save-sign { margin-top: 1.4rem; }
+.save-sign .small { margin: .5rem 0 0; }
+.save-sign .link-button { color: var(--night-link); margin-left: .75rem; }
+#td-saved { outline: none; }
 .home-head h1 { font-size: clamp(2.7rem, 8.5vw, 5rem); line-height: 1.02; margin-bottom: .45em; }
 :lang(az) .home-head h1 { font-size: clamp(2.7rem, 8.5vw, 4.75rem); }
 .home-head h1 span { display: block; }
@@ -548,11 +583,11 @@ input:disabled { opacity: .45; }
 @media (min-width: 30rem) { .sign-pick-list { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 40rem) { .sign-pick-list { grid-template-columns: repeat(4, 1fr); } }
 @media (min-width: 56rem) { .sign-pick-list { grid-template-columns: repeat(6, 1fr); } }
-.sign-pick a { display: flex; align-items: center; gap: .4rem; min-height: 2.75rem; padding: .35rem .6rem; font-size: .9rem;
-  color: var(--star); background: var(--night); border: 1px solid var(--night-line); border-radius: var(--r-sm); text-align: left; text-decoration: none; }
-.sign-pick a svg { width: 1.15rem; height: 1.15rem; flex: none; }
-.sign-pick a:hover { border-color: var(--star-muted); }
-.sign-pick a[aria-current="page"] { border-color: var(--sun); background: rgb(217 192 142 / .14); font-weight: 700; }
+.sign-pick :is(a, button) { display: flex; align-items: center; gap: .4rem; min-height: 2.75rem; padding: .35rem .6rem; font-size: .9rem;
+  font-family: inherit; cursor: pointer; color: var(--star); background: var(--night); border: 1px solid var(--night-line); border-radius: var(--r-sm); text-align: left; text-decoration: none; }
+.sign-pick :is(a, button) svg { width: 1.15rem; height: 1.15rem; flex: none; }
+.sign-pick :is(a, button):hover { border-color: var(--star-muted); }
+.sign-pick :is(a[aria-current="page"], button[aria-pressed="true"]) { border-color: var(--sun); background: rgb(217 192 142 / .14); font-weight: 700; }
 .day-heading { font: 600 clamp(1.5rem, 4.5vw, 1.9rem)/1.2 var(--display); margin: 1.75rem 0 1rem; font-variant-numeric: lining-nums; }
 .horoscope > h2 { display: flex; align-items: center; gap: .45rem; margin: 0 0 .4rem; font-size: 1.6rem; }
 .horoscope > h2 svg { width: 1.35em; height: 1.35em; flex: none; }

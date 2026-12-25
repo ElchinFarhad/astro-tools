@@ -6,7 +6,7 @@
 
 **Bir tane, yalnızca kullanırsanız.** Dil menüsünden bir dil seçtiğinizde, sitenin ana adresi bir dahaki sefere o dilde açılsın diye seçiminizi bir yıl boyunca `umay_lang` adlı bir çerezde saklarız (örneğin `umay_lang=tr`). Başka hiçbir bilgi içermez, bu site dışında kimseye gönderilmez ve sizin istediğiniz bir özellik için kesinlikle gereklidir; bu nedenle onay gerektirmez. Tarayıcı ayarlarınızdan istediğiniz zaman silebilirsiniz.
 
-**İsteğe bağlı yerel depolama.** “Burçlarımı bu cihazda hatırla” seçeneğini seçerseniz, profil sayfası üç burcunuzun adını tarayıcınızın yerel depolamasında `umay_signs` adıyla saklar; böylece diğer sayfalar sizin burcunuzla başlayabilir. Doğum bilgisi içermez, kimseye gönderilmez ve “Burçlarımı unut” onu siler.
+**İsteğe bağlı yerel depolama.** “Burcunu kaydet”, “Burcum olarak kaydet” veya “Burçlarımı bu cihazda hatırla” seçeneğini kullanırsanız, site burçlarınızın adını tarayıcınızın yerel depolamasında `umay_signs` adıyla saklar; böylece ana sayfa günlük burç yorumunuzu gösterebilir, diğer sayfalar da sizin burcunuzla başlayabilir. Doğum bilgisi içermez, kimseye gönderilmez ve “Burçlarımı unut” onu siler.
 
 Hesaplayıcılar çerez gerektirmez. Açık veya koyu tema cihazınızın ayarına göre belirlenir ve kaydedilmez.
 
